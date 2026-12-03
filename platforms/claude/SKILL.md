@@ -70,8 +70,8 @@ Follow `workflow/END_TO_END_WORKFLOW.md`. Adapt it to the case rather than forci
 
 For every episode, produce both standalone prompt documents:
 
-- visuals/VISUAL_PROMPTS.md from templates/VISUAL_PROMPTS.md: one complete, independently pasteable image-generation prompt for every storyboard Visual ID. Include narration coverage, full composition/art direction, exact text handling, source assets/provenance, classification/disclosure, negative constraints, and evidence-preservation checks.
-- animation/ANIMATION_PROMPTS.md from templates/ANIMATION_PROMPTS.md: one complete, independently pasteable animation prompt for every planned generated clip. Include supplied source images, clip type/duration, visible layer inventory/order, timing, allowed motion/camera, final hold, evidence locks, and documentary-ASMR-only audio.
+- visuals/VISUAL_PROMPTS.md from templates/VISUAL_PROMPTS.md: one complete, independently pasteable, ready-to-paste image-generation prompt for every storyboard Visual ID. Include narration coverage, full composition/art direction, exact text handling, source assets/provenance, classification/disclosure, negative constraints, and evidence-preservation checks.
+- animation/ANIMATION_PROMPTS.md from templates/ANIMATION_PROMPTS.md: one complete, independently pasteable, ready-to-paste animation prompt for every planned generated clip. Include supplied source images, clip type/duration, visible layer inventory/order, timing, allowed motion/camera, final hold, evidence locks, and documentary-ASMR-only audio.
 
 Each prompt must be self-contained and executable with its listed source inputs; never rely on hidden chat context, another prompt, storyboard, or unprovided references. Track narration-to-visual and clip-to-source coverage. These are mandatory handoffs, not optional notes. Apply Made by AI Playbook defaults and record justified exceptions.
 
