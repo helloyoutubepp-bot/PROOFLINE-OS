@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.3.6 — 2026-12-03
+- Expanded opt-in still-image decoding into cumulative visual intelligence: storytelling analysis, reusable visual techniques, modular composition recipes, and reference-derived visual quality benchmarks.
+- Added `/decode & learn` and batch cross-reference synthesis with IMG-ID provenance, observation/interpretation separation, and candidate learning statuses.
+- Integrated memory retrieval into storyboard planning, image prompting, and visual QA; extended all platform adapters, acceptance scenarios, and static validation.
+- Explicitly excluded animation, motion, transitions, timing, and camera behavior. Existing Made by AI Playbook animation rules and production workflow remain unchanged.
+
 ## 0.3.5 — 2026-12-03
 - Added mandatory episode-level VISUAL_PROMPTS.md and ANIMATION_PROMPTS.md deliverables with reusable standalone prompt templates.
 - Defined independently pasteable prompt blocks, narration/visual and clip/source coverage, source provenance, asset classification/disclosure, exact text handling, evidence-preservation constraints, animation timing/motion/audio rules, and fidelity fallbacks.
