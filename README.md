@@ -158,7 +158,9 @@ Every Proofline visual uses the channel's editorial VOX-style paper-collage cuto
 
 The visual system is not a rigid template. Materials, composition, color emphasis, and visual metaphors should change according to the story. Authentic evidence must remain recognizable and factually unchanged.
 
-Each episode's VISUAL_PROMPTS.md and ANIMATION_PROMPTS.md are mandatory production handoffs. Every prompt must be independently pasteable with its explicitly listed source assets; essential instructions cannot be left in another file or hidden chat context. Reusable templates live in templates/VISUAL_PROMPTS.md and templates/ANIMATION_PROMPTS.md.\n\nThe Made by AI Playbook animation system is adapted in the Channel Bible:
+Each episode's VISUAL_PROMPTS.md and ANIMATION_PROMPTS.md are mandatory production handoffs. Every prompt must be independently pasteable with its explicitly listed source assets; essential instructions cannot be left in another file or hidden chat context. Reusable templates live in templates/VISUAL_PROMPTS.md and templates/ANIMATION_PROMPTS.md.
+
+The Made by AI Playbook animation system is adapted in the Channel Bible:
 - Single-image animation defaults to a 10-second clip, with layer-by-layer assembly followed by a completed-composition hold.
 - Multi-image animation uses restrained editorial transitions.
 - Evidence details—including text, dates, faces, figures, and layouts—must not be altered.
