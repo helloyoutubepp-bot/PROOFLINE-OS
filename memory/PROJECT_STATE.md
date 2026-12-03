@@ -42,7 +42,8 @@ Repository: `helloyoutubepp-bot/PROOFLINE-OS`, default branch `main`. Repository
 
 ## Validation status — v0.3.4
 - Added `tools/validate_repo.py` for repeatable static integrity checks and `tests/SCENARIO_TESTS.md` for ten behavioral acceptance scenarios.
-- The repository exposes the three adapter entry-point files and the shared paths they reference. Static metadata, link, and policy-parity checks are now codified in the validator.
+- The repository exposes the three adapter entry-point files and the shared paths they reference. Static metadata, link, and policy-parity checks are codified in the validator.
+- The initial CI run failed on one real adapter omission (Claude's explicit TTS-only statement); the omission was corrected and a follow-up CI run was triggered. Its result must be checked before calling static validation passed.
 - Claude Skill packaging/import, ChatGPT instruction installation, and Arena Agent session loading cannot be confirmed from this repository connection; they require execution in each product.
 - Behavioral scenarios S01–S10 remain pending in Claude, ChatGPT, and Arena. Do not report platform runtime passes until actual transcripts/results are recorded in `tests/SCENARIO_TESTS.md`.
 
