@@ -70,7 +70,8 @@ PROOFLINE-OS/
 │   └── OPERATING_RULES.md
 ├── workflow/
 │   ├── END_TO_END_WORKFLOW.md
-│   └── IMAGE_INTAKE_AND_VISUAL_MEMORY.md
+│   ├── IMAGE_INTAKE_AND_VISUAL_MEMORY.md
+│   └── VISUAL_INTELLIGENCE_LEARNING.md
 ├── templates/
 │   ├── EVIDENCE_LEDGER.md
 │   ├── ASSET_LEDGER.md
