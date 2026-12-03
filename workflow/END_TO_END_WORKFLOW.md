@@ -56,7 +56,7 @@ Create an evidence ledger before script finalization. Each material claim must i
 ## 6. Storyboard and visual plan
 - Translate narration into visual beats.
 - Default to sentence-level coverage, ensuring no narration beat is omitted.
-- Read `memory/visual/VISUAL_MEMORY.md` and every cited entry before designing beats; match motifs to the episode's visual vocabulary and vary paper stock beat to beat.
+- Read `memory/visual/VISUAL_MEMORY.md` and every cited section before designing beats; match motifs to the episode's visual vocabulary and vary paper stock beat to beat.
 - Give each visual beat an IMG reference: an existing decode record ID, or NEW for a fresh prompt.
 - Select authentic evidence objects, maps, timelines, diagrams, archival visuals, or metaphors based on the story.
 - Apply Proofline paper-collage direction.

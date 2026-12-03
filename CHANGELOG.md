@@ -1,5 +1,12 @@
 # Changelog
 
+## 0.2.1 — 2026-12-03
+- Simplified the visual memory to a single file, per the user's direction in a same-day intent interview (written layered analysis; one memory file; works on Arena + Claude + ChatGPT; reference-only image storage).
+- `memory/visual/` now holds only `VISUAL_MEMORY.md`: intake index + consolidated sections + appended per-image decode sections. Removed `entries/` and `fingerprints/`.
+- `tools/decode_images.py` v1.1: writes nothing; prints Layer A facts (hash, format, dimensions, aspect, optional Pillow palette, hot-red/mustard signal detection) and resolves duplicates by scanning SHA-256 hashes already present in the memory file (`--memory` to override the path).
+- `templates/IMAGE_DECODE.md` repurposed as the appended-section format (Layer A + Layers B–G).
+- Protocol, Channel Bible §19, operating rules, workflow wording, platform adapters, episode log, and README updated to the single-file model, including the no-code-execution path for plain Claude/ChatGPT chats.
+
 ## 0.2.0 — 2026-12-03
 - Added the visual memory system at the user's explicit instruction: every image passed to the system is decoded and registered, none is skipped.
 - New `workflow/IMAGE_INTAKE_AND_VISUAL_MEMORY.md` — intake procedure, layered memory model (registry → per-image records → consolidated memory → episode linkage), and the rule that visual-beat design reads visual memory first.

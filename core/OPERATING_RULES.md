@@ -40,10 +40,10 @@ Every material factual claim in a script must be traceable to an evidence ledger
 ## Visual memory discipline
 
 - Every image passed to the system is decoded and registered under `workflow/IMAGE_INTAKE_AND_VISUAL_MEMORY.md`. No image is silently ignored or only briefly acknowledged.
-- Read `memory/visual/VISUAL_MEMORY.md` and cited entries before designing visual beats; save new decode records and merge consolidated memory in the same session.
-- Decode records contain only observations from the image. If an image cannot be viewed, mark the record UNVERIFIED-VISUAL; never fabricate decode content.
+- The visual memory is a single file, `memory/visual/VISUAL_MEMORY.md`. Read it and every cited section before designing visual beats; append new decode sections and update the consolidated sections in the same session.
+- Decode sections contain only observations from the image. If an image cannot be viewed, mark the section UNVERIFIED-VISUAL; never fabricate decode content.
 - Link assets to decode records through the asset ledger's Visual Memory Ref column.
-- Resolve duplicate images (identical SHA-256) to the existing record instead of creating parallel memories.
+- Resolve duplicate images (identical SHA-256) to the existing section instead of creating parallel memories.
 
 ## Output discipline
 

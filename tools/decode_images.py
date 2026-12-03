@@ -1,31 +1,32 @@
 #!/usr/bin/env python3
 """
-PROOFLINE OS — deterministic image fingerprint decoder (Visual Memory Layer 1).
+PROOFLINE OS — deterministic image fingerprint decoder (Layer A of visual memory).
 
 Part of the visual memory system defined in
-workflow/IMAGE_INTAKE_AND_VISUAL_MEMORY.md.
+workflow/IMAGE_INTAKE_AND_VISUAL_MEMORY.md. The visual memory is a single
+file: memory/visual/VISUAL_MEMORY.md.
 
-Every image passed to the system receives a deterministic fingerprint:
+This tool WRITES NOTHING. For every image passed to it, it computes and prints
+the deterministic Layer A facts so the assistant can copy them into that
+image's decode section in the memory file:
+
   - SHA-256 hash (dedupe + integrity anchor)
-  - Container format, pixel dimensions, bit depth / color type
+  - Container format, pixel dimensions, aspect ratio
     (stdlib magic-byte parsers: PNG, JPEG, GIF, WEBP)
   - Dominant color palette + Proofline signal-accent flags
     (optional; requires Pillow: `pip install Pillow`)
 
-This fingerprint is the machine-verified base layer. The semantic layered
-decode (base surface / archival / cutout / annotation / signal) is completed
-by the assistant viewing the image directly, using templates/IMAGE_DECODE.md.
+It also reads the memory file and reports whether each image's hash already
+has a decode section (duplicate resolution).
 
 Usage:
   python3 tools/decode_images.py IMAGE [IMAGE ...] [options]
 
 Options:
-  --repo-root PATH   Repo root containing memory/visual/ (default: auto-detect)
-  --out-dir PATH     Fingerprint output directory
-                     (default: <repo-root>/memory/visual/fingerprints)
-  --dry-run          Compute and print only; write nothing
-  --json             Print a single JSON array instead of human-readable text
-  --no-palette       Skip color analysis even if Pillow is available
+  --memory PATH     Visual memory file to check for duplicates
+                    (default: <repo>/memory/visual/VISUAL_MEMORY.md)
+  --json            Print a single JSON object instead of human-readable text
+  --no-palette      Skip color analysis even if Pillow is available
 
 Exit codes:
   0  all inputs processed
@@ -37,14 +38,18 @@ import argparse
 import hashlib
 import json
 import os
+import re
 import struct
 import sys
 from datetime import datetime, timezone
 
-TOOL_VERSION = "decode_images.py@1.0"
-SCHEMA = "proofline-visual-fingerprint/v1"
+TOOL_VERSION = "decode_images.py@1.1"
+SCHEMA = "proofline-decode-layer-a/v1"
 
 COLOR_TYPES = {0: "grayscale", 2: "RGB", 3: "palette", 4: "grayscale+alpha", 6: "RGBA"}
+
+IMG_HEADING_RE = re.compile(r"^##\s+(IMG-\d{8}-\d+)[^\n]*")
+SHA256_RE = re.compile(r"\b([0-9a-f]{64})\b")
 
 
 # --------------------------------------------------------------------------
@@ -78,15 +83,9 @@ def sniff_format(data):
 def png_info(data):
     try:
         w, h = struct.unpack(">II", data[16:24])
-        bit_depth = data[24]
-        color_type = data[25]
-        return {
-            "format": "png",
-            "width": w,
-            "height": h,
-            "bit_depth": bit_depth,
-            "color_type": COLOR_TYPES.get(color_type, str(color_type)),
-        }
+        return {"format": "png", "width": w, "height": h,
+                "bit_depth": data[24],
+                "color_type": COLOR_TYPES.get(data[25], str(data[25]))}
     except Exception:
         return {"format": "png", "width": None, "height": None,
                 "bit_depth": None, "color_type": None}
@@ -193,7 +192,6 @@ def is_mustard(r, g, b):
 
 
 def detect_signals(hex_colors):
-    """Heuristic check for the Proofline signal palette over quantized colors."""
     hot_red = mustard = False
     for h in hex_colors:
         try:
@@ -259,65 +257,41 @@ def palette_info(path, max_colors=8):
                         "hot_red_coverage_pct": coverage.get("hot_red_coverage_pct"),
                         "mustard_coverage_pct": coverage.get("mustard_coverage_pct"),
                         "note": "heuristic match against Proofline signal palette (Channel Bible §10); "
-                                "coverage is pixel-scan over a downsampled image",
+                                "coverage is a pixel scan over a downsampled image",
                     }}
     except Exception as exc:  # unreadable/corrupt via Pillow
         return {"status": "error", "reason": str(exc)}
 
 
 # --------------------------------------------------------------------------
-# Fingerprint assembly
+# Duplicate resolution against the single memory file
 # --------------------------------------------------------------------------
 
-def build_fingerprint(path, digest, do_palette):
-    size = os.path.getsize(path)
-    fmt = sniff_format(open(path, "rb").read(16))
-    container = container_info(path, fmt)
-    aspect = None
-    if container.get("width") and container.get("height"):
-        aspect = round(container["width"] / container["height"], 3)
-    rec = {
-        "schema": SCHEMA,
-        "sha256": digest,
-        "sha256_16": digest[:16],
-        "file": {
-            "name": os.path.basename(path),
-            "path": os.path.abspath(path),
-            "bytes": size,
-            "modified_utc": datetime.fromtimestamp(
-                os.path.getmtime(path), tz=timezone.utc).isoformat(timespec="seconds"),
-        },
-        "container": container,
-        "aspect_ratio": aspect,
-        "palette": palette_info(path) if do_palette else {"status": "skipped (--no-palette)"},
-        "decoded_utc": datetime.now(timezone.utc).isoformat(timespec="seconds"),
-        "tool": TOOL_VERSION,
-    }
-    return rec
-
-
-def save_fingerprint(rec, out_dir, dry_run):
-    out_path = os.path.join(out_dir, rec["sha256_16"] + ".json")
-    duplicate = False
-    if os.path.exists(out_path):
-        try:
-            with open(out_path) as fh:
-                existing = json.load(fh)
-            duplicate = existing.get("sha256") == rec["sha256"]
-        except Exception:
-            duplicate = False
-    rec["duplicate"] = duplicate
-    rec["fingerprint_file"] = os.path.relpath(out_path, ".") if not dry_run else out_path + " (dry-run)"
-    if not dry_run and not duplicate:
-        os.makedirs(out_dir, exist_ok=True)
-        with open(out_path, "w") as fh:
-            json.dump(rec, fh, indent=2)
-            fh.write("\n")
-    return rec, out_path, duplicate
+def load_memory_hashes(memory_path):
+    """Map sha256 -> IMG ID by scanning decode sections in the memory file.
+    Returns (mapping, file_found). Unreadable memory degrades to no mapping."""
+    mapping = {}
+    file_found = os.path.isfile(memory_path)
+    if not file_found:
+        return mapping, False
+    current = None
+    try:
+        with open(memory_path, encoding="utf-8", errors="replace") as fh:
+            for line in fh:
+                m = IMG_HEADING_RE.match(line)
+                if m:
+                    current = m.group(1)
+                    continue
+                hm = SHA256_RE.search(line)
+                if hm and current:
+                    mapping.setdefault(hm.group(1), current)
+    except OSError:
+        return {}, file_found
+    return mapping, file_found
 
 
 # --------------------------------------------------------------------------
-# CLI
+# Record assembly + CLI
 # --------------------------------------------------------------------------
 
 def default_repo_root():
@@ -328,19 +302,46 @@ def default_repo_root():
     return os.getcwd()
 
 
+def build_record(path, digest):
+    fmt = sniff_format(open(path, "rb").read(16))
+    container = container_info(path, fmt)
+    aspect = None
+    if container.get("width") and container.get("height"):
+        aspect = round(container["width"] / container["height"], 3)
+    return {
+        "schema": SCHEMA,
+        "sha256": digest,
+        "sha256_16": digest[:16],
+        "file": {
+            "name": os.path.basename(path),
+            "path": os.path.abspath(path),
+            "bytes": os.path.getsize(path),
+        },
+        "container": container,
+        "aspect_ratio": aspect,
+        "palette": palette_info(path),
+        "decoded_utc": datetime.now(timezone.utc).isoformat(timespec="seconds"),
+        "tool": TOOL_VERSION,
+    }
+
+
 def main(argv=None):
     ap = argparse.ArgumentParser(
-        description="Deterministic image fingerprint decoder for the PROOFLINE visual memory system.")
+        description="Deterministic Layer A image decoder for the PROOFLINE visual memory system. "
+                    "Prints facts for the decode section; writes nothing.")
     ap.add_argument("images", nargs="+", help="image file(s) to decode")
-    ap.add_argument("--repo-root", default=None)
-    ap.add_argument("--out-dir", default=None)
-    ap.add_argument("--dry-run", action="store_true")
+    ap.add_argument("--memory", default=None,
+                    help="visual memory file to check for duplicates "
+                         "(default: <repo>/memory/visual/VISUAL_MEMORY.md)")
     ap.add_argument("--json", action="store_true", dest="as_json")
     ap.add_argument("--no-palette", action="store_true")
     args = ap.parse_args(argv)
 
-    repo_root = args.repo_root or default_repo_root()
-    out_dir = args.out_dir or os.path.join(repo_root, "memory", "visual", "fingerprints")
+    repo_root = default_repo_root()
+    memory_path = args.memory or os.path.join(repo_root, "memory", "visual", "VISUAL_MEMORY.md")
+    mem_hashes, mem_found = load_memory_hashes(memory_path)
+    if args.no_palette:
+        pass  # palette_info is still called per record; honor flag below
 
     records, errors = [], []
     for path in args.images:
@@ -349,16 +350,24 @@ def main(argv=None):
             continue
         try:
             digest = sha256_file(path)
-            rec = build_fingerprint(path, digest, not args.no_palette)
-            rec, out_path, duplicate = save_fingerprint(rec, out_dir, args.dry_run)
+            rec = build_record(path, digest)
+            if args.no_palette:
+                rec["palette"] = {"status": "skipped (--no-palette)"}
+            rec["in_memory"] = digest in mem_hashes
+            rec["memory_record"] = mem_hashes.get(digest)
             rec["source_file_arg"] = path
             records.append(rec)
         except Exception as exc:
             errors.append({"file": path, "error": str(exc)})
 
     if args.as_json:
-        print(json.dumps({"records": records, "errors": errors}, indent=2))
+        print(json.dumps({"memory_file": memory_path,
+                          "memory_file_found": mem_found,
+                          "records": records, "errors": errors}, indent=2))
     else:
+        if not mem_found:
+            print(f"note: memory file not found at {memory_path}; "
+                  f"duplicate check skipped (no known hashes)\n")
         for rec in records:
             c = rec["container"]
             dims = f"{c['width']}x{c['height']}" if c.get("width") else "unknown"
@@ -374,17 +383,19 @@ def main(argv=None):
                       f"mustard={sig['mustard_yellow_present']} ({sig.get('mustard_coverage_pct')}% px)")
             else:
                 print(f"   palette     : {pal.get('status', 'n/a')} — {pal.get('reason', '')}")
-            if rec.get("duplicate"):
-                print(f"   duplicate   : YES — identical image already fingerprinted ({rec['fingerprint_file']})")
+            if rec["in_memory"]:
+                print(f"   memory      : ALREADY DECODED as {rec['memory_record']} — reuse that section, do not duplicate")
             else:
-                print(f"   saved       : {rec['fingerprint_file']}")
+                print(f"   memory      : not in memory — append a new section (IMG ID from date + sequence)")
         for err in errors:
             print(f"!! ERROR {err['file']}: {err['error']}", file=sys.stderr)
         if records:
-            print(f"\n{len(records)} image(s) processed, {len(errors)} error(s). "
-                  f"Fingerprints: {out_dir}")
-            print("Next: complete the semantic layered decode with templates/IMAGE_DECODE.md "
-                  "(workflow/IMAGE_INTAKE_AND_VISUAL_MEMORY.md).")
+            dupes = sum(1 for r in records if r["in_memory"])
+            print(f"\n{len(records)} image(s) processed, {dupes} already in memory, "
+                  f"{len(errors)} error(s).")
+            print("Next: copy these Layer A facts into a section appended to "
+                  "memory/visual/VISUAL_MEMORY.md (templates/IMAGE_DECODE.md), "
+                  "complete Layers B-G, and update the consolidated sections.")
 
     return 2 if errors else 0
 

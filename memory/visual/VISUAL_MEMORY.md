@@ -1,22 +1,23 @@
-# PROOFLINE — Consolidated Visual Memory
+# PROOFLINE — Visual Memory
 
-**Layer 2 of the visual memory system** (see `workflow/IMAGE_INTAKE_AND_VISUAL_MEMORY.md`).
-This is the file read **before designing any episode's visual beats**. Per-image decode
-records live in `entries/`; deterministic fingerprints live in `fingerprints/`.
+**The single visual memory file for Proofline.** Every image passed to the system is decoded here: one section per image, appended chronologically. The consolidated sections aggregate what those sections teach. **Read this file before designing any episode's visual beats; update it in the same session as every decode.** There are no other visual memory files.
 
-**Merge rules:** add verified motifs from `VERIFIED-VISUAL` decode records; keep history
-append-only with dates; never record unverified content; correct entries by dated note,
-not silent rewrite.
+**Structure of this one file:**
+- **Intake Index** — one row per image (the registry).
+- **Consolidated sections** — motif inventory, palette evolution, episode vocabulary, accepted/rejected directions. Updated in place from verified sections.
+- **Image Decode Records** — appended sections at the bottom, one per image, following `templates/IMAGE_DECODE.md`.
+
+**Merge rules:** consolidated sections contain only observations from `VERIFIED-VISUAL` sections; history is append-only; corrections are dated notes, never silent rewrites; an image whose SHA-256 already exists reuses its existing section instead of creating a duplicate. Original image files are not stored here — they are referenced by path + SHA-256 (reference-only policy).
 
 ---
 
-## Intake Index (Layer 0 registry)
+## Intake Index
 
-| IMG ID | Date | File / SHA-256 prefix | Origin class | Rights / disclosure class | Episode | Decode status | Record |
-|---|---|---|---|---|---|---|---|
-| _(none yet — every passed image gets a row)_ | | | | | | | |
+| IMG ID | Date | File / SHA-256 prefix (16) | Origin class | Rights / disclosure class | Episode | Status |
+|---|---|---|---|---|---|---|
+| _(none yet — every passed image gets a row)_ | | | | | | |
 
-## Motif Inventory (Layer 2 aggregation)
+## Consolidated Motif Inventory
 
 ### Paper stocks & surfaces
 _Tone families observed (light cream / bleached newsprint / aged tan / manila / darker stock), grain, fiber, lighting. Goal: beat-to-beat variety, never one flat shade._
@@ -57,10 +58,10 @@ _Dated notes on visual directions accepted or rejected, with the reason and sour
 
 - _(none yet)_
 
-## Update Rules
+---
 
-1. Every new decode record merges here in the same session (protocol step 5).
-2. Motifs merge into the inventory sections above with their IMG ID as provenance.
-3. Palette shifts append a row to the Palette Evolution Log.
-4. Rejected/accepted directions append with date + reason.
-5. When an episode archives, confirm its vocabulary row is complete and its key IMG IDs are listed.
+## Image Decode Records
+
+_Append new sections at the end of this list, oldest first. Each section follows `templates/IMAGE_DECODE.md` and starts with a heading like `## IMG-20261203-001 — courthouse-records-collage`._
+
+_(none yet — the first passed image creates the first section)_

@@ -6,7 +6,7 @@
 
 **Evidence-led true-crime documentaries · Claude + ChatGPT · Research to publication**
 
-[![Version](https://img.shields.io/badge/version-0.2.0-informational)](CHANGELOG.md)
+[![Version](https://img.shields.io/badge/version-0.2.1-informational)](CHANGELOG.md)
 [![Platforms](https://img.shields.io/badge/platforms-Claude%20%7C%20ChatGPT-blue)](#platform-adapters)
 [![Language](https://img.shields.io/badge/language-American%20English-lightgrey)](#channel-standards)
 
@@ -80,9 +80,7 @@ PROOFLINE-OS/
 ├── memory/
 │   ├── PROJECT_STATE.md
 │   └── visual/
-│       ├── VISUAL_MEMORY.md
-│       ├── entries/
-│       └── fingerprints/
+│       └── VISUAL_MEMORY.md
 ├── tools/
 │   └── decode_images.py
 └── platforms/
@@ -98,8 +96,8 @@ PROOFLINE-OS/
 - **`core/`** — rules for how an AI partner should operate, preserve continuity, manage approvals, and handle repository state honestly.
 - **`workflow/`** — the complete production sequence and decision gates, plus the image intake and visual memory protocol.
 - **`templates/`** — structured records used during research, production, publication, learning, and image decoding.
-- **`memory/`** — current project state, known pipeline references, and next implementation actions; plus the layered visual memory (`memory/visual/`).
-- **`tools/`** — deterministic support scripts, starting with the image fingerprint decoder.
+- **`memory/`** — current project state, known pipeline references, and next implementation actions; plus the single-file visual memory (`memory/visual/VISUAL_MEMORY.md`).
+- **`tools/`** — deterministic support scripts, starting with the Layer A image decoder (prints facts; writes nothing).
 - **`platforms/`** — platform-specific entry points that direct each assistant to the shared standards.
 
 ## End-to-end production workflow
@@ -151,15 +149,15 @@ The Made by AI Playbook animation system is adapted in the Channel Bible:
 
 ## Visual memory system — image intake, decode, and memory
 
-**Every image passed to the system is decoded and remembered.** This is how the editorial VOX-style paper-collage cutout language accumulates as persistent, reusable knowledge instead of being re-explained every session. Full protocol: [`workflow/IMAGE_INTAKE_AND_VISUAL_MEMORY.md`](workflow/IMAGE_INTAKE_AND_VISUAL_MEMORY.md); policy: Channel Bible §19.
+**Every image passed to the system is decoded and remembered.** This is how the editorial VOX-style paper-collage cutout language accumulates as persistent, reusable knowledge instead of being re-explained every session. The visual memory is **one file**: `memory/visual/VISUAL_MEMORY.md`. Full protocol: [`workflow/IMAGE_INTAKE_AND_VISUAL_MEMORY.md`](workflow/IMAGE_INTAKE_AND_VISUAL_MEMORY.md); policy: Channel Bible §19.
 
-- **Pass images at any stage** — style references, generated assets, evidence scans, thumbnails. Every image gets an IMG ID; none is skipped.
+- **Pass images at any stage, on any platform** (Arena, Claude, ChatGPT) — style references, generated assets, evidence scans, thumbnails. Every image gets an IMG ID; none is skipped.
 - **Decode every image, in layers:**
-  - **Layer A (deterministic):** `python3 tools/decode_images.py <image…>` records SHA-256, container format, dimensions, aspect ratio, dominant palette, and hot-red/mustard signal detection. Fingerprints save to `memory/visual/fingerprints/`; identical hashes resolve to the existing record instead of duplicating memory. Palette extraction needs optional Pillow (`pip install Pillow`); everything else is stdlib-only.
-  - **Layers B–G (semantic):** the assistant views the image and records base surface, archival layer, subject/cutout layer, annotation layer, signal layer, and composition/typography/evidence treatment in `memory/visual/entries/IMG-*.md`, using [`templates/IMAGE_DECODE.md`](templates/IMAGE_DECODE.md).
-- **Memory is layered and saved:** per-image decode records feed the consolidated `memory/visual/VISUAL_MEMORY.md` — intake index, motif inventories, palette evolution log, episode visual vocabulary, and accepted/rejected directions — merged in the same session.
-- **Memory is used for visual beats:** before designing an episode's visuals (workflow steps 6–7), read the consolidated memory and every cited entry; each visual beat cites an existing IMG ID or is marked NEW. Asset ledger rows link assets to their decode records via the Visual Memory Ref column.
-- **Integrity:** decodes contain only observed content; images that cannot be viewed are marked UNVERIFIED-VISUAL and never fabricated. Original image binaries are not committed by default — the repository stores the text memory and hashes, and originals are referenced by path + SHA-256.
+  - **Layer A (deterministic):** where code execution is available, `python3 tools/decode_images.py <image…>` prints SHA-256, container format, dimensions, aspect ratio, dominant palette, and hot-red/mustard signal detection, and flags any image whose hash already has a section in the memory file. The tool writes nothing; the assistant copies the printed facts into the section. Palette extraction needs optional Pillow (`pip install Pillow`); everything else is stdlib-only.
+  - **Layers B–G (semantic):** the assistant views the image and records base surface, archival layer, subject/cutout layer, annotation layer, signal layer, and composition/typography/evidence treatment as a section appended to the memory file, using [`templates/IMAGE_DECODE.md`](templates/IMAGE_DECODE.md).
+- **Memory is a single saved file:** the intake index, consolidated motif/palette/vocabulary sections, and every per-image decode section all live in `memory/visual/VISUAL_MEMORY.md`, updated in the same session. There are no per-image or fingerprint files.
+- **Memory is used for visual beats:** before designing an episode's visuals (workflow steps 6–7), read the memory file and every cited section; each visual beat cites an existing IMG ID or is marked NEW. Asset ledger rows link assets to their decode records via the Visual Memory Ref column.
+- **Integrity:** decodes contain only observed content; images that cannot be viewed are marked UNVERIFIED-VISUAL and never fabricated. Identical hashes (SHA-256) reuse the existing section. Original image binaries are not committed — reference-only policy: originals stay in the user's library and are referenced by path + SHA-256.
 
 ## Platform adapters
 
@@ -231,7 +229,7 @@ The approved Proofline Channel Bible records how those playbooks are applied to 
 
 ## Current project status
 
-This repository is at version **0.2.0**. Version 0.1.0 established the shared Channel Bible, core rules, production workflow, Claude and ChatGPT entry points, templates, and project-state file. Version 0.2.0 adds the visual memory system: the image intake and decode protocol, the layered image decode template, the deterministic fingerprint tool (`tools/decode_images.py`), the consolidated visual memory (`memory/visual/VISUAL_MEMORY.md`), and the workflow integration that makes every passed image decode into saved memory used when designing an episode's visual beats. The pipeline was verified end-to-end on 2026-12-03 with a generated VOX-style paper-collage probe image.
+This repository is at version **0.2.1**. Version 0.1.0 established the shared Channel Bible, core rules, production workflow, Claude and ChatGPT entry points, templates, and project-state file. Version 0.2.0 added the visual memory system: the image intake and decode protocol, the layered image decode template, the deterministic decoder tool (`tools/decode_images.py`), the visual memory file, and the workflow integration that makes every passed image decode into saved memory used when designing an episode's visual beats. Version 0.2.1 simplified the visual memory to a single file, per the user's direction: every decode is appended as a section in `memory/visual/VISUAL_MEMORY.md`, and the decoder tool prints Layer A facts without writing files. The pipeline was verified end-to-end on 2026-12-03 with a generated VOX-style paper-collage probe image.
 
 The project-state file records two pipeline concepts from the Content Playbook:
 - “The Payroll Records That Hid $26 Million”

@@ -35,7 +35,7 @@
 - Storyboard:
 - Asset ledger:
 - Image prompts:
-- Visual memory: read `memory/visual/VISUAL_MEMORY.md` + cited entries before beat design; beat IMG refs:
+- Visual memory: read `memory/visual/VISUAL_MEMORY.md` + cited sections before beat design; beat IMG refs:
 - Animation plan:
 - Sound plan:
 - Thumbnail:
