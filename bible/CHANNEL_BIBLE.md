@@ -124,6 +124,10 @@ Keep the recognizable Proofline identity while allowing each episode its own vis
 
 Authentic evidence must remain recognizable and accurately represented. Artistic treatment must not change what a document, photograph, recording, or record appears to prove.
 
+## 10A. Handwritten annotations — optional editorial layer
+
+Proofline may use fine handwritten arrows, irregular circles, translucent highlights, underlines, short margin notes, connectors, and handwritten labels when they clarify a specific story beat. These are optional editorial overlays within the established paper-collage identity, never mandatory decoration. Use graphite/ink as the neutral default, hot red for critical evidence or contradictions, and restrained mustard for secondary emphasis. Keep strokes fine, notes concise and legible, and annotation density low. Every mark must direct, identify, connect, compare, or clarify; remove decorative marks that add no information. Annotations must remain visually distinct from authentic source handwriting. Never obscure, alter, fabricate, or imply unsupported meaning from evidence. Preserve untouched source plates and composite overlays non-destructively when fidelity requires it. Follow `workflow/HANDWRITTEN_ANNOTATIONS.md` for the full vocabulary, prompt requirements, and QA. This is a still-image standard only; the existing animation system is unchanged.
+
 ## 11. Image prompt generation
 
 Use the Made by AI Playbook as the underlying visual-prompt workflow, adapted to Proofline:
@@ -132,6 +136,7 @@ Use the Made by AI Playbook as the underlying visual-prompt workflow, adapted to
 - Create an editorial visual idea, evidence object or metaphor, composition, and full image prompt.
 - Maintain a coherent visual language throughout the episode.
 - Use paper-collage cutouts, aged newsprint/maps, halftone imagery, torn edges, paper layers, print grain, and the approved restrained palette.
+- Use optional handwritten annotations only when they clarify the beat; specify mark type, exact target, placement, material, exact wording, and evidence-protection constraints. Follow `workflow/HANDWRITTEN_ANNOTATIONS.md`.
 - Avoid clutter and decorative elements without narrative purpose.
 - Never invent or alter evidence. Clearly label visual reconstructions and generated illustrations.
 - Deliver a standalone VISUAL_PROMPTS.md for each episode, with one complete, independently pasteable, ready-to-paste image-generation prompt per storyboard Visual ID. Include narration coverage, composition, material/palette direction, exact text handling, source provenance, classification/disclosure, negative constraints, and evidence-preservation instructions. Essential instructions cannot be left only in the storyboard or Channel Bible.
