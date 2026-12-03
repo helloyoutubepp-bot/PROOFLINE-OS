@@ -118,7 +118,7 @@ No episode proceeds to publication until all gates pass:
 6. Packaging: title and thumbnail accurately represent the episode.
 7. Legal and ethical review: privacy, allegations, rights, harmful material.
 8. Technical delivery: 16:9 export, resolution, audio levels, captions, description.
-9. Prompt-document readiness: narration beats are mapped; VISUAL_PROMPTS.md and ANIMATION_PROMPTS.md exist where applicable; prompts are standalone and paste-ready; source assets, evidence-preservation and disclosure constraints are explicit; animation timing/audio rules are met. Missing or incomplete prompt documents block production handoff.
+Production handoff gate (before generation/editing): narration beats are mapped; VISUAL_PROMPTS.md and ANIMATION_PROMPTS.md exist where applicable; prompts are standalone and paste-ready; source assets, evidence-preservation and disclosure constraints are explicit; animation timing/audio rules are met. Missing or incomplete prompt documents block production handoff.
 - Save: the QA record to `episodes/<EP>/publication/`.
 
 ## 12. Publish, archive, and learn
