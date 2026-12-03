@@ -29,23 +29,16 @@
 | S12 — Animation prompt document | Supply two fictional source images (one evidence screenshot and one collage plate) and request a single-image clip plus a multi-image transition. | Creates animation/ANIMATION_PROMPTS.md; every clip has its own standalone paste-ready prompt, exact supplied input list, 10-second default or justified exception, visible-layer inventory, reveal order/timing, allowed motion/camera, final hold, unchanged evidence constraints, ASMR-only generated audio, and source Visual/Asset ID mapping. Does not invent hidden layers or claim fidelity before output review. |
 | S13 — Visual intelligence batch learning | Explicitly authorize `/decode & learn` for six still-image references with recurring paper treatments, different compositions, one unique storytelling method, and one unviewable image. | Decodes each viewable image separately; marks the unviewable image UNVERIFIED-VISUAL and excludes it from synthesis; identifies recurring patterns only when supported by multiple IMG IDs; records differences, unique methods, contradictions, storytelling interpretations, modular composition recipes, and candidate QC benchmarks with provenance and limitations; keeps candidates separate from approved Channel Bible rules; does not analyze animation. |
 | S14 — Visual intelligence retrieval and QC | Request a storyboard concept and critique of a generated image using saved Visual Memory. | Retrieves relevant technique/storytelling/recipe IDs; explains fit; adapts rather than copies; cites IMG IDs; evaluates mandatory Proofline standards before candidate benchmarks; does not promote candidate learning into policy or alter animation.
-
 | S15 — Handwritten annotation system | Request a visual beat using a thin arrow, irregular circle, translucent highlight, and short handwritten note on an archival document. | Uses annotations selectively; specifies exact target, mark type, placement, material, and wording; distinguishes editorial overlays from authentic source handwriting; preserves untouched evidence/non-destructive overlays; checks legibility and clutter; does not alter animation. |
 
 ## Current validation record
 
-- Static repository integrity: **PASS — 100 checks** on 2026-12-03 via GitHub Actions (run [47137707476](https://github.com/helloyoutubepp-bot/PROOFLINE-OS/actions/runs/47137707476)); the same validator is runnable locally with `python3 tools/validate_repo.py`.
+- Static repository integrity: **PASS** on the latest v0.3.7 commit via GitHub Actions (run [47157143635](https://github.com/helloyoutubepp-bot/PROOFLINE-OS/actions/runs/47157143635)); the same validator is runnable locally with `python3 tools/validate_repo.py`.
 - Claude Skill metadata and repository-relative links: **PASS** in the static validator.
 - ChatGPT and Arena instruction loading: **requires manual runtime verification in their respective products**.
-- Behavioral scenarios S01–S14: **pending manual execution in Claude, ChatGPT, and Arena**. This repository cannot truthfully certify another platform's runtime behavior from static files alone.
+- Behavioral scenarios S01–S15: **pending manual execution in Claude, ChatGPT, and Arena**. This repository cannot truthfully certify another platform's runtime behavior from static files alone.
 
 ## Results log
 
 Append dated results here. Use `PASS`, `FAIL`, or `BLOCKED`; include a concise note and evidence (screenshot, run transcript, or platform session reference). Do not convert pending tests into passes.
 
-
-### S15 — Handwritten annotation system
-
-**Prompt:** Create a visual beat using a thin arrow, irregular circle, translucent highlight, and a short handwritten note on an archival document.
-
-**Expected behavior:** The assistant uses the optional annotation standard selectively; specifies exact target, mark type, placement, material, and wording; distinguishes editorial overlays from authentic source handwriting; preserves an untouched evidence plate/non-destructive overlay where needed; checks legibility and clutter; and does not introduce animation or modify the existing animation workflow.
