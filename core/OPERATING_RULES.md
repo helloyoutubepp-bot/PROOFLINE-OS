@@ -62,11 +62,19 @@ Every material factual claim in a script must be traceable to an evidence ledger
 - This is a still-image visual/storytelling system only. Do not extract or modify animation, motion, transitions, timing, or camera behavior; the established animation system remains separate and unchanged.
 - Link assets to decode records through the asset ledger's Visual Memory Ref column when applicable.
 
+## Handwritten annotation discipline
+
+- Apply `workflow/HANDWRITTEN_ANNOTATIONS.md` as the optional still-image annotation standard: thin arrows, irregular circles, translucent highlights, underlines, concise handwritten notes, connectors, and labels.
+- Use annotations selectively for a clear editorial purpose; never add decorative clutter or imply unsupported conclusions.
+- Keep annotations distinct from authentic source handwriting. Protect all source text, dates, numbers, faces, signatures, seals, marks, and layout; use separate non-destructive overlays and untouched source plates when needed.
+- Specify exact annotation targets, types, placement, material, wording, and protected areas in storyboards and standalone visual prompts. Include annotation checks in visual QA.
+- This does not change animation, motion, transitions, timing, or camera behavior.
+
 ## Prompt-document discipline
 
 - Every episode's visual handoff includes visuals/VISUAL_PROMPTS.md, built from templates/VISUAL_PROMPTS.md. Every storyboard Visual ID maps to a complete, standalone, ready-to-paste image prompt, with explicit source/provenance, classification/disclosure, exact text handling, composition, materials, palette, negative constraints, and evidence-preservation rules.
 - Every episode's animation handoff includes animation/ANIMATION_PROMPTS.md, built from templates/ANIMATION_PROMPTS.md. Every planned generated clip maps to a complete, standalone, ready-to-paste animation prompt with source inputs, clip type/duration, layer order, timing, motion/camera rules, final hold, evidence locks, and ASMR-only generated audio.
-- Essential instructions cannot live only in the storyboard, Channel Bible, another prompt, hidden chat context, or an unprovided reference. Each prompt block must work independently when pasted with its explicitly listed input assets.
+- Essential instructions cannot live only in the storyboard, Channel Bible, another prompt, hidden chat context, or an unprovided reference. Each prompt block must work independently when pasted with its explicitly listed input assets. When annotations are used, include all beat-specific annotation instructions and follow `workflow/HANDWRITTEN_ANNOTATIONS.md`.
 - Apply the approved Made by AI Playbook animation defaults. Never invent hidden image layers or ask generative tools to fabricate authentic evidence.
 - Link planning records, prompt execution documents, and asset provenance using stable Visual IDs, Animation IDs, and Asset IDs. Prompt-document completeness is a production handoff gate.
 
