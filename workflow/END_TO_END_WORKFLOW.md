@@ -2,7 +2,7 @@
 
 This is the operating sequence. Adapt the depth to the case; do not force a formula.
 
-Visual Memory intake is opt-in: only images explicitly authorized with `/decode`, `/decode batch`, `/decode & learn`, or a clear natural-language request are decoded. Batch learning builds visual techniques, storytelling methods, composition recipes, and quality benchmarks for visual planning, image prompting, and visual QA. It does not analyze or change animation.
+Visual Memory intake is opt-in: only images explicitly authorized with `/decode`, `/decode batch`, `/decode & learn`, or a clear natural-language request are decoded. Batch learning builds visual techniques, storytelling methods, composition recipes, and quality benchmarks for visual planning, image prompting, and visual QA. Full protocol: `workflow/VISUAL_INTELLIGENCE_LEARNING.md`. It does not analyze or change animation.
 
 Episode-specific work is saved under `episodes/EP-<NNN>-<short-slug>/`; `episodes/README.md` defines the layout and the stage-to-folder mapping.
 
