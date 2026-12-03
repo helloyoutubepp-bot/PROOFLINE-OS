@@ -15,7 +15,7 @@
 
 | IMG ID | Date | File / SHA-256 prefix (16) | Origin class | Rights / disclosure class | Episode | Status |
 |---|---|---|---|---|---|---|
-| _(none yet — every passed image gets a row)_ | | | | | | |
+| _(none yet — the first explicitly authorized decode creates the first row)_ | | | | | | |
 
 ## Consolidated Motif Inventory
 
@@ -70,4 +70,4 @@ _Dated notes on visual directions accepted or rejected, with the reason and sour
 
 _Append new sections at the end of this list, oldest first. Each section follows `templates/IMAGE_DECODE.md` and starts with a heading like `## IMG-20261203-001 — courthouse-records-collage`._
 
-_(none yet — the first passed image creates the first section)_
+_(none yet — the first explicitly authorized decode creates the first section)_
