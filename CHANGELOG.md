@@ -4,6 +4,7 @@
 - Added `tools/validate_repo.py`, a standard-library static integrity check for required files, Claude Skill metadata, cross-platform policy parity, local Markdown links, episode workspace structure, and the single-file Visual Memory rule.
 - Added `tests/SCENARIO_TESTS.md` with ten repeatable behavioral acceptance scenarios for all three adapters and an honest runtime-results log.
 - Added README documentation for the validation tooling. Static checks and external platform runtime tests are explicitly distinguished.
+- The first CI run caught and prompted correction of an omitted explicit TTS-only narration statement in the Claude adapter; the three adapters now state the same narration requirement.
 
 
 ## 0.3.3 — 2026-12-03
