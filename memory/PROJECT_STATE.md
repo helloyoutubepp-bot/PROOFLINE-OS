@@ -1,7 +1,7 @@
 # PROOFLINE OS — Project State
 
 **As of:** 2026-12-03  
-**Implementation version:** 0.1.0
+**Implementation version:** 0.2.2
 
 ## Project
 Build a cross-platform Proofline production Skill for Claude and ChatGPT. GitHub is intended to be the persistent source of truth for channel standards, episode history, analytics, production state, and learning.
@@ -16,6 +16,10 @@ Implementation. Channel Bible interview is closed. Do not restart it or ask the 
 - Claude Skill entry point.
 - ChatGPT instruction entry point.
 - Evidence ledger, asset ledger, episode log, analytics review, publication QA, and corrections templates.
+- **Visual memory system (0.2.0, user-directed; simplified to a single file in 0.2.1 after an intent interview):** image intake protocol (`workflow/IMAGE_INTAKE_AND_VISUAL_MEMORY.md`), layered image decode section template (`templates/IMAGE_DECODE.md`), deterministic Layer A decoder tool (`tools/decode_images.py`, prints facts and writes nothing), the single visual memory file (`memory/visual/VISUAL_MEMORY.md`: intake index + consolidated sections + appended per-image decode sections), Channel Bible §19, visual memory discipline in operating rules, workflow steps 6/7/12 integration, and asset ledger / episode log linkage. Every passed image is decoded (deterministic Layer A + semantic Layers B–G), appended to the memory file in the same session, and read before designing an episode's visual beats.
+- **User intent decisions recorded 2026-12-03 (interview, one question at a time):** decode output = written layered analysis, exhaustive — background / middle ground / foreground planes, every element, color plates, textures, composition, "everything you see"; memory = one single file (no per-image or fingerprint files); decoding must work on Arena + Claude + ChatGPT (tool optional where code execution is unavailable); image storage = reference-only (originals not committed, referenced by path + SHA-256); the memory is used as the inspiration and ideation source when designing Proofline visual beats.
+- **v0.2.2:** decode schema restructured to A–G (deterministic facts, surface & texture, depth planes, exhaustive element inventory, color plates, composition & typography, evidence treatment) with beat-mapping and ideation hooks; workflow step 6 and platform adapters now require ideating from the memory before citing beats.
+- Pipeline verified end-to-end 2026-12-03 with a generated VOX-style paper-collage probe image: Layer A facts (SHA-256/format/dimensions/aspect), palette extraction (Pillow), hot-red and mustard signal detection, duplicate resolution against the memory file, graceful degradation without Pillow, multi-image batches, and error handling all pass. Test artifacts were not committed.
 
 ## Original source documents
 - `Made by AI Playbook.docx` — available in user's Library.
@@ -34,4 +38,5 @@ Repository: `helloyoutubepp-bot/PROOFLINE-OS`, default branch `main`. Initial fi
 1. Upload and verify all supporting package files.
 2. Validate Claude Skill metadata and ChatGPT instruction limits/format against the actual supported import path.
 3. Run scenario tests: new case greenlight, unresolved case, evidence-led script, visual prompt conversion, animation, publication QA, analytics review, and correction handling.
-4. Add episode records only when supported by actual user or source data.
+4. Run the visual memory pipeline against the user's real editorial VOX-style paper-collage reference images: assign IMG IDs, append decode sections to `memory/visual/VISUAL_MEMORY.md`, and merge motifs into its consolidated sections. The pipeline itself is verified; the memory is intentionally empty until real images arrive.
+5. Add episode records only when supported by actual user or source data.

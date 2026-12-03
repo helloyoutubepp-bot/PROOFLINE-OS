@@ -1,5 +1,30 @@
 # Changelog
 
+## 0.2.2 — 2026-12-03
+- Made the visual memory the inspiration and ideation bank for beat design, per the user's direction: beat design mines motifs, depth-plane structures, textures, and color plates for candidate ideas, then selects, adapts, and cites them.
+- Restructured the decode schema (`templates/IMAGE_DECODE.md`) for exhaustive observation: Layer B surface & texture; Layer C depth planes (background / middle ground / foreground); Layer D exhaustive element inventory; Layer E color plates (full color breakdown); Layer F composition & typography; Layer G evidence treatment & disclosure; plus beat-mapping and ideation hooks.
+- Protocol, workflow step 6, Channel Bible §19, operating rules, Claude/ChatGPT adapters, and README updated for the new schema and the ideation-first use of memory.
+
+## 0.2.1 — 2026-12-03
+- Simplified the visual memory to a single file, per the user's direction in a same-day intent interview (written layered analysis; one memory file; works on Arena + Claude + ChatGPT; reference-only image storage).
+- `memory/visual/` now holds only `VISUAL_MEMORY.md`: intake index + consolidated sections + appended per-image decode sections. Removed `entries/` and `fingerprints/`.
+- `tools/decode_images.py` v1.1: writes nothing; prints Layer A facts (hash, format, dimensions, aspect, optional Pillow palette, hot-red/mustard signal detection) and resolves duplicates by scanning SHA-256 hashes already present in the memory file (`--memory` to override the path).
+- `templates/IMAGE_DECODE.md` repurposed as the appended-section format (Layer A + Layers B–G).
+- Protocol, Channel Bible §19, operating rules, workflow wording, platform adapters, episode log, and README updated to the single-file model, including the no-code-execution path for plain Claude/ChatGPT chats.
+
+## 0.2.0 — 2026-12-03
+- Added the visual memory system at the user's explicit instruction: every image passed to the system is decoded and registered, none is skipped.
+- New `workflow/IMAGE_INTAKE_AND_VISUAL_MEMORY.md` — intake procedure, layered memory model (registry → per-image records → consolidated memory → episode linkage), and the rule that visual-beat design reads visual memory first.
+- New `templates/IMAGE_DECODE.md` — per-image layered decode record (deterministic Layer A + semantic Layers B–G).
+- New `tools/decode_images.py` — stdlib-only deterministic fingerprint decoder (SHA-256, format, dimensions, aspect; optional Pillow palette + hot-red/mustard signal detection; duplicate-hash resolution).
+- New `memory/visual/` — consolidated `VISUAL_MEMORY.md`, `entries/`, `fingerprints/`.
+- Channel Bible §19 added (additive; no prior approved content changed).
+- Operating Rules: new "Visual memory discipline" section.
+- Workflow steps 6, 7, and 12 now read/write visual memory; workflow preamble notes intake at any stage.
+- Asset Ledger: new Visual Memory Ref (IMG ID) column; Episode Log: visual memory production link.
+- Claude Skill and ChatGPT instructions updated with visual memory behaviors.
+- Pipeline verified end-to-end on a generated VOX-style paper-collage probe (fingerprint, palette, signal detection, duplicate resolution, graceful degradation without Pillow, error handling).
+
 ## 0.1.0 — 2026-12-03
 - Created first implementation package for PROOFLINE OS.
 - Consolidated approved Channel Bible decisions.

@@ -31,6 +31,8 @@ If repository access is unavailable, use the current conversation and supplied f
 - Maintain an asset ledger for every episode.
 - Keep narration separate from production directions.
 - Apply Proofline's paper-collage identity to every visual, while allowing story-first editorial choices.
+- Every image passed to you is decoded and registered under `workflow/IMAGE_INTAKE_AND_VISUAL_MEMORY.md`; no image is skipped. Decode sections are appended to the single visual memory file `memory/visual/VISUAL_MEMORY.md` in the same session.
+- Before designing visual beats, read `memory/visual/VISUAL_MEMORY.md` and cited sections and ideate from them — mine motifs, depth planes, textures, and color plates for beat ideas; every beat cites an IMG ID or is marked NEW.
 - Use the Made by AI Playbook animation system as refined in the Channel Bible.
 - Follow the existing Content Playbook for titles; use premium crime-documentary-inspired thumbnails in Proofline's visual identity.
 - Require the full pre-publication QA checklist.

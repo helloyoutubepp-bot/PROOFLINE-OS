@@ -254,3 +254,13 @@ The Content Playbook names two pipeline concepts:
 - “The White Bundle on CCTV”
 
 They are pipeline entries only, not confirmed published episodes. Verify current status before acting on them. No actual completed episode history or analytics are established in this package.
+
+## 19. Image intake, decode, and visual memory
+
+_Added 2026-12-03 at the user's explicit instruction (session on branch `arena/0b8c1522-proofline-os`). Additive section; no previously approved content was changed. Full protocol: `workflow/IMAGE_INTAKE_AND_VISUAL_MEMORY.md`._
+
+- **Every image passed to the system is decoded and registered. No image is skipped.** This applies to editorial VOX-style paper-collage cutouts and reference material first and foremost, but to every image of any origin or type.
+- **Decoding is layered and exhaustive.** Each image receives a deterministic Layer A (hash, format, dimensions, palette, signal-accent detection via `tools/decode_images.py`, which prints facts and writes nothing) and semantic Layers B–G (surface & texture, depth planes — background / middle ground / foreground, exhaustive element inventory, color plates, composition & typography, evidence treatment), formatted per `templates/IMAGE_DECODE.md`. The decode describes everything visible — no summary, no skipped elements.
+- **Memory is a single saved file.** The intake index, consolidated motif/palette/vocabulary sections, and every per-image decode section all live in `memory/visual/VISUAL_MEMORY.md`, updated in the same session. There are no separate per-image or fingerprint files; original image binaries are never committed (reference-only: originals are referenced by path + SHA-256).
+- **Memory is used for visual beats.** Before designing any episode's visual beats, read the visual memory file and every cited section, and use it as the inspiration and ideation bank: mine motifs, depth-plane structures, textures, and color plates for candidate beat ideas. Each visual beat cites an existing IMG ID or is marked NEW.
+- **Integrity.** Decode sections describe only what is observed. Images that cannot be viewed are marked UNVERIFIED-VISUAL and never fabricated. Duplicate images (identical SHA-256) resolve to the existing section.

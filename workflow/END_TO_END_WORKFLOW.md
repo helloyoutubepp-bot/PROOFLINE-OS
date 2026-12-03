@@ -2,6 +2,8 @@
 
 This is the operating sequence. Adapt the depth to the case; do not force a formula.
 
+Image intake can occur at any stage: every image passed to the system is decoded and registered under `workflow/IMAGE_INTAKE_AND_VISUAL_MEMORY.md`, and the resulting visual memory feeds steps 6–7 and is updated at step 12.
+
 ## 0. Project state and analytics review
 - Read the latest repository state and episode history.
 - Review latest available YouTube analytics before planning a new episode.
@@ -54,6 +56,9 @@ Create an evidence ledger before script finalization. Each material claim must i
 ## 6. Storyboard and visual plan
 - Translate narration into visual beats.
 - Default to sentence-level coverage, ensuring no narration beat is omitted.
+- Read `memory/visual/VISUAL_MEMORY.md` and every cited section before designing beats; match motifs to the episode's visual vocabulary and vary paper stock beat to beat.
+- Ideate beats from the visual memory: mine motifs, depth-plane structures, textures, and color plates for candidate ideas; select and adapt the strongest, citing sources.
+- Give each visual beat an IMG reference: an existing decode record ID, or NEW for a fresh prompt.
 - Select authentic evidence objects, maps, timelines, diagrams, archival visuals, or metaphors based on the story.
 - Apply Proofline paper-collage direction.
 - Preserve the distinction between authentic evidence and illustration/reconstruction.
@@ -70,6 +75,7 @@ For each visual:
 - Exact text to render, if any.
 - Authenticity/AI/reconstruction disclosure.
 - Negative constraints, including no alteration of evidence.
+- Decode and register every generated or received asset (IMG ID) per `workflow/IMAGE_INTAKE_AND_VISUAL_MEMORY.md`; record the reference in the asset ledger's Visual Memory Ref column.
 
 ## 8. Motion and animation
 Apply the Made by AI Playbook's 10-second single-image or multi-image system as adapted in the Channel Bible. Preserve all evidence and composition details. Keep generated clip audio to documentary ASMR only; add narration/music separately.
@@ -104,5 +110,6 @@ No episode proceeds to publication until all gates pass:
 - Log corrections and post-publication developments.
 - Capture analytics at meaningful intervals.
 - Compare outcomes to the hypothesis without claiming causality.
+- Confirm the visual memory is complete: new decode records saved, consolidated memory merged, intake index current, episode vocabulary row finalized.
 - Record lessons and next tests.
 - Update project state and next action.
