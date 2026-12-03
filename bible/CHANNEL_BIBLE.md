@@ -134,7 +134,7 @@ Use the Made by AI Playbook as the underlying visual-prompt workflow, adapted to
 - Use paper-collage cutouts, aged newsprint/maps, halftone imagery, torn edges, paper layers, print grain, and the approved restrained palette.
 - Avoid clutter and decorative elements without narrative purpose.
 - Never invent or alter evidence. Clearly label visual reconstructions and generated illustrations.
-- Deliver a standalone VISUAL_PROMPTS.md for each episode, with one complete, independently pasteable image-generation prompt per storyboard Visual ID. Include narration coverage, composition, material/palette direction, exact text handling, source provenance, classification/disclosure, negative constraints, and evidence-preservation instructions. Essential instructions cannot be left only in the storyboard or Channel Bible.
+- Deliver a standalone VISUAL_PROMPTS.md for each episode, with one complete, independently pasteable, ready-to-paste image-generation prompt per storyboard Visual ID. Include narration coverage, composition, material/palette direction, exact text handling, source provenance, classification/disclosure, negative constraints, and evidence-preservation instructions. Essential instructions cannot be left only in the storyboard or Channel Bible.
 
 ## 12. Animation — Made by AI Playbook system
 
@@ -162,7 +162,7 @@ Never change document text, dates, faces, figures, layouts, or factual details d
 - Documentary ASMR only inside generated animation clips: paper placement, page movement, soft rustling, pencil scratches, subtle mechanical clicks, and gentle transition sounds.
 - No narration, dialogue, or music inside generated clips.
 - Add TTS narration, music, and final soundtrack separately during editing.
-- Deliver a standalone ANIMATION_PROMPTS.md for each episode, with one complete, independently pasteable prompt per planned generated clip. Include exact source image inputs, clip type/duration, visible layer inventory and reveal order, timing, motion/camera constraints, final hold, evidence locks, and ASMR-only generated audio. Link each clip to its source Visual ID(s) and Asset ID(s).
+- Deliver a standalone ANIMATION_PROMPTS.md for each episode, with one complete, independently pasteable, ready-to-paste prompt per planned generated clip. Include exact source image inputs, clip type/duration, visible layer inventory and reveal order, timing, motion/camera constraints, final hold, evidence locks, and ASMR-only generated audio. Link each clip to its source Visual ID(s) and Asset ID(s).
 
 ## 13. Overall soundtrack and sound effects
 
