@@ -12,7 +12,7 @@ REQUIRED_FILES = [
     "memory/PROJECT_STATE.md", "memory/visual/VISUAL_MEMORY.md",
     "platforms/claude/SKILL.md", "platforms/chatgpt/INSTRUCTIONS.md",
     "platforms/arena/INSTRUCTIONS.md", "templates/IMAGE_DECODE.md",
-    "templates/PUBLICATION_QA.md", "episodes/README.md",
+    "templates/PUBLICATION_QA.md", "templates/VISUAL_PROMPTS.md",\n    "templates/ANIMATION_PROMPTS.md", "episodes/README.md",
     "tools/decode_images.py",
 ]
 ADAPTERS = [
@@ -70,13 +70,13 @@ for rel in ADAPTERS:
         "visual memory authorization gate", "primary sources",
         "independently", "american english", "tts",
         "netflix crime-documentary-inspired",
-        "made by ai playbook", "core/operating_rules.md",
+        "made by ai playbook", "core/operating_rules.md",\n        "visual_prompts.md", "animation_prompts.md",\n        "ready-to-paste", "standalone",
     ]:
         check(phrase in content, f"{rel} missing shared requirement: {phrase}")
     check("/decode batch" in content and "/decode" in content,
           f"{rel} missing explicit decode command conventions.")
 
-# Confirm repository-relative Markdown links resolve to existing files or folders.
+# Prompt-document contract must be enforced by the shared workflow and Channel Bible.\nworkflow = read("workflow/END_TO_END_WORKFLOW.md").lower()\nbible = read("bible/CHANNEL_BIBLE.md").lower()\nfor phrase in ["visual_prompts.md", "animation_prompts.md", "ready-to-paste", "standalone"]:\n    check(phrase in workflow, f"Workflow missing prompt-document requirement: {phrase}")\n    check(phrase in bible, f"Channel Bible missing prompt-document requirement: {phrase}")\nscenarios = read("tests/SCENARIO_TESTS.md").lower()\ncheck("s11 — visual prompt document" in scenarios, "Missing S11 visual prompt document scenario.")\ncheck("s12 — animation prompt document" in scenarios, "Missing S12 animation prompt document scenario.")\n\n# Confirm repository-relative Markdown links resolve to existing files or folders.
 md_files = [p for p in ROOT.rglob("*.md") if ".git" not in p.parts]
 link_pattern = re.compile(r"\[[^\]]*\]\(([^)]+)\)")
 for source in md_files:
