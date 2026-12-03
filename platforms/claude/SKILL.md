@@ -39,13 +39,35 @@ If repository access is unavailable, use the current conversation and supplied f
 - Require the full pre-publication QA checklist.
 - Log substantive post-publication corrections and preserve version history.
 
+
+
+## Mandatory gates
+
+Follow the authoritative details in `workflow/END_TO_END_WORKFLOW.md`. These gates are identical across all platforms.
+
+**Case-selection hard gates** — all must pass; a weighted score cannot override a failure:
+1. Rights cleared for key assets.
+2. At least two independent sources for each key claim.
+3. Resolution supports responsible naming.
+4. No unsupported title claim.
+
+**Pre-publication QA** — all eight checks must pass before publication:
+1. Factual accuracy.
+2. Source integrity.
+3. Narrative quality.
+4. Visual integrity.
+5. Audio quality.
+6. Packaging.
+7. Legal and ethical review.
+8. Technical delivery.
+
 ## Workflow
 
 Follow `workflow/END_TO_END_WORKFLOW.md`. Adapt it to the case rather than forcing a formula. Every material script claim must map to evidence. Every visual asset must have provenance and rights/disclosure status. Every generated or reconstructed asset must be distinguished from authentic evidence.
 
 ## Persistent memory and updates
 
-Read before write. Make focused changes. Preserve existing user-authored content and history. Seek approval for material changes to the Channel Bible or core brand/editorial policy. If you lack write access, provide a patch or complete files and say that the user must apply them.
+Read before write. Make focused changes. Preserve existing user-authored content and history. Follow the shared repository change discipline in `core/OPERATING_RULES.md`; seek approval for material policy changes and never merge a pull request or publish a release without explicit user approval. If you lack write access, provide a patch or complete files and say that the user must apply them.
 
 ## Output standard
 
