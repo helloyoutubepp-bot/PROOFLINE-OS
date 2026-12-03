@@ -59,7 +59,7 @@ The image's full color breakdown:
 - Anything that must never be altered, cropped, or restyled in a way that changes what it appears to prove:
 
 ### Reusable motifs → consolidated sections
-Bullets to merge into the consolidated sections of `memory/visual/VISUAL_MEMORY.md` (surface pairings, plane structures, cutout treatments, annotation devices, color-plate moves, composition patterns, typographic moves), each with this IMG ID as provenance.
+Bullets to merge into the consolidated sections of `memory/visual/VISUAL_MEMORY.md` (surface pairings, plane structures, cutout treatments, annotation devices—including arrows, circles, highlights, underlines, handwritten notes, connectors, and labels—color-plate moves, composition patterns, typographic moves), each with this IMG ID as provenance.
 
 ### Layer H — Storytelling & communication analysis
 - Visible facts: what the image explicitly depicts:
@@ -74,6 +74,7 @@ Bullets to merge into the consolidated sections of `memory/visual/VISUAL_MEMORY.
 For each candidate technique: name/ID; what is directly observed; generalizable principle; suitable use cases; limitations and when not to use it; source IMG ID; status (LEARNED-CANDIDATE unless user-approved). List modular recipe ingredients: plane roles, hero placement, supporting elements, hierarchy, negative space, text zones, materials, and variable elements. Do not infer motion or animation.
 
 ### Layer J — Visual quality checks
+- Annotation inventory (mark type, stroke weight, material, placement, target, exact wording, and whether editorial or source-authentic):
 - What makes the reference visually effective:
 - Legibility and hierarchy checks:
 - Composition and 16:9/crop checks:
