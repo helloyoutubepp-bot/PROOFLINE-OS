@@ -42,6 +42,6 @@ Repository: `helloyoutubepp-bot/PROOFLINE-OS`, default branch `main`. Initial fi
 ## Next implementation actions
 1. Validate Claude Skill metadata, ChatGPT instruction limits/format, and Arena Agent session behavior against the current platform import paths.
 2. Run scenario tests: new case greenlight, unresolved case, evidence-led script, visual prompt conversion, animation, publication QA, analytics review, and correction handling.
-4. When the user explicitly authorizes decoding of their editorial VOX-style paper-collage reference images, run the visual memory pipeline: assign IMG IDs, append decode sections to `memory/visual/VISUAL_MEMORY.md`, and merge verified reusable design knowledge into its consolidated sections. The pipeline itself is verified; the memory is intentionally empty until authorized references arrive.
-5. Add episode records only when supported by actual user or source data.
-6. At first greenlight, create `episodes/EP-001-<short-slug>/` from `episodes/_TEMPLATE/`, copy the needed templates into it, and record the path here.
+3. When the user explicitly authorizes decoding of their editorial VOX-style paper-collage reference images, run the visual memory pipeline: assign IMG IDs, append decode sections to `memory/visual/VISUAL_MEMORY.md`, and merge verified reusable design knowledge into its consolidated sections. The pipeline itself is verified; the memory is intentionally empty until authorized references arrive.
+4. Add episode records only when supported by actual user or source data.
+5. At first greenlight, create `episodes/EP-001-<short-slug>/` from `episodes/_TEMPLATE/`, copy the needed templates into it, and record the path here.
