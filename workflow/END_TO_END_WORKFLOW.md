@@ -4,6 +4,8 @@ This is the operating sequence. Adapt the depth to the case; do not force a form
 
 Visual Memory intake is opt-in: only images explicitly authorized with `/decode`, `/decode batch`, `/decode & learn`, or a clear natural-language request are decoded. Batch learning builds visual techniques, storytelling methods, composition recipes, and quality benchmarks for visual planning, image prompting, and visual QA. Full protocol: `workflow/VISUAL_INTELLIGENCE_LEARNING.md`. It does not analyze or change animation.
 
+Optional handwritten annotation direction is defined in `workflow/HANDWRITTEN_ANNOTATIONS.md`; use it selectively in still-image storyboards, prompts, and visual QA. It does not alter the animation system.
+
 Episode-specific work is saved under `episodes/EP-<NNN>-<short-slug>/`; `episodes/README.md` defines the layout and the stage-to-folder mapping.
 
 ## 0. Project state and analytics review
@@ -72,8 +74,9 @@ Create an evidence ledger before script finalization. Each material claim must i
 - Give each beat relevant IMG references and technique/recipe IDs, or NEW for an original direction.
 - Select authentic evidence objects, maps, timelines, diagrams, archival visuals, or metaphors based on the story.
 - Apply Proofline paper-collage direction.
+- Use optional handwritten arrows, circles, highlights, underlines, notes, connectors, or labels only when they clarify the beat; specify exact targets, placement, material, wording, and protected evidence areas. Follow `workflow/HANDWRITTEN_ANNOTATIONS.md`.
 - Preserve the distinction between authentic evidence and illustration/reconstruction.
-- During visual QA, check story relevance, hierarchy, legibility, composition, material/print coherence, and evidence integrity against mandatory Channel Bible standards first; use reference-derived benchmarks only as supplementary candidate checks.
+- During visual QA, check story relevance, hierarchy, legibility, composition, material/print coherence, annotation purpose/legibility/density, and evidence integrity against mandatory Channel Bible standards first; use reference-derived benchmarks only as supplementary candidate checks.
 - Track all assets in the asset ledger.
 - Save: storyboard and visual plan to `episodes/<EP>/visuals/`.
 
