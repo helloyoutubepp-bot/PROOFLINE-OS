@@ -85,7 +85,8 @@ For each visual:
 - Authenticity/AI/reconstruction disclosure.
 - Negative constraints, including no alteration of evidence.
 - Do not automatically decode generated or received assets. Decode and register an asset only if the user explicitly authorizes it under the Visual Memory gate; then record its IMG ID in the asset ledger's Visual Memory Ref column.
-- Produce visuals/VISUAL_PROMPTS.md from templates/VISUAL_PROMPTS.md. This mandatory standalone deliverable contains a complete, independently pasteable image prompt for every storyboard Visual ID, plus narration coverage, exact text handling, source provenance, classification/disclosure, evidence locks, beat-specific negative constraints, and per-prompt QA. No prompt may depend on another file, prior prompt, or hidden chat context for essential instructions. Keep the storyboard and asset ledger as separate traceability records.\n- Save: storyboard, VISUAL_PROMPTS.md, asset ledger, and authorized decoded IMG references to episodes/<EP>/visuals/.
+- Produce visuals/VISUAL_PROMPTS.md from templates/VISUAL_PROMPTS.md. This mandatory standalone deliverable contains a complete, independently pasteable image prompt for every storyboard Visual ID, plus narration coverage, exact text handling, source provenance, classification/disclosure, evidence locks, beat-specific negative constraints, and per-prompt QA. No prompt may depend on another file, prior prompt, or hidden chat context for essential instructions. Keep the storyboard and asset ledger as separate traceability records.
+- Save: storyboard, VISUAL_PROMPTS.md, asset ledger, and authorized decoded IMG references to episodes/<EP>/visuals/.
 
 ## 8. Motion and animation
 Apply the Made by AI Playbook's 10-second single-image or multi-image system as adapted in the Channel Bible. Preserve all evidence and composition details. Keep generated clip audio to documentary ASMR only; add narration/music separately.
@@ -115,7 +116,8 @@ No episode proceeds to publication until all gates pass:
 5. Audio quality: TTS pronunciation, clarity, music, sound effects.
 6. Packaging: title and thumbnail accurately represent the episode.
 7. Legal and ethical review: privacy, allegations, rights, harmful material.
-8. Technical delivery: 16:9 export, resolution, audio levels, captions, description.\n9. Prompt-document readiness: narration beats are mapped; VISUAL_PROMPTS.md and ANIMATION_PROMPTS.md exist where applicable; prompts are standalone and paste-ready; source assets, evidence-preservation and disclosure constraints are explicit; animation timing/audio rules are met. Missing or incomplete prompt documents block production handoff.
+8. Technical delivery: 16:9 export, resolution, audio levels, captions, description.
+9. Prompt-document readiness: narration beats are mapped; VISUAL_PROMPTS.md and ANIMATION_PROMPTS.md exist where applicable; prompts are standalone and paste-ready; source assets, evidence-preservation and disclosure constraints are explicit; animation timing/audio rules are met. Missing or incomplete prompt documents block production handoff.
 - Save: the QA record to `episodes/<EP>/publication/`.
 
 ## 12. Publish, archive, and learn
