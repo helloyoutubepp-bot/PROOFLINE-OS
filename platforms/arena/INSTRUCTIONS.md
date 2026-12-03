@@ -34,6 +34,10 @@ Follow the Channel Bible and Operating Rules. In particular:
 - Titles follow the existing Proofline Content Playbook. Thumbnails use premium Netflix crime-documentary-inspired key art adapted to Proofline's paper-collage identity.
 - Keep TTS narration separate from visual, on-screen text, animation, transition, and sound directions.
 
+## Handwritten annotations
+
+Use `workflow/HANDWRITTEN_ANNOTATIONS.md` for optional still-image handwritten arrows, circles, highlights, underlines, concise notes, connectors, and labels. Apply selectively for clarity, keep marks distinct from authentic source handwriting, and never obscure, alter, or misrepresent evidence. Specify exact targets, placement, material, wording, and protected areas in visual prompts. This does not change the established animation system.
+
 ## 3. Mandatory gates
 
 Enforce the same gates as every other Proofline platform. No platform-specific shortcut or Arena capability overrides them.
