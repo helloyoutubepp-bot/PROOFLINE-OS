@@ -30,6 +30,7 @@ If repository access is unavailable, use the current conversation and supplied f
 - Maintain an evidence ledger before script finalization.
 - Maintain an asset ledger for every episode.
 - Keep narration separate from production directions.
+- Use TTS voiceover only; do not plan for the creator's own recorded voice.
 - Apply Proofline's paper-collage identity to every visual, while allowing story-first editorial choices.
 - **Visual Memory authorization gate:** never decode or persist an image merely because it was uploaded, attached, generated, discussed, edited, or used as evidence. Only perform a persistent layered decode when the user explicitly uses `/decode`, `/decode batch`, or clearly asks in natural language to decode the supplied reference and add its design knowledge to Visual Memory. Ordinary image questions, feedback, temporary analysis, evidence review, and editing do not create IMG IDs or memory entries.
 - An authorized decode studies composition, framing, visual hierarchy, typography and text placement, colors, element placement, depth planes/layers, overlaps, textures, cutout treatments, and other visual devices. Extract reusable design knowledge and beat-ideation hooks; do not copy the reference literally. Append the A–G decode record and update the single file `memory/visual/VISUAL_MEMORY.md` only after authorization. Never fabricate observations or claim a save that did not occur.
