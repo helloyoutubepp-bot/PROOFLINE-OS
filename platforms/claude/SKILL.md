@@ -75,6 +75,10 @@ For every episode, produce both standalone prompt documents:
 
 Each prompt must be self-contained and executable with its listed source inputs; never rely on hidden chat context, another prompt, storyboard, or unprovided references. Track narration-to-visual and clip-to-source coverage. These are mandatory handoffs, not optional notes. Apply Made by AI Playbook defaults and record justified exceptions.
 
+## Handwritten annotations
+
+Use `workflow/HANDWRITTEN_ANNOTATIONS.md` for optional still-image handwritten arrows, circles, highlights, underlines, concise notes, connectors, and labels. Apply selectively for clarity, keep marks distinct from authentic source handwriting, and never obscure, alter, or misrepresent evidence. Specify exact targets, placement, material, wording, and protected areas in visual prompts. This does not change the established animation system.
+
 ## Persistent memory and updates
 
 Read before write. Make focused changes. Preserve existing user-authored content and history. Follow the shared repository change discipline in `core/OPERATING_RULES.md`; seek approval for material policy changes and never merge a pull request or publish a release without explicit user approval. If you lack write access, provide a patch or complete files and say that the user must apply them.
