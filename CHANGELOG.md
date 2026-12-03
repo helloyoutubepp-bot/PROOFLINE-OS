@@ -1,5 +1,8 @@
 # Changelog
 
+## 0.3.1 — 2026-12-03
+- Corrected the five stage-alignment audit findings: protocol core rule 2 restored to the exhaustive layer schema (C1); consolidated visual memory gained "Depth plane structures" and "Color plate moves" shelves matching the template's merge categories (C2); decoder tool version stamped @1.2 (C3); workflow step 12 wording aligned to the single-file model (C4); template Layer C restored the animation assembly-order cross-link (C5).
+
 ## 0.3.0 — 2026-12-03
 - Added the top-level `episodes/` workspace for episode-specific production work: per-episode folders (`research/`, `evidence/`, `scripts/`, `visuals/`, `animation/`, `packaging/`, `publication/` + episode log), `episodes/README.md` with layout, stage-to-folder mapping, and rules, and an `episodes/_TEMPLATE/` skeleton.
 - Added additive save-location instructions to every production stage (0–12) in `workflow/END_TO_END_WORKFLOW.md`.

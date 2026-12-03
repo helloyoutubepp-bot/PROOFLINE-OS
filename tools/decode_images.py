@@ -43,7 +43,7 @@ import struct
 import sys
 from datetime import datetime, timezone
 
-TOOL_VERSION = "decode_images.py@1.1"
+TOOL_VERSION = "decode_images.py@1.2"
 SCHEMA = "proofline-decode-layer-a/v1"
 
 COLOR_TYPES = {0: "grayscale", 2: "RGB", 3: "palette", 4: "grayscale+alpha", 6: "RGBA"}
