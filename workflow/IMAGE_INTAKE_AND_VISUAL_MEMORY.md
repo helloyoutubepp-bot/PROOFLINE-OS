@@ -1,31 +1,45 @@
 # Image Intake, Decode, and Visual Memory Protocol
 
-**Scope:** applies whenever an image is passed to the system — at any production stage, on any platform (Arena, Claude, ChatGPT), for any purpose (style references, generated assets, evidence scans, thumbnails, test probes). This is how Proofline turns passed images into persistent visual memory and then uses that memory when designing episode visual beats.
+**Scope:** applies on Arena, Claude, and ChatGPT when the user explicitly authorizes an image decode for persistent visual memory. Image uploads alone do not authorize decoding or memory intake.
 
-**Purpose images:** editorial VOX-style paper-collage cutouts are the primary reference material, but every image received is decoded regardless of type or origin.
+**Purpose:** user-selected visual references — especially editorial VOX-style paper-collage cutouts — are decoded to extract reusable design knowledge. That knowledge becomes an inspiration library for future documentary visual-beat ideation. The goal is to learn visual design language, not to copy reference images.
 
 **The visual memory is ONE file:** `memory/visual/VISUAL_MEMORY.md`. Every decode is a section appended to it; the consolidated sections above the records aggregate what the sections teach. There are no per-image files and no fingerprint files.
 
 ---
 
+## The authorization gate
+
+**Persistent decoding is opt-in.** An image being uploaded, attached, generated, discussed, edited, or used as evidence does not by itself authorize a decode, an IMG ID, or a Visual Memory update.
+
+Authorization is granted only when the user:
+- Uses `/decode` for the image(s) supplied with that request.
+- Uses `/decode batch` to decode all images supplied with that request.
+- Clearly says in natural language to decode the image and add its visual analysis to Proofline's Visual Memory (for example, "Decode this reference and save its design language to Visual Memory").
+
+If the user only asks what an image shows, requests feedback, asks for temporary visual analysis, supplies evidence, requests image editing, or uses an image in another task, handle that task normally. Do not create an IMG ID, append a decode record, or update persistent Visual Memory. Temporary task-specific observations may be used to answer the current request but must not be retained as a decode record.
+
+If authorization is ambiguous, do not decode or save. Ask one concise clarification only if persistent intake is necessary to proceed.
+
 ## The core rules
 
-1. **Decode every image.** No passed image is silently ignored, summarized in one line, or skipped because it "looks similar." Each receives an IMG ID: `IMG-YYYYMMDD-NNN`.
-2. **Decoding is layered and exhaustive.** Each decode has a deterministic Layer A (hash, format, dimensions, palette, signal detection) and semantic Layers B–G (surface & texture, depth planes, exhaustive element inventory, color plates, composition & typography, evidence treatment), formatted per `templates/IMAGE_DECODE.md`. The decode describes everything visible — no summary, no skipped elements.
-3. **Memory is saved in the same session.** The new section is appended to `memory/visual/VISUAL_MEMORY.md`, the Intake Index row is added, and the consolidated sections are updated. If repository write access is not authorized, deliver the complete updated file (or patch) to the user and say so plainly — never claim a save that did not occur.
-4. **Memory is used.** Before designing visual beats (workflow steps 6–7), read `memory/visual/VISUAL_MEMORY.md` and every cited section; each visual beat cites an existing IMG ID or is marked `NEW`.
-5. **Decode only what is observed.** Records describe what is actually visible. If an image cannot be viewed (no multimodal access, corrupt file), the section is marked `UNVERIFIED-VISUAL` with Layer A only and B–G explicitly empty. Never fabricate decode content.
-6. **One image, one record.** An image whose SHA-256 already exists in the memory reuses its existing section; corrections to a section are dated notes, not silent rewrites.
-7. **Signal flags are a heuristic aid.** The tool's hot-red/mustard flags catch the approved accent families but can miss muted or dark variants; Layer E of the semantic decode is authoritative and records every observed accent, including deviations.
-8. **Evidence protection carries over.** Anything that reads as authentic evidence is flagged in Layer G and inherits the Channel Bible's evidence-preservation rules for animation and adaptation.
-9. **Reference-only storage.** Original image binaries are not committed. The memory references originals by path + SHA-256; originals live in the user's library, drive, or platform upload.
-
+1. **Decode only with explicit authorization.** Never infer permission from an upload or from an image's apparent usefulness. `/decode` applies to the image(s) supplied with that request; `/decode batch` applies to all images supplied with that request.
+2. **Decoding is layered and exhaustive.** Each authorized decode has deterministic Layer A (hash, format, dimensions, palette, signal detection) and semantic Layers B–G (surface & texture, depth planes, exhaustive element inventory, color plates, composition & typography, evidence treatment), formatted per `templates/IMAGE_DECODE.md`. Describe the visible design system in detail — no summary or skipped visual elements.
+3. **Extract reusable design knowledge.** Analyze composition, framing, hierarchy, typography and text placement, color relationships, element placement, background/middle-ground/foreground layers, overlap, depth, textures, cutout treatments, and visual devices. Explain how these choices could inspire documentary beats. Do not treat the reference as a template to copy literally.
+4. **Memory is saved only after authorization.** For each authorized image, append its decode section to `memory/visual/VISUAL_MEMORY.md`, add the Intake Index row, and update relevant consolidated shelves with verified, reusable observations and IMG-ID provenance. If repository write access is not authorized, provide the complete updated file or patch and say plainly that it was not saved.
+5. **Memory is used for beat ideation.** Before designing visual beats (workflow steps 6–7), read `memory/visual/VISUAL_MEMORY.md` and every cited section. Mine the stored design knowledge for candidate approaches, then select and adapt ideas to the case. Each beat cites an existing IMG ID when it draws on a stored reference; use `NEW` for an original direction not based on a stored reference.
+6. **Decode only what is observed.** If an authorized image cannot be viewed (no multimodal access, corrupt file), mark its record `UNVERIFIED-VISUAL` with Layer A only and B–G explicitly empty. Never fabricate decode content.
+7. **One image, one record.** An image whose SHA-256 already exists in the memory reuses its existing section; corrections to a section are dated notes, not silent rewrites.
+8. **Signal flags are a heuristic aid.** The tool's hot-red/mustard flags catch the approved accent families but can miss muted or dark variants; Layer E of the semantic decode is authoritative and records every observed accent, including deviations.
+9. **Evidence protection carries over.** Anything that reads as authentic evidence is flagged in Layer G and inherits the Channel Bible's evidence-preservation rules for animation and adaptation.
+10. **Reference-only storage.** Original image binaries are not committed. The memory references originals by path + SHA-256; originals live in the user's library, drive, or platform upload.
 ---
 
 ## Intake procedure (per image)
 
-1. **Register.** Assign the IMG ID and record provenance: source filename, where the original lives, origin class, rights/disclosure class.
-2. **Layer A — deterministic facts.**
+1. **Check authorization first.** Confirm that the user used `/decode`, `/decode batch`, or clearly requested a persistent decode in natural language. If not, stop the intake procedure: do not assign an IMG ID and do not update Visual Memory. Use the image only for the current task.
+2. **Register.** For an authorized image, assign the IMG ID and record provenance: source filename, where the original lives, origin class, rights/disclosure class.
+3. **Layer A — deterministic facts.**
    - **Where code execution is available** (Arena session, Claude Code, ChatGPT with code interpreter and the file reachable): run
 
      ```bash
@@ -38,7 +52,7 @@
 4. **Append the section** to `memory/visual/VISUAL_MEMORY.md` under "Image Decode Records", and add the Intake Index row (16-hex hash prefix only).
 5. **Update consolidated sections** in the same file: merge reusable motifs (with IMG-ID provenance), append a Palette Evolution row if the palette shifts, and note accepted/rejected directions if relevant.
 6. **Link to production artifacts.** When the image (or a derivative) is used in an episode, reference the IMG ID in the asset ledger's *Visual Memory Ref* column and in storyboard/beat notes.
-7. **Batch rule.** When several images are passed at once, process all of them in the same session and report the IMG ID assigned to each. Partial intake must be stated explicitly.
+7. **Batch rule.** Process multiple images only when covered by the user's authorization (`/decode batch`, or a clear request to decode all supplied references). Report the IMG ID assigned to each. Partial intake must be stated explicitly. Never treat an ordinary multi-image upload as batch authorization.
 
 ---
 
@@ -51,7 +65,7 @@ The visual memory is the **inspiration and ideation bank** for beat design — n
 3. **Match vocabulary to the case.** Choose motifs from the consolidated inventories that fit the episode's visual vocabulary (ledgers/receipts for financial cases, maps/links for disappearances, forensic records for investigations — Channel Bible §10).
 4. **Vary the surfaces.** Use the paper-stock variety recorded in the memory so beats do not repeat one flat shade; alternate cream / bleached newsprint / aged tan / manila.
 5. **Cite every beat.** Each visual beat cites its source: an existing IMG ID (reuse or adapt) or `NEW` (fresh prompt, to be decoded and appended when produced).
-6. **Close the loop.** Every newly generated or received asset is decoded and appended through the intake procedure above before the episode archives (workflow step 12), so the next episode inherits what worked.
+6. **Close the loop selectively.** When the user explicitly authorizes a decode of a newly generated or received asset, append it through the intake procedure before the episode archives (workflow step 12). Do not automatically decode production assets. The next episode inherits only the visual knowledge the user chose to add.
 
 ---
 
