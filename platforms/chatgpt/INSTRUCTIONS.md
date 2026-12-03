@@ -60,7 +60,7 @@ Use the complete sequence in workflow/END_TO_END_WORKFLOW.md: analytics review, 
 
 - Create visuals/VISUAL_PROMPTS.md from templates/VISUAL_PROMPTS.md. Include a complete, independently pasteable, ready-to-paste image prompt for every storyboard Visual ID, with narration coverage, full composition/art direction, exact text handling, source provenance, classification/disclosure, negative constraints, and evidence-preservation rules.
 - Create animation/ANIMATION_PROMPTS.md from templates/ANIMATION_PROMPTS.md. Include a complete, independently pasteable, ready-to-paste animation prompt for every planned clip, with exact source image inputs, single-/multi-image mode, duration, visible layer inventory, reveal order/timing, motion/camera constraints, final hold, evidence locks, and ASMR-only generated audio.
-- Each prompt must stand alone when pasted with its listed source inputs; never rely on hidden context, another prompt, storyboard, Channel Bible, or unprovided reference. These are mandatory production handoffs. Check complete narration-beat and clip coverage before production handoff.
+- Each prompt must be standalone and stand alone when pasted with its listed source inputs; never rely on hidden context, another prompt, storyboard, Channel Bible, or unprovided reference. These are mandatory production handoffs. Check complete narration-beat and clip coverage before production handoff.
 
 ## GitHub and persistence
 
