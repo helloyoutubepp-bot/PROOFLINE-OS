@@ -2,7 +2,7 @@
 
 This is the operating sequence. Adapt the depth to the case; do not force a formula.
 
-Image intake can occur at any stage: every image passed to the system is decoded and registered under `workflow/IMAGE_INTAKE_AND_VISUAL_MEMORY.md`, and the resulting visual memory feeds steps 6–7 and is updated at step 12.
+Visual Memory intake is opt-in at any stage: only images the user explicitly authorizes with `/decode`, `/decode batch`, or a clear natural-language request are decoded and registered under `workflow/IMAGE_INTAKE_AND_VISUAL_MEMORY.md`. Ordinary uploads and production assets are not automatically decoded. The saved design knowledge feeds steps 6–7.
 
 Episode-specific work is saved under `episodes/EP-<NNN>-<short-slug>/`; `episodes/README.md` defines the layout and the stage-to-folder mapping.
 
@@ -84,7 +84,7 @@ For each visual:
 - Exact text to render, if any.
 - Authenticity/AI/reconstruction disclosure.
 - Negative constraints, including no alteration of evidence.
-- Decode and register every generated or received asset (IMG ID) per `workflow/IMAGE_INTAKE_AND_VISUAL_MEMORY.md`; record the reference in the asset ledger's Visual Memory Ref column.
+- Do not automatically decode generated or received assets. Decode and register an asset only if the user explicitly authorizes it under the Visual Memory gate; then record its IMG ID in the asset ledger's Visual Memory Ref column.
 - Save: image prompts, asset ledger, and decoded IMG references to `episodes/<EP>/visuals/`.
 
 ## 8. Motion and animation
@@ -124,7 +124,7 @@ No episode proceeds to publication until all gates pass:
 - Log corrections and post-publication developments.
 - Capture analytics at meaningful intervals.
 - Compare outcomes to the hypothesis without claiming causality.
-- Confirm the visual memory is complete: new decode sections saved, consolidated sections merged, intake index current, episode vocabulary row finalized.
+- If the user authorized any image decodes for this episode, confirm those records are saved, consolidated sections are updated, and the intake index is current. Do not create decodes merely to complete an archive checklist. Finalize the episode vocabulary row using only verified, authorized visual-memory references.
 - Record lessons and next tests.
 - Update project state and next action.
 - Save: publication record and archive pointers to `episodes/<EP>/publication/`; update `episodes/<EP>/EPISODE_LOG.md`.
