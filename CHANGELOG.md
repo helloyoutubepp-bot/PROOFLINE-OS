@@ -1,5 +1,18 @@
 # Changelog
 
+## 0.2.0 — 2026-12-03
+- Added the visual memory system at the user's explicit instruction: every image passed to the system is decoded and registered, none is skipped.
+- New `workflow/IMAGE_INTAKE_AND_VISUAL_MEMORY.md` — intake procedure, layered memory model (registry → per-image records → consolidated memory → episode linkage), and the rule that visual-beat design reads visual memory first.
+- New `templates/IMAGE_DECODE.md` — per-image layered decode record (deterministic Layer A + semantic Layers B–G).
+- New `tools/decode_images.py` — stdlib-only deterministic fingerprint decoder (SHA-256, format, dimensions, aspect; optional Pillow palette + hot-red/mustard signal detection; duplicate-hash resolution).
+- New `memory/visual/` — consolidated `VISUAL_MEMORY.md`, `entries/`, `fingerprints/`.
+- Channel Bible §19 added (additive; no prior approved content changed).
+- Operating Rules: new "Visual memory discipline" section.
+- Workflow steps 6, 7, and 12 now read/write visual memory; workflow preamble notes intake at any stage.
+- Asset Ledger: new Visual Memory Ref (IMG ID) column; Episode Log: visual memory production link.
+- Claude Skill and ChatGPT instructions updated with visual memory behaviors.
+- Pipeline verified end-to-end on a generated VOX-style paper-collage probe (fingerprint, palette, signal detection, duplicate resolution, graceful degradation without Pillow, error handling).
+
 ## 0.1.0 — 2026-12-03
 - Created first implementation package for PROOFLINE OS.
 - Consolidated approved Channel Bible decisions.

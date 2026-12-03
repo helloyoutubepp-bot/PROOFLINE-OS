@@ -254,3 +254,13 @@ The Content Playbook names two pipeline concepts:
 - “The White Bundle on CCTV”
 
 They are pipeline entries only, not confirmed published episodes. Verify current status before acting on them. No actual completed episode history or analytics are established in this package.
+
+## 19. Image intake, decode, and visual memory
+
+_Added 2026-12-03 at the user's explicit instruction (session on branch `arena/0b8c1522-proofline-os`). Additive section; no previously approved content was changed. Full protocol: `workflow/IMAGE_INTAKE_AND_VISUAL_MEMORY.md`._
+
+- **Every image passed to the system is decoded and registered. No image is skipped.** This applies to editorial VOX-style paper-collage cutouts and reference material first and foremost, but to every image of any origin or type.
+- **Decoding is layered.** Each image receives a deterministic fingerprint layer (hash, format, dimensions, palette, signal-accent detection via `tools/decode_images.py`) and a semantic layered decode (base surface, archival layer, subject/cutout layer, annotation layer, signal layer, composition/typography/evidence treatment) recorded with `templates/IMAGE_DECODE.md`.
+- **Memory is layered and saved.** Per-image records are saved to `memory/visual/entries/` and merged into the consolidated `memory/visual/VISUAL_MEMORY.md` (intake index, motif inventories, palette evolution, episode vocabulary, accepted/rejected directions) in the same session.
+- **Memory is used for visual beats.** Before designing any episode's visual beats, read the consolidated visual memory and cited entries; every visual beat cites an existing IMG ID or is marked NEW.
+- **Integrity.** Decode records describe only what is observed. Images that cannot be viewed are marked UNVERIFIED-VISUAL and never fabricated. Duplicate images (identical SHA-256) resolve to the existing record. Original image binaries are not committed by default; the repository stores the text memory and hashes, and originals are referenced by path and hash.
