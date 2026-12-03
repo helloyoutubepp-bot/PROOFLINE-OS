@@ -16,7 +16,7 @@ Authorization is granted only when the user:
 - Uses `/decode` for the image(s) supplied with that request.
 - Uses `/decode batch` to decode all images supplied with that request. The batch also performs cross-reference learning from verified images.
 - Uses `/decode & learn` to decode all supplied images individually and perform full cross-reference learning.
-- Clearly says in natural language to decode the image and add its visual analysis to Proofline's Visual Memory (for example, "Decode this reference and save its design language to Visual Memory").
+- Clearly asks in natural language to decode the supplied reference(s), learn reusable visual/storytelling knowledge, and save it to Proofline Visual Memory (for example, "Decode these references, learn their visual techniques, and save the knowledge to Visual Memory").
 
 If the user only asks what an image shows, requests feedback, asks for temporary visual analysis, supplies evidence, requests image editing, or uses an image in another task, handle that task normally. Do not create an IMG ID, append a decode record, or update persistent Visual Memory. Temporary task-specific observations may be used to answer the current request but must not be retained as a decode record.
 
