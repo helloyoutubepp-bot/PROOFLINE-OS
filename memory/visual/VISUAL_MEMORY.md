@@ -1,11 +1,12 @@
 # PROOFLINE — Visual Memory
 
-**The single visual memory file for Proofline.** Only images explicitly authorized by the user for `/decode` or an equivalent clear request to decode and save are registered here. Each authorized image receives one section, appended chronologically. The consolidated sections aggregate reusable design knowledge from those references. **Read this file before designing any episode's visual beats; update it only after an authorized decode.** There are no other visual memory files.
+**The single canonical visual-learning memory for Proofline.** Only images explicitly authorized by the user for `/decode`, `/decode batch`, `/decode & learn`, or an equivalent clear request are registered here. Each image receives one chronological record. This file also stores cross-reference learning: visual techniques, storytelling techniques, composition recipes, and visual quality benchmarks, each linked to source IMG IDs. Read it before visual planning, image prompting, or visual QA. There are no other visual-memory stores.
 
 **Structure of this one file:**
 - **Intake Index** — one row per image (the registry).
-- **Consolidated sections** — motif inventory, palette evolution, episode vocabulary, accepted/rejected directions. Updated in place from verified sections.
+- **Consolidated visual knowledge** — motif inventory, palette evolution, episode vocabulary, accepted/rejected directions, visual technique library, storytelling technique library, composition recipe library, visual quality benchmarks, and learning status register.
 - **Image Decode Records** — appended sections at the bottom, one per image, following `templates/IMAGE_DECODE.md`.
+- **Cross-Reference Learning Records** — dated synthesis records comparing authorized images and citing source IMG IDs.
 
 **Merge rules:** consolidated sections contain only observations from `VERIFIED-VISUAL` sections; history is append-only; corrections are dated notes, never silent rewrites; an image whose SHA-256 already exists reuses its existing section instead of creating a duplicate. Original image files are not stored here — they are referenced by path + SHA-256 (reference-only policy).
 
@@ -46,6 +47,21 @@ _Focal points, reading paths, negative space, density, 16:9 handling, caption sa
 ### Typography
 _Headline lettering, caption type, legibility at small sizes._
 
+### Visual technique library
+_Reusable methods with IDs, observed construction, principle, suitable use cases, limitations, source IMG IDs, and learning status._
+
+### Storytelling technique library
+_Visual narrative function, attention path, information revealed/withheld, metaphor, and audience effect. Separate observation from interpretation._
+
+### Composition recipe library
+_Modular blueprints with purpose, plane roles, element hierarchy, negative space, text zones, materials, variable slots, beat contexts, constraints, and source IMG IDs._
+
+### Visual quality benchmarks
+_Reference-derived checks for hierarchy, legibility, composition, paper/cutout treatment, story relevance, coherence, and evidence integrity. Distinguish approved standards from candidates._
+
+### Learning status register
+_Items are LEARNED-CANDIDATE, USER-APPROVED, or REJECTED. Candidates inform creative options but never override the Channel Bible. Promotion requires explicit user approval._
+
 ## Palette Evolution Log
 
 | Date | Shift | Source IMG IDs | Rationale |
@@ -68,6 +84,6 @@ _Dated notes on visual directions accepted or rejected, with the reason and sour
 
 ## Image Decode Records
 
-_Append new sections at the end of this list, oldest first. Each section follows `templates/IMAGE_DECODE.md` and starts with a heading like `## IMG-20261203-001 — courthouse-records-collage`._
+_Append image records oldest first, following `templates/IMAGE_DECODE.md`. Cross-reference synthesis records follow the image records and use IDs such as `VL-20261203-001`._
 
 _(none yet — the first explicitly authorized decode creates the first section)_
