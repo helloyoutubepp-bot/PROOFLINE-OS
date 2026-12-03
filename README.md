@@ -6,7 +6,7 @@
 
 **Evidence-led true-crime documentaries · Claude + ChatGPT · Research to publication**
 
-[![Version](https://img.shields.io/badge/version-0.3.0-informational)](CHANGELOG.md)
+[![Version](https://img.shields.io/badge/version-0.3.1-informational)](CHANGELOG.md)
 [![Platforms](https://img.shields.io/badge/platforms-Claude%20%7C%20ChatGPT-blue)](#platform-adapters)
 [![Language](https://img.shields.io/badge/language-American%20English-lightgrey)](#channel-standards)
 
@@ -240,7 +240,7 @@ The approved Proofline Channel Bible records how those playbooks are applied to 
 
 ## Current project status
 
-This repository is at version **0.2.2**. Version 0.1.0 established the shared Channel Bible, core rules, production workflow, Claude and ChatGPT entry points, templates, and project-state file. Version 0.2.0 added the visual memory system: the image intake and decode protocol, the layered image decode template, the deterministic decoder tool (`tools/decode_images.py`), the visual memory file, and the workflow integration that makes every passed image decode into saved memory used when designing an episode's visual beats. Version 0.2.1 simplified the visual memory to a single file, per the user's direction: every decode is appended as a section in `memory/visual/VISUAL_MEMORY.md`, and the decoder tool prints Layer A facts without writing files. Version 0.2.2 restructured the decode schema for exhaustive observation (surface & texture, depth planes, full element inventory, color plates, composition & typography, evidence treatment) and made the visual memory the inspiration and ideation source for beat design. The pipeline was verified end-to-end on 2026-12-03 with a generated VOX-style paper-collage probe image. Version 0.3.0 adds the top-level `episodes/` workspace for per-episode production artifacts, with stage-level save instructions in the workflow.
+This repository is at version **0.2.2**. Version 0.1.0 established the shared Channel Bible, core rules, production workflow, Claude and ChatGPT entry points, templates, and project-state file. Version 0.2.0 added the visual memory system: the image intake and decode protocol, the layered image decode template, the deterministic decoder tool (`tools/decode_images.py`), the visual memory file, and the workflow integration that makes every passed image decode into saved memory used when designing an episode's visual beats. Version 0.2.1 simplified the visual memory to a single file, per the user's direction: every decode is appended as a section in `memory/visual/VISUAL_MEMORY.md`, and the decoder tool prints Layer A facts without writing files. Version 0.2.2 restructured the decode schema for exhaustive observation (surface & texture, depth planes, full element inventory, color plates, composition & typography, evidence treatment) and made the visual memory the inspiration and ideation source for beat design. The pipeline was verified end-to-end on 2026-12-03 with a generated VOX-style paper-collage probe image. Version 0.3.0 adds the top-level `episodes/` workspace for per-episode production artifacts, with stage-level save instructions in the workflow. Version 0.3.1 corrected the five audit findings (stale protocol layer list, missing consolidated shelves, stale tool version stamp, step-12 wording, restored animation cross-link).
 
 The project-state file records two pipeline concepts from the Content Playbook:
 - “The Payroll Records That Hid $26 Million”

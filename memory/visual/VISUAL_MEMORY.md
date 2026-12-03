@@ -22,6 +22,9 @@
 ### Paper stocks & surfaces
 _Tone families observed (light cream / bleached newsprint / aged tan / manila / darker stock), grain, fiber, lighting. Goal: beat-to-beat variety, never one flat shade._
 
+### Depth plane structures
+_Back-to-front stack patterns observed in decoded collages (which elements sit background / middle ground / foreground), overlap and occlusion habits, and which plane carries the hero. Plane order informs animation assembly order (Channel Bible §12)._
+
 ### Archival elements
 _Newsprint blocks, map fragments, halftone photographs, documents, stamps, ledger lines — and which read as authentic evidence._
 
@@ -33,6 +36,9 @@ _Typewriter caption strips, handwriting, masking tape, red string, brass pins, a
 
 ### Signal accents
 _Hot-red usage (what it marks) and restrained mustard usage; deviations from the approved palette._
+
+### Color plate moves
+_Recurring color-plate decisions worth reusing: dominant / texture / accent ratios, accent placement rules, and full-palette combinations that worked, each with IMG-ID provenance._
 
 ### Composition patterns
 _Focal points, reading paths, negative space, density, 16:9 handling, caption safe areas._

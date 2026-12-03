@@ -124,7 +124,7 @@ No episode proceeds to publication until all gates pass:
 - Log corrections and post-publication developments.
 - Capture analytics at meaningful intervals.
 - Compare outcomes to the hypothesis without claiming causality.
-- Confirm the visual memory is complete: new decode records saved, consolidated memory merged, intake index current, episode vocabulary row finalized.
+- Confirm the visual memory is complete: new decode sections saved, consolidated sections merged, intake index current, episode vocabulary row finalized.
 - Record lessons and next tests.
 - Update project state and next action.
 - Save: publication record and archive pointers to `episodes/<EP>/publication/`; update `episodes/<EP>/EPISODE_LOG.md`.

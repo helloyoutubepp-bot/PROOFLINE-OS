@@ -1,7 +1,7 @@
 # PROOFLINE OS — Project State
 
 **As of:** 2026-12-03  
-**Implementation version:** 0.3.0
+**Implementation version:** 0.3.1
 
 ## Project
 Build a cross-platform Proofline production Skill for Claude and ChatGPT. GitHub is intended to be the persistent source of truth for channel standards, episode history, analytics, production state, and learning.
@@ -20,6 +20,7 @@ Implementation. Channel Bible interview is closed. Do not restart it or ask the 
 - **User intent decisions recorded 2026-12-03 (interview, one question at a time):** decode output = written layered analysis, exhaustive — background / middle ground / foreground planes, every element, color plates, textures, composition, "everything you see"; memory = one single file (no per-image or fingerprint files); decoding must work on Arena + Claude + ChatGPT (tool optional where code execution is unavailable); image storage = reference-only (originals not committed, referenced by path + SHA-256); the memory is used as the inspiration and ideation source when designing Proofline visual beats.
 - **v0.2.2:** decode schema restructured to A–G (deterministic facts, surface & texture, depth planes, exhaustive element inventory, color plates, composition & typography, evidence treatment) with beat-mapping and ideation hooks; workflow step 6 and platform adapters now require ideating from the memory before citing beats.
 - **0.3.0:** top-level `episodes/` workspace created (`episodes/README.md`, `_TEMPLATE/` skeleton); additive save-location instructions added to workflow stages 0–12; existing architecture untouched beyond additive instructions and doc sync.
+- **0.3.1:** corrected audit findings C1–C5 (protocol rule 2 layer list, consolidated shelves for plane structures and color plates, tool version stamp, step-12 wording, animation cross-link in template Layer C).
 - Pipeline verified end-to-end 2026-12-03 with a generated VOX-style paper-collage probe image: Layer A facts (SHA-256/format/dimensions/aspect), palette extraction (Pillow), hot-red and mustard signal detection, duplicate resolution against the memory file, graceful degradation without Pillow, multi-image batches, and error handling all pass. Test artifacts were not committed.
 
 ## Original source documents

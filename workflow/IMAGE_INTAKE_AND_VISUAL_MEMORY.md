@@ -11,7 +11,7 @@
 ## The core rules
 
 1. **Decode every image.** No passed image is silently ignored, summarized in one line, or skipped because it "looks similar." Each receives an IMG ID: `IMG-YYYYMMDD-NNN`.
-2. **Decoding is layered.** Each decode has a deterministic Layer A (hash, format, dimensions, palette, signal detection) and semantic Layers B–G (base surface, archival, subject/cutout, annotation, signal, composition/typography/evidence treatment), formatted per `templates/IMAGE_DECODE.md`.
+2. **Decoding is layered and exhaustive.** Each decode has a deterministic Layer A (hash, format, dimensions, palette, signal detection) and semantic Layers B–G (surface & texture, depth planes, exhaustive element inventory, color plates, composition & typography, evidence treatment), formatted per `templates/IMAGE_DECODE.md`. The decode describes everything visible — no summary, no skipped elements.
 3. **Memory is saved in the same session.** The new section is appended to `memory/visual/VISUAL_MEMORY.md`, the Intake Index row is added, and the consolidated sections are updated. If repository write access is not authorized, deliver the complete updated file (or patch) to the user and say so plainly — never claim a save that did not occur.
 4. **Memory is used.** Before designing visual beats (workflow steps 6–7), read `memory/visual/VISUAL_MEMORY.md` and every cited section; each visual beat cites an existing IMG ID or is marked `NEW`.
 5. **Decode only what is observed.** Records describe what is actually visible. If an image cannot be viewed (no multimodal access, corrupt file), the section is marked `UNVERIFIED-VISUAL` with Layer A only and B–G explicitly empty. Never fabricate decode content.

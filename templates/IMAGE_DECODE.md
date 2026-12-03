@@ -33,7 +33,7 @@ What occupies each plane, back to front:
 - **Middle ground:**
 - **Foreground:**
 
-Overlap and occlusion between planes; depth cues (cutout drop shadows, scale, lift); which plane carries the hero subject.
+Overlap and occlusion between planes; depth cues (cutout drop shadows, scale, lift); which plane carries the hero subject. Plane order (back to front) also informs the animation assembly order in Channel Bible §12 (layer-by-layer assembly, then hold).
 
 ### Layer D — Element inventory (exhaustive)
 List **every** visible element, not only the hero — one bullet per element: type (photo cutout / document fragment / map / newsprint column / tape / pin / string / stamp / caption strip / handwriting / ornament), position in frame, size relative to frame, edge treatment, and legible text transcribed exactly.
