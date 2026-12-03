@@ -1,5 +1,12 @@
 # Changelog
 
+## 0.3.3 — 2026-12-03
+- Added Arena Agent Mode as the third supported platform through `platforms/arena/INSTRUCTIONS.md`.
+- Defined repository-first startup, per-session continuity, GitHub diff/approval discipline, capability-aware fallbacks, and the shared Proofline workflow.
+- Explicitly carried over the Visual Memory opt-in gate, case-selection hard gates, and all eight pre-publication QA gates; documented `/decode` as a Proofline prompt convention rather than a native Arena slash-command feature.
+- Updated the README and project state to reflect three-platform support. The central Channel Bible and production architecture remain unchanged.
+
+
 ## 0.3.2 — 2026-12-03
 - Added the explicit Visual Memory Authorization Gate: image uploads and ordinary image tasks no longer trigger automatic decoding or persistent intake.
 - Defined `/decode` and `/decode batch` plus clear natural-language authorization as the routes for persistent image decoding.
