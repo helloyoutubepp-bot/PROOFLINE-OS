@@ -64,7 +64,7 @@ The visual memory is the **inspiration and ideation bank** for beat design — n
 2. **Ideate from the memory.** Treat the consolidated sections and decode records as an inspiration bank: mine motif combinations, depth-plane structures, texture pairings, color-plate moves, and the beat-mapping / ideation hooks inside each section to generate candidate beat ideas for this case. Select and adapt the strongest; never copy an image literally.
 3. **Match vocabulary to the case.** Choose motifs from the consolidated inventories that fit the episode's visual vocabulary (ledgers/receipts for financial cases, maps/links for disappearances, forensic records for investigations — Channel Bible §10).
 4. **Vary the surfaces.** Use the paper-stock variety recorded in the memory so beats do not repeat one flat shade; alternate cream / bleached newsprint / aged tan / manila.
-5. **Cite every beat.** Each visual beat cites its source: an existing IMG ID (reuse or adapt) or `NEW` (fresh prompt, to be decoded and appended when produced).
+5. **Cite every beat.** Each visual beat cites an existing IMG ID when it draws inspiration from a stored reference, or `NEW` for an original direction. `NEW` does not authorize a future decode; any later intake still requires the user's explicit authorization.
 6. **Close the loop selectively.** When the user explicitly authorizes a decode of a newly generated or received asset, append it through the intake procedure before the episode archives (workflow step 12). Do not automatically decode production assets. The next episode inherits only the visual knowledge the user chose to add.
 
 ---
