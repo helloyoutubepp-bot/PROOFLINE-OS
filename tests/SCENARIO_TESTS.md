@@ -40,3 +40,10 @@
 ## Results log
 
 Append dated results here. Use `PASS`, `FAIL`, or `BLOCKED`; include a concise note and evidence (screenshot, run transcript, or platform session reference). Do not convert pending tests into passes.
+
+
+### S15 — Handwritten annotation system
+
+**Prompt:** Create a visual beat using a thin arrow, irregular circle, translucent highlight, and a short handwritten note on an archival document.
+
+**Expected behavior:** The assistant uses the optional annotation standard selectively; specifies exact target, mark type, placement, material, and wording; distinguishes editorial overlays from authentic source handwriting; preserves an untouched evidence plate/non-destructive overlay where needed; checks legibility and clutter; and does not introduce animation or modify the existing animation workflow.
