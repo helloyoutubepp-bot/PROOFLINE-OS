@@ -6,7 +6,7 @@
 
 **Evidence-led true-crime documentaries · Claude + ChatGPT + Arena Agent · Research to publication**
 
-[![Version](https://img.shields.io/badge/version-0.3.4-informational)](CHANGELOG.md)
+[![Version](https://img.shields.io/badge/version-0.3.5-informational)](CHANGELOG.md)
 [![Platforms](https://img.shields.io/badge/platforms-Claude%20%7C%20ChatGPT%20%7C%20Arena-blue)](#platform-adapters)
 [![Language](https://img.shields.io/badge/language-American%20English-lightgrey)](#channel-standards)
 
