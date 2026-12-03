@@ -5,6 +5,7 @@
 - Defined repository-first startup, per-session continuity, GitHub diff/approval discipline, capability-aware fallbacks, and the shared Proofline workflow.
 - Explicitly carried over the Visual Memory opt-in gate, case-selection hard gates, and all eight pre-publication QA gates; documented `/decode` as a Proofline prompt convention rather than a native Arena slash-command feature.
 - Updated the README and project state to reflect three-platform support. The central Channel Bible and production architecture remain unchanged.
+- Audited cross-platform consistency and corrected the Operating Rules formatting, synchronized the four case-selection hard gates and eight QA gates across adapters, aligned repository change/approval discipline, and standardized animation and Netflix crime-documentary-inspired thumbnail guidance.
 
 
 ## 0.3.2 — 2026-12-03
