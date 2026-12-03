@@ -1,41 +1,230 @@
+<div align="center">
+
 # PROOFLINE OS
 
-Cross-platform documentary production Skill for Proofline — Claude and ChatGPT.
+### The cross-platform production operating system for Proofline
 
-**Status:** Initial implementation package  
-**Version:** 0.1.0  
-**Date:** 2026-12-03
+**Evidence-led true-crime documentaries · Claude + ChatGPT · Research to publication**
 
-PROOFLINE OS is the operating brain for Proofline's evidence-led, long-form true-crime documentary workflow. This repository is the persistent source of truth for channel standards, episode records, production state, analytics, and learning.
+[![Version](https://img.shields.io/badge/version-0.1.0-informational)](CHANGELOG.md)
+[![Platforms](https://img.shields.io/badge/platforms-Claude%20%7C%20ChatGPT-blue)](#platform-adapters)
+[![Language](https://img.shields.io/badge/language-American%20English-lightgrey)](#channel-standards)
 
-## Package map
+</div>
 
-- `core/` — platform-neutral editorial and production rules.
-- `platforms/claude/SKILL.md` — Claude-compatible Skill entry point.
-- `platforms/chatgpt/INSTRUCTIONS.md` — ChatGPT-compatible instruction package.
-- `bible/CHANNEL_BIBLE.md` — consolidated approved channel standards.
-- `workflow/` — end-to-end production workflow and gates.
-- `templates/` — reusable episode, research, evidence, asset, analytics, and correction records.
-- `memory/PROJECT_STATE.md` — current project state and resume point.
+---
 
-## Important operating model
+## About
 
-The Skill instructions are the operating layer. This GitHub repository is the persistent source of truth. A model must not claim it has read or changed repository data unless it actually has authorized access and the operation succeeds.
+**PROOFLINE OS** is the shared editorial brain, production workflow, and persistent knowledge base for the Proofline documentary channel.
 
-A raw GitHub HTTPS URL is not a universal installer for every Claude or ChatGPT environment. Use each platform's supported Skill import/upload mechanism or connected repository integration. GitHub write access requires an authorized connector or runtime.
+It is designed to help Claude and ChatGPT operate from the same approved channel identity, research philosophy, production standards, visual language, and episode history. Rather than treating each conversation as a fresh project, PROOFLINE OS provides a consistent system for taking a documentary from case selection to research, scripting, visual production, packaging, publication, and post-publication learning.
 
-## Start here
+The central principle is simple:
 
-1. Read `bible/CHANNEL_BIBLE.md`.
-2. Read `core/OPERATING_RULES.md`.
-3. Follow `workflow/END_TO_END_WORKFLOW.md`.
-4. Load the current episode record and analytics before starting a new episode.
-5. Use the templates; never invent missing episode history or analytics.
+> **The evidence leads. The story explains. The visuals clarify. The audience can trace the record.**
+
+This repository is the canonical home for Proofline's approved operating standards, reusable production templates, platform instructions, and project state.
+
+## What it does
+
+- **Maintains channel identity:** one approved Channel Bible shared across supported AI platforms.
+- **Guides case selection:** evaluates the proof spine, novelty, source access, legal/ethical status, aftermath, title potential, and production feasibility.
+- **Enforces evidence discipline:** prioritizes primary records, checks important claims independently, and separates established facts from inference, dispute, hypotheses, and unknowns.
+- **Builds documentaries:** guides research, evidence ledgers, scripts, storyboards, visual prompts, animation, sound, and edit decisions.
+- **Protects visual identity:** applies Proofline's editorial VOX-style paper-collage cutout language while allowing each case its own visual vocabulary.
+- **Improves packaging:** follows the existing Proofline Content Playbook for titles and the approved crime-documentary-inspired thumbnail direction.
+- **Supports quality control:** provides publication QA, asset tracking, corrections, and analytics review.
+- **Preserves continuity:** records project state, episode status, decisions, and learning so work can resume without repeating setup.
+
+## Channel standards at a glance
+
+The full authority is `bible/CHANNEL_BIBLE.md`. Key approved standards include:
+
+| Area | Proofline standard |
+|---|---|
+| Format | Long-form YouTube documentaries, 16:9 |
+| Language | American English |
+| Narration | TTS voiceover only |
+| Runtime | Determined by story and evidence; no fixed target |
+| Editorial focus | Evidence-led true crime and verifiable aftermath |
+| Research | Primary sources first; independent cross-verification |
+| Storytelling | Modern, curiosity-driven documentary craft; no forced formula |
+| Visual identity | Editorial VOX-style paper-collage cutouts |
+| Animation | Made by AI Playbook system, with evidence preserved |
+| Titles | Existing Proofline Content Playbook |
+| Thumbnails | Premium crime-documentary key art within Proofline identity |
+
+## Repository structure
+
+```text
+PROOFLINE-OS/
+├── README.md
+├── CHANGELOG.md
+├── bible/
+│   └── CHANNEL_BIBLE.md
+├── core/
+│   └── OPERATING_RULES.md
+├── workflow/
+│   └── END_TO_END_WORKFLOW.md
+├── templates/
+│   ├── EVIDENCE_LEDGER.md
+│   ├── ASSET_LEDGER.md
+│   ├── EPISODE_LOG.md
+│   ├── ANALYTICS_REVIEW.md
+│   ├── PUBLICATION_QA.md
+│   └── CORRECTIONS_LOG.md
+├── memory/
+│   └── PROJECT_STATE.md
+└── platforms/
+    ├── claude/
+    │   └── SKILL.md
+    └── chatgpt/
+        └── INSTRUCTIONS.md
+```
+
+### What each directory contains
+
+- **`bible/`** — approved channel identity, format, storytelling, research, legal/ethical standards, narration, visual identity, animation, sound, titles, thumbnails, and analytics principles.
+- **`core/`** — rules for how an AI partner should operate, preserve continuity, manage approvals, and handle repository state honestly.
+- **`workflow/`** — the complete production sequence and decision gates.
+- **`templates/`** — structured records used during research, production, publication, and learning.
+- **`memory/`** — current project state, known pipeline references, and next implementation actions.
+- **`platforms/`** — platform-specific entry points that direct each assistant to the shared standards.
+
+## End-to-end production workflow
+
+PROOFLINE OS uses this adaptable workflow:
+
+1. **Project state and analytics review** — read current project records and review the latest available YouTube analytics before planning a new episode.
+2. **Channel and visual intelligence** — apply the approved Channel Bible and learn from relevant prior episodes.
+3. **Case development and greenlight** — assess the case's proof spine, novelty, rights/access, legal/ethical resolution, aftermath, packaging potential, and feasibility.
+4. **Investigative research** — seek primary sources first, then reputable secondary reporting for context and gaps.
+5. **Evidence ledger** — map every material claim to sources, exact references, corroboration, caveats, and status.
+6. **Script and fact-check** — write natural TTS-ready narration and connect claims to evidence.
+7. **Storyboard and visual plan** — translate the story into purposeful visual beats.
+8. **Image prompts and asset production** — create a coherent paper-collage visual system and track asset provenance.
+9. **Motion and animation** — use restrained paper-layer animation while preserving original composition and evidence.
+10. **Sound and edit** — add narration, restrained music, purposeful silence, and truthful sound design.
+11. **Packaging** — develop a source-supported title, thumbnail, description, and source list.
+12. **Publication QA** — complete factual, source, narrative, visual, audio, legal/ethical, packaging, and technical checks.
+13. **Publish, archive, and learn** — preserve the final production record, corrections, analytics, and lessons.
+
+The workflow is flexible. It should adapt to the case rather than force every documentary into an identical narrative structure.
+
+## Evidence and editorial safeguards
+
+Proofline's research philosophy is mandatory:
+
+1. Start with primary sources: court records, indictments, judgments, trial exhibits, official reports, original footage, financial records, and authentic documents.
+2. Use reputable secondary reporting for context and research gaps.
+3. Independently cross-verify important claims.
+4. Distinguish established facts, inferences, disputed claims, hypotheses, and unknowns.
+5. Never mislabel secondary reporting as original evidence.
+6. Do not treat repeated coverage as independent corroboration.
+
+Ongoing cases may be covered with heightened care. Allegations must remain allegations; an unconvicted person must never be presented as guilty. Acquittals, disputed facts, investigative gaps, and unknowns must be represented accurately. Avoid gratuitous graphic content and unnecessary private information.
+
+Important claims should have concise source labels in the documentary. The video description should include a complete source list with direct links wherever possible.
+
+## Visual and animation system
+
+Every Proofline visual uses the channel's editorial VOX-style paper-collage cutout identity. The working visual vocabulary includes aged newsprint and archival maps, black-and-white halftone photographs, rough scissor-cut edges, torn paper, masking tape, typewriter caption strips, print grain, and restrained red and mustard-yellow signal accents.
+
+The visual system is not a rigid template. Materials, composition, color emphasis, and visual metaphors should change according to the story. Authentic evidence must remain recognizable and factually unchanged.
+
+The Made by AI Playbook animation system is adapted in the Channel Bible:
+- Single-image animation defaults to a 10-second clip, with layer-by-layer assembly followed by a completed-composition hold.
+- Multi-image animation uses restrained editorial transitions.
+- Evidence details—including text, dates, faces, figures, and layouts—must not be altered.
+- Generated animation audio is limited to documentary ASMR; narration and music are added separately.
+
+## Platform adapters
+
+### Claude
+
+Entry point: [`platforms/claude/SKILL.md`](platforms/claude/SKILL.md)
+
+Use this as the Claude Skill instruction file, alongside the shared repository materials. Package or import it using the Skill mechanism supported by the Claude environment in use.
+
+### ChatGPT
+
+Entry point: [`platforms/chatgpt/INSTRUCTIONS.md`](platforms/chatgpt/INSTRUCTIONS.md)
+
+Use this as the ChatGPT instruction package. Depending on the ChatGPT environment, instructions may need to be added through a supported custom GPT, project, or other instruction workflow.
+
+**Important:** A GitHub URL alone is not a universal one-click installer for Claude and ChatGPT. Platform import formats and capabilities can change. The platform adapter is the instruction entry point; repository access is a separate integration/authorization requirement.
+
+## Persistent memory and repository use
+
+GitHub is intended to be the persistent source of truth for:
+- Approved channel rules and production standards.
+- Current project state and next action.
+- Episode records and publication status.
+- Evidence and asset ledgers.
+- Analytics reviews and experiments.
+- Corrections and post-publication learning.
+
+An assistant must read the relevant repository files before relying on them and must only claim a write, sync, or commit when the connected integration confirms success. If repository access is unavailable, it must say so and provide the user with the required file or patch instead.
+
+Maintain at least the five most recent episode logs alongside the complete archive when actual episode records exist. Never invent episode history, publication status, or analytics.
+
+## Working with the repository
+
+### Starting a task
+
+1. Read this README.
+2. Read `bible/CHANNEL_BIBLE.md` and `core/OPERATING_RULES.md`.
+3. Read `memory/PROJECT_STATE.md`.
+4. Follow `workflow/END_TO_END_WORKFLOW.md`.
+5. Load the relevant episode record, evidence ledger, asset ledger, and latest analytics before continuing an existing episode or planning a new one.
+
+### Updating standards
+
+- Do not silently change approved Channel Bible rules.
+- Preserve the history of meaningful changes.
+- Obtain user approval before material changes to channel identity, editorial safeguards, research philosophy, or production systems.
+- Routine episode-level creative decisions within the approved standards do not require repeated approval.
+
+### Adding an episode
+
+Create an episode record from `templates/EPISODE_LOG.md`. Add an evidence ledger and asset ledger as the episode progresses. Keep its status accurate: planned, research, script, production, QA, published, or archived.
+
+### Analytics and learning
+
+Use `templates/ANALYTICS_REVIEW.md` to record metrics, observations, hypotheses, limitations, and experiments. Do not claim that a title, thumbnail, hook, or edit caused a result based on one metric or one episode.
+
+### Corrections
+
+Use `templates/CORRECTIONS_LOG.md` to preserve substantive factual corrections and the actions taken. Do not silently rewrite historical production records.
 
 ## Source playbooks
 
-This implementation integrates the user's existing Content Playbook and Made by AI Playbook. Proofline-specific approved decisions in the Channel Bible take precedence where newer instructions refine or supersede generic playbook prompts.
+This repository consolidates Proofline decisions developed using the user's source playbooks:
 
-## Initial repository state
+- **Content Playbook** — channel strategy, case greenlight criteria, research tags, and title guidance.
+- **Made by AI Playbook** — documentary scripting, visual prompt conversion, single-image animation, and multi-image transitions.
 
-This is the initial implementation. No episode is marked published unless confirmed by the user or repository evidence.
+The approved Proofline Channel Bible records how those playbooks are applied to this channel. Where the Channel Bible explicitly refines a generic playbook instruction, follow the approved Proofline-specific rule.
+
+## Current project status
+
+This is the initial PROOFLINE OS implementation, version **0.1.0**. The repository includes the shared Channel Bible, core rules, production workflow, Claude and ChatGPT entry points, templates, and project-state file.
+
+The project-state file records two pipeline concepts from the Content Playbook:
+- “The Payroll Records That Hid $26 Million”
+- “The White Bundle on CCTV”
+
+These are not confirmed published episodes. No episode should be marked published without confirmation. No analytics should be fabricated.
+
+## Versioning
+
+See [`CHANGELOG.md`](CHANGELOG.md) for repository changes. Material changes to approved operating standards should be documented and versioned.
+
+## License and usage
+
+This repository contains Proofline's channel-specific operating instructions, editorial standards, and production templates. No open-source license is declared in this initial release. Do not assume third-party assets, source documents, footage, music, or images are licensed for reuse merely because they are referenced by the workflow.
+
+---
+
+**PROOFLINE OS — Evidence first. Story with purpose. Every claim traceable.**
