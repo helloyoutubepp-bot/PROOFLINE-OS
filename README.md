@@ -6,7 +6,7 @@
 
 **Evidence-led true-crime documentaries · Claude + ChatGPT + Arena Agent · Research to publication**
 
-[![Version](https://img.shields.io/badge/version-0.3.2-informational)](CHANGELOG.md)
+[![Version](https://img.shields.io/badge/version-0.3.3-informational)](CHANGELOG.md)
 [![Platforms](https://img.shields.io/badge/platforms-Claude%20%7C%20ChatGPT%20%7C%20Arena-blue)](#platform-adapters)
 [![Language](https://img.shields.io/badge/language-American%20English-lightgrey)](#channel-standards)
 
@@ -173,6 +173,12 @@ The Made by AI Playbook animation system is adapted in the Channel Bible:
 
 ## Platform adapters
 
+### Arena Agent
+
+Entry point: [`platforms/arena/INSTRUCTIONS.md`](platforms/arena/INSTRUCTIONS.md)
+
+Use this as the Arena Agent Mode instruction file. Connect the repository through Arena's GitHub integration when available; the adapter requires the agent to reload canonical files at the start of each new session and inspect diffs before proposing repository changes. Proofline commands such as `/decode` are prompt-level conventions interpreted by the adapter, not claims of native custom slash-command support.
+
 ### Claude
 
 Entry point: [`platforms/claude/SKILL.md`](platforms/claude/SKILL.md)
@@ -185,7 +191,7 @@ Entry point: [`platforms/chatgpt/INSTRUCTIONS.md`](platforms/chatgpt/INSTRUCTION
 
 Use this as the ChatGPT instruction package. Depending on the ChatGPT environment, instructions may need to be added through a supported custom GPT, project, or other instruction workflow.
 
-**Important:** A GitHub URL alone is not a universal one-click installer for Claude and ChatGPT. Platform import formats and capabilities can change. The platform adapter is the instruction entry point; repository access is a separate integration/authorization requirement.
+**Important:** A GitHub URL alone is not a universal one-click installer. Platform import formats and capabilities can change. The platform adapter is the instruction entry point; repository access is a separate integration/authorization requirement.
 
 ## Persistent memory and repository use
 
