@@ -111,7 +111,7 @@ PROOFLINE-OS/
 
 - **`bible/`** — approved channel identity, format, storytelling, research, legal/ethical standards, narration, visual identity, animation, sound, titles, thumbnails, and analytics principles.
 - **`core/`** — rules for how an AI partner should operate, preserve continuity, manage approvals, and handle repository state honestly.
-- **`workflow/`** — the complete production sequence and decision gates, plus the image intake and visual memory protocol.
+- **`workflow/`** — the complete production sequence and decision gates, plus the image intake and visual memory protocol, including [`VISUAL_INTELLIGENCE_LEARNING.md`](workflow/VISUAL_INTELLIGENCE_LEARNING.md).
 - **`templates/`** — structured records used during research, production, publication, learning, and image decoding.
 - **`memory/`** — current project state, known pipeline references, and next implementation actions; plus the single-file visual memory (`memory/visual/VISUAL_MEMORY.md`).
 - **`episodes/`** — per-episode production workspaces (research, evidence, scripts, visuals, animation, packaging, publication records, episode log); layout and stage mapping in `episodes/README.md`.
