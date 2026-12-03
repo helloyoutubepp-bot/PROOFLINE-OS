@@ -6,7 +6,7 @@
 
 **Evidence-led true-crime documentaries · Claude + ChatGPT · Research to publication**
 
-[![Version](https://img.shields.io/badge/version-0.3.1-informational)](CHANGELOG.md)
+[![Version](https://img.shields.io/badge/version-0.3.2-informational)](CHANGELOG.md)
 [![Platforms](https://img.shields.io/badge/platforms-Claude%20%7C%20ChatGPT-blue)](#platform-adapters)
 [![Language](https://img.shields.io/badge/language-American%20English-lightgrey)](#channel-standards)
 
@@ -33,7 +33,7 @@ This repository is the canonical home for Proofline's approved operating standar
 - **Enforces evidence discipline:** prioritizes primary records, checks important claims independently, and separates established facts from inference, dispute, hypotheses, and unknowns.
 - **Builds documentaries:** guides research, evidence ledgers, scripts, storyboards, visual prompts, animation, sound, and edit decisions.
 - **Protects visual identity:** applies Proofline's editorial VOX-style paper-collage cutout language while allowing each case its own visual vocabulary.
-- **Decodes and remembers every image passed to it:** layered image decodes are saved as persistent visual memory and read back when designing an episode's visual beats.
+- **Builds a user-curated visual inspiration library:** explicitly authorized image decodes extract reusable design knowledge for future documentary visual beats.
 - **Improves packaging:** follows the existing Proofline Content Playbook for titles and the approved crime-documentary-inspired thumbnail direction.
 - **Supports quality control:** provides publication QA, asset tracking, corrections, and analytics review.
 - **Preserves continuity:** records project state, episode status, decisions, and learning so work can resume without repeating setup.
@@ -160,10 +160,11 @@ The Made by AI Playbook animation system is adapted in the Channel Bible:
 
 ## Visual memory system — image intake, decode, and memory
 
-**Every image passed to the system is decoded and remembered.** This is how the editorial VOX-style paper-collage cutout language accumulates as persistent, reusable knowledge instead of being re-explained every session. The visual memory is **one file**: `memory/visual/VISUAL_MEMORY.md`. Full protocol: [`workflow/IMAGE_INTAKE_AND_VISUAL_MEMORY.md`](workflow/IMAGE_INTAKE_AND_VISUAL_MEMORY.md); policy: Channel Bible §19.
+**Only images explicitly selected by the user for decoding are added to Visual Memory.** This is how the editorial VOX-style paper-collage cutout language accumulates as persistent, reusable design knowledge instead of being re-explained every session. The visual memory is **one file**: `memory/visual/VISUAL_MEMORY.md`. Full protocol: [`workflow/IMAGE_INTAKE_AND_VISUAL_MEMORY.md`](workflow/IMAGE_INTAKE_AND_VISUAL_MEMORY.md); policy: Channel Bible §19.
 
-- **Pass images at any stage, on any platform** (Arena, Claude, ChatGPT) — style references, generated assets, evidence scans, thumbnails. Every image gets an IMG ID; none is skipped.
-- **Decode every image, in layers:**
+- **Opt in to decoding:** use `/decode` for the supplied image(s), `/decode batch` for all images supplied with that request, or clearly ask to decode a reference and save its design knowledge. An upload alone never triggers persistent intake.
+- **Ordinary image use stays temporary:** image questions, thumbnail feedback, evidence review, editing, and task-specific analysis do not create IMG IDs or update Visual Memory.
+- **Decode authorized images in layers:**
   - **Layer A (deterministic):** where code execution is available, `python3 tools/decode_images.py <image…>` prints SHA-256, container format, dimensions, aspect ratio, dominant palette, and hot-red/mustard signal detection, and flags any image whose hash already has a section in the memory file. The tool writes nothing; the assistant copies the printed facts into the section. Palette extraction needs optional Pillow (`pip install Pillow`); everything else is stdlib-only.
   - **Layers B–G (semantic):** the assistant views the image and describes **everything visible** — surface & texture, depth planes (background / middle ground / foreground), an exhaustive element inventory, color plates, composition & typography, and evidence treatment — as a section appended to the memory file, using [`templates/IMAGE_DECODE.md`](templates/IMAGE_DECODE.md).
 - **Memory is a single saved file:** the intake index, consolidated motif/palette/vocabulary sections, and every per-image decode section all live in `memory/visual/VISUAL_MEMORY.md`, updated in the same session. There are no per-image or fingerprint files.
@@ -240,7 +241,7 @@ The approved Proofline Channel Bible records how those playbooks are applied to 
 
 ## Current project status
 
-This repository is at version **0.2.2**. Version 0.1.0 established the shared Channel Bible, core rules, production workflow, Claude and ChatGPT entry points, templates, and project-state file. Version 0.2.0 added the visual memory system: the image intake and decode protocol, the layered image decode template, the deterministic decoder tool (`tools/decode_images.py`), the visual memory file, and the workflow integration that makes every passed image decode into saved memory used when designing an episode's visual beats. Version 0.2.1 simplified the visual memory to a single file, per the user's direction: every decode is appended as a section in `memory/visual/VISUAL_MEMORY.md`, and the decoder tool prints Layer A facts without writing files. Version 0.2.2 restructured the decode schema for exhaustive observation (surface & texture, depth planes, full element inventory, color plates, composition & typography, evidence treatment) and made the visual memory the inspiration and ideation source for beat design. The pipeline was verified end-to-end on 2026-12-03 with a generated VOX-style paper-collage probe image. Version 0.3.0 adds the top-level `episodes/` workspace for per-episode production artifacts, with stage-level save instructions in the workflow. Version 0.3.1 corrected the five audit findings (stale protocol layer list, missing consolidated shelves, stale tool version stamp, step-12 wording, restored animation cross-link).
+This repository is at version **0.2.2**. Version 0.1.0 established the shared Channel Bible, core rules, production workflow, Claude and ChatGPT entry points, templates, and project-state file. Version 0.2.0 added the visual memory system: the image intake and decode protocol, the layered image decode template, the deterministic decoder tool (`tools/decode_images.py`), the visual memory file, and the workflow integration that makes every passed image decode into saved memory used when designing an episode's visual beats. Version 0.2.1 simplified the visual memory to a single file, per the user's direction: every decode is appended as a section in `memory/visual/VISUAL_MEMORY.md`, and the decoder tool prints Layer A facts without writing files. Version 0.2.2 restructured the decode schema for exhaustive observation (surface & texture, depth planes, full element inventory, color plates, composition & typography, evidence treatment) and made the visual memory the inspiration and ideation source for beat design. The pipeline was verified end-to-end on 2026-12-03 with a generated VOX-style paper-collage probe image. Version 0.3.0 adds the top-level `episodes/` workspace for per-episode production artifacts, with stage-level save instructions in the workflow. Version 0.3.1 corrected the five audit findings (stale protocol layer list, missing consolidated shelves, stale tool version stamp, step-12 wording, restored animation cross-link). Version 0.3.2 added the opt-in Visual Memory Authorization Gate: only explicitly selected references are decoded and saved as reusable visual design knowledge.
 
 The project-state file records two pipeline concepts from the Content Playbook:
 - “The Payroll Records That Hid $26 Million”
