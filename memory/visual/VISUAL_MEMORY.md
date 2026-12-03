@@ -24,7 +24,7 @@
 _Tone families observed (light cream / bleached newsprint / aged tan / manila / darker stock), grain, fiber, lighting. Goal: beat-to-beat variety, never one flat shade._
 
 ### Depth plane structures
-_Back-to-front stack patterns observed in decoded collages (which elements sit background / middle ground / foreground), overlap and occlusion habits, and which plane carries the hero. Plane order informs animation assembly order (Channel Bible §12)._
+_Back-to-front stack patterns observed in decoded collages (which elements sit background / middle ground / foreground), overlap and occlusion habits, and which plane carries the hero. Record the static back-to-front arrangement only; this shelf does not describe or prescribe animation._
 
 ### Archival elements
 _Newsprint blocks, map fragments, halftone photographs, documents, stamps, ledger lines — and which read as authentic evidence._
