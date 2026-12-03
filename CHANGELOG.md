@@ -1,3 +1,9 @@
+## 0.3.7 — 2026-12-03
+- Added an approved optional Handwritten Annotation System for fine arrows, irregular circles, translucent highlights, underlines, concise notes, connectors, and labels within Proofline's existing paper-collage identity.
+- Defined selective editorial use, visual materials, exact prompt specifications, non-destructive evidence overlays, source/authorship distinction, and visual QA safeguards.
+- Integrated the standard into the Channel Bible, Operating Rules, workflow, visual intelligence, image-decode and visual-prompt templates, Visual Memory, and all three platform adapters.
+- Explicitly limited the addition to still-image design and compositing; the established Made by AI Playbook animation system remains unchanged.
+
 # Changelog
 
 ## 0.3.6 — 2026-12-03
