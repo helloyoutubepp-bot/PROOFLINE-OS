@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.3.2 — 2026-12-03
+- Added the explicit Visual Memory Authorization Gate: image uploads and ordinary image tasks no longer trigger automatic decoding or persistent intake.
+- Defined `/decode` and `/decode batch` plus clear natural-language authorization as the routes for persistent image decoding.
+- Clarified that authorized A–G decodes extract reusable design knowledge (composition, typography, color, placement, layers, textures, and visual hierarchy) for future documentary beat ideation; references are adapted, not copied.
+- Synchronized the authoritative protocol, Channel Bible §19, Operating Rules, workflow, Claude and ChatGPT adapters, Visual Memory header, and README. Existing case-selection and pre-publication QA gates remain unchanged.
+
 ## 0.3.1 — 2026-12-03
 - Corrected the five stage-alignment audit findings: protocol core rule 2 restored to the exhaustive layer schema (C1); consolidated visual memory gained "Depth plane structures" and "Color plate moves" shelves matching the template's merge categories (C2); decoder tool version stamped @1.2 (C3); workflow step 12 wording aligned to the single-file model (C4); template Layer C restored the animation assembly-order cross-link (C5).
 
