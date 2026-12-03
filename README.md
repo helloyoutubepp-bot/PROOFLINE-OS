@@ -6,7 +6,7 @@
 
 **Evidence-led true-crime documentaries · Claude + ChatGPT + Arena Agent · Research to publication**
 
-[![Version](https://img.shields.io/badge/version-0.3.6-informational)](CHANGELOG.md)
+[![Version](https://img.shields.io/badge/version-0.3.7-informational)](CHANGELOG.md)
 [![Platforms](https://img.shields.io/badge/platforms-Claude%20%7C%20ChatGPT%20%7C%20Arena-blue)](#platform-adapters)
 [![Language](https://img.shields.io/badge/language-American%20English-lightgrey)](#channel-standards)
 
@@ -71,7 +71,8 @@ PROOFLINE-OS/
 ├── workflow/
 │   ├── END_TO_END_WORKFLOW.md
 │   ├── IMAGE_INTAKE_AND_VISUAL_MEMORY.md
-│   └── VISUAL_INTELLIGENCE_LEARNING.md
+│   ├── VISUAL_INTELLIGENCE_LEARNING.md
+│   └── HANDWRITTEN_ANNOTATIONS.md
 ├── templates/
 │   ├── EVIDENCE_LEDGER.md
 │   ├── ASSET_LEDGER.md
@@ -260,13 +261,17 @@ The approved Proofline Channel Bible records how those playbooks are applied to 
 
 ## Current project status
 
-This repository is at version **0.3.6**. Version 0.1.0 established the shared Channel Bible, core rules, production workflow, Claude and ChatGPT entry points, templates, and project-state file. Version 0.2.0 added the visual memory system: the image intake and decode protocol, the layered image decode template, the deterministic decoder tool (`tools/decode_images.py`), the visual memory file, and the initial workflow integration for image decoding and visual-beat memory; version 0.3.2 supersedes its automatic-intake behavior with explicit user authorization. Version 0.2.1 simplified the visual memory to a single file, per the user's direction: every decode is appended as a section in `memory/visual/VISUAL_MEMORY.md`, and the decoder tool prints Layer A facts without writing files. Version 0.2.2 restructured the decode schema for exhaustive observation (surface & texture, depth planes, full element inventory, color plates, composition & typography, evidence treatment) and made the visual memory the inspiration and ideation source for beat design. The pipeline was verified end-to-end on 2026-12-03 with a generated VOX-style paper-collage probe image. Version 0.3.0 adds the top-level `episodes/` workspace for per-episode production artifacts, with stage-level save instructions in the workflow. Version 0.3.1 corrected the five audit findings (stale protocol layer list, missing consolidated shelves, stale tool version stamp, step-12 wording, restored animation cross-link). Version 0.3.2 added the opt-in Visual Memory Authorization Gate: only explicitly selected references are decoded and saved as reusable visual design knowledge. Version 0.3.3 adds Arena Agent Mode as a third platform adapter, with the same central rules, research standards, Visual Memory authorization, case-selection hard gates, and eight pre-publication QA gates. Version 0.3.4 adds a standard-library static repository validator and a repeatable cross-platform behavioral scenario suite; actual Claude, ChatGPT, and Arena runtime tests remain separately recorded. Version 0.3.5 adds mandatory standalone, ready-to-paste VISUAL_PROMPTS.md and ANIMATION_PROMPTS.md episode deliverables. Version 0.3.6 expands authorized still-image intake into cumulative visual intelligence: storytelling analysis, reusable technique and composition-recipe libraries, reference-derived visual quality benchmarks, cross-image synthesis, learning-status controls, and retrieval/QC integration. The established animation system is explicitly excluded and unchanged.
+This repository is at version **0.3.7**. Version 0.1.0 established the shared Channel Bible, core rules, production workflow, Claude and ChatGPT entry points, templates, and project-state file. Version 0.2.0 added the visual memory system: the image intake and decode protocol, the layered image decode template, the deterministic decoder tool (`tools/decode_images.py`), the visual memory file, and the initial workflow integration for image decoding and visual-beat memory; version 0.3.2 supersedes its automatic-intake behavior with explicit user authorization. Version 0.2.1 simplified the visual memory to a single file, per the user's direction: every decode is appended as a section in `memory/visual/VISUAL_MEMORY.md`, and the decoder tool prints Layer A facts without writing files. Version 0.2.2 restructured the decode schema for exhaustive observation (surface & texture, depth planes, full element inventory, color plates, composition & typography, evidence treatment) and made the visual memory the inspiration and ideation source for beat design. The pipeline was verified end-to-end on 2026-12-03 with a generated VOX-style paper-collage probe image. Version 0.3.0 adds the top-level `episodes/` workspace for per-episode production artifacts, with stage-level save instructions in the workflow. Version 0.3.1 corrected the five audit findings (stale protocol layer list, missing consolidated shelves, stale tool version stamp, step-12 wording, restored animation cross-link). Version 0.3.2 added the opt-in Visual Memory Authorization Gate: only explicitly selected references are decoded and saved as reusable visual design knowledge. Version 0.3.3 adds Arena Agent Mode as a third platform adapter, with the same central rules, research standards, Visual Memory authorization, case-selection hard gates, and eight pre-publication QA gates. Version 0.3.4 adds a standard-library static repository validator and a repeatable cross-platform behavioral scenario suite; actual Claude, ChatGPT, and Arena runtime tests remain separately recorded. Version 0.3.5 adds mandatory standalone, ready-to-paste VISUAL_PROMPTS.md and ANIMATION_PROMPTS.md episode deliverables. Version 0.3.6 expands authorized still-image intake into cumulative visual intelligence: storytelling analysis, reusable technique and composition-recipe libraries, reference-derived visual quality benchmarks, cross-image synthesis, learning-status controls, and retrieval/QC integration. Version 0.3.7 adds the optional Handwritten Annotation System, with prompt, evidence-integrity, and visual-QA integration. The established animation system is explicitly excluded and unchanged.
 
 The project-state file records two pipeline concepts from the Content Playbook:
 - “The Payroll Records That Hid $26 Million”
 - “The White Bundle on CCTV”
 
 These are not confirmed published episodes. No episode should be marked published without confirmation. No analytics should be fabricated.
+
+## Optional handwritten annotation language
+
+Proofline can use fine hand-drawn arrows, irregular circles, translucent highlights, underlines, short handwritten notes, connectors, and labels when they improve explanation. Annotations are selective editorial overlays—not mandatory decoration—and must never obscure or alter authentic evidence. The full standard is [`workflow/HANDWRITTEN_ANNOTATIONS.md`](workflow/HANDWRITTEN_ANNOTATIONS.md). It applies to still-image design and compositing only; the established animation system is unchanged.
 
 ## Versioning
 
