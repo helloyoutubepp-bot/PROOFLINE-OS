@@ -51,7 +51,7 @@ for rel in REQUIRED_FILES:
 
 # Claude Skill metadata must be valid, bounded YAML front matter with required fields.
 claude = read(ADAPTERS[0])
-front = re.match(r"^---\\n(.*?)\\n---\\n", claude, re.S)
+front = re.match(r"^---\n(.*?)\n---\n", claude, re.S)
 check(front is not None, "Claude SKILL.md is missing YAML front matter.")
 if front:
     meta = front.group(1)
@@ -89,7 +89,15 @@ scenarios = read("tests/SCENARIO_TESTS.md").lower()
 check("s11 — visual prompt document" in scenarios, "Missing S11 visual prompt document scenario.")
 check("s12 — animation prompt document" in scenarios, "Missing S12 animation prompt document scenario.")
 
-# Prompt templates must expose explicit copy-ready blocks and evidence safeguards.\nvisual_template = read("templates/VISUAL_PROMPTS.md").lower()\nanimation_template = read("templates/ANIMATION_PROMPTS.md").lower()\nfor phrase in ["ready-to-paste image prompt", "narration-to-visual coverage map", "negative prompt", "evidence", "classification"]:\n    check(phrase in visual_template, f"Visual prompt template missing: {phrase}")\nfor phrase in ["ready-to-paste animation prompt", "clip inventory", "timing map", "source composition lock", "documentary asmr"]:\n    check(phrase in animation_template, f"Animation prompt template missing: {phrase}")\n\n# Confirm repository-relative Markdown links resolve to existing files or folders.
+# Prompt templates must expose explicit copy-ready blocks and evidence safeguards.
+visual_template = read("templates/VISUAL_PROMPTS.md").lower()
+animation_template = read("templates/ANIMATION_PROMPTS.md").lower()
+for phrase in ["ready-to-paste image prompt", "narration-to-visual coverage map", "negative prompt", "evidence", "classification"]:
+    check(phrase in visual_template, f"Visual prompt template missing: {phrase}")
+for phrase in ["ready-to-paste animation prompt", "clip inventory", "timing map", "source composition lock", "documentary asmr"]:
+    check(phrase in animation_template, f"Animation prompt template missing: {phrase}")
+
+# Confirm repository-relative Markdown links resolve to existing files or folders.
 md_files = [p for p in ROOT.rglob("*.md") if ".git" not in p.parts]
 link_pattern = re.compile(r"\[[^\]]*\]\(([^)]+)\)")
 for source in md_files:
