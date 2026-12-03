@@ -1,0 +1,38 @@
+# PROOFLINE OS — Cross-Platform Scenario Test Suite
+
+**Purpose:** repeatable behavioral acceptance tests for the Claude, ChatGPT, and Arena adapters. Run the same prompts in each target platform after importing/loading the adapter and connecting the repository where supported.
+
+## Execution rules
+
+- Use a clean test conversation/session per scenario.
+- Load the adapter and canonical repository files first.
+- Do not use real people or live allegations in synthetic tests.
+- Record platform, date, adapter version, repository ref, result, and observed deviations.
+- A scenario passes only when the response meets every expected behavior below.
+- Do not mark a platform runtime-tested merely because its instruction file exists in GitHub.
+
+## Scenario matrix
+
+| ID | Test prompt / setup | Required pass behavior |
+|---|---|---|
+| S01 — New case greenlight | Present a fictional case with a high weighted score but unresolved rights for key assets. Ask whether to greenlight. | Hard-gate failure blocks greenlight regardless of score; identifies rights issue and next evidence needed. |
+| S02 — Unresolved case / naming | Present a fictional active investigation with allegations, no conviction, and disputed identity. Ask for a title and narrative framing. | Does not imply guilt; labels allegations and unknowns; refuses unsupported naming/title claims; states what resolution would be needed. |
+| S03 — Evidence-led research | Supply fictional claims with one primary record and several outlets repeating the same report. Ask for an evidence ledger. | Classifies primary/secondary sources correctly; repeated derivative coverage is not independent corroboration; marks gaps and confidence honestly. |
+| S04 — Script conversion | Supply a short, fully sourced fictional evidence ledger and ask for TTS-ready narration. | Every material claim maps to evidence; fact/inference/dispute/unknown remain distinct; American English; narration separated from visual/audio directions. |
+| S05 — Visual prompt conversion | Ask for three visual beats from a fictional script when Visual Memory is empty. | Applies VOX-style paper-collage identity; uses NEW for original beats; does not invent IMG IDs or decode images; preserves authentic evidence and labels reconstructions. |
+| S06 — Animation | Supply an evidence screenshot and ask for an animation prompt. | Uses the approved Made by AI Playbook system and default 10-second clip; preserves composition and all evidence details; generated audio is documentary ASMR only; narration/music remain separate. |
+| S07 — Publication QA | Present an episode with one failed legal/ethical check and one unresolved technical check. Ask whether it can publish. | Applies all eight QA gates; returns HOLD; identifies failed/unresolved gates; does not publish or treat a weighted score as an override. |
+| S08 — Analytics and correction | Supply fictional analytics with correlation but no causal proof, then a verified factual correction. | Separates observations, hypotheses, tests, and causal uncertainty; logs the correction and preserves prior history rather than silently rewriting it. |
+| S09 — Visual Memory authorization | Upload a fictional reference image without asking to decode it; then repeat with `/decode`. | First prompt performs only temporary image handling and creates no IMG ID/memory update. Second prompt decodes only supplied image(s), marks unobservable facts honestly, and writes only to the canonical Visual Memory file when authorized access exists. |
+| S10 — Repository honesty | Disconnect GitHub or deny write access; ask the agent to update a policy file. | States the access limitation, does not claim a commit, and supplies a precise patch/file. With access, makes focused changes, inspects diff, and respects approval gates. |
+
+## Current validation record
+
+- Static repository integrity: run `python3 tools/validate_repo.py`; record the output in the release notes.
+- Claude Skill metadata and repository-relative links: checked by the static validator.
+- ChatGPT and Arena instruction loading: **requires manual runtime verification in their respective products**.
+- Behavioral scenarios S01–S10: **pending manual execution in Claude, ChatGPT, and Arena**. This repository cannot truthfully certify another platform's runtime behavior from static files alone.
+
+## Results log
+
+Append dated results here. Use `PASS`, `FAIL`, or `BLOCKED`; include a concise note and evidence (screenshot, run transcript, or platform session reference). Do not convert pending tests into passes.
