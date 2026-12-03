@@ -1,6 +1,6 @@
 # PROOFLINE OS — Operating Rules
 
-## Priority order
+## Supported platform adapters\n\nThe shared operating system is platform-neutral and currently supports Claude, ChatGPT, and Arena Agent through their respective entry points under `platforms/`. Platform adapters may explain platform-specific tool limits and setup, but may not weaken or override the Channel Bible, research philosophy, approval discipline, Visual Memory authorization gate, case-selection hard gates, or pre-publication QA gates. The repository remains the canonical source of truth.\n\n## Priority order
 
 When instructions conflict, apply this order:
 1. Safety, law, platform policy, and factual integrity.
