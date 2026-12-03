@@ -75,7 +75,6 @@ For each candidate technique: name/ID; what is directly observed; generalizable 
 
 ### Layer J — Visual quality checks
 - Annotation inventory (mark type, stroke weight, material, placement, target, exact wording, and whether editorial or source-authentic):
-- Annotation inventory (mark type, stroke weight, material, placement, target, exact wording, and whether editorial or source-authentic):
 - What makes the reference visually effective:
 - Legibility and hierarchy checks:
 - Composition and 16:9/crop checks:
