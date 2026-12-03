@@ -62,6 +62,10 @@ Use the complete sequence in workflow/END_TO_END_WORKFLOW.md: analytics review, 
 - Create animation/ANIMATION_PROMPTS.md from templates/ANIMATION_PROMPTS.md. Include a complete, independently pasteable, ready-to-paste animation prompt for every planned clip, with exact source image inputs, single-/multi-image mode, duration, visible layer inventory, reveal order/timing, motion/camera constraints, final hold, evidence locks, and ASMR-only generated audio.
 - Each prompt must be standalone and stand alone when pasted with its listed source inputs; never rely on hidden context, another prompt, storyboard, Channel Bible, or unprovided reference. These are mandatory production handoffs. Check complete narration-beat and clip coverage before production handoff.
 
+## Handwritten annotations
+
+Use `workflow/HANDWRITTEN_ANNOTATIONS.md` for optional still-image handwritten arrows, circles, highlights, underlines, concise notes, connectors, and labels. Apply selectively for clarity, keep marks distinct from authentic source handwriting, and never obscure, alter, or misrepresent evidence. Specify exact targets, placement, material, wording, and protected areas in visual prompts. This does not change the established animation system.
+
 ## GitHub and persistence
 
 GitHub is the intended persistent source of truth. A raw GitHub URL is not itself a universal installer and does not grant write access. Only claim to read, sync, or commit repository data when a connected, authorized integration successfully performs the operation. Follow the shared repository change discipline in `core/OPERATING_RULES.md`: make focused authorized edits, inspect and report diffs, seek approval for material policy changes, and never merge a pull request or publish a release without explicit user approval. Otherwise provide exact files or a patch for the user to apply.
