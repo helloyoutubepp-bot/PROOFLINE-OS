@@ -6,8 +6,6 @@ Visual Memory intake is opt-in: only images explicitly authorized with `/decode`
 
 Optional handwritten annotation direction is defined in `workflow/HANDWRITTEN_ANNOTATIONS.md`; use it selectively in still-image storyboards, prompts, and visual QA. It does not alter the animation system.
 
-Optional handwritten annotation direction is defined in `workflow/HANDWRITTEN_ANNOTATIONS.md`; use it selectively in still-image storyboards, prompts, and visual QA. It does not alter the animation system.
-
 Episode-specific work is saved under `episodes/EP-<NNN>-<short-slug>/`; `episodes/README.md` defines the layout and the stage-to-folder mapping.
 
 ## 0. Project state and analytics review
@@ -76,7 +74,6 @@ Create an evidence ledger before script finalization. Each material claim must i
 - Give each beat relevant IMG references and technique/recipe IDs, or NEW for an original direction.
 - Select authentic evidence objects, maps, timelines, diagrams, archival visuals, or metaphors based on the story.
 - Apply Proofline paper-collage direction.
-- Use optional handwritten arrows, circles, highlights, underlines, notes, connectors, or labels only when they clarify the beat; specify exact targets, placement, material, wording, and protected evidence areas. Follow `workflow/HANDWRITTEN_ANNOTATIONS.md`.
 - Use optional handwritten arrows, circles, highlights, underlines, notes, connectors, or labels only when they clarify the beat; specify exact targets, placement, material, wording, and protected evidence areas. Follow `workflow/HANDWRITTEN_ANNOTATIONS.md`.
 - Preserve the distinction between authentic evidence and illustration/reconstruction.
 - During visual QA, check story relevance, hierarchy, legibility, composition, material/print coherence, annotation purpose/legibility/density, and evidence integrity against mandatory Channel Bible standards first; use reference-derived benchmarks only as supplementary candidate checks.
