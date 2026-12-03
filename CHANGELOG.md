@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.2.2 — 2026-12-03
+- Made the visual memory the inspiration and ideation bank for beat design, per the user's direction: beat design mines motifs, depth-plane structures, textures, and color plates for candidate ideas, then selects, adapts, and cites them.
+- Restructured the decode schema (`templates/IMAGE_DECODE.md`) for exhaustive observation: Layer B surface & texture; Layer C depth planes (background / middle ground / foreground); Layer D exhaustive element inventory; Layer E color plates (full color breakdown); Layer F composition & typography; Layer G evidence treatment & disclosure; plus beat-mapping and ideation hooks.
+- Protocol, workflow step 6, Channel Bible §19, operating rules, Claude/ChatGPT adapters, and README updated for the new schema and the ideation-first use of memory.
+
 ## 0.2.1 — 2026-12-03
 - Simplified the visual memory to a single file, per the user's direction in a same-day intent interview (written layered analysis; one memory file; works on Arena + Claude + ChatGPT; reference-only image storage).
 - `memory/visual/` now holds only `VISUAL_MEMORY.md`: intake index + consolidated sections + appended per-image decode sections. Removed `entries/` and `fingerprints/`.

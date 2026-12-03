@@ -187,8 +187,10 @@ def is_hot_red(r, g, b):
 
 def is_mustard(r, g, b):
     """Restrained mustard yellow secondary (Channel Bible §10): saturated warm
-    yellow, kept strict so sepia/tan paper browns do not false-positive."""
-    return r >= 170 and 100 <= g <= 210 and b <= 0.5 * g and r > g
+    yellow, from bright (#D4A017-family) down to muted ochre stamps. The
+    b <= 0.55*g ratio is the discriminator: paper/sepia/tan tones all sit
+    above b/g ~0.6, ochre and mustard ink below."""
+    return r >= 120 and 85 <= g <= 210 and b <= 0.55 * g and r > g
 
 
 def detect_signals(hex_colors):
@@ -236,6 +238,10 @@ def palette_info(path, max_colors=8):
         with Image.open(path) as im:
             rgb = im.convert("RGB")
             rgb.thumbnail((96, 96))
+            # Signal accents are often thin (string, stamp outlines) and vanish
+            # at 96px; scan them on a larger 800px sample instead.
+            sig_img = im.convert("RGB")
+            sig_img.thumbnail((800, 800))
             q = rgb.quantize(colors=max_colors, method=Image.Quantize.MEDIANCUT)
             pal = q.getpalette()
             counts = sorted(q.getcolors() or [], reverse=True)
@@ -246,7 +252,7 @@ def palette_info(path, max_colors=8):
                 colors.append({"hex": f"#{r:02X}{g:02X}{b:02X}",
                                "coverage_pct": round(100.0 * cnt / total, 1)})
             palette_signals = detect_signals([c["hex"] for c in colors])
-            coverage = signal_pixel_coverage(rgb) or {}
+            coverage = signal_pixel_coverage(sig_img) or {}
             hot_red = palette_signals["hot_red_present"] or coverage.get("hot_red_coverage_pct", 0) >= 0.05
             mustard = palette_signals["mustard_yellow_present"] or coverage.get("mustard_coverage_pct", 0) >= 0.05
             return {"status": "ok",
@@ -257,7 +263,7 @@ def palette_info(path, max_colors=8):
                         "hot_red_coverage_pct": coverage.get("hot_red_coverage_pct"),
                         "mustard_coverage_pct": coverage.get("mustard_coverage_pct"),
                         "note": "heuristic match against Proofline signal palette (Channel Bible §10); "
-                                "coverage is a pixel scan over a downsampled image",
+                                "coverage is a pixel scan over an 800px downsample so thin accents survive",
                     }}
     except Exception as exc:  # unreadable/corrupt via Pillow
         return {"status": "error", "reason": str(exc)}
