@@ -50,6 +50,8 @@ Maintain these shelves inside the one canonical file, `memory/visual/VISUAL_MEMO
 
 Annotation devices (arrows, circles, highlights, handwritten notes, connectors, underlines, labels) may be learned as techniques with source IMG-ID provenance. Keep reference-derived candidates subordinate to the approved handwritten annotation rules in `workflow/HANDWRITTEN_ANNOTATIONS.md`.
 
+Annotation devices (arrows, circles, highlights, handwritten notes, connectors, underlines, labels) may be learned as techniques with source IMG-ID provenance. Keep reference-derived candidates subordinate to the approved handwritten annotation rules in `workflow/HANDWRITTEN_ANNOTATIONS.md`.
+
 ### A. Visual Techniques
 Each item has a stable VT ID, name, visual principle, directly observed construction, suitable use cases, limitations, source IMG IDs, and learning status.
 
@@ -156,5 +158,6 @@ Append each synthesis to the bottom of `memory/visual/VISUAL_MEMORY.md` after it
 - Original image binaries remain reference-only and are not committed. Record path and SHA-256 where available.
 - Do not merge unverified images into learned visual patterns.
 - Preserve append-only record history. Corrections are dated notes, not silent rewrites.
+- Annotation observations remain still-image techniques only; do not infer animated drawing-on behavior.
 - Annotation observations remain still-image techniques only; do not infer animated drawing-on behavior.
 - This protocol never creates animation prompts or changes the existing animation system.
