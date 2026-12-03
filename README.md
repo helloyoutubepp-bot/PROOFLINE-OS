@@ -78,7 +78,9 @@ PROOFLINE-OS/
 │   ├── ANALYTICS_REVIEW.md
 │   ├── PUBLICATION_QA.md
 │   ├── CORRECTIONS_LOG.md
-│   └── IMAGE_DECODE.md
+│   ├── IMAGE_DECODE.md
+│   ├── VISUAL_PROMPTS.md
+│   └── ANIMATION_PROMPTS.md
 ├── memory/
 │   ├── PROJECT_STATE.md
 │   └── visual/
