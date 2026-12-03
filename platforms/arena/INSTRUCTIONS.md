@@ -82,8 +82,8 @@ Use the repository templates and save work in the established episodes/EP-<NNN>-
 
 ### Mandatory copy-ready prompt documents
 
-- Create visuals/VISUAL_PROMPTS.md from templates/VISUAL_PROMPTS.md. Include a complete, independently pasteable image prompt for every storyboard Visual ID, with narration coverage, composition/layers/materials/palette, exact text handling, source asset IDs and provenance, classification/disclosure, negative constraints, and evidence-preservation checks.
-- Create animation/ANIMATION_PROMPTS.md from templates/ANIMATION_PROMPTS.md. Include a complete, independently pasteable animation prompt for every planned generated clip, identifying supplied source images, clip type/duration, layer order, reveal timing, motion/camera limits, final hold, evidence locks, and documentary-ASMR-only audio.
+- Create visuals/VISUAL_PROMPTS.md from templates/VISUAL_PROMPTS.md. Include a complete, independently pasteable, ready-to-paste image prompt for every storyboard Visual ID, with narration coverage, composition/layers/materials/palette, exact text handling, source asset IDs and provenance, classification/disclosure, negative constraints, and evidence-preservation checks.
+- Create animation/ANIMATION_PROMPTS.md from templates/ANIMATION_PROMPTS.md. Include a complete, independently pasteable, ready-to-paste animation prompt for every planned generated clip, identifying supplied source images, clip type/duration, layer order, reveal timing, motion/camera limits, final hold, evidence locks, and documentary-ASMR-only audio.
 - No prompt may rely on “same as above,” hidden context, another prompt, the storyboard, or an unprovided image. Each prompt must run with its text and explicitly listed source inputs. Do not invent hidden layers from flattened images. Record justified duration exceptions and fidelity limitations.
 - Verify beat/clip coverage and prompt completeness before handing assets to generation/editing.
 
