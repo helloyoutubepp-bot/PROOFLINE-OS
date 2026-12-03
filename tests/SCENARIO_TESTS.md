@@ -28,8 +28,8 @@
 
 ## Current validation record
 
-- Static repository integrity: run `python3 tools/validate_repo.py`; record the output in the release notes.
-- Claude Skill metadata and repository-relative links: checked by the static validator.
+- Static repository integrity: **PASS — 100 checks** on 2026-12-03 via GitHub Actions (run [47137707476](https://github.com/helloyoutubepp-bot/PROOFLINE-OS/actions/runs/47137707476)); the same validator is runnable locally with `python3 tools/validate_repo.py`.
+- Claude Skill metadata and repository-relative links: **PASS** in the static validator.
 - ChatGPT and Arena instruction loading: **requires manual runtime verification in their respective products**.
 - Behavioral scenarios S01–S10: **pending manual execution in Claude, ChatGPT, and Arena**. This repository cannot truthfully certify another platform's runtime behavior from static files alone.
 
