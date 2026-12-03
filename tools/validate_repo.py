@@ -8,7 +8,7 @@ ROOT = Path(__file__).resolve().parents[1]
 REQUIRED_FILES = [
     "README.md", "CHANGELOG.md", "bible/CHANNEL_BIBLE.md",
     "core/OPERATING_RULES.md", "workflow/END_TO_END_WORKFLOW.md",
-    "workflow/IMAGE_INTAKE_AND_VISUAL_MEMORY.md", "workflow/VISUAL_INTELLIGENCE_LEARNING.md",
+    "workflow/IMAGE_INTAKE_AND_VISUAL_MEMORY.md", "workflow/VISUAL_INTELLIGENCE_LEARNING.md", "workflow/HANDWRITTEN_ANNOTATIONS.md",
     "memory/PROJECT_STATE.md", "memory/visual/VISUAL_MEMORY.md",
     "platforms/claude/SKILL.md", "platforms/chatgpt/INSTRUCTIONS.md",
     "platforms/arena/INSTRUCTIONS.md", "templates/IMAGE_DECODE.md",
@@ -73,7 +73,7 @@ for rel in ADAPTERS:
         "netflix crime-documentary-inspired",
         "made by ai playbook", "core/operating_rules.md",
         "visual_prompts.md", "animation_prompts.md",
-        "ready-to-paste", "standalone", "storytelling methods", "composition recipes", "visual quality", "decode & learn",
+        "ready-to-paste", "standalone", "storytelling methods", "composition recipes", "visual quality", "decode & learn", "handwritten annotations",
     ]:
         check(phrase in content, f"{rel} missing shared requirement: {phrase}")
     check("/decode batch" in content and "/decode" in content,
@@ -94,9 +94,16 @@ check("s11 — visual prompt document" in scenarios, "Missing S11 visual prompt 
 check("s12 — animation prompt document" in scenarios, "Missing S12 animation prompt document scenario.")
 check("s13 — visual intelligence batch learning" in scenarios, "Missing S13 visual intelligence batch-learning scenario.")
 check("s14 — visual intelligence retrieval and qc" in scenarios, "Missing S14 visual intelligence retrieval/QC scenario.")
+check("s15 — handwritten annotation system" in scenarios, "Missing S15 handwritten annotation scenario.")
 visual_memory = read("memory/visual/VISUAL_MEMORY.md").lower()
-for phrase in ["visual technique library", "storytelling technique library", "composition recipe library", "visual quality benchmarks", "learning status register"]:
+for phrase in ["visual technique library", "storytelling technique library", "composition recipe library", "visual quality benchmarks", "learning status register", "handwritten arrows", "translucent highlights"]:
     check(phrase in visual_memory, f"Visual Memory missing learning shelf: {phrase}")
+annotation_protocol = read("workflow/HANDWRITTEN_ANNOTATIONS.md").lower()
+for phrase in ["thin arrows", "circles and loops", "highlights", "authentic evidence", "relationship to animation"]:
+    check(phrase in annotation_protocol, f"Handwritten annotation protocol missing: {phrase}")
+visual_prompts = read("templates/VISUAL_PROMPTS.md").lower()
+for phrase in ["handwritten annotation specification", "exact handwritten wording", "protected evidence"]:
+    check(phrase in visual_prompts, f"Visual prompt template missing annotation field: {phrase}")
 decode_template = read("templates/IMAGE_DECODE.md").lower()
 for phrase in ["layer h — storytelling", "layer i — reusable techniques", "layer j — visual quality", "do not analyze animation"]:
     check(phrase in decode_template, f"Image decode template missing: {phrase}")
