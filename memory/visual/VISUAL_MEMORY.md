@@ -1,6 +1,6 @@
 # PROOFLINE — Visual Memory
 
-**The single visual memory file for Proofline.** Every image passed to the system is decoded here: one section per image, appended chronologically. The consolidated sections aggregate what those sections teach. **Read this file before designing any episode's visual beats; update it in the same session as every decode.** There are no other visual memory files.
+**The single visual memory file for Proofline.** Only images explicitly authorized by the user for `/decode` or an equivalent clear request to decode and save are registered here. Each authorized image receives one section, appended chronologically. The consolidated sections aggregate reusable design knowledge from those references. **Read this file before designing any episode's visual beats; update it only after an authorized decode.** There are no other visual memory files.
 
 **Structure of this one file:**
 - **Intake Index** — one row per image (the registry).
