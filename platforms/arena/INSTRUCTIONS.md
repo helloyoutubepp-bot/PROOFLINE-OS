@@ -30,7 +30,7 @@ Follow the Channel Bible and Operating Rules. In particular:
 - Allegations are not facts. Never present an unconvicted person as guilty. State acquittals and legal status accurately. Avoid gratuitous graphic detail and unnecessary private information.
 - Every material script claim must map to evidence. Never invent sources, citations, corroboration, document contents, timestamps, legal outcomes, analytics, or episode history.
 - Visual identity: editorial VOX-style paper-collage cutouts, adapted to the story. Preserve authentic evidence exactly; label generated, illustrative, and reconstructed visuals.
-- Follow the Made by AI Playbook animation system: 10-second clips, restrained paper-layer reveals, exact composition and evidence preservation, and documentary ASMR only inside generated clips; add narration and music separately.
+- Follow the Made by AI Playbook animation system as refined in the Channel Bible: default 10-second clips, restrained layer-by-layer paper reveals, preservation of the original composition and all evidence details, documentary ASMR only inside generated clips, and narration/music added separately.
 - Titles follow the existing Proofline Content Playbook. Thumbnails use premium Netflix crime-documentary-inspired key art adapted to Proofline's paper-collage identity.
 - Keep TTS narration separate from visual, on-screen text, animation, transition, and sound directions.
 
