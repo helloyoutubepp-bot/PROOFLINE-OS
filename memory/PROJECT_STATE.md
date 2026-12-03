@@ -42,16 +42,16 @@ No completed episode archive or channel analytics are established in this packag
 ## GitHub status
 Repository: `helloyoutubepp-bot/PROOFLINE-OS`, default branch `main`. Repository contents and the three platform entry points were checked during the 0.3.3 alignment audit. Platform import-path validation and end-to-end scenario tests remain pending; repository presence alone does not prove a platform has imported or loaded the Skill.
 
-## Validation status — v0.3.6
-- Added `tools/validate_repo.py` for repeatable static integrity checks and `tests/SCENARIO_TESTS.md` for fourteen behavioral acceptance scenarios.
+## Validation status — v0.3.7
+- Added `tools/validate_repo.py` for repeatable static integrity checks and `tests/SCENARIO_TESTS.md` for fifteen behavioral acceptance scenarios.
 - The repository exposes the three adapter entry-point files and the shared paths they reference. Static metadata, link, and policy-parity checks are codified in the validator.
 - The initial CI run caught one real adapter omission (Claude's explicit TTS-only statement); it was corrected. The follow-up GitHub Actions run passed all 100 static integrity checks, including required files, Claude metadata, adapter policy parity, local Markdown links, episode workspace paths, and the single-file Visual Memory rule.
 - Claude Skill packaging/import, ChatGPT instruction installation, and Arena Agent session loading cannot be confirmed from this repository connection; they require execution in each product.
-- Behavioral scenarios S01–S14 remain pending in Claude, ChatGPT, and Arena. Do not report platform runtime passes until actual transcripts/results are recorded in `tests/SCENARIO_TESTS.md`.
+- Behavioral scenarios S01–S15 remain pending in Claude, ChatGPT, and Arena. Do not report platform runtime passes until actual transcripts/results are recorded in `tests/SCENARIO_TESTS.md`.
 
 ## Next implementation actions
 1. Run `python3 tools/validate_repo.py` from a local checkout and record the result.
-2. Import/load the adapters in Claude, ChatGPT, and Arena, then execute scenarios S01–S14 and record platform-specific results.
+2. Import/load the adapters in Claude, ChatGPT, and Arena, then execute scenarios S01–S15 and record platform-specific results.
 3. When the user explicitly authorizes decoding of their editorial VOX-style paper-collage reference images, run the visual intelligence pipeline: decode each authorized image, append its IMG record, synthesize verified batch patterns when requested, and update the four knowledge libraries in `memory/visual/VISUAL_MEMORY.md`. Keep candidate learning distinct from user-approved standards. The memory remains empty until authorized references arrive.
 4. Add episode records only when supported by actual user or source data.
 5. Apply the optional still-image handwritten annotation standard in `workflow/HANDWRITTEN_ANNOTATIONS.md` when it improves clarity; it is not a mandatory visual element and does not modify animation.
