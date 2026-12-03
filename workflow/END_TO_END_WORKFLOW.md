@@ -4,16 +4,20 @@ This is the operating sequence. Adapt the depth to the case; do not force a form
 
 Image intake can occur at any stage: every image passed to the system is decoded and registered under `workflow/IMAGE_INTAKE_AND_VISUAL_MEMORY.md`, and the resulting visual memory feeds steps 6–7 and is updated at step 12.
 
+Episode-specific work is saved under `episodes/EP-<NNN>-<short-slug>/`; `episodes/README.md` defines the layout and the stage-to-folder mapping.
+
 ## 0. Project state and analytics review
 - Read the latest repository state and episode history.
 - Review latest available YouTube analytics before planning a new episode.
 - Record observations, hypotheses, and planned tests separately.
 - Confirm current status of existing pipeline concepts; do not assume publication.
+- Save: episode-scoped status notes to `episodes/<EP>/EPISODE_LOG.md`; channel-level state stays in `memory/PROJECT_STATE.md`.
 
 ## 1. Channel and visual intelligence
 - Reconfirm the approved Channel Bible and current visual system.
 - Review relevant prior episode lessons and analytics.
 - Identify what should remain consistent and what should be episode-specific.
+- Save: no episode artifact; review notes, if useful, appended to `episodes/<EP>/EPISODE_LOG.md`.
 
 ## 2. Case development and greenlight
 Evaluate:
@@ -26,6 +30,7 @@ Evaluate:
 - Solo production feasibility.
 
 Use the Content Playbook's weighted case score when available. Its stated decision bands are: 21+ greenlight, 17–20 reserve, below 17 reject. Hard gates override score: rights cleared for key assets; at least two independent sources per key claim; resolution supports responsible naming; no unsupported title claim. If a hard gate fails, do not greenlight merely because the score is high.
+- Save: greenlight decision and rationale to `episodes/<EP>/EPISODE_LOG.md`; create `episodes/EP-<NNN>-<short-slug>/` from `episodes/_TEMPLATE/` at greenlight.
 
 ## 3. Investigative research
 - Build a research plan prioritizing primary sources.
@@ -34,6 +39,7 @@ Use the Content Playbook's weighted case score when available. Its stated decisi
 - Maintain source metadata and precise page/time references.
 - Distinguish fact, inference, dispute, hypothesis, and unknown.
 - Identify gaps and unresolved questions.
+- Save: research plan and source notes to `episodes/<EP>/research/`.
 
 ## 4. Evidence ledger
 Create an evidence ledger before script finalization. Each material claim must include:
@@ -44,6 +50,7 @@ Create an evidence ledger before script finalization. Each material claim must i
 - Evidence status.
 - Safe narration and on-screen wording.
 - Caveats, counter-evidence, and unresolved issues.
+- Save: evidence ledger to `episodes/<EP>/evidence/`.
 
 ## 5. Script and fact-check
 - Develop a curiosity-driven, evidence-led narrative.
@@ -52,6 +59,7 @@ Create an evidence ledger before script finalization. Each material claim must i
 - Write natural TTS-ready American English.
 - Separate narration from visuals, on-screen text, animation, transitions, and sound cues.
 - Fact-check every material claim against the ledger. Correct, qualify, or remove unsupported claims.
+- Save: script and fact-check notes to `episodes/<EP>/scripts/`.
 
 ## 6. Storyboard and visual plan
 - Translate narration into visual beats.
@@ -63,6 +71,7 @@ Create an evidence ledger before script finalization. Each material claim must i
 - Apply Proofline paper-collage direction.
 - Preserve the distinction between authentic evidence and illustration/reconstruction.
 - Track all assets in the asset ledger.
+- Save: storyboard and visual plan to `episodes/<EP>/visuals/`.
 
 ## 7. Image prompts and asset production
 For each visual:
@@ -76,9 +85,11 @@ For each visual:
 - Authenticity/AI/reconstruction disclosure.
 - Negative constraints, including no alteration of evidence.
 - Decode and register every generated or received asset (IMG ID) per `workflow/IMAGE_INTAKE_AND_VISUAL_MEMORY.md`; record the reference in the asset ledger's Visual Memory Ref column.
+- Save: image prompts, asset ledger, and decoded IMG references to `episodes/<EP>/visuals/`.
 
 ## 8. Motion and animation
 Apply the Made by AI Playbook's 10-second single-image or multi-image system as adapted in the Channel Bible. Preserve all evidence and composition details. Keep generated clip audio to documentary ASMR only; add narration/music separately.
+- Save: animation plans and clip records to `episodes/<EP>/animation/`.
 
 ## 9. Sound and edit
 - Add TTS voiceover.
@@ -86,12 +97,14 @@ Apply the Made by AI Playbook's 10-second single-image or multi-image system as 
 - Add subtle, truthful sound effects.
 - Keep evidence audio and narration intelligible.
 - Label or disclose recreated/illustrative audio.
+- Save: sound and edit plans/records to `episodes/<EP>/animation/` (production-media folder; see `episodes/README.md`).
 
 ## 10. Packaging
 - Title: follow the existing Content Playbook title guidance.
 - Thumbnail: premium crime-documentary key art in Proofline paper-collage identity.
 - Ensure title and thumbnail claims are supported by the finished documentary.
 - Prepare description, complete source list, chapters, disclosures, pinned comment if useful, and upload checklist.
+- Save: title, thumbnail, description, and source list to `episodes/<EP>/packaging/`.
 
 ## 11. Mandatory pre-publication QA
 No episode proceeds to publication until all gates pass:
@@ -103,6 +116,7 @@ No episode proceeds to publication until all gates pass:
 6. Packaging: title and thumbnail accurately represent the episode.
 7. Legal and ethical review: privacy, allegations, rights, harmful material.
 8. Technical delivery: 16:9 export, resolution, audio levels, captions, description.
+- Save: the QA record to `episodes/<EP>/publication/`.
 
 ## 12. Publish, archive, and learn
 - Publish only after QA passes.
@@ -113,3 +127,4 @@ No episode proceeds to publication until all gates pass:
 - Confirm the visual memory is complete: new decode records saved, consolidated memory merged, intake index current, episode vocabulary row finalized.
 - Record lessons and next tests.
 - Update project state and next action.
+- Save: publication record and archive pointers to `episodes/<EP>/publication/`; update `episodes/<EP>/EPISODE_LOG.md`.

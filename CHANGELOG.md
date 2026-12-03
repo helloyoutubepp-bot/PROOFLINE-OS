@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.3.0 — 2026-12-03
+- Added the top-level `episodes/` workspace for episode-specific production work: per-episode folders (`research/`, `evidence/`, `scripts/`, `visuals/`, `animation/`, `packaging/`, `publication/` + episode log), `episodes/README.md` with layout, stage-to-folder mapping, and rules, and an `episodes/_TEMPLATE/` skeleton.
+- Added additive save-location instructions to every production stage (0–12) in `workflow/END_TO_END_WORKFLOW.md`.
+- No existing file or folder was modified, renamed, or redesigned beyond these additive instructions and documentation sync.
+
 ## 0.2.2 — 2026-12-03
 - Made the visual memory the inspiration and ideation bank for beat design, per the user's direction: beat design mines motifs, depth-plane structures, textures, and color plates for candidate ideas, then selects, adapts, and cites them.
 - Restructured the decode schema (`templates/IMAGE_DECODE.md`) for exhaustive observation: Layer B surface & texture; Layer C depth planes (background / middle ground / foreground); Layer D exhaustive element inventory; Layer E color plates (full color breakdown); Layer F composition & typography; Layer G evidence treatment & disclosure; plus beat-mapping and ideation hooks.
