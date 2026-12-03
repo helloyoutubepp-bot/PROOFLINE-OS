@@ -3,8 +3,8 @@
 One section per image, **appended to the single visual memory file `memory/visual/VISUAL_MEMORY.md`** under "Image Decode Records", oldest first. Copy the structure below into that file and fill every field. This is still-image visual and storytelling analysis only: do not analyze animation, motion, transitions, timing, or camera behavior. The existing animation system remains separate and unchanged.
 
 - **Layer A** is filled from `tools/decode_images.py` output when code execution is available; otherwise from whatever is directly knowable, with uncomputed fields marked `UNVERIFIED`.
-- **Layers B–G** are filled by viewing the image directly and describing **everything visible** — no summary, no skipped elements.
-- Describe only what is actually visible — never invent content. If the image cannot be viewed, mark the section `UNVERIFIED-VISUAL`, fill Layer A only, and leave B–G explicitly empty.
+- **Layers B–J** are filled by viewing the image directly and describing **everything visible** — no summary, no skipped elements.
+- Describe only what is actually visible — never invent content. If the image cannot be viewed, mark the section `UNVERIFIED-VISUAL`, fill Layer A only, and leave B–J explicitly empty.
 
 ---
 
