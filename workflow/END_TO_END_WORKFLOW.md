@@ -90,6 +90,7 @@ For each visual:
 
 ## 8. Motion and animation
 Apply the Made by AI Playbook's 10-second single-image or multi-image system as adapted in the Channel Bible. Preserve all evidence and composition details. Keep generated clip audio to documentary ASMR only; add narration/music separately.
+- Produce animation/ANIMATION_PROMPTS.md from templates/ANIMATION_PROMPTS.md. This mandatory standalone deliverable contains a complete, independently pasteable, ready-to-paste prompt for every planned generated clip, identifying supplied source images/assets, clip type and duration, visible layer inventory, back-to-front reveal order, timing, allowed motion, camera behavior, final hold, evidence locks, ASMR-only audio, and fidelity fallback. Do not invent hidden layers from flattened images. Record a reason for any duration exception.
 - Save: animation plans and clip records to `episodes/<EP>/animation/`.
 
 ## 9. Sound and edit
