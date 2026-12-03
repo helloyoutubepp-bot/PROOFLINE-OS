@@ -8,7 +8,7 @@
 - **Image Decode Records** — appended sections at the bottom, one per image, following `templates/IMAGE_DECODE.md`.
 - **Cross-Reference Learning Records** — dated synthesis records comparing authorized images and citing source IMG IDs.
 
-**Merge rules:** consolidated sections contain only observations from `VERIFIED-VISUAL` sections; history is append-only; corrections are dated notes, never silent rewrites; an image whose SHA-256 already exists reuses its existing section instead of creating a duplicate. Original image files are not stored here — they are referenced by path + SHA-256 (reference-only policy).
+**Merge rules:** factual visual observations come only from `VERIFIED-VISUAL` records; storytelling interpretations are explicitly labeled and traceable; cross-reference claims cite multiple verified IMG IDs; history is append-only; corrections are dated notes, never silent rewrites; an image whose SHA-256 already exists reuses its existing section instead of creating a duplicate. Original image files are not stored here — they are referenced by path + SHA-256 (reference-only policy).
 
 ---
 
