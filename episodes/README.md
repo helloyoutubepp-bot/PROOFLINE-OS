@@ -51,5 +51,6 @@ episodes/EP-<NNN>-<short-slug>/
 - **Images are reference-only.** `visuals/` stores prompts, plans, and decoded IMG references (per `workflow/IMAGE_INTAKE_AND_VISUAL_MEMORY.md`); original image binaries are not committed unless the user explicitly approves.
 - **Visual memory is read before beat design** and updated when assets are produced (workflow steps 6–7, 12).
 - **Evidence protection:** anything that reads as authentic evidence is flagged and never altered in a way that changes what it appears to prove.
-- **Prompt documents are production handoffs.** VISUAL_PROMPTS.md and ANIMATION_PROMPTS.md must contain complete, standalone, ready-to-paste prompts, not notes pointing elsewhere.\n- **QA gates publication.** No episode publishes before `publication/` holds a passed QA record.
+- **Prompt documents are production handoffs.** VISUAL_PROMPTS.md and ANIMATION_PROMPTS.md must contain complete, standalone, ready-to-paste prompts, not notes pointing elsewhere.
+- **QA gates publication.** No episode publishes before `publication/` holds a passed QA record.
 - **Don't invent new per-episode folders** beyond this layout without user approval; if a stage needs a home that doesn't exist, record it in the episode log and propose the addition.
