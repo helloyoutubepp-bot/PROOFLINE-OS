@@ -94,6 +94,8 @@ PROOFLINE-OS/
 ├── tools/
 │   └── decode_images.py
 └── platforms/
+    ├── arena/
+    │   └── INSTRUCTIONS.md
     ├── claude/
     │   └── SKILL.md
     └── chatgpt/
