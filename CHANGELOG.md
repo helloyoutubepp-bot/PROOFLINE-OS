@@ -3,6 +3,7 @@
 - Defined selective editorial use, visual materials, exact prompt specifications, non-destructive evidence overlays, source/authorship distinction, and visual QA safeguards.
 - Integrated the standard into the Channel Bible, Operating Rules, workflow, visual intelligence, image-decode and visual-prompt templates, Visual Memory, and all three platform adapters.
 - Explicitly limited the addition to still-image design and compositing; the established Made by AI Playbook animation system remains unchanged.
+- Completed a cross-file alignment audit: removed duplicated annotation instructions, synchronized the S15 scenario and v0.3.7 validation records, and added validator checks against stale scenario coverage.
 
 # Changelog
 
