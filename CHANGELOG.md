@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.3.4 — 2026-12-03
+- Added `tools/validate_repo.py`, a standard-library static integrity check for required files, Claude Skill metadata, cross-platform policy parity, local Markdown links, episode workspace structure, and the single-file Visual Memory rule.
+- Added `tests/SCENARIO_TESTS.md` with ten repeatable behavioral acceptance scenarios for all three adapters and an honest runtime-results log.
+- Added README documentation for the validation tooling. Static checks and external platform runtime tests are explicitly distinguished.
+
+
 ## 0.3.3 — 2026-12-03
 - Added Arena Agent Mode as the third supported platform through `platforms/arena/INSTRUCTIONS.md`.
 - Defined repository-first startup, per-session continuity, GitHub diff/approval discipline, capability-aware fallbacks, and the shared Proofline workflow.
