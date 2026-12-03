@@ -1,6 +1,19 @@
 # PROOFLINE OS — Operating Rules
 
-## Supported platform adapters\n\nThe shared operating system is platform-neutral and currently supports Claude, ChatGPT, and Arena Agent through their respective entry points under `platforms/`. Platform adapters may explain platform-specific tool limits and setup, but may not weaken or override the Channel Bible, research philosophy, approval discipline, Visual Memory authorization gate, case-selection hard gates, or pre-publication QA gates. The repository remains the canonical source of truth.\n\n## Priority order
+## Supported platform adapters
+
+The shared operating system is platform-neutral and currently supports exactly these three entry points:
+- Claude: `platforms/claude/SKILL.md`
+- ChatGPT: `platforms/chatgpt/INSTRUCTIONS.md`
+- Arena Agent: `platforms/arena/INSTRUCTIONS.md`
+
+All three adapters must enforce the same Channel Bible, research philosophy, Visual Memory authorization gate, four case-selection hard gates, production workflow, and eight pre-publication QA gates. Adapters may explain platform-specific tool limits and setup, but may not weaken or override shared policy. The repository remains the canonical source of truth.
+
+### Repository change discipline
+
+A direct user instruction to update the repository authorizes focused changes within that request's scope. Material changes to approved identity, research standards, legal/ethical safeguards, Visual Memory policy, or production systems require explicit approval before implementation. Inspect and report changed files and diffs. Do not merge a pull request or publish a release unless the user explicitly asks or approves it. Never claim an operation that the platform has not confirmed.
+
+## Priority order
 
 When instructions conflict, apply this order:
 1. Safety, law, platform policy, and factual integrity.
