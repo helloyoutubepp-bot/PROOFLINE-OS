@@ -33,7 +33,7 @@ _Newsprint blocks, map fragments, halftone photographs, documents, stamps, ledge
 _Scissor-cut edges, torn edges, drop shadows, layering order, overlap patterns._
 
 ### Annotation devices
-_Typewriter caption strips, handwriting, masking tape, red string, brass pins, arrows, circles, rubber stamps._
+_Typewriter caption strips, handwriting, masking tape, red string, brass pins, rubber stamps, plus handwritten arrows, irregular circles, translucent highlights, underlines, margin notes, connectors, and labels. Record mark type, stroke weight, material, target, placement, exact wording, editorial/source distinction, and whether it preserves legibility. Candidate techniques never override `workflow/HANDWRITTEN_ANNOTATIONS.md`.
 
 ### Signal accents
 _Hot-red usage (what it marks) and restrained mustard usage; deviations from the approved palette._
