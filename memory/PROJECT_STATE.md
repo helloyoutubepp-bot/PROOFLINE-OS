@@ -54,4 +54,4 @@ Repository: `helloyoutubepp-bot/PROOFLINE-OS`, default branch `main`. Repository
 3. When the user explicitly authorizes decoding of their editorial VOX-style paper-collage reference images, run the visual intelligence pipeline: decode each authorized image, append its IMG record, synthesize verified batch patterns when requested, and update the four knowledge libraries in `memory/visual/VISUAL_MEMORY.md`. Keep candidate learning distinct from user-approved standards. The memory remains empty until authorized references arrive.
 4. Add episode records only when supported by actual user or source data.
 5. Apply the optional still-image handwritten annotation standard in `workflow/HANDWRITTEN_ANNOTATIONS.md` when it improves clarity; it is not a mandatory visual element and does not modify animation.
-5. At first greenlight, create `episodes/EP-001-<short-slug>/` from `episodes/_TEMPLATE/`, copy the needed templates into it, and record the path here.
+6. At first greenlight, create `episodes/EP-001-<short-slug>/` from `episodes/_TEMPLATE/`, copy the needed templates into it, and record the path here.
