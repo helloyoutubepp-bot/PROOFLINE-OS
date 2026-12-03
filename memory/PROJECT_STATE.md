@@ -1,7 +1,7 @@
 # PROOFLINE OS — Project State
 
 **As of:** 2026-12-03  
-**Implementation version:** 0.3.6
+**Implementation version:** 0.3.7
 
 ## Project
 Build a cross-platform Proofline production Skill for Claude, ChatGPT, and Arena Agent. GitHub is intended to be the persistent source of truth for channel standards, episode history, analytics, production state, and learning.
@@ -53,4 +53,5 @@ Repository: `helloyoutubepp-bot/PROOFLINE-OS`, default branch `main`. Repository
 2. Import/load the adapters in Claude, ChatGPT, and Arena, then execute scenarios S01–S14 and record platform-specific results.
 3. When the user explicitly authorizes decoding of their editorial VOX-style paper-collage reference images, run the visual intelligence pipeline: decode each authorized image, append its IMG record, synthesize verified batch patterns when requested, and update the four knowledge libraries in `memory/visual/VISUAL_MEMORY.md`. Keep candidate learning distinct from user-approved standards. The memory remains empty until authorized references arrive.
 4. Add episode records only when supported by actual user or source data.
+5. Apply the optional still-image handwritten annotation standard in `workflow/HANDWRITTEN_ANNOTATIONS.md` when it improves clarity; it is not a mandatory visual element and does not modify animation.
 5. At first greenlight, create `episodes/EP-001-<short-slug>/` from `episodes/_TEMPLATE/`, copy the needed templates into it, and record the path here.
