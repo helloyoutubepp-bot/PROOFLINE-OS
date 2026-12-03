@@ -159,5 +159,4 @@ Append each synthesis to the bottom of `memory/visual/VISUAL_MEMORY.md` after it
 - Do not merge unverified images into learned visual patterns.
 - Preserve append-only record history. Corrections are dated notes, not silent rewrites.
 - Annotation observations remain still-image techniques only; do not infer animated drawing-on behavior.
-- Annotation observations remain still-image techniques only; do not infer animated drawing-on behavior.
 - This protocol never creates animation prompts or changes the existing animation system.
