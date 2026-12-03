@@ -2,7 +2,7 @@
 
 This is the operating sequence. Adapt the depth to the case; do not force a formula.
 
-Visual Memory intake is opt-in at any stage: only images the user explicitly authorizes with `/decode`, `/decode batch`, or a clear natural-language request are decoded and registered under `workflow/IMAGE_INTAKE_AND_VISUAL_MEMORY.md`. Ordinary uploads and production assets are not automatically decoded. The saved design knowledge feeds steps 6–7.
+Visual Memory intake is opt-in: only images explicitly authorized with `/decode`, `/decode batch`, `/decode & learn`, or a clear natural-language request are decoded. Batch learning builds visual techniques, storytelling methods, composition recipes, and quality benchmarks for visual planning, image prompting, and visual QA. Full protocol: `workflow/VISUAL_INTELLIGENCE_LEARNING.md`. It does not analyze or change animation.
 
 Episode-specific work is saved under `episodes/EP-<NNN>-<short-slug>/`; `episodes/README.md` defines the layout and the stage-to-folder mapping.
 
@@ -16,6 +16,8 @@ Episode-specific work is saved under `episodes/EP-<NNN>-<short-slug>/`; `episode
 ## 1. Channel and visual intelligence
 - Reconfirm the approved Channel Bible and current visual system.
 - Review relevant prior episode lessons and analytics.
+- Read `memory/visual/VISUAL_MEMORY.md`; retrieve relevant visual techniques, storytelling methods, composition recipes, and quality benchmarks.
+- Keep mandatory Proofline standards separate from LEARNED-CANDIDATE knowledge; do not silently promote candidate learning into policy.
 - Identify what should remain consistent and what should be episode-specific.
 - Save: no episode artifact; review notes, if useful, appended to `episodes/<EP>/EPISODE_LOG.md`.
 
@@ -65,11 +67,13 @@ Create an evidence ledger before script finalization. Each material claim must i
 - Translate narration into visual beats.
 - Default to sentence-level coverage, ensuring no narration beat is omitted.
 - Read `memory/visual/VISUAL_MEMORY.md` and every cited section before designing beats; match motifs to the episode's visual vocabulary and vary paper stock beat to beat.
-- Ideate beats from the visual memory: mine motifs, depth-plane structures, textures, and color plates for candidate ideas; select and adapt the strongest, citing sources.
-- Give each visual beat an IMG reference: an existing decode record ID, or NEW for a fresh prompt.
+- Ideate beats from memory: retrieve techniques, storytelling methods, composition recipes, motifs, materials, typography, and palette principles suited to the narration; explain why they fit and adapt them rather than copying.
+- Use storytelling knowledge to match visual form to narrative function: reveal, context, explanation, contrast, question, or summary.
+- Give each beat relevant IMG references and technique/recipe IDs, or NEW for an original direction.
 - Select authentic evidence objects, maps, timelines, diagrams, archival visuals, or metaphors based on the story.
 - Apply Proofline paper-collage direction.
 - Preserve the distinction between authentic evidence and illustration/reconstruction.
+- During visual QA, check story relevance, hierarchy, legibility, composition, material/print coherence, and evidence integrity against mandatory Channel Bible standards first; use reference-derived benchmarks only as supplementary candidate checks.
 - Track all assets in the asset ledger.
 - Save: storyboard and visual plan to `episodes/<EP>/visuals/`.
 
@@ -85,10 +89,12 @@ For each visual:
 - Authenticity/AI/reconstruction disclosure.
 - Negative constraints, including no alteration of evidence.
 - Do not automatically decode generated or received assets. Decode and register an asset only if the user explicitly authorizes it under the Visual Memory gate; then record its IMG ID in the asset ledger's Visual Memory Ref column.
-- Save: image prompts, asset ledger, and decoded IMG references to `episodes/<EP>/visuals/`.
+- Produce visuals/VISUAL_PROMPTS.md from templates/VISUAL_PROMPTS.md. This mandatory standalone deliverable contains a complete, independently pasteable image prompt for every storyboard Visual ID, plus narration coverage, exact text handling, source provenance, classification/disclosure, evidence locks, beat-specific negative constraints, and per-prompt QA. No prompt may depend on another file, prior prompt, or hidden chat context for essential instructions. Keep the storyboard and asset ledger as separate traceability records.
+- Save: storyboard, VISUAL_PROMPTS.md, asset ledger, and authorized decoded IMG references to episodes/<EP>/visuals/.
 
 ## 8. Motion and animation
 Apply the Made by AI Playbook's 10-second single-image or multi-image system as adapted in the Channel Bible. Preserve all evidence and composition details. Keep generated clip audio to documentary ASMR only; add narration/music separately.
+- Produce animation/ANIMATION_PROMPTS.md from templates/ANIMATION_PROMPTS.md. This mandatory standalone deliverable contains a complete, independently pasteable, ready-to-paste prompt for every planned generated clip, identifying supplied source images/assets, clip type and duration, visible layer inventory, back-to-front reveal order, timing, allowed motion, camera behavior, final hold, evidence locks, ASMR-only audio, and fidelity fallback. Do not invent hidden layers from flattened images. Record a reason for any duration exception.
 - Save: animation plans and clip records to `episodes/<EP>/animation/`.
 
 ## 9. Sound and edit
@@ -116,6 +122,7 @@ No episode proceeds to publication until all gates pass:
 6. Packaging: title and thumbnail accurately represent the episode.
 7. Legal and ethical review: privacy, allegations, rights, harmful material.
 8. Technical delivery: 16:9 export, resolution, audio levels, captions, description.
+Production handoff gate (before generation/editing): narration beats are mapped; VISUAL_PROMPTS.md and ANIMATION_PROMPTS.md exist where applicable; prompts are standalone and paste-ready; source assets, evidence-preservation and disclosure constraints are explicit; animation timing/audio rules are met. Missing or incomplete prompt documents block production handoff.
 - Save: the QA record to `episodes/<EP>/publication/`.
 
 ## 12. Publish, archive, and learn

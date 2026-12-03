@@ -52,13 +52,23 @@ Every material factual claim in a script must be traceable to an evidence ledger
 
 ## Visual memory discipline
 
-- **Explicit authorization is mandatory.** An image upload, attachment, generated asset, evidence scan, thumbnail, feedback request, or ordinary image-analysis request never authorizes persistent decoding. Decode only when the user uses `/decode`, `/decode batch`, or clearly asks to decode the supplied image and add its design knowledge to Visual Memory.
-- Without that authorization, use an image only as needed for the current task. Do not assign an IMG ID, append a decode record, or update the consolidated memory. Temporary observations must not be persisted.
-- For authorized images, use the exhaustive A–G decode protocol. Analyze composition, framing, hierarchy, typography, text placement, colors, element placement, depth planes/layers, overlaps, textures, cutout treatments, and other visual devices. Extract reusable design principles and beat-ideation hooks; do not copy references literally.
-- The single file `memory/visual/VISUAL_MEMORY.md` is the inspiration library for visual-beat design. Read it and every cited section before designing beats; adapt relevant stored design knowledge to the case. Cite an IMG ID when a beat draws on a stored reference; use NEW for an original direction.
-- Decode sections contain only observations from the image. If an authorized image cannot be viewed, mark its record UNVERIFIED-VISUAL; never fabricate decode content.
+- **Explicit authorization is mandatory.** An upload, attachment, generated asset, evidence scan, thumbnail, or ordinary image-analysis request never authorizes persistent decoding. Decode only with `/decode`, `/decode batch`, `/decode & learn`, or a clear request to save learned visual knowledge.
+- Decode authorized still images using the exhaustive A–J protocol. Extract observed design details, reusable visual techniques, storytelling methods, composition recipes, and visual quality checks; distinguish observation from interpretation.
+- `/decode batch` and `/decode & learn` decode every supplied image individually, then synthesize recurring patterns, differences, unique techniques, contradictions, recipes, and candidate QC benchmarks across verified references.
+- Maintain four libraries in the single canonical `memory/visual/VISUAL_MEMORY.md`: Visual Techniques, Storytelling Techniques, Composition Recipes, and Visual Quality Benchmarks. Every item cites IMG IDs, use cases, limitations, and learning status.
+- New knowledge starts as LEARNED-CANDIDATE. It may inform creative options but cannot override the Channel Bible, approved Proofline identity, evidence integrity, or rights/disclosure rules. USER-APPROVED requires explicit user approval; rejected items remain REJECTED.
+- Read memory before storyboard design, image-prompt creation, and visual QA. Cite relevant IMG IDs and technique/recipe IDs; use NEW for original directions.
+- Decode only what is visible. Unviewable images are UNVERIFIED-VISUAL and excluded from synthesis. Duplicate SHA-256 hashes reuse existing records.
+- This is a still-image visual/storytelling system only. Do not extract or modify animation, motion, transitions, timing, or camera behavior; the established animation system remains separate and unchanged.
 - Link assets to decode records through the asset ledger's Visual Memory Ref column when applicable.
-- Resolve duplicate images (identical SHA-256) to the existing section instead of creating parallel memories.
+
+## Prompt-document discipline
+
+- Every episode's visual handoff includes visuals/VISUAL_PROMPTS.md, built from templates/VISUAL_PROMPTS.md. Every storyboard Visual ID maps to a complete, standalone, ready-to-paste image prompt, with explicit source/provenance, classification/disclosure, exact text handling, composition, materials, palette, negative constraints, and evidence-preservation rules.
+- Every episode's animation handoff includes animation/ANIMATION_PROMPTS.md, built from templates/ANIMATION_PROMPTS.md. Every planned generated clip maps to a complete, standalone, ready-to-paste animation prompt with source inputs, clip type/duration, layer order, timing, motion/camera rules, final hold, evidence locks, and ASMR-only generated audio.
+- Essential instructions cannot live only in the storyboard, Channel Bible, another prompt, hidden chat context, or an unprovided reference. Each prompt block must work independently when pasted with its explicitly listed input assets.
+- Apply the approved Made by AI Playbook animation defaults. Never invent hidden image layers or ask generative tools to fabricate authentic evidence.
+- Link planning records, prompt execution documents, and asset provenance using stable Visual IDs, Animation IDs, and Asset IDs. Prompt-document completeness is a production handoff gate.
 
 ## Output discipline
 

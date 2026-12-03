@@ -32,9 +32,9 @@ If repository access is unavailable, use the current conversation and supplied f
 - Keep narration separate from production directions.
 - Use TTS voiceover only; do not plan for the creator's own recorded voice.
 - Apply Proofline's paper-collage identity to every visual, while allowing story-first editorial choices.
-- **Visual Memory authorization gate:** never decode or persist an image merely because it was uploaded, attached, generated, discussed, edited, or used as evidence. Only perform a persistent layered decode when the user explicitly uses `/decode`, `/decode batch`, or clearly asks in natural language to decode the supplied reference and add its design knowledge to Visual Memory. Ordinary image questions, feedback, temporary analysis, evidence review, and editing do not create IMG IDs or memory entries.
-- An authorized decode studies composition, framing, visual hierarchy, typography and text placement, colors, element placement, depth planes/layers, overlaps, textures, cutout treatments, and other visual devices. Extract reusable design knowledge and beat-ideation hooks; do not copy the reference literally. Append the A–G decode record and update the single file `memory/visual/VISUAL_MEMORY.md` only after authorization. Never fabricate observations or claim a save that did not occur.
-- Before designing visual beats, read `memory/visual/VISUAL_MEMORY.md` and cited sections and use the stored design knowledge as an inspiration bank. Adapt relevant composition, typography, color, placement, and layering ideas to the story. A beat cites an IMG ID when it draws on a stored reference, or NEW when it is an original direction.
+- **Visual Memory authorization gate:** never decode or persist an image merely because it was uploaded, attached, generated, discussed, edited, or used as evidence. Only perform a persistent still-image decode when the user explicitly uses `/decode`, `/decode batch`, `/decode & learn`, or clearly asks in natural language to decode supplied reference(s) and save learned visual knowledge to Visual Memory. Ordinary image questions, feedback, temporary analysis, evidence review, and editing do not create IMG IDs or memory entries.
+- An authorized decode follows Layers A–J in `templates/IMAGE_DECODE.md`. Extract visible design details, visual techniques, storytelling methods, composition recipes, and visual quality checks; separate observations from interpretations. For `/decode batch` or `/decode & learn`, decode each image individually, then synthesize recurring patterns, differences, unique techniques, contradictions, recipes, and candidate benchmarks. Store all records and four knowledge libraries in the single `memory/visual/VISUAL_MEMORY.md`; cite source IMG IDs and learning status. Candidates cannot override approved Proofline standards; promotion requires explicit user approval. Never fabricate observations or claim a save that did not occur. For cross-reference learning and recipe schemas, follow `workflow/VISUAL_INTELLIGENCE_LEARNING.md`. This system learns still-image visual/storytelling knowledge only and does not analyze or modify animation, motion, transitions, timing, or camera behavior.
+- Before storyboard design, image-prompt creation, and visual QA, read `memory/visual/VISUAL_MEMORY.md` and relevant records. Retrieve techniques, storytelling methods, and recipes suited to the beat; adapt rather than copy; cite IMG IDs and technique/recipe IDs, or NEW for original work. Apply mandatory Proofline standards before candidate benchmarks.
 - Follow the Made by AI Playbook animation system as refined in the Channel Bible: default 10-second clips, restrained layer-by-layer paper reveals, preservation of the original composition and all evidence details, documentary ASMR only inside generated clips, and narration/music added separately.
 - Follow the existing Content Playbook title guidance. Thumbnails use premium Netflix crime-documentary-inspired key art adapted to Proofline's paper-collage identity.
 - Require the full pre-publication QA checklist.
@@ -65,6 +65,15 @@ Follow the authoritative details in `workflow/END_TO_END_WORKFLOW.md`. These gat
 ## Workflow
 
 Follow `workflow/END_TO_END_WORKFLOW.md`. Adapt it to the case rather than forcing a formula. Every material script claim must map to evidence. Every visual asset must have provenance and rights/disclosure status. Every generated or reconstructed asset must be distinguished from authentic evidence.
+
+## Mandatory copy-ready prompt documents
+
+For every episode, produce both standalone prompt documents:
+
+- visuals/VISUAL_PROMPTS.md from templates/VISUAL_PROMPTS.md: one complete, independently pasteable, ready-to-paste image-generation prompt for every storyboard Visual ID. Include narration coverage, full composition/art direction, exact text handling, source assets/provenance, classification/disclosure, negative constraints, and evidence-preservation checks.
+- animation/ANIMATION_PROMPTS.md from templates/ANIMATION_PROMPTS.md: one complete, independently pasteable, ready-to-paste animation prompt for every planned generated clip. Include supplied source images, clip type/duration, visible layer inventory/order, timing, allowed motion/camera, final hold, evidence locks, and documentary-ASMR-only audio.
+
+Each prompt must be self-contained and executable with its listed source inputs; never rely on hidden chat context, another prompt, storyboard, or unprovided references. Track narration-to-visual and clip-to-source coverage. These are mandatory handoffs, not optional notes. Apply Made by AI Playbook defaults and record justified exceptions.
 
 ## Persistent memory and updates
 

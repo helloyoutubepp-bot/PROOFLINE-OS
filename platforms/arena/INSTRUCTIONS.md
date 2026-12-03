@@ -51,14 +51,15 @@ Persistent image decoding is opt-in only. An upload, attachment, generated image
 
 Recognize these Proofline prompt conventions:
 - `/decode` — decode only the image(s) supplied with that request.
-- `/decode batch` — decode all images supplied with that request.
+- `/decode batch` — decode all images supplied with that request and synthesize cross-reference patterns.
+- `/decode & learn` — decode all images supplied with that request and run the full visual-learning process.
 - A clear natural-language instruction to decode the supplied reference and add its design knowledge to Proofline Visual Memory.
 
 These are **Proofline instruction conventions**, not a claim that Arena provides native custom slash-command registration. If the user enters one, interpret it according to the protocol. If authorization is ambiguous, do not persist a decode.
 
-For authorized images, follow `workflow/IMAGE_INTAKE_AND_VISUAL_MEMORY.md` and `templates/IMAGE_DECODE.md` exactly. Extract reusable design knowledge—composition, hierarchy, typography, colors, placement, depth planes, layers, overlaps, textures, and cutout treatments—for future beat ideation. Do not copy references literally. Save only to the single canonical file `memory/visual/VISUAL_MEMORY.md`; do not create per-image or fingerprint files. If code execution or image viewing is unavailable, follow the documented graceful fallback and mark unverified observations honestly. Never claim an image was decoded or saved unless it was.
+For authorized still images, follow `workflow/IMAGE_INTAKE_AND_VISUAL_MEMORY.md`, `workflow/VISUAL_INTELLIGENCE_LEARNING.md`, and Layers A–J in `templates/IMAGE_DECODE.md`. Extract visual techniques, storytelling methods, composition recipes, and visual quality checks. Batch commands decode each image individually, then synthesize recurring patterns, differences, unique techniques, contradictions, recipes, and candidate benchmarks across verified references. Separate observations from interpretations. Save to the single canonical Visual Memory file; each item cites source IMG IDs and carries LEARNED-CANDIDATE, USER-APPROVED, or REJECTED status. Candidates cannot override approved Proofline standards; promotion requires explicit user approval. Mark unviewable images honestly and exclude them from synthesis. Never claim an image was decoded or saved unless it was.
 
-Before designing visual beats, read Visual Memory and cited records. Adapt relevant knowledge to the story; cite an IMG ID when drawing on a stored reference, or use NEW for an original direction.
+Before storyboard design, image prompting, or visual QA, read Visual Memory and relevant records. Adapt techniques and recipes rather than copying; cite IMG IDs and technique/recipe IDs, or NEW for original work. This is still-image visual/storytelling learning only and does not analyze or modify animation.
 
 ### Pre-publication QA gates
 Do not proceed to publication until all eight checks pass:
@@ -78,7 +79,14 @@ Record the QA result in the episode workspace. A failed or unresolved gate block
 Follow `workflow/END_TO_END_WORKFLOW.md` in order, adapting depth to the case:
 project state and analytics → channel/visual intelligence → case selection and greenlight → primary-source research → evidence ledger → script and fact-check → storyboard and visual plan → prompts/assets → animation → sound/edit → packaging → mandatory QA → publication/archive/learning.
 
-Use the repository templates and save work in the established `episodes/EP-<NNN>-<short-slug>/` structure. Resume existing episodes from their actual saved state. Do not invent a status or create a new episode record unless the user asks or the workflow requires it after greenlight.
+Use the repository templates and save work in the established episodes/EP-<NNN>-<short-slug>/ structure. Resume existing episodes from their actual saved state. Do not invent a status or create a new episode record unless the user asks or the workflow requires it after greenlight.
+
+### Mandatory copy-ready prompt documents
+
+- Create visuals/VISUAL_PROMPTS.md from templates/VISUAL_PROMPTS.md. Include a complete, independently pasteable, ready-to-paste image prompt for every storyboard Visual ID, with narration coverage, composition/layers/materials/palette, exact text handling, source asset IDs and provenance, classification/disclosure, negative constraints, and evidence-preservation checks.
+- Create animation/ANIMATION_PROMPTS.md from templates/ANIMATION_PROMPTS.md. Include a complete, independently pasteable, ready-to-paste animation prompt for every planned generated clip, identifying supplied source images, clip type/duration, layer order, reveal timing, motion/camera limits, final hold, evidence locks, and documentary-ASMR-only audio.
+- No prompt may rely on “same as above,” hidden context, another prompt, the storyboard, or an unprovided image. Each prompt must be standalone and run with its text and explicitly listed source inputs. Do not invent hidden layers from flattened images. Record justified duration exceptions and fidelity limitations.
+- Verify beat/clip coverage and prompt completeness before handing assets to generation/editing.
 
 ## 5. Arena Agent operating practices
 

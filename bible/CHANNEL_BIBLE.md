@@ -134,6 +134,7 @@ Use the Made by AI Playbook as the underlying visual-prompt workflow, adapted to
 - Use paper-collage cutouts, aged newsprint/maps, halftone imagery, torn edges, paper layers, print grain, and the approved restrained palette.
 - Avoid clutter and decorative elements without narrative purpose.
 - Never invent or alter evidence. Clearly label visual reconstructions and generated illustrations.
+- Deliver a standalone VISUAL_PROMPTS.md for each episode, with one complete, independently pasteable, ready-to-paste image-generation prompt per storyboard Visual ID. Include narration coverage, composition, material/palette direction, exact text handling, source provenance, classification/disclosure, negative constraints, and evidence-preservation instructions. Essential instructions cannot be left only in the storyboard or Channel Bible.
 
 ## 12. Animation — Made by AI Playbook system
 
@@ -161,6 +162,7 @@ Never change document text, dates, faces, figures, layouts, or factual details d
 - Documentary ASMR only inside generated animation clips: paper placement, page movement, soft rustling, pencil scratches, subtle mechanical clicks, and gentle transition sounds.
 - No narration, dialogue, or music inside generated clips.
 - Add TTS narration, music, and final soundtrack separately during editing.
+- Deliver a standalone ANIMATION_PROMPTS.md for each episode, with one complete, independently pasteable, ready-to-paste prompt per planned generated clip. Include exact source image inputs, clip type/duration, visible layer inventory and reveal order, timing, motion/camera constraints, final hold, evidence locks, and ASMR-only generated audio. Link each clip to its source Visual ID(s) and Asset ID(s).
 
 ## 13. Overall soundtrack and sound effects
 
@@ -257,11 +259,13 @@ They are pipeline entries only, not confirmed published episodes. Verify current
 
 ## 19. Image intake, decode, and visual memory
 
-_Updated 2026-12-03 with the user's approval: persistent image decoding is opt-in. Full protocol: `workflow/IMAGE_INTAKE_AND_VISUAL_MEMORY.md`._
+_Updated 2026-12-03: authorized still-image references build cumulative visual intelligence. Full protocol: `workflow/IMAGE_INTAKE_AND_VISUAL_MEMORY.md` and `workflow/VISUAL_INTELLIGENCE_LEARNING.md`._
 
-- **Explicit authorization gate:** an image upload, attachment, generated asset, evidence scan, thumbnail, feedback request, or ordinary image-analysis request does not authorize persistent decoding. Decode only when the user uses `/decode`, `/decode batch`, or clearly asks in natural language to decode the supplied reference and add its design knowledge to Visual Memory. Without authorization, use the image only for the current task; do not assign an IMG ID or update memory.
-- **Purpose:** Visual Memory is a reusable design-inspiration library for documentary visual beats. It stores the visual design knowledge extracted from user-selected references — not a collection of images to copy.
-- **Exhaustive visual analysis:** authorized decodes use Layer A and semantic Layers B–G in `templates/IMAGE_DECODE.md`. Study composition and framing, visual hierarchy, typography and text placement, colors and color relationships, element placement, background/middle-ground/foreground layers, overlaps, depth, textures, cutout treatments, and evidence treatment. Explain reusable design principles and beat-ideation hooks.
-- **Single-file memory:** the intake index, consolidated motif/palette/vocabulary sections, and each authorized per-image decode record live in `memory/visual/VISUAL_MEMORY.md`. Original image binaries are never committed; originals are reference-only, identified by path + SHA-256.
-- **Memory drives beat ideation:** before designing episode visuals, read the memory file and every cited section. Mine relevant design knowledge for candidate beat ideas, then adapt it to the story. Cite an existing IMG ID when a beat draws on a stored reference; use `NEW` for an original direction.
-- **Integrity:** decode only what is observed. Mark authorized but unviewable images UNVERIFIED-VISUAL; never fabricate content. Identical SHA-256 hashes reuse the existing record.
+- **Explicit authorization gate:** ordinary uploads, evidence scans, thumbnails, feedback, and image questions do not authorize persistent decoding. Use `/decode`, `/decode batch`, `/decode & learn`, or a clear natural-language request to decode and save learned visual knowledge.
+- **A–J still-image analysis:** analyze visible composition, materials, typography, color, depth planes, elements, evidence treatment, storytelling/attention, reusable techniques, and quality checks. Separate direct observations from interpretations.
+- **Cross-reference learning:** batch commands decode each image individually, then compare verified images for recurring patterns, differences, unique techniques, contradictions, composition recipes, and candidate quality benchmarks.
+- **Four knowledge libraries:** Visual Techniques, Storytelling Techniques, Composition Recipes, and Visual Quality Benchmarks live in the single canonical `memory/visual/VISUAL_MEMORY.md`. Every item cites source IMG IDs, use cases, limitations, and learning status.
+- **Learning is not policy:** new items start as LEARNED-CANDIDATE. They cannot silently alter approved Proofline identity or Channel Bible rules. USER-APPROVED requires explicit user approval; rejected items remain recorded.
+- **Production use:** read memory before storyboard design, image-prompt creation, and visual QA. Adapt rather than copy; cite IMG IDs and technique/recipe IDs.
+- **Integrity and boundary:** unviewable images are UNVERIFIED-VISUAL and excluded from synthesis; identical SHA-256 hashes reuse existing records. This system does not analyze or modify animation, motion, transitions, timing, or camera behavior. The existing animation system remains separate and unchanged.
+

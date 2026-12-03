@@ -12,9 +12,9 @@ episodes/EP-<NNN>-<short-slug>/
 ├── research/             ← research plan, primary/secondary source notes, open questions
 ├── evidence/             ← EVIDENCE_LEDGER.md, source metadata, claim-to-source references
 ├── scripts/              ← TTS-ready narration, fact-check notes, revision history
-├── visuals/              ← storyboard, visual plan, image prompts, ASSET_LEDGER.md,
+├── visuals/              ← storyboard, visual plan, VISUAL_PROMPTS.md, ASSET_LEDGER.md,
 │                           decoded IMG references (see memory/visual/VISUAL_MEMORY.md)
-├── animation/            ← animation plans and clip records; sound and edit plans/records
+├── animation/            ← ANIMATION_PROMPTS.md, animation plans and clip records; sound and edit plans/records
 │                           live here too (stage 9) until a dedicated sound folder is approved
 ├── packaging/            ← titles, thumbnail, description, source list, upload checklist
 └── publication/          ← PUBLICATION_QA record, publication record, URL, archive pointers,
@@ -32,8 +32,8 @@ episodes/EP-<NNN>-<short-slug>/
 | 4 — Evidence ledger | `evidence/` |
 | 5 — Script & fact-check | `scripts/` |
 | 6 — Storyboard & visual plan | `visuals/` |
-| 7 — Image prompts & asset production | `visuals/` |
-| 8 — Motion & animation | `animation/` |
+| 7 — Image prompts & asset production | `visuals/VISUAL_PROMPTS.md`, storyboard, asset ledger |
+| 8 — Motion & animation | `animation/ANIMATION_PROMPTS.md`, animation plans and clip records |
 | 9 — Sound & edit | `animation/` (production-media folder) |
 | 10 — Packaging | `packaging/` |
 | 11 — Pre-publication QA | `publication/` |
@@ -42,7 +42,7 @@ episodes/EP-<NNN>-<short-slug>/
 ## Starting an episode
 
 1. At greenlight, create `episodes/EP-<NNN>-<short-slug>/` (copy the `episodes/_TEMPLATE/` skeleton).
-2. Copy the needed templates into the folder: `EPISODE_LOG.md`, `EVIDENCE_LEDGER.md`, `ASSET_LEDGER.md`, and later `PUBLICATION_QA.md` / `ANALYTICS_REVIEW.md`. Fill, don't pre-fill with invented data.
+2. Copy the needed templates into the folder: `EPISODE_LOG.md`, `EVIDENCE_LEDGER.md`, `ASSET_LEDGER.md`, `VISUAL_PROMPTS.md` (into visuals/), `ANIMATION_PROMPTS.md` (into animation/), and later `PUBLICATION_QA.md` / `ANALYTICS_REVIEW.md`. Fill, don't pre-fill with invented data.
 3. Record the folder path in `memory/PROJECT_STATE.md` and in the episode log's production links.
 
 ## Rules
@@ -51,5 +51,6 @@ episodes/EP-<NNN>-<short-slug>/
 - **Images are reference-only.** `visuals/` stores prompts, plans, and decoded IMG references (per `workflow/IMAGE_INTAKE_AND_VISUAL_MEMORY.md`); original image binaries are not committed unless the user explicitly approves.
 - **Visual memory is read before beat design** and updated when assets are produced (workflow steps 6–7, 12).
 - **Evidence protection:** anything that reads as authentic evidence is flagged and never altered in a way that changes what it appears to prove.
+- **Prompt documents are production handoffs.** VISUAL_PROMPTS.md and ANIMATION_PROMPTS.md must contain complete, standalone, ready-to-paste prompts, not notes pointing elsewhere.
 - **QA gates publication.** No episode publishes before `publication/` holds a passed QA record.
 - **Don't invent new per-episode folders** beyond this layout without user approval; if a stage needs a home that doesn't exist, record it in the episode log and propose the addition.

@@ -1,5 +1,17 @@
 # Changelog
 
+## 0.3.6 — 2026-12-03
+- Expanded opt-in still-image decoding into cumulative visual intelligence: storytelling analysis, reusable visual techniques, modular composition recipes, and reference-derived visual quality benchmarks.
+- Added `/decode & learn` and batch cross-reference synthesis with IMG-ID provenance, observation/interpretation separation, and candidate learning statuses.
+- Integrated memory retrieval into storyboard planning, image prompting, and visual QA; extended all platform adapters, acceptance scenarios, and static validation.
+- Explicitly excluded animation, motion, transitions, timing, and camera behavior. Existing Made by AI Playbook animation rules and production workflow remain unchanged.
+
+## 0.3.5 — 2026-12-03
+- Added mandatory episode-level VISUAL_PROMPTS.md and ANIMATION_PROMPTS.md deliverables with reusable standalone prompt templates.
+- Defined independently pasteable prompt blocks, narration/visual and clip/source coverage, source provenance, asset classification/disclosure, exact text handling, evidence-preservation constraints, animation timing/motion/audio rules, and fidelity fallbacks.
+- Integrated prompt-document handoff and completeness QA into the shared workflow, episode workspace guidance, Channel Bible, and all three platform adapters.
+- Added cross-platform behavioral scenarios S11–S12 and extended static validation to check the new templates, workflow requirements, adapter parity, and acceptance tests.
+
 ## 0.3.4 — 2026-12-03
 - Added `tools/validate_repo.py`, a standard-library static integrity check for required files, Claude Skill metadata, cross-platform policy parity, local Markdown links, episode workspace structure, and the single-file Visual Memory rule.
 - Added `tests/SCENARIO_TESTS.md` with ten repeatable behavioral acceptance scenarios for all three adapters and an honest runtime-results log.

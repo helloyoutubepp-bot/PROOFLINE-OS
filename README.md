@@ -6,7 +6,7 @@
 
 **Evidence-led true-crime documentaries · Claude + ChatGPT + Arena Agent · Research to publication**
 
-[![Version](https://img.shields.io/badge/version-0.3.4-informational)](CHANGELOG.md)
+[![Version](https://img.shields.io/badge/version-0.3.5-informational)](CHANGELOG.md)
 [![Platforms](https://img.shields.io/badge/platforms-Claude%20%7C%20ChatGPT%20%7C%20Arena-blue)](#platform-adapters)
 [![Language](https://img.shields.io/badge/language-American%20English-lightgrey)](#channel-standards)
 
@@ -31,9 +31,9 @@ This repository is the canonical home for Proofline's approved operating standar
 - **Maintains channel identity:** one approved Channel Bible shared across supported AI platforms.
 - **Guides case selection:** evaluates the proof spine, novelty, source access, legal/ethical status, aftermath, title potential, and production feasibility.
 - **Enforces evidence discipline:** prioritizes primary records, checks important claims independently, and separates established facts from inference, dispute, hypotheses, and unknowns.
-- **Builds documentaries:** guides research, evidence ledgers, scripts, storyboards, visual prompts, animation, sound, and edit decisions.
+- **Builds documentaries:** guides research, evidence ledgers, scripts, storyboards, standalone copy-ready image prompts, standalone copy-ready animation prompts, sound, and edit decisions.
 - **Protects visual identity:** applies Proofline's editorial VOX-style paper-collage cutout language while allowing each case its own visual vocabulary.
-- **Builds a user-curated visual inspiration library:** explicitly authorized image decodes extract reusable design knowledge for future documentary visual beats.
+- **Builds cumulative visual intelligence:** authorized still-image references become a searchable library of visual techniques, storytelling methods, composition recipes, and visual quality benchmarks — not just inspiration.
 - **Improves packaging:** follows the existing Proofline Content Playbook for titles and the approved crime-documentary-inspired thumbnail direction.
 - **Supports quality control:** provides publication QA, asset tracking, corrections, and analytics review.
 - **Preserves continuity:** records project state, episode status, decisions, and learning so work can resume without repeating setup.
@@ -70,7 +70,8 @@ PROOFLINE-OS/
 │   └── OPERATING_RULES.md
 ├── workflow/
 │   ├── END_TO_END_WORKFLOW.md
-│   └── IMAGE_INTAKE_AND_VISUAL_MEMORY.md
+│   ├── IMAGE_INTAKE_AND_VISUAL_MEMORY.md
+│   └── VISUAL_INTELLIGENCE_LEARNING.md
 ├── templates/
 │   ├── EVIDENCE_LEDGER.md
 │   ├── ASSET_LEDGER.md
@@ -78,7 +79,9 @@ PROOFLINE-OS/
 │   ├── ANALYTICS_REVIEW.md
 │   ├── PUBLICATION_QA.md
 │   ├── CORRECTIONS_LOG.md
-│   └── IMAGE_DECODE.md
+│   ├── IMAGE_DECODE.md
+│   ├── VISUAL_PROMPTS.md
+│   └── ANIMATION_PROMPTS.md
 ├── memory/
 │   ├── PROJECT_STATE.md
 │   └── visual/
@@ -109,7 +112,7 @@ PROOFLINE-OS/
 
 - **`bible/`** — approved channel identity, format, storytelling, research, legal/ethical standards, narration, visual identity, animation, sound, titles, thumbnails, and analytics principles.
 - **`core/`** — rules for how an AI partner should operate, preserve continuity, manage approvals, and handle repository state honestly.
-- **`workflow/`** — the complete production sequence and decision gates, plus the image intake and visual memory protocol.
+- **`workflow/`** — the complete production sequence and decision gates, plus the image intake and visual memory protocol, including [`VISUAL_INTELLIGENCE_LEARNING.md`](workflow/VISUAL_INTELLIGENCE_LEARNING.md).
 - **`templates/`** — structured records used during research, production, publication, learning, and image decoding.
 - **`memory/`** — current project state, known pipeline references, and next implementation actions; plus the single-file visual memory (`memory/visual/VISUAL_MEMORY.md`).
 - **`episodes/`** — per-episode production workspaces (research, evidence, scripts, visuals, animation, packaging, publication records, episode log); layout and stage mapping in `episodes/README.md`.
@@ -158,6 +161,8 @@ Every Proofline visual uses the channel's editorial VOX-style paper-collage cuto
 
 The visual system is not a rigid template. Materials, composition, color emphasis, and visual metaphors should change according to the story. Authentic evidence must remain recognizable and factually unchanged.
 
+Each episode's VISUAL_PROMPTS.md and ANIMATION_PROMPTS.md are mandatory production handoffs. Every prompt must be independently pasteable with its explicitly listed source assets; essential instructions cannot be left in another file or hidden chat context. Reusable templates live in templates/VISUAL_PROMPTS.md and templates/ANIMATION_PROMPTS.md.
+
 The Made by AI Playbook animation system is adapted in the Channel Bible:
 - Single-image animation defaults to a 10-second clip, with layer-by-layer assembly followed by a completed-composition hold.
 - Multi-image animation uses restrained editorial transitions.
@@ -168,13 +173,15 @@ The Made by AI Playbook animation system is adapted in the Channel Bible:
 
 **Only images explicitly selected by the user for decoding are added to Visual Memory.** This is how the editorial VOX-style paper-collage cutout language accumulates as persistent, reusable design knowledge instead of being re-explained every session. The visual memory is **one file**: `memory/visual/VISUAL_MEMORY.md`. Full protocol: [`workflow/IMAGE_INTAKE_AND_VISUAL_MEMORY.md`](workflow/IMAGE_INTAKE_AND_VISUAL_MEMORY.md); policy: Channel Bible §19.
 
-- **Opt in to decoding:** use `/decode` for the supplied image(s), `/decode batch` for all images supplied with that request, or clearly ask to decode a reference and save its design knowledge. An upload alone never triggers persistent intake.
+- **Opt in to learning:** use `/decode` for an individual image, `/decode batch` or `/decode & learn` for a supplied reference set and cross-reference synthesis, or clearly ask to decode and save reusable visual/storytelling knowledge. An upload alone never triggers persistent intake.
 - **Ordinary image use stays temporary:** image questions, thumbnail feedback, evidence review, editing, and task-specific analysis do not create IMG IDs or update Visual Memory.
 - **Decode authorized images in layers:**
   - **Layer A (deterministic):** where code execution is available, `python3 tools/decode_images.py <image…>` prints SHA-256, container format, dimensions, aspect ratio, dominant palette, and hot-red/mustard signal detection, and flags any image whose hash already has a section in the memory file. The tool writes nothing; the assistant copies the printed facts into the section. Palette extraction needs optional Pillow (`pip install Pillow`); everything else is stdlib-only.
-  - **Layers B–G (semantic):** the assistant views the image and describes **everything visible** — surface & texture, depth planes (background / middle ground / foreground), an exhaustive element inventory, color plates, composition & typography, and evidence treatment — as a section appended to the memory file, using [`templates/IMAGE_DECODE.md`](templates/IMAGE_DECODE.md).
-- **Memory is a single saved file:** the intake index, consolidated motif/palette/vocabulary sections, and every per-image decode section all live in `memory/visual/VISUAL_MEMORY.md`, updated in the same session. There are no per-image or fingerprint files.
-- **Memory drives beat ideation:** before designing an episode's visuals (workflow steps 6–7), read the memory file and every cited section and ideate from it — motifs, depth-plane structures, textures, typography, color, placement, and layering seed candidate beat ideas, which are selected and adapted to the story. Each beat cites an IMG ID when drawing on a stored reference, or NEW for an original direction. NEW does not trigger a decode. Asset ledger rows link assets to authorized decode records via the Visual Memory Ref column.
+  - **Layers B–J (semantic):** the assistant records surface/texture, depth planes, exhaustive elements, color, composition/typography, evidence treatment, storytelling/attention analysis, reusable techniques, and visual quality checks using [`templates/IMAGE_DECODE.md`](templates/IMAGE_DECODE.md).
+- **One canonical memory file:** `memory/visual/VISUAL_MEMORY.md` stores the intake index, image records, consolidated knowledge, and cross-reference learning records. No per-image or fingerprint files are created.
+- **Four reusable knowledge libraries:** Visual Techniques, Storytelling Techniques, Composition Recipes, and Visual Quality Benchmarks. Batch learning identifies recurring patterns, differences, unique techniques, contradictions, combinations, recipes, and candidate QC checks, all linked to source IMG IDs.
+- **Memory informs the visual lifecycle:** retrieve relevant knowledge before storyboard design, image-prompt creation, and visual QA. Adapt rather than copy. Cite relevant IMG IDs and technique/recipe IDs, or NEW for original work.
+- **Candidate learning is not policy:** new knowledge starts as LEARNED-CANDIDATE and cannot override approved Proofline standards. USER-APPROVED requires explicit user approval. Unviewable images are excluded from synthesis. This still-image system does not analyze or modify animation.
 - **Integrity:** decodes contain only observed content; images that cannot be viewed are marked UNVERIFIED-VISUAL and never fabricated. Identical hashes (SHA-256) reuse the existing section. Original image binaries are not committed — reference-only policy: originals stay in the user's library and are referenced by path + SHA-256.
 
 ## Platform adapters
@@ -253,7 +260,7 @@ The approved Proofline Channel Bible records how those playbooks are applied to 
 
 ## Current project status
 
-This repository is at version **0.3.4**. Version 0.1.0 established the shared Channel Bible, core rules, production workflow, Claude and ChatGPT entry points, templates, and project-state file. Version 0.2.0 added the visual memory system: the image intake and decode protocol, the layered image decode template, the deterministic decoder tool (`tools/decode_images.py`), the visual memory file, and the initial workflow integration for image decoding and visual-beat memory; version 0.3.2 supersedes its automatic-intake behavior with explicit user authorization. Version 0.2.1 simplified the visual memory to a single file, per the user's direction: every decode is appended as a section in `memory/visual/VISUAL_MEMORY.md`, and the decoder tool prints Layer A facts without writing files. Version 0.2.2 restructured the decode schema for exhaustive observation (surface & texture, depth planes, full element inventory, color plates, composition & typography, evidence treatment) and made the visual memory the inspiration and ideation source for beat design. The pipeline was verified end-to-end on 2026-12-03 with a generated VOX-style paper-collage probe image. Version 0.3.0 adds the top-level `episodes/` workspace for per-episode production artifacts, with stage-level save instructions in the workflow. Version 0.3.1 corrected the five audit findings (stale protocol layer list, missing consolidated shelves, stale tool version stamp, step-12 wording, restored animation cross-link). Version 0.3.2 added the opt-in Visual Memory Authorization Gate: only explicitly selected references are decoded and saved as reusable visual design knowledge. Version 0.3.3 adds Arena Agent Mode as a third platform adapter, with the same central rules, research standards, Visual Memory authorization, case-selection hard gates, and eight pre-publication QA gates. Version 0.3.4 adds a standard-library static repository validator and a repeatable cross-platform behavioral scenario suite; actual Claude, ChatGPT, and Arena runtime tests remain separately recorded.
+This repository is at version **0.3.6**. Version 0.1.0 established the shared Channel Bible, core rules, production workflow, Claude and ChatGPT entry points, templates, and project-state file. Version 0.2.0 added the visual memory system: the image intake and decode protocol, the layered image decode template, the deterministic decoder tool (`tools/decode_images.py`), the visual memory file, and the initial workflow integration for image decoding and visual-beat memory; version 0.3.2 supersedes its automatic-intake behavior with explicit user authorization. Version 0.2.1 simplified the visual memory to a single file, per the user's direction: every decode is appended as a section in `memory/visual/VISUAL_MEMORY.md`, and the decoder tool prints Layer A facts without writing files. Version 0.2.2 restructured the decode schema for exhaustive observation (surface & texture, depth planes, full element inventory, color plates, composition & typography, evidence treatment) and made the visual memory the inspiration and ideation source for beat design. The pipeline was verified end-to-end on 2026-12-03 with a generated VOX-style paper-collage probe image. Version 0.3.0 adds the top-level `episodes/` workspace for per-episode production artifacts, with stage-level save instructions in the workflow. Version 0.3.1 corrected the five audit findings (stale protocol layer list, missing consolidated shelves, stale tool version stamp, step-12 wording, restored animation cross-link). Version 0.3.2 added the opt-in Visual Memory Authorization Gate: only explicitly selected references are decoded and saved as reusable visual design knowledge. Version 0.3.3 adds Arena Agent Mode as a third platform adapter, with the same central rules, research standards, Visual Memory authorization, case-selection hard gates, and eight pre-publication QA gates. Version 0.3.4 adds a standard-library static repository validator and a repeatable cross-platform behavioral scenario suite; actual Claude, ChatGPT, and Arena runtime tests remain separately recorded. Version 0.3.5 adds mandatory standalone, ready-to-paste VISUAL_PROMPTS.md and ANIMATION_PROMPTS.md episode deliverables. Version 0.3.6 expands authorized still-image intake into cumulative visual intelligence: storytelling analysis, reusable technique and composition-recipe libraries, reference-derived visual quality benchmarks, cross-image synthesis, learning-status controls, and retrieval/QC integration. The established animation system is explicitly excluded and unchanged.
 
 The project-state file records two pipeline concepts from the Content Playbook:
 - “The Payroll Records That Hid $26 Million”

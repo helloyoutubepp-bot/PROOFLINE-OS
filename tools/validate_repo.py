@@ -8,11 +8,12 @@ ROOT = Path(__file__).resolve().parents[1]
 REQUIRED_FILES = [
     "README.md", "CHANGELOG.md", "bible/CHANNEL_BIBLE.md",
     "core/OPERATING_RULES.md", "workflow/END_TO_END_WORKFLOW.md",
-    "workflow/IMAGE_INTAKE_AND_VISUAL_MEMORY.md",
+    "workflow/IMAGE_INTAKE_AND_VISUAL_MEMORY.md", "workflow/VISUAL_INTELLIGENCE_LEARNING.md",
     "memory/PROJECT_STATE.md", "memory/visual/VISUAL_MEMORY.md",
     "platforms/claude/SKILL.md", "platforms/chatgpt/INSTRUCTIONS.md",
     "platforms/arena/INSTRUCTIONS.md", "templates/IMAGE_DECODE.md",
-    "templates/PUBLICATION_QA.md", "episodes/README.md",
+    "templates/PUBLICATION_QA.md", "templates/VISUAL_PROMPTS.md",
+    "templates/ANIMATION_PROMPTS.md", "episodes/README.md",
     "tools/decode_images.py",
 ]
 ADAPTERS = [
@@ -71,10 +72,45 @@ for rel in ADAPTERS:
         "independently", "american english", "tts",
         "netflix crime-documentary-inspired",
         "made by ai playbook", "core/operating_rules.md",
+        "visual_prompts.md", "animation_prompts.md",
+        "ready-to-paste", "standalone", "storytelling methods", "composition recipes", "visual quality", "decode & learn",
     ]:
         check(phrase in content, f"{rel} missing shared requirement: {phrase}")
     check("/decode batch" in content and "/decode" in content,
           f"{rel} missing explicit decode command conventions.")
+    check("/decode & learn" in content,
+          f"{rel} missing cross-reference visual learning command.")
+    check("animation" in content and "does not" in content,
+          f"{rel} missing animation-learning exclusion.")
+
+# Prompt-document contract must be enforced by the shared workflow and Channel Bible.
+workflow = read("workflow/END_TO_END_WORKFLOW.md").lower()
+bible = read("bible/CHANNEL_BIBLE.md").lower()
+for phrase in ["visual_prompts.md", "animation_prompts.md", "ready-to-paste", "standalone"]:
+    check(phrase in workflow, f"Workflow missing prompt-document requirement: {phrase}")
+    check(phrase in bible, f"Channel Bible missing prompt-document requirement: {phrase}")
+scenarios = read("tests/SCENARIO_TESTS.md").lower()
+check("s11 — visual prompt document" in scenarios, "Missing S11 visual prompt document scenario.")
+check("s12 — animation prompt document" in scenarios, "Missing S12 animation prompt document scenario.")
+check("s13 — visual intelligence batch learning" in scenarios, "Missing S13 visual intelligence batch-learning scenario.")
+check("s14 — visual intelligence retrieval and qc" in scenarios, "Missing S14 visual intelligence retrieval/QC scenario.")
+visual_memory = read("memory/visual/VISUAL_MEMORY.md").lower()
+for phrase in ["visual technique library", "storytelling technique library", "composition recipe library", "visual quality benchmarks", "learning status register"]:
+    check(phrase in visual_memory, f"Visual Memory missing learning shelf: {phrase}")
+decode_template = read("templates/IMAGE_DECODE.md").lower()
+for phrase in ["layer h — storytelling", "layer i — reusable techniques", "layer j — visual quality", "do not analyze animation"]:
+    check(phrase in decode_template, f"Image decode template missing: {phrase}")
+learning_protocol = read("workflow/VISUAL_INTELLIGENCE_LEARNING.md").lower()
+for phrase in ["cross-reference learning", "composition recipes", "visual quality benchmarks", "does not inspect, infer, store"]:
+    check(phrase in learning_protocol, f"Visual intelligence protocol missing: {phrase}")
+
+# Prompt templates must expose explicit copy-ready blocks and evidence safeguards.
+visual_template = read("templates/VISUAL_PROMPTS.md").lower()
+animation_template = read("templates/ANIMATION_PROMPTS.md").lower()
+for phrase in ["ready-to-paste image prompt", "narration-to-visual coverage map", "negative prompt", "evidence", "classification"]:
+    check(phrase in visual_template, f"Visual prompt template missing: {phrase}")
+for phrase in ["ready-to-paste animation prompt", "clip inventory", "timing map", "source composition lock", "documentary asmr"]:
+    check(phrase in animation_template, f"Animation prompt template missing: {phrase}")
 
 # Confirm repository-relative Markdown links resolve to existing files or folders.
 md_files = [p for p in ROOT.rglob("*.md") if ".git" not in p.parts]
