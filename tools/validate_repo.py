@@ -73,7 +73,7 @@ for rel in ADAPTERS:
         "netflix crime-documentary-inspired",
         "made by ai playbook", "core/operating_rules.md",
         "visual_prompts.md", "animation_prompts.md",
-        "ready-to-paste", "standalone", "storytelling techniques", "composition recipes", "visual quality", "decode & learn",
+        "ready-to-paste", "standalone", "storytelling methods", "composition recipes", "visual quality", "decode & learn",
     ]:
         check(phrase in content, f"{rel} missing shared requirement: {phrase}")
     check("/decode batch" in content and "/decode" in content,
@@ -101,7 +101,7 @@ decode_template = read("templates/IMAGE_DECODE.md").lower()
 for phrase in ["layer h — storytelling", "layer i — reusable techniques", "layer j — visual quality", "do not analyze animation"]:
     check(phrase in decode_template, f"Image decode template missing: {phrase}")
 learning_protocol = read("workflow/VISUAL_INTELLIGENCE_LEARNING.md").lower()
-for phrase in ["cross-reference learning", "composition recipes", "visual quality benchmarks", "does not analyze, infer, store"]:
+for phrase in ["cross-reference learning", "composition recipes", "visual quality benchmarks", "does not inspect, infer, store"]:
     check(phrase in learning_protocol, f"Visual intelligence protocol missing: {phrase}")
 
 # Prompt templates must expose explicit copy-ready blocks and evidence safeguards.
