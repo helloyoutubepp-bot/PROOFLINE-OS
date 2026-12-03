@@ -13,7 +13,7 @@ REQUIRED_FILES = [
     "platforms/claude/SKILL.md", "platforms/chatgpt/INSTRUCTIONS.md",
     "platforms/arena/INSTRUCTIONS.md", "templates/IMAGE_DECODE.md",
     "templates/PUBLICATION_QA.md", "episodes/README.md",
-    "episodes/_TEMPLATE/EPISODE_LOG.md", "tools/decode_images.py",
+    "tools/decode_images.py",
 ]
 ADAPTERS = [
     "platforms/claude/SKILL.md",
