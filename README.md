@@ -6,7 +6,7 @@
 
 **Evidence-led true-crime documentaries · Claude + ChatGPT + Arena Agent · Research to publication**
 
-[![Version](https://img.shields.io/badge/version-0.3.3-informational)](CHANGELOG.md)
+[![Version](https://img.shields.io/badge/version-0.3.4-informational)](CHANGELOG.md)
 [![Platforms](https://img.shields.io/badge/platforms-Claude%20%7C%20ChatGPT%20%7C%20Arena-blue)](#platform-adapters)
 [![Language](https://img.shields.io/badge/language-American%20English-lightgrey)](#channel-standards)
 
@@ -62,6 +62,8 @@ The full authority is `bible/CHANNEL_BIBLE.md`. Key approved standards include:
 PROOFLINE-OS/
 ├── README.md
 ├── CHANGELOG.md
+├── tests/
+│   └── SCENARIO_TESTS.md
 ├── bible/
 │   └── CHANNEL_BIBLE.md
 ├── core/
@@ -92,7 +94,8 @@ PROOFLINE-OS/
 │       ├── scripts/
 │       └── visuals/
 ├── tools/
-│   └── decode_images.py
+│   ├── decode_images.py
+│   └── validate_repo.py
 └── platforms/
     ├── arena/
     │   └── INSTRUCTIONS.md
@@ -110,7 +113,8 @@ PROOFLINE-OS/
 - **`templates/`** — structured records used during research, production, publication, learning, and image decoding.
 - **`memory/`** — current project state, known pipeline references, and next implementation actions; plus the single-file visual memory (`memory/visual/VISUAL_MEMORY.md`).
 - **`episodes/`** — per-episode production workspaces (research, evidence, scripts, visuals, animation, packaging, publication records, episode log); layout and stage mapping in `episodes/README.md`.
-- **`tools/`** — deterministic support scripts, starting with the Layer A image decoder (prints facts; writes nothing).
+- **`tools/`** — deterministic support scripts: the Layer A image decoder (prints facts; writes nothing) and the standard-library static repository validator.
+- **`tests/`** — cross-platform behavioral acceptance scenarios and a results log; target-platform runtime tests must be recorded separately.
 - **`platforms/`** — platform-specific entry points that direct each assistant to the shared standards.
 
 ## End-to-end production workflow
@@ -249,7 +253,7 @@ The approved Proofline Channel Bible records how those playbooks are applied to 
 
 ## Current project status
 
-This repository is at version **0.3.3**. Version 0.1.0 established the shared Channel Bible, core rules, production workflow, Claude and ChatGPT entry points, templates, and project-state file. Version 0.2.0 added the visual memory system: the image intake and decode protocol, the layered image decode template, the deterministic decoder tool (`tools/decode_images.py`), the visual memory file, and the initial workflow integration for image decoding and visual-beat memory; version 0.3.2 supersedes its automatic-intake behavior with explicit user authorization. Version 0.2.1 simplified the visual memory to a single file, per the user's direction: every decode is appended as a section in `memory/visual/VISUAL_MEMORY.md`, and the decoder tool prints Layer A facts without writing files. Version 0.2.2 restructured the decode schema for exhaustive observation (surface & texture, depth planes, full element inventory, color plates, composition & typography, evidence treatment) and made the visual memory the inspiration and ideation source for beat design. The pipeline was verified end-to-end on 2026-12-03 with a generated VOX-style paper-collage probe image. Version 0.3.0 adds the top-level `episodes/` workspace for per-episode production artifacts, with stage-level save instructions in the workflow. Version 0.3.1 corrected the five audit findings (stale protocol layer list, missing consolidated shelves, stale tool version stamp, step-12 wording, restored animation cross-link). Version 0.3.2 added the opt-in Visual Memory Authorization Gate: only explicitly selected references are decoded and saved as reusable visual design knowledge. Version 0.3.3 adds Arena Agent Mode as a third platform adapter, with the same central rules, research standards, Visual Memory authorization, case-selection hard gates, and eight pre-publication QA gates.
+This repository is at version **0.3.4**. Version 0.1.0 established the shared Channel Bible, core rules, production workflow, Claude and ChatGPT entry points, templates, and project-state file. Version 0.2.0 added the visual memory system: the image intake and decode protocol, the layered image decode template, the deterministic decoder tool (`tools/decode_images.py`), the visual memory file, and the initial workflow integration for image decoding and visual-beat memory; version 0.3.2 supersedes its automatic-intake behavior with explicit user authorization. Version 0.2.1 simplified the visual memory to a single file, per the user's direction: every decode is appended as a section in `memory/visual/VISUAL_MEMORY.md`, and the decoder tool prints Layer A facts without writing files. Version 0.2.2 restructured the decode schema for exhaustive observation (surface & texture, depth planes, full element inventory, color plates, composition & typography, evidence treatment) and made the visual memory the inspiration and ideation source for beat design. The pipeline was verified end-to-end on 2026-12-03 with a generated VOX-style paper-collage probe image. Version 0.3.0 adds the top-level `episodes/` workspace for per-episode production artifacts, with stage-level save instructions in the workflow. Version 0.3.1 corrected the five audit findings (stale protocol layer list, missing consolidated shelves, stale tool version stamp, step-12 wording, restored animation cross-link). Version 0.3.2 added the opt-in Visual Memory Authorization Gate: only explicitly selected references are decoded and saved as reusable visual design knowledge. Version 0.3.3 adds Arena Agent Mode as a third platform adapter, with the same central rules, research standards, Visual Memory authorization, case-selection hard gates, and eight pre-publication QA gates. Version 0.3.4 adds a standard-library static repository validator and a repeatable cross-platform behavioral scenario suite; actual Claude, ChatGPT, and Arena runtime tests remain separately recorded.
 
 The project-state file records two pipeline concepts from the Content Playbook:
 - “The Payroll Records That Hid $26 Million”
