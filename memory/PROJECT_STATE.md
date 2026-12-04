@@ -196,8 +196,8 @@ Repository: `helloyoutubepp-bot/PROOFLINE-OS`, default branch `main`. Repository
 - The seven-act Script Draft v1.2 is user-approved and SCRIPT LOCKED. Preserve the baseline; any correction requires a new documented version.
 - User has directed EP-002 into **production development** rather than leaving it in reserve. The script remains locked; production is constrained to an original-visual-first route. Rights and claim-level corroboration limitations remain explicit and must not be misrepresented as cleared.
 - The public-access research sprint is closed. Do not repeat broad research. Any further retrieval must be bounded to the named outstanding primary records in the episode's research closeout and greenlight reassessment.
-- No storyboard, image generation, recording, editing, production, publication, or PR merge is authorized. Script approval is not a case greenlight.
-- PR #9 latest static-integrity check passed (GitHub Actions run 47339078820); PR remains unmerged. Next gate: documented satisfaction of the remaining rights and independent-source requirements, or retain reserve / select a different case.
+- The earlier no-production instruction was superseded by the user's later direction to begin production development. Storyboard and original-visual development are active; publication and PR merge remain separately gated.
+- PR #9 latest static-integrity check passed (GitHub Actions run 47339078820); PR remains unmerged. Next gate: continue the original-visual production-development pipeline while preserving unresolved evidence and rights limitations; publication remains subject to all eight QA gates.
 
 
 ## EP-002 production-development update (2026-12-04)
