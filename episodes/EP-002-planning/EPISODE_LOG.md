@@ -204,3 +204,12 @@ Sources:
 - Attribution remains mandatory where applicable; credit alone is not permission. Preserve source images and use separate analytical overlays.
 - This approval does not clear any asset or greenlight production. Rights gate remains NOT MET; episode remains RESERVE — NOT GREENLIT.
 - Next action: identify exact candidate artworks/images and record source, creator/photographer, rights holder, intended use, attribution, and rights basis; continue independent claim corroboration. No script or production before separate greenlight.
+
+
+## Consolidated rights-screening closeout — 2026-12-04
+- Screened all 16 existing visual-ledger entries in one pass; see `visuals/ASSET_LEDGER.md` for item-by-item determination and source basis.
+- Government-authored U.S. text A001–A004 is conditionally usable as text only, excluding seals and third-party embedded content; global distribution requires territorial review.
+- Original Proofline graphics/illustrations A009/A014 are approved in principle; A010 only as visibly labelled reconstruction; A011 only after capture-specific review.
+- No third-party artwork, photo, sketch, museum image, news footage or court-exhibit image is cleared. A007 needs Elizabeth Williams permission or legally reviewed narrow fair use; A015 remains candidate only; A016 is excluded as historical evidence.
+- Rights gate remains NOT MET; current score remains 18/27; episode remains RESERVE — NOT GREENLIT.
+- Next phase: claim-level independent corroboration and primary-record retrieval, tracked in `research/NEXT_RESEARCH_SPRINT.md`. No script or production authorized.
