@@ -125,3 +125,7 @@ When authorized GitHub access is available:
 - Request approval before material changes to the Channel Bible or core rules.
 
 Without authorized write access, produce a patch or downloadable package and explain that the user must apply it.
+
+## Cross-platform command interface
+
+The canonical parameterized command grammar is commands/COMMAND_REGISTRY.md. Claude, ChatGPT, and Arena must interpret the same commands and episode parameters, use identical episode paths and workflow gates, and report tool limitations honestly. Commands are instruction conventions unless a platform separately provides native registration. Episode startup uses /episode get <id>; it verifies existing work or creates a dedicated episode branch from latest verified main and initializes the template workspace. It never greenlights a case or bypasses approvals.
