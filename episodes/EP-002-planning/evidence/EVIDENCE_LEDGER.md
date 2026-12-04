@@ -87,3 +87,22 @@ The De Sole opinion states that default judgments had been entered against Rosal
 4. Obtain the actual Orion Report, Ex. 292, especially KG-2614–15, plus underlying lab notes and James Martin testimony.
 5. Obtain the Dedalus Foundation correspondence, Rosales statements, and referenced deposition/testimony supporting the 2007–2009 chronology.
 6. Retrieve De Sole and Howard trial outcomes, settlements, dismissals, and any final judgments; do not treat summary-judgment rulings as trial verdicts.
+
+
+## Supplemental civil-case outcome findings — 2026-12-04 (third pass)
+
+### Howard action
+Contemporaneous reporting states that John Howard's action settled in December 2015, before the scheduled trial; the settlement terms were confidential. The October 9, 2015 De Sole / Howard opinion had scheduled trial for January 25, 2016. Treat Howard's settlement as a procedural resolution, not an admission of liability. The settlement agreement and docket dismissal filing have not yet been directly retrieved.
+- Sources: The Art Newspaper, 2015-12-03, https://www.theartnewspaper.com/2015/12/03/knoedler-gallery-settles-lawsuit-over-fake-willem-de-kooning ; De Sole / Howard opinion, https://law.justia.com/cases/federal/district-courts/new-york/nysdce/1%3A2012cv02313/394017/262/
+
+### De Sole action and mid-trial settlement
+Contemporaneous reporting states that Ann Freedman settled with the De Soles on February 7, 2016, and Knoedler / 8-31 Holdings settled shortly afterward, with the overall case settlement announced February 10, 2016. The settlement terms were not disclosed. The trial had proceeded for roughly two weeks, but ended before Freedman and Michael Hammer gave the anticipated testimony. Therefore, the central civil allegations about what gallery leadership knew were not resolved by a jury verdict. This must be reflected in any episode ending and any discussion of knowledge or culpability.
+- Sources: The Art Newspaper, 2016-02-08, https://www.theartnewspaper.com/2016/02/08/de-soles-reach-settlement-with-ann-freedmanbut-knoedler-case-could-still-go-on ; The Art Newspaper, 2016-02-10, https://www.theartnewspaper.com/2016/02/10/settlement-reached-with-both-parties-in-knoedler-case ; Art Newspaper post-trial coverage, 2016-03-01, https://www.theartnewspaper.com/2016/03/01/parties-settle-in-knoedler-case-as-court-hears-fakes-helped-keep-business-afloat
+
+### De Sole default judgment against Rosales and Jose Carlos Bergantinos Diaz
+The September 28, 2016 court order (Doc. 473) adopted the magistrate judge's July 21, 2016 report and recommendation and directed entry of judgment against Rosales and Carlos Bergantinos Diaz, jointly and severally, for $24.9 million plus prejudgment interest on $8.3 million at 9% from December 17, 2004. The order states that defaults had previously been entered against these two defendants and that the only remaining claims were against them. This is a civil default judgment, not a criminal conviction and not a finding against the settled defendants. The report and recommendation (Doc. 471), damages calculation, and proof of collection remain to be examined.
+- Primary court order: https://docs.justia.com/cases/federal/district-courts/new-york/nysdce/1%3A2012cv02313/394017/473
+- Docket listing: https://dockets.justia.com/docket/new-york/nysdce/1%3A2012cv02313/394017
+
+### New story/legal guardrail
+The two civil cases provide a revealing but incomplete accountability arc: Howard settled before trial; the De Sole trial ended in settlements before key defense testimony and without a jury verdict on the central knowledge dispute; the later damages judgment in De Sole was entered against Rosales and Carlos Bergantinos Diaz after defaults. Never narrate confidential settlements as admissions, and never describe the $24.9m civil judgment, $33.2m criminal money judgment, or $81m criminal restitution order as amounts actually collected without separate payment/recovery records.
