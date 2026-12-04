@@ -1,7 +1,7 @@
 # PROOFLINE OS — Project State
 
 **As of:** 2026-12-04  
-**Implementation version:** 0.3.9
+**Implementation version:** 0.4.0
 
 ## Project
 Build a cross-platform Proofline production Skill for Claude, ChatGPT, and Arena Agent. GitHub is intended to be the persistent source of truth for channel standards, episode history, analytics, production state, and learning.
@@ -10,6 +10,7 @@ Build a cross-platform Proofline production Skill for Claude, ChatGPT, and Arena
 Implementation. Channel Bible interview is closed. Do not restart it or ask the user to repeat approved decisions.
 
 ## Completed in this package
+- **0.4.0:** added commands/COMMAND_REGISTRY.md, a parameterized command interface shared by Claude, ChatGPT, and Arena. /episode get <id> resolves any episode ID, verifies existing work, or initializes a dedicated episode branch and template workspace from latest verified main; it does not greenlight the case. Added shared command families, execution classes, approval boundaries, capability fallbacks, and response contract; synchronized all adapters, tests, README, Operating Rules, episode guidance, changelog, and validator.
 - **0.3.9:** established the mandatory cross-platform Git workflow in `core/GIT_WORKFLOW.md`: focused OS branches, dedicated episode branches, Conventional Commits, milestone checkpoint commits, PR review, explicit merge approval, and safe synchronization of active episode branches. Synchronized README, Operating Rules, episode guidance, all three platform adapters, changelog, scenario tests, and static validation. Existing branches were preserved; GitHub branch-protection settings were not changed.
 - Consolidated approved Channel Bible.
 - Platform-neutral operating rules.
