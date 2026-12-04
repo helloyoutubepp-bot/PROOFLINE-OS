@@ -204,3 +204,12 @@ Continue public-source retrieval without asking the user to download records; id
 - This is one claim only; C001–C003 and C005–C009 remain partial, disputed, or allegation-only as detailed in the matrix. Multiple reports of the same testimony and court opinions quoting the same exhibit do not count as independent corroboration.
 - Episode-wide two-independent-sources gate remains NOT MET. Score remains 18/27; rights gate remains NOT MET; EP-002 remains RESERVE — NOT GREENLIT.
 - Next retrieval targets: Criminal Dkt. 23/43/67; Orion Ex. 292 and lab notes; Jan. 25, 2009 Carmean fax and witness transcripts; full IFAR report; De Sole D.I. 177 Exs. B–I and Dkt. 236 materials; final criminal dispositions for Qian/Bergantinos.
+
+
+## Final public-access research sprint closeout — 2026-12-04
+- Completed one consolidated search/inspection pass across the accessible Rosales criminal docket index, original 2014 indictment, De Sole Docs. 117/262, and contemporaneous reporting.
+- Created `research/RESEARCH_SPRINT_CLOSEOUT.md`; updated `research/CLAIM_CORROBORATION_MATRIX.md`, `research/NEXT_RESEARCH_SPRINT.md`, `research/GREENLIGHT_REASSESSMENT.md`, and `evidence/EVIDENCE_LEDGER.md`.
+- New narrow verifications: C001 plea event/all nine counts; C008 distinct $33.2m money judgment and $81m restitution order; C009 sentence outcome. C004 remains narrowly verified. C006 is verified only as a charging event.
+- C002/C003/C005/C007 remain partial. Original plea/judgment/restitution files, Orion report/lab records, Carmean fax/transcripts, IFAR report, De Sole docket exhibits, and final 14 Cr. 217 dispositions remain inaccessible and are not represented as inspected.
+- Sprint closed at current public-access boundary. Episode-wide two-independent-sources gate and exact-asset rights gate remain NOT MET. Score 18/27; EP-002 RESERVE — NOT GREENLIT.
+- No scriptwriting, storyboard, image generation, production, publication, or merge to main authorized. Resume only on acquisition of missing primary records or new reliable independent evidence.
