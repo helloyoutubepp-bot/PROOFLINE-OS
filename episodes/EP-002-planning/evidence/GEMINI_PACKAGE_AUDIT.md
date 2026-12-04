@@ -1,126 +1,153 @@
 # EP-002 — Gemini Research Package Audit
 
 **Audit date:** 2026-12-04  
-**Package received:** Pasted text report titled “PROOFLINE — EP-002: Primary-Source Document Retrieval & Verification Package”  
-**Audit status:** TEXT REPORT REVIEWED; ORIGINAL DOCUMENT PACKAGE NOT RECEIVED  
+**Package received:** Gemini retrieval-status notes (7 Markdown files) and `master_document_index.csv`  
+**Audit status:** RETRIEVAL MANIFEST REVIEWED; ORIGINAL DOCUMENT ARCHIVE NOT RECEIVED  
 **Episode status:** RESERVE — NOT GREENLIT
 
 ## 1. Scope and limits
 
-The material available in this conversation is the pasted research report only. The report refers to a companion `EP002_PRIMARY_SOURCES.zip` archive and a separate `EP002_Master_Document_Index.csv`, but neither binary file was attached in the received material. No source PDFs, docket exhibits, transcript files, source manifests, or SHA-256 hashes were supplied for direct inspection.
+The user supplied seven retrieval-status Markdown files and a CSV index. The ZIP archive / underlying source-document bundle described by Gemini was not included. The CSV is a retrieval manifest, not a substitute for the PDFs, docket attachments, exhibits, or transcripts it lists.
 
-Accordingly:
-- This audit evaluates the report's internal consistency and checks selected legal/procedural statements against accessible court-opinion reproductions and docket listings.
-- It does **not** certify that Gemini downloaded, opened, or inspected the original docket documents listed as retrieved.
-- A docket entry, a court opinion quoting an exhibit, and the underlying exhibit are different evidence objects.
-- No new underlying criminal docket document, Crowell exhibit, Orion report, fax, or trial transcript is upgraded to **RETRIEVED AND INSPECTED** by this pasted report alone.
+This audit:
+- reviews the supplied retrieval statuses and index;
+- checks accessible source documents for selected procedural points;
+- distinguishes Gemini-reported retrieval from files directly present in this conversation;
+- does not certify that every source listed as retrieved was independently downloaded and hashed in this intake.
 
-## 2. Findings that are useful and provisionally supported
+## 2. Retrieval inventory
 
-1. **Rosales plea:** The report identifies the September 16, 2013 plea proceeding and correctly treats the plea allocution as the primary record for Rosales's admissions. The full transcript (Dkt. 23) was not included, so only the passages reproduced or quoted in later court opinions can be treated as inspected through those opinions.
-2. **Criminal money obligations:** The report correctly separates the 2014 $33.2 million consent forfeiture/money judgment from the 2017 $81 million restitution order. Neither amount establishes collection or payment. The attached forfeiture property list and restitution-victim schedule remain unavailable in the supplied package.
-3. **De Sole damages:** The report's distinction between the $8.3 million underlying loss, $24.9 million civil RICO treble damages, and 9% prejudgment interest calculated on the original $8.3 million is consistent with the July 21, 2016 R&R and September 28, 2016 adopting order.
-4. **Default posture:** The report recognizes that Rosales and Jose Carlos Bergantinos Diaz defaulted in the De Sole civil action and that the damages inquest relied on plaintiffs' written submissions. Default admits well-pleaded liability allegations against defaulting defendants, not the amount of damages.
-5. **Forensic evidence:** The report appropriately states that the Orion draft report itself, its lab notes/data, and complete expert testimony were not directly obtained. The technical account remains a judicial-opinion summary of a cited exhibit, not direct inspection of the expert report.
-6. **Carmean fax:** The report labels the Jan. 25, 2009 fax account as secondary reporting and acknowledges that the fax and complete testimony are unavailable. It must remain attributed testimony/reporting, not an established finding of tampering.
-7. **No collection claim:** The report explicitly says it found no proof of collection or payment for the criminal forfeiture/restitution obligations. Keep that limitation.
+The CSV contains **35 rows**, with these statuses:
 
-## 3. Corrections and unresolved conflicts
+| Retrieval status | Rows |
+|---|---:|
+| RETRIEVED AND INSPECTED | 8 |
+| RETRIEVED — PARTIAL | 1 |
+| LOCATED — NOT ACCESSIBLE | 24 |
+| NOT LOCATED | 2 |
+| **Total** | **35** |
 
-### A. Michael Hammer — material procedural inconsistency
+The source-index README says “29 tracked primary/secondary records.” That count does not match the 35 CSV rows. The difference may reflect a different counting convention for parent docket entries versus attachments/exhibits, but the manifest does not define it. Keep the exact CSV count (35 rows) and flag the README count for clarification; do not describe the index as 29 rows.
 
-The package gives two incompatible descriptions:
-- In its civil-outcome section it says Hammer “won SJ on personal claims.”
-- In other passages it says the claims against Hammer were settled in February 2016, and its matrix says “Hammer won SJ on personal claims; 8-31/Knoedler settled.”
+### Reported retrieved and inspected (8 rows)
+- DOJ SDNY press release, Sept. 16, 2013.
+- DOJ SDNY press release, Apr. 21, 2014.
+- De Sole Dkt. 117 (2013).
+- De Sole Dkt. 262 (2015).
+- Hilti Dkt. 253 (2019).
+- De Sole Dkt. 443 (2016).
+- De Sole Dkt. 471 (2016).
+- De Sole Dkt. 473 (2016).
 
-The October 9, 2015 De Sole/Howard summary-judgment opinion states that Hammer was entitled to summary judgment on the substantive RICO and RICO-conspiracy claims, aiding-and-abetting-fraud claims, and fraud-conspiracy claims; it also states that summary judgment had been granted to Hammer and Andrade as to all claims against them (Doc. 262, discussion around pp. 56–64 and 73). The July 21, 2016 R&R separately says that plaintiffs settled claims against Freedman, Knoedler, 8-31 Holdings, **and Michael Hammer**, citing D.I. 443. The September 28, 2016 adopting order says only Rosales and Diaz remained when the damages inquest was decided.
+These are statuses reported by Gemini in the supplied index. In this intake, the full binary files were not uploaded. Independently accessible text/PDF copies of Dkts. 262, 443 and 473 were checked through their listed public mirrors; Dkt. 473's three-page PDF was opened and inspected in the browser. Dkt. 471 has a direct CourtListener RECAP PDF URL in the supplied index, which resolves the earlier URL/provenance ambiguity in Gemini's report, but its PDF binary was not attached here and the attempted direct browser open returned an internal retrieval error. The RECAP link and reported status should be preserved; the PDF itself still needs to be included in the project archive and hashed.
 
-**Disposition:** Do not publish a simplified “Hammer settled” or “Hammer was cleared” statement yet. Retrieve and compare D.I. 261, Doc. 262, D.I. 431, D.I. 443, and the full Doc. 471 text. Record the apparent discrepancy explicitly until the exact claim scope and procedural sequence are reconciled. A settlement must not be described as an admission.
+### Reported partial retrieval (1 row)
+- De Sole Dkt. 260 — only snippets / footnote 1, per the CSV.
 
-### B. Dkt. 473 is an adopting order, not itself proof that a separate judgment was entered
+### Located but not accessible (24 rows)
+- Rosales criminal case Dkts. 23, 26, 33, 43, 59, 61, 62 and 67.
+- De Sole Dkts. 118, 157 and 164.
+- De Sole Dkt. 177 plus Exhibits B–I (nine CSV rows).
+- De Sole Dkt. 236, Ex. 292 (Orion draft report).
+- De Sole trial transcripts Dkts. 400–442.
+- De Sole Dkt. 236 deposition exhibits 5, 8 and 15.
+- Howard case Dkts. 224, 228 and dismissal material.
 
-The report labels Dkt. 473 “Final Judgment.” The accessible text identifies it as an **ORDER** adopting the R&R and directing the Clerk to enter judgment against Rosales and Diaz for $24.9 million plus the specified prejudgment interest. Unless the separate judgment docket entry is located and inspected, narrate this as the court's adopting order/directive and identify the resulting judgment entry separately. Do not imply Dkt. 473 itself is the separate judgment instrument.
+These entries are located by docket text or index reference but their source PDFs/exhibits are PACER-gated or otherwise not supplied. A court opinion quoting an exhibit is not the same as direct inspection of the exhibit.
 
-### C. Provenance chronology improperly upgrades some allegations into flat facts
+### Not located (2 rows)
+- Jan. 25, 2009 Carmean-to-Martin fax (exact docket/exhibit number not verified).
+- Orion lab notes / final or revised report.
 
-The chronology states as fact that Jose Carlos Bergantinos Diaz recruited Pei-Shen Qian and that Qian painted 60+ works for payments from Rosales and the brothers. The package's own actor matrix correctly says the Qian/Bergantinos criminal charges are indictment allegations and that those defendants were not tried in the United States in the records reviewed. The chronology must therefore use attributed language such as “the 2014 indictment alleged…” unless a final adjudication or other directly inspected primary evidence supports a stronger statement.
+## 3. Important procedural clarification — Michael Hammer
 
-The chronology also says Rosales “switches advisor to David Herbert (d. 1995)” in 2003. That wording is misleading: Herbert was deceased by then. The story in the case record concerns a claimed provenance/ownership route involving David Herbert, not an actual contemporary advisor relationship. Rewrite as a provenance claim attributed to Rosales or the gallery's representations, with exact source/date.
+The earlier audit characterized Hammer's summary-judgment disposition and later settlement as a material unresolved contradiction. That characterization was too strong and is corrected here.
 
-### D. “Primary-source grounded” overstates the provenance chronology
+The accessible October 9, 2015 Doc. 262 says Hammer was entitled to summary judgment on the substantive RICO and RICO-conspiracy claims, aiding-and-abetting-fraud claims, and fraud-conspiracy claims. It also describes the court's grant of summary judgment to Hammer and Andrade as to all claims then before it.
 
-The chronology is largely reconstructed from judicial opinions and pleadings, including Doc. 262 and Doc. 471. Those are valuable judicial records, but many passages summarize party submissions, deposition testimony, or allegations. A judicial opinion does not turn every underlying assertion into an adjudicated fact. Each chronology row needs a source-type label:
+The supplied index identifies De Sole Dkt. 443 as a two-page “Order and Joint Stipulation of Dismissal.” The accessible full text says that plaintiffs and Knoedler, 8-31 Holdings, and Michael Hammer had agreed to settle under a Feb. 9, 2016 settlement agreement provided to the court in camera, and that **all claims against Knoedler, 8-31, and Hammer were voluntarily dismissed with prejudice**. The settlement terms are confidential. Doc. 471 subsequently describes the claims against Hammer among those settled. Doc. 473 confirms that only Rosales and Jose Carlos Bergantinos Diaz remained for the damages inquest.
+
+**Correct narration of procedural sequence:** The court granted Hammer summary judgment on the specified claims in the October 2015 summary-judgment ruling; in February 2016, the De Sole action's claims against Hammer (as well as Knoedler and 8-31) were also dismissed with prejudice pursuant to a confidential settlement. Do not imply that the settlement was an admission, and do not erase the earlier summary-judgment rulings. The exact relationship between the summary-judgment disposition and settlement should be described as procedural sequence, not as evidence of culpability.
+
+Sources:
+- Doc. 262: https://law.justia.com/cases/federal/district-courts/new-york/nysdce/1%3A2012cv02313/394017/262/
+- Doc. 443 mirror: https://www.scribd.com/doc/298903882/Court-Order-in-Settlement-of-Rothko-Case-vs-Knoedler-Hammer
+- Doc. 473: https://cases.justia.com/federal/district-courts/new-york/nysdce/1:2012cv02313/394017/473/0.pdf
+
+## 4. Other substantive cautions
+
+### A. Dkt. 473 and the separate judgment instrument
+Dkt. 473 is an **ORDER** adopting the R&R and directing the Clerk to enter judgment against Rosales and Carlos Bergantinos Diaz for $24.9 million plus prejudgment interest on $8.3 million at 9% per annum from Dec. 17, 2004 to entry of judgment. It is not itself labeled a separate judgment instrument. The CSV does not list the separate judgment entry. Until that entry is retrieved, describe Dkt. 473 as the adopting order and directive to enter judgment. Do not say the amount was collected or paid.
+
+### B. Provenance chronology must not convert allegations into facts
+The chronology states as fact that Jose Carlos Bergantinos Diaz recruited Pei-Shen Qian and that Qian painted 60+ works for payments from Rosales and the brothers. The supplied package's actor matrix correctly treats the 2014 criminal charges as indictment allegations. Use attributed language such as “the 2014 indictment alleged…” unless a final adjudication or other directly inspected primary evidence supports a stronger statement.
+
+The chronology also says Rosales “switches advisor to David Herbert (d. 1995)” in 2003. That wording is misleading because Herbert was deceased by then. Describe only a claimed provenance/ownership route involving Herbert, attributed to the relevant representation and dated source.
+
+### C. “Primary-source grounded” overstates the provenance chronology
+Docs. 262 and 471 are judicial records, but many passages summarize party submissions, deposition testimony, pleadings, or evidence viewed under procedural standards. Each chronology entry needs a source-type label:
 - guilty-plea admission;
 - criminal indictment allegation;
-- civil complaint allegation deemed admitted only against defaulting defendants;
+- civil complaint allegation deemed admitted against a defaulting defendant;
 - undisputed Rule 56.1 fact / admission;
 - contested summary-judgment evidence or inference;
 - expert report/testimony;
 - secondary reporting;
 - unknown.
 
-### E. Doc. 471 provenance is not established by the pasted report
+### D. Criminal transcript entries 59, 61 and 62
+The CSV describes Dkt. 62 as a notice of filing of an official transcript for a Jan. 3, 2017 proceeding, while other entries relate to the Jan. 31, 2017 sentencing. Do not bundle Dkts. 59, 61 and 62 as one transcript. Obtain each docket entry and PDF and reconcile proceeding date, filing date, and transcript coverage.
 
-The report says Doc. 471 was personally retrieved and inspected as a “CourtListener RECAP PDF,” while the earlier working ledger described a searchable reproduction and stated that the official ECF/PACER PDF remained outstanding. The pasted package supplies no direct file, exact RECAP URL, PDF metadata, or hash to resolve this. Keep provenance as **REPORTED BY GEMINI — NOT INDEPENDENTLY VERIFIED IN THIS INTAKE** until the actual PDF is supplied and checked.
+### E. Orion report and Carmean fax
+The CSV confirms Dkt. 236 Ex. 292 is PACER-gated and the fax is not located. The forensic account remains a judicial-opinion summary of the cited draft report plus secondary reporting of James Martin's trial testimony. Do not describe the fax as directly inspected or assert that it proves intentional alteration. The complete Orion report, lab notes/data, fax, and relevant testimony remain outstanding.
 
-### F. Dkt. 59 / 61 / 62 transcript metadata needs reconciliation
+### F. Money obligations
+Keep the criminal $33.2 million forfeiture and $81 million restitution order separate from the De Sole civil $24.9 million RICO judgment plus prejudgment interest. The supplied manifest does not establish collection or payment of any of these amounts. The victim schedule and forfeiture property schedule are PACER-gated.
 
-The report identifies Dkts. 59 and 61 as January 31, 2017 sentencing transcript entries, but identifies Dkt. 62 as a January 3, 2017 transcript notice/entry. Do not describe Dkts. 59–62 collectively as one sentencing transcript or infer the number of transcript parts. Obtain the docket text and PDFs for each entry and reconcile proceeding date, filing date, and transcript coverage.
+## 5. Evidence-status decisions after this intake
 
-### G. Exact Carmean-fax wording is not primary-source verified
-
-The quoted wording about edits to the Orion draft is based on secondary accounts of James Martin's trial testimony. Until the fax and transcript are obtained, quote only if clearly attributed to the named reporter's account; otherwise paraphrase cautiously. The Center for Art Law recap reportedly notes differences between Carmean's account and Martin/Flan accounts, which must remain visible in any treatment.
-
-## 4. Evidence-status decisions
-
-| Material | Status after this intake | Reason |
-|---|---|---|
-| Gemini report text | RECEIVED AND REVIEWED | Pasted text only |
-| `EP002_PRIMARY_SOURCES.zip` | NOT RECEIVED | Mentioned in report, not attached |
-| `EP002_Master_Document_Index.csv` | NOT RECEIVED | Mentioned in report, not attached |
-| Rosales Dkts. 23, 26, 33, 43, 59, 61, 62, 67 | NOT DIRECTLY INSPECTED IN THIS INTAKE | Docket-text descriptions / quotations only; original files absent |
-| De Sole Dkt. 177 and Exhibits B–I | NOT DIRECTLY INSPECTED IN THIS INTAKE | Quoted/referred to by Doc. 471; originals absent |
-| Orion Dkt. 236 Ex. 292 | NOT DIRECTLY INSPECTED | Judicial opinion summary only |
-| Jan. 25, 2009 Carmean fax | NOT LOCATED / NOT RECEIVED | Secondary reporting only |
-| Trial transcripts Dkts. 400–442 | NOT RECEIVED | Secondary reporting only |
-| Doc. 262 | PREVIOUSLY REVIEWED AS COURT-OPINION REPRODUCTION | Not the underlying exhibits it cites |
-| Doc. 471 | PROVENANCE NEEDS RECONCILIATION | Gemini reports RECAP PDF; prior ledger says searchable reproduction |
-| Doc. 473 | COURT-OPINION/ORDER TEXT REVIEWED | It directs entry of judgment; separate judgment instrument not established here |
-
-## 5. Source checks used in this audit
-
-- De Sole Doc. 262, *De Sole v. Knoedler Gallery*, 139 F. Supp. 3d 618 (S.D.N.Y. 2015): https://law.justia.com/cases/federal/district-courts/new-york/nysdce/1%3A2012cv02313/394017/262/
-  - Relevant passages: case posture and 32 paintings at opening; Hammer summary-judgment rulings around the RICO, aiding/abetting, and conspiracy sections; court's summary-judgment standard.
-- De Sole Doc. 471, *De Sole v. Knoedler Gallery*, 2016 WL 5417880 (S.D.N.Y. July 21, 2016), searchable reproduction: https://app.midpage.ai/document/de-sole-v-knoedler-gallery-1000018946983
-  - Relevant passages: Introduction; parties resolved except Rosales and Diaz; Andrade summary judgment; settlement reference to Freedman, Knoedler, 8-31, and Hammer; default and damages-inquest posture.
-- De Sole Doc. 473, adopting order, Sept. 28, 2016: https://docs.justia.com/cases/federal/district-courts/new-york/nysdce/1%3A2012cv02313/394017/473
-  - Relevant passages: adopts R&R and directs Clerk to enter $24.9m judgment plus interest.
-- De Sole docket listing: https://dockets.justia.com/docket/new-york/nysdce/1%3A2012cv02313/394017
-- Howard docket listing: https://dockets.justia.com/docket/new-york/nysdce/1%3A2012cv05263/398952
+| Material | Status |
+|---|---|
+| Seven retrieval-status Markdown files | RECEIVED AND REVIEWED |
+| `master_document_index.csv` | RECEIVED AND REVIEWED (35 rows) |
+| Full Gemini ZIP / original source bundle | NOT RECEIVED |
+| Rosales Dkts. 23, 26, 33, 43, 59, 61, 62, 67 | LOCATED — NOT ACCESSIBLE per Gemini index |
+| De Sole Dkt. 177 and Exhibits B–I | LOCATED — NOT ACCESSIBLE per Gemini index |
+| Orion Dkt. 236 Ex. 292 | LOCATED — NOT ACCESSIBLE per Gemini index |
+| Jan. 25, 2009 Carmean fax | NOT LOCATED |
+| Trial transcripts Dkts. 400–442 | LOCATED — NOT ACCESSIBLE per Gemini index |
+| Doc. 262 | Gemini reports retrieved/inspected; public text independently opened here |
+| Doc. 443 | Gemini reports retrieved/inspected; full two-page mirror text inspected here |
+| Doc. 471 | Gemini reports retrieved/inspected; direct RECAP PDF URL supplied; binary not attached and direct browser retrieval failed in this intake |
+| Doc. 473 | Gemini reports retrieved/inspected; three-page PDF independently opened here |
+| Separate judgment entry following Doc. 473 | NOT LISTED / NOT VERIFIED |
 
 ## 6. Research gate reassessment
 
-**Research completeness:** INCOMPLETE — current accessible-source pass may be closed, but primary retrieval blockers remain.
+**Retrieval mapping:** IMPROVED. The 35-row index gives a useful document-by-document retrieval map, including exact PACER blockers and direct public links for key court opinions.
 
-**Claim corroboration:** NOT PASSED. The two-independent-source test is not met for multiple central claims; multiple reports of the same testimony are not independent primary corroboration.
+**Primary-source completeness:** NOT PASSED. The key criminal docket PDFs, Crowell Declaration/exhibits, Orion report, trial transcripts and lab records remain unavailable in the supplied files.
 
-**Procedural/legal posture:** PARTIAL. The Rosales plea, civil default posture, Andrade summary judgment, and De Sole damages order are mapped, but the Hammer discrepancy and separate judgment instrument require resolution.
+**Claim corroboration:** NOT PASSED. Multiple central claims still lack two genuinely independent sources; multiple reports of the same testimony are not independent primary corroboration.
 
-**Forensic evidence:** NOT PASSED. Orion Ex. 292, lab records, fax, and complete expert testimony are not in hand.
+**Procedural/legal posture:** IMPROVED, PARTIAL. The Hammer sequence is now reconcilable at a high level; the separate judgment entry after Doc. 473 and other primary records remain to be checked.
 
-**Rights clearance:** NOT PASSED. This package contains no asset-specific licenses, permissions, public-domain determinations, or fair-use analyses. Credits do not substitute for a defensible legal basis.
+**Forensic evidence:** NOT PASSED. Orion Ex. 292, lab records, fax and complete expert testimony are not in hand.
+
+**Rights clearance:** NOT PASSED. The supplied package contains no asset-specific licenses, permissions, public-domain determinations, or fair-use analyses. Credits do not substitute for a defensible legal basis.
 
 **EP-002 decision:** REMAINS RESERVE — NOT GREENLIT. No scriptwriting, storyboard, production, PR, release, or merge to `main` is authorized by this intake.
 
 ## 7. Required next intake
 
-1. Upload the actual ZIP archive and CSV that Gemini says it created.
-2. Upload the PDFs for Docs. 23, 26, 33, 43, 59, 61, 62, and 67, including the restitution schedule and forfeiture property schedule.
-3. Upload De Sole D.I. 177 with Exhibits B–I, D.I. 236 Ex. 292, Docs. 471 and 473 in the claimed original/RECAP form, D.I. 443, and the separate judgment entry if any.
-4. Upload the Jan. 25, 2009 fax and relevant Martin/Carmean/Flan transcripts if obtained.
-5. Verify document provenance, docket number, filing date, pagination, completeness, and SHA-256 for each file before promoting any item to directly inspected evidence.
-6. Reconcile Hammer's summary-judgment and settlement descriptions and correct the provenance chronology's allegation/fact labels.
-7. Reassess the claim matrix and episode hard gates only after the original documents are inspected.
+1. Upload Gemini's actual ZIP archive / source-document bundle if available. The seven README files and CSV are not the source PDFs.
+2. Prioritize the accessible full PDFs for Docs. 117, 262, 443, 471 and 473, plus Hilti Doc. 253, into the episode's evidence archive; preserve exact source URLs and compute SHA-256 locally.
+3. Obtain Rosales criminal Docs. 23, 26, 33, 43, 59, 61, 62 and 67, including restitution and forfeiture schedules.
+4. Obtain De Sole Dkt. 177 with Exhibits B–I, Dkt. 236 Ex. 292, the separate judgment entry after Doc. 473, and relevant trial/deposition transcripts.
+5. Reconcile the CSV's 35 data rows with the README's “29 tracked records” count and define the counting convention.
+6. Keep the Jan. 25, 2009 fax and Orion lab notes/final report marked NOT LOCATED until the exact documents are obtained.
+7. Verify docket number, filing date, pagination, completeness, and SHA-256 for each original file before promoting it to directly inspected evidence.
+8. Reassess the claim matrix and episode hard gates only after the primary documents and asset-rights records are inspected.
 
 ---
-**Audit conclusion:** Gemini has produced a useful retrieval report and research map, not the underlying evidence package described in its own report. Preserve the distinctions above; do not upgrade the research or greenlight status based on the report alone.
+**Audit conclusion:** The new files materially improve the retrieval map and resolve the earlier Hammer-status concern at the procedural-sequence level. They do not contain the full source-document archive. EP-002 remains RESERVE — NOT GREENLIT.
