@@ -106,3 +106,28 @@ The September 28, 2016 court order (Doc. 473) adopted the magistrate judge's Jul
 
 ### New story/legal guardrail
 The two civil cases provide a revealing but incomplete accountability arc: Howard settled before trial; the De Sole trial ended in settlements before key defense testimony and without a jury verdict on the central knowledge dispute; the later damages judgment in De Sole was entered against Rosales and Carlos Bergantinos Diaz after defaults. Never narrate confidential settlements as admissions, and never describe the $24.9m civil judgment, $33.2m criminal money judgment, or $81m criminal restitution order as amounts actually collected without separate payment/recovery records.
+
+
+## Supplemental Orion testimony and Doc. 471 identity check — 2026-12-04 (fourth pass)
+
+### Orion report: courtroom testimony adds a second layer
+The October 9, 2015 De Sole / Howard opinion identifies Orion's October 2008 draft report as De Sole Dkt. 236, Ex. 292 and quotes its material findings. A February 5, 2016 Art Newspaper report from the De Sole trial adds a separate, contemporaneous account of James Martin's sworn testimony:
+- Martin testified that on January 25, 2009, E.A. Carmean, then heading Knoedler's research, faxed him a marked-up report with requested deletions before a meeting with the Dedalus Foundation.
+- The requested edits reportedly included removing the broad conclusion that analysis was inconsistent with a 1950s creation date, deleting references to two red pigments not used until the 1960s and electric-sander abrasions, and adding that no conclusions could yet be drawn.
+- Martin testified that he refused to remove what he considered the most relevant conclusions.
+- Martin also testified about examining 15 other Rosales works, including the De Sole Rothko; the article reports that some anomalies were visible without specialist forensic instruments.
+Source: Laura Gilbert, The Art Newspaper, 2016-02-05, https://www.theartnewspaper.com/2016/02/05/knoedler-asked-forensic-conservator-to-revise-negative-report (accessible mirror: https://production.tan-mgmt.co.uk/2016/02/05/knoedler-asked-forensic-conservator-to-revise-negative-report).
+
+**Evidence classification:** contemporaneous secondary reporting of live courtroom testimony. It is not the trial transcript, the original marked-up fax, or the complete Orion report. Obtain the trial transcript, Carmean fax, report versions, and Martin's underlying workpapers before treating the account as independently established. Attribute this carefully: “Martin testified that…” Do not state as an adjudicated finding that the gallery ordered falsification or that Carmean's request was fraudulent. Context and response from the defendants should be checked in the complete trial record.
+
+### Doc. 471 — case identity confirmed; report itself still not retrieved
+The De Sole docket page identifies Filing 473 as the district judge's order adopting Magistrate Judge Henry Pitman's July 21, 2016 Report and Recommendation at **De Sole Dkt. No. 471**. The order says no party objected, the court reviewed the R&R for clear error, and it adopted the damages recommendation. This confirms that Doc. 471 is in **De Sole v. Knoedler, No. 12 Civ. 2313**, not an unrelated case. The actual 29-page R&R remains uninspected; attempts to access the document directly through the available public retrieval route failed.
+- Docket page: https://dockets.justia.com/docket/new-york/nysdce/1%3A2012cv02313/394017
+- Adopting order (Doc. 473): https://docs.justia.com/cases/federal/district-courts/new-york/nysdce/1%3A2012cv02313/394017/473
+- Docket entry text says recommendation: $24.9m under 18 U.S.C. § 1964(c), plus prejudgment interest on $8.3m at 9% from Dec. 17, 2004. The adopting order is accessible; the detailed R&R calculation and evidentiary basis are not.
+
+### Updated source hierarchy / next retrieval
+1. Obtain Doc. 471 itself through PACER/RECAP or court clerk. Check the damages model, loss theory, proof relied on, offsets, and whether it discusses any amounts paid or recovered.
+2. Obtain the January 25, 2009 Carmean fax, all versions of the Orion report (including the October 2008 draft and any revised version), and Martin's trial transcript.
+3. Obtain the trial transcript covering Martin's testimony and Carmean's testimony, then compare each witness's account and cross-examination.
+4. Preserve distinction between the De Sole court's summary of the draft report, Martin's reported testimony about proposed edits, and any ultimate judicial finding. None should be substituted for the other.
