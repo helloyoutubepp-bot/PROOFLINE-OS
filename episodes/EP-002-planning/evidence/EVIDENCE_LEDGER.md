@@ -196,3 +196,44 @@ Request the official Doc. 471 and Crowell Declaration (D.I. 177) exhibits:
 - Ex. H: Knoedler answer to the Second Amended Complaint, dated Mar. 3, 2014, ¶ 88.
 - Ex. I: Lake-Ewald appraisal declaration and report (Apr. 16, 2014).
 Also request the Second Amended Complaint (D.I. 118), default orders (D.I. 157 and 164), and Doc. 473 adopting order. The report itself provides a precise map for these records.
+
+
+## Research-phase closeout — 2026-12-04
+
+**Disposition: research review closed at the current-access boundary; evidence and rights hard gates remain OPEN. This is not a greenlight.** The following additional primary-record review was completed in this pass.
+
+### Doc. 471 — full searchable text reviewed; official ECF copy still outstanding
+The full searchable text of Henry Pitman's July 21, 2016 Report and Recommendation in *De Sole v. Knoedler Gallery, LLC*, No. 1:12-cv-02313, 2016 WL 5417880 / 2016 U.S. Dist. LEXIS 96196, was reviewed at https://app.midpage.ai/document/de-sole-v-knoedler-gallery-1000018946983. This is a searchable reproduction, not the official ECF/PACER PDF. The document itself identifies the date, judge, case number, and docket references.
+
+Additional details verified from the searchable text:
+- ¶¶ 46–50: claims against Ann Freedman, Knoedler, 8-31 Holdings, and Michael Hammer had settled; Jaime Andrade's motion for summary judgment had been granted; the remaining claims were against Rosales and Jose Carlos Bergantinos Diaz, who defaulted after failing to answer or move against the Second Amended Complaint. The damages inquest proceeded on plaintiffs' written submissions because the defaulting defendants did not respond or request a hearing.
+- ¶¶ 33–37: default admits well-pleaded liability allegations against the defaulting defendants, not damages; damages still required reasonable certainty. The report says it relied on plaintiffs' submissions except where internally inconsistent.
+- ¶¶ 9–18: statements about the Queens painter, Diaz's role, ageing methods, provenance story, and Rosales/Diaz knowledge are findings against the defaulting defendants based on the Second Amended Complaint and plaintiffs' submissions. They are not contested trial findings against settled gallery defendants and must be narrated with the default posture explicit.
+- ¶¶ 19–28: the De Sole Rothko transaction chronology includes a November 30, 2004 Knoedler invoice; a December 7 $8.4m transfer from the De Soles to James Kelly; Kelly's December 9 invoice and letter requesting provenance/authenticity documentation; a December 17 $8.3m wire from Kelly to Knoedler; and the report's reliance on Rosales's September 2013 plea allocution. The report cites Crowell Declaration D.I. 177, Exhibits D, E, F, G, H, and I.
+- ¶¶ 45–50 and 65–71: the report recommends $24.9m in civil RICO treble damages, based on an $8.3m loss, plus 9% annual prejudgment interest on the original $8.3m from December 17, 2004 to judgment. It does not calculate interest on the $24.9m treble amount.
+- ¶¶ 72–78: no settlement offset was allowed because Rosales and Diaz defaulted and did not seek an offset or apportionment. This does not reveal confidential settlement amounts or establish the amount paid by any settling defendant.
+- The report's conclusion is a recommendation to the district judge; Doc. 473 later adopted it after clear-error review. Do not call Doc. 471 itself the final judgment.
+
+### Doc. 262 — court PDF text directly accessible; underlying exhibits remain separate
+The October 9, 2015 De Sole / Howard summary-judgment opinion is available as a PDF reproduction at https://cases.justia.com/federal/district-courts/new-york/nysdce/1%3A2012cv02313/394017/262/0.pdf. Its opening pages confirm the 32 paintings / 1994–2008 distinction and state that all Rosales paintings brought to Knoedler were forgeries in that civil summary-judgment record, citing the parties' Rule 56.1 statement and admissions. Footnote 2 explains the Rule 56.1 treatment and the summary-judgment inference standard. This is a judicial opinion reproducing the court document; it is not a substitute for the underlying Rule 56.1 filings, admissions, deposition transcripts, or exhibits.
+
+The same opinion's discussion of the October 2008 Orion draft report cites De Sole Dkt. 236, Ex. 292, and describes the two purported Motherwell works, the pigments reportedly unavailable until roughly ten years after their claimed dates, the shared acrylic polymer emulsion, and circular abrasions consistent with electric-sander use. The actual Orion report, laboratory notes, report versions, and expert testimony have not been obtained.
+
+### Exact primary records still not retrieved
+Despite targeted searches, no directly inspectable copy was obtained in this pass for:
+- Rosales criminal case Doc. 23 plea allocution transcript; Doc. 26 consent forfeiture/money judgment; Doc. 33 final forfeiture order; Doc. 43 criminal judgment; relevant sentencing transcript(s) Docs. 59, 61 and separate Doc. 62; Doc. 67 restitution order and victim schedule.
+- De Sole D.I. 177 Crowell Declaration and Exhibits B–I, especially original bank transfer records (D/G), Kelly invoice (E), Kelly letter (F), Knoedler Answer (H), and Lake-Ewald valuation declaration/report (I).
+- De Sole Dkt. 236, Ex. 292 Orion report; January 25, 2009 Carmean fax; all Orion report versions; full James Martin and Carmean testimony/deposition transcripts including cross-examination.
+- Official ECF/PACER copy of Doc. 471 and official comparison copy of Doc. 473.
+
+Retrieval routes: PACER / SDNY Clerk's Office or a complete RECAP archive copy. Existing public docket mirror and searchable legal-text reproductions are locators/secondary copies, not proof that the signed ECF source document has been inspected. Do not mark these records as reviewed until the actual file is obtained and source provenance is checked.
+
+### Evidence closeout verdict
+- The broad story is researchable and has a substantial court-record spine.
+- The Rosales plea, the 32-work Knoedler sales record, the civil procedural outcomes, the De Sole damages recommendation/adoption, and the distinction between criminal allegations and civil defaults are sufficiently mapped for continued primary-record retrieval.
+- The claim matrix is **not fully corroborated**: several important claims still trace to a single court synthesis, one prosecution release, or multiple outlets repeating the same testimony. The two-independent-source gate has not been met claim-by-claim.
+- The exact provenance chain and knowledge timeline for selected paintings are not yet established from original records.
+- No final narrative/title should assert knowing participation by gallery staff or leadership. Settlements and summary-judgment allegations do not establish that conclusion.
+- No claim should say the $33.2m forfeiture/money judgment or $81m restitution order was paid or recovered without separate payment/recovery records.
+
+**Next permissible research task:** acquire the named source documents from PACER/RECAP/court clerk and update individual claim rows with exact pages/exhibits. Until then, mark unresolved technical, chronology, corroboration, and rights questions as OPEN.
