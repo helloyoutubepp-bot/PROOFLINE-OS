@@ -11,7 +11,7 @@ Update it at meaningful checkpoints and before a planned session/platform transi
 - Platform:
 - Repository:
 - Branch:
-- Latest verified commit:
+- Repository revision read before this checkpoint (base commit; verify the actual current head on resume):
 - Episode ID / working title:
 - Workflow stage:
 
@@ -47,7 +47,7 @@ Write one concrete action that the next session should perform first. Include th
 
 ## Resume instructions
 1. Re-read the current repository state and this episode's latest records.
-2. Verify this handoff against the latest repository commit and actual files.
+2. Verify this handoff against the actual files and current repository head. The recorded base commit identifies the revision inspected before this checkpoint; it is not necessarily the commit that contains this handoff.
 3. If newer work exists, reconcile it; do not overwrite it with stale handoff content.
 4. Continue from the exact next action above, preserving all existing gates and pending approvals.
 5. If repository access is unavailable, do not claim continuity is verified; use a portable handoff and request the required files or access.
