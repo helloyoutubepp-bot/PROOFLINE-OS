@@ -119,3 +119,33 @@ Chronology safeguard: Doc. 471 ¶9 describes supply of dozens of forged works to
 - Trial coverage: Art Newspaper (Feb. 5, 2016) and Artnet (Feb. 4, 2016) report Martin's testimony about Carmean's Jan. 25, 2009 marked-up Orion report fax and Martin's refusal to remove negative findings. Center for Art Law recap notes some conflicts between Carmean's deposition account and Martin's / Dr. Flan's accounts. These are secondary reports of testimony, not the original fax or transcripts. Do not state that report tampering was adjudicated; obtain original report versions, fax, and complete transcripts including cross-examination.
 - Searchable Doc. 471 reproduction reviewed, but official ECF/PACER PDF and Crowell Declaration exhibits remain uninspected. Case remains NOT GREENLIT; no script or production work authorized.
 - Next: retrieve Doc. 471 official PDF and D.I. 177 with exhibits B–I; obtain Orion Ex. 292, Carmean fax, and complete trial transcripts; verify Rosales criminal records and asset rights. Preserve no-PR/no-merge boundary.
+
+
+## Final research handoff — 2026-12-04
+
+**Current disposition:** the present research review is closed at the current-access boundary. EP-002 remains **RESERVE — NOT GREENLIT**. This is a research closeout, not a claim that all primary documents or rights checks are complete.
+
+### New verified work
+- Reviewed the full searchable text of Doc. 471, Henry Pitman's July 21, 2016 Report and Recommendation in *De Sole v. Knoedler*, 2016 WL 5417880 / 2016 U.S. Dist. LEXIS 96196. Searchable reproduction: https://app.midpage.ai/document/de-sole-v-knoedler-gallery-1000018946983. Official ECF/PACER PDF remains outstanding.
+- Clarified the civil posture: claims against Freedman, Knoedler, 8-31 Holdings and Hammer settled; Andrade won summary judgment; Rosales and Jose Carlos Bergantinos Diaz defaulted. The damages report was based on plaintiffs' written submissions after the defaulting defendants did not respond or request a hearing.
+- Confirmed the legal distinction: default concedes well-pleaded liability allegations against defaulting defendants, not damages; damages were separately assessed for reasonable certainty. These findings must not be attributed to settled defendants or described as a contested jury verdict.
+- Reviewed the accessible PDF reproduction of Doc. 262: https://cases.justia.com/federal/district-courts/new-york/nysdce/1%3A2012cv02313/394017/262/0.pdf. It records the 32-work / 1994–2008 Knoedler sales figure and cites the underlying Rule 56.1 filings, admissions, depositions and Orion Ex. 292. Those underlying materials remain separate retrieval targets.
+- Doc. 471's damages calculation: $8.3m loss, $24.9m treble damages under civil RICO, and 9% annual prejudgment interest on $8.3m from Dec. 17, 2004 to judgment. Doc. 473 adopted the recommendation. The report denied an offset because the defaulting defendants did not seek it; this does not disclose settlement terms or prove collection/payment.
+
+### Outstanding primary records / retrieval blocker
+- U.S. v. Rosales, No. 13-cr-00518-KPF: Docs. 23, 26, 33, 43, 59, 61, 62 and 67 (including the restitution victim schedule).
+- De Sole D.I. 177 Crowell Declaration and Exs. B–I; D.I. 118 Second Amended Complaint; D.I. 157 and 164 default orders; official Doc. 471 and Doc. 473.
+- De Sole Dkt. 236 Ex. 292 Orion report; original Jan. 25, 2009 Carmean fax; all report versions; full Martin and Carmean testimony/deposition transcripts including cross-examination.
+- Claim-level independent corroboration for every material claim; selected-painting provenance chronology; exact knowledge timeline for each person; later payment/recovery records if any.
+- Exact-file rights clearance for every artwork image, photograph, sketch, clip, exhibit image and music asset.
+
+### Next action
+The next research operator must obtain the enumerated records from PACER, RECAP, or the SDNY Clerk, inspect the exact source files, and update claim rows with pinpoint citations. If any item remains unavailable, record the specific request/result rather than substituting a secondary summary. Then complete independent corroboration and asset-by-asset rights review before reassessing the weighted score and hard gates.
+
+### Safety rails
+- Do not conflate 60+ works / two galleries with 32 works sold by Knoedler.
+- Do not call civil defaults criminal convictions; distinguish settled defendants, Andrade's summary judgment, and defaulted defendants.
+- Do not infer knowledge or criminal intent by gallery employees from settlements or allegations.
+- Do not call the $33.2m money judgment or $81m restitution order collected.
+- Do not treat credit as permission or fair-use clearance.
+- No script or production before separate explicit greenlight; no PR/merge to main without separate explicit instruction.
