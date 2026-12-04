@@ -60,3 +60,11 @@ Retrieve the Rosales criminal docket, plea allocution, judgment, forfeiture and 
 1. Read latest PROJECT_STATE.md, Channel Bible, Operating Rules, End-to-End Workflow, CASE_EVALUATION.md, EPISODE_LOG.md, EVIDENCE_LEDGER.md, ASSET_LEDGER.md, and this handoff.
 2. Verify the branch head and reconcile all saved artifacts.
 3. Continue with the exact next action above; preserve the separate case-greenlight gate.
+
+
+## Supplemental checkpoint — 2026-12-04
+- Fresh docket-index review identified specific Rosales records: Doc. 23 plea transcript; Doc. 26 consent preliminary forfeiture/money judgment ($33.2m); Doc. 33 final forfeiture order; Doc. 43 criminal judgment (time served and supervised release); Docs. 59 and 61 sentencing transcript entries; Doc. 62 separate January 3, 2017 transcript entry; Doc. 67 restitution order ($81m with victim schedule).
+- A third-party mirror hosts a copy of Doc. 26, but official ECF copies for key documents could not be accessed through the current retrieval route. These records are identified, not yet fully verified from official PDFs.
+- Important distinction: $33.2m forfeiture/money judgment (2014) and $81m restitution order (2017) are separate legal obligations. Neither amount should be described as collected or paid without separate recovery/payment records.
+- Continue with official copies of Docs. 23, 26, 33, 43, relevant sentencing transcript(s), and 67 plus its victim schedule; then retrieve De Sole/Howard underlying exhibits, Rule 56.1 materials, admissions, testimony, and Orion reports.
+- Status remains CASE SELECTED — EVALUATION IN PROGRESS; NOT GREENLIT. No script or production work authorized; no PR opened or merge performed.
