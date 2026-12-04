@@ -25,7 +25,7 @@
 
 ## Research
 - Research status: Initial primary-source retrieval and matrix construction underway; not complete.
-- Evidence ledger: evidence/EVIDENCE_LEDGER.md — eight provisional claim rows, source classifications, safe wording, caveats, and retrieval priorities.
+- Evidence ledger: evidence/EVIDENCE_LEDGER.md — nine provisional claim rows, source classifications, safe wording, caveats, and retrieval priorities. Added the Rosales sentencing chronology and the docket-index lead to the 2017 $81m restitution order; signed judgment/order/transcript still need retrieval.
 - Asset-rights matrix: visuals/ASSET_LEDGER.md — fourteen candidate asset classes/items, rights screening, attribution requirements, and replacement strategies.
 - Primary sources consulted:
   - DOJ SDNY, Rosales guilty-plea announcement (2013-09-16): https://www.justice.gov/usao-sdny/pr/art-dealer-pleads-guilty-manhattanfederal-court-80-million-fake-art-scammoney
@@ -39,6 +39,7 @@
   - More Information on Fair Use: https://www.copyright.gov/fair-use/more-info.html
   - Circular 16A, How to Obtain Permission: https://copyright.gov/circs/circ16a.pdf
 - Key findings / safeguards:
+  - The public docket index for U.S. v. Rosales, No. 13-cr-518, identifies a January 31, 2017 sentencing, a February 2, 2017 judgment (Doc. 43), and a July 5, 2017 $81m restitution order (Doc. 67). The index is a navigation aid; obtain the signed court records before final scripting. Do not describe the restitution as collected or paid.
   - Keep the 60+ works / two-gallery criminal scheme distinct from the 32 Rosales-supplied works sold by Knoedler.
   - The 2014 indictment's assertions about Qian and the Bergantinos brothers are allegations; verify later dispositions before stating guilt.
   - The De Sole opinion relies on underlying Rule 56.1 statements, admissions, testimony, and exhibits. Obtain the source records rather than treating every court-opinion citation as independent corroboration.
