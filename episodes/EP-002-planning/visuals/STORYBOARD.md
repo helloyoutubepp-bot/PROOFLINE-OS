@@ -1,6 +1,6 @@
 # EP-002 Storyboard — Fresh Restart
 
-**Version:** 1.0 · **Status:** COMPLETE DRAFT FOR VISUAL REVIEW  
+**Version:** 1.1 · **Status:** REVISED DRAFT — CONSISTENCY REVIEW COMPLETE  
 **Episode:** The Knoedler Gallery Forgery Scandal  
 **Locked narration:** Script v1.2 — unchanged  
 **Canvas:** 16:9 landscape · **Language:** American English · **Narration:** TTS only  
@@ -39,13 +39,13 @@
 
 **Exact narration:** “November 30, 2011.”
 
-**Editorial purpose:** Anchor the opening in the exact closure date before revealing the deeper story.
+**Editorial purpose:** Open on the exact closure date as a physical threshold: a calendar leaf is pulled from a gallery door and the room beyond is already dark.
 
-**Visual idea / hero object:** A closing gallery threshold reduced to an abstract paper doorway, with a single calendar-like date tab hanging from the edge; the building is not a depiction of the actual Knoedler premises. Hero: A paper doorway and one oversized date tab.
+**Visual idea / hero object:** A heavy gallery door represented only by layered paper planes swings toward a narrow closing seam; a single calendar leaf marked for post-production sits caught at the edge. Hero: The narrowing strip of light between a paper door and its frame.
 
 **Composition:** 16:9; close editorial crop with one hero object and a narrow caption rail. Background: manila file stock with visible fiber and restrained print grain. Middle plane: the supporting paper layers and connectors described above. Foreground: the hero object, with a soft cutout shadow and clear negative space for captions. Reading order: hero → supporting context → exact overlay.
 
-**On-screen text (post-production only):** NOVEMBER 30, 2011 · KNOEDLER ANNOUNCES CLOSURE. Source/disclosure label, lower-left: “ILLUSTRATIVE RECONSTRUCTION — NOT A HISTORICAL IMAGE” Do not ask the image model to render factual text.
+**On-screen text (post-production only):** NOVEMBER 30, 2011 · KNOEDLER ANNOUNCES CLOSURE. Source/disclosure label, lower-left: “ILLUSTRATIVE RECONSTRUCTION — NOT A HISTORICAL IMAGE.” Do not ask the image model to render factual text.
 
 **Classification:** RECONSTRUCTION. **Asset ID:** EP002-ART-001. **Visual Memory:** NEW. **Source-image provenance:** none; concept derived from locked Script v1.2, Act 1, sentence 1.
 
@@ -62,11 +62,11 @@
 
 **Editorial purpose:** Keep the paintings as the story's subject without fabricating or imitating any disputed artwork.
 
-**Visual idea / hero object:** A single blank canvas-shaped cutout set against a paper-built gallery threshold, with the image area deliberately empty. Hero: Blank canvas panel, gallery doorway geometry, and a restrained paper shadow.
+**Visual idea / hero object:** A paper-built gallery threshold closes around one blank framed panel; the frame is not a depiction of the actual building or any painting. Hero: A blank frame receding behind a closing gallery threshold.
 
 **Composition:** 16:9; vertical paper-stack composition viewed at a slight oblique angle. Background: bleached newsprint with visible fiber and restrained print grain. Middle plane: the supporting paper layers and connectors described above. Foreground: the hero object, with a soft cutout shadow and clear negative space for captions. Reading order: hero → supporting context → exact overlay.
 
-**On-screen text (post-production only):** KNOEDLER · NEW YORK. Source/disclosure label, lower-left: “ILLUSTRATIVE — NOT AN ORIGINAL RECORD.” Do not ask the image model to render factual text.
+**On-screen text (post-production only):** A NEW YORK GALLERY ANNOUNCES ITS CLOSURE. Source/disclosure label, lower-left: “ILLUSTRATIVE RECONSTRUCTION — NOT A HISTORICAL IMAGE.” Do not ask the image model to render factual text.
 
 **Classification:** RECONSTRUCTION. **Asset ID:** EP002-ART-002. **Visual Memory:** NEW. **Source-image provenance:** none; concept derived from locked Script v1.2, Act 1, sentence 2.
 
@@ -81,13 +81,13 @@
 
 **Exact narration:** “Knoedler had been in business for roughly 165 years.”
 
-**Editorial purpose:** Give the gallery's roughly 165-year history scale without inventing a start date or false chronology.
+**Editorial purpose:** Convey institutional longevity without fabricating a founding year, milestones, or a continuous historical record.
 
-**Visual idea / hero object:** A long horizontal paper ribbon stretches across the frame, its many layered folds suggesting institutional longevity without inventing a founding year or intermediate milestones. Hero: A continuous archival timeline ribbon marked only with the approximate duration.
+**Visual idea / hero object:** A long accordion-fold strip of archival paper crosses the frame; its folds accumulate into a thick spine, while one end remains deliberately un-dated. Hero: A many-folded paper spine suggesting roughly 165 years, with no invented chronology.
 
 **Composition:** 16:9; map-like radial arrangement with a single red signal connector. Background: warm tan stock with visible fiber and restrained print grain. Middle plane: the supporting paper layers and connectors described above. Foreground: the hero object, with a soft cutout shadow and clear negative space for captions. Reading order: hero → supporting context → exact overlay.
 
-**On-screen text (post-production only):** ROUGHLY 165 YEARS IN BUSINESS. Source/disclosure label, lower-left: “ILLUSTRATIVE — NOT AN ORIGINAL RECORD” Do not ask the image model to render factual text.
+**On-screen text (post-production only):** ROUGHLY 165 YEARS IN BUSINESS. Source/disclosure label, lower-left: “ILLUSTRATIVE — NOT AN ORIGINAL RECORD.” Do not ask the image model to render factual text.
 
 **Classification:** DIAGRAM. **Asset ID:** EP002-ART-003. **Visual Memory:** NEW. **Source-image provenance:** none; concept derived from locked Script v1.2, Act 1, sentence 3.
 
@@ -104,11 +104,11 @@
 
 **Editorial purpose:** Keep the paintings as the story's subject without fabricating or imitating any disputed artwork.
 
-**Visual idea / hero object:** A single blank canvas-shaped cutout set against a paper-built gallery threshold, with the image area deliberately empty. Hero: Blank canvas panel, gallery doorway geometry, and a restrained paper shadow.
+**Visual idea / hero object:** A paper door panel settles into its frame, leaving a thin dark seam and no visible interior. Hero: A closed gallery door reduced to layered paper geometry.
 
 **Composition:** 16:9; split-field comparison with unequal visual weight to clarify the distinction. Background: dark archival newsprint with visible fiber and restrained print grain. Middle plane: the supporting paper layers and connectors described above. Foreground: the hero object, with a soft cutout shadow and clear negative space for captions. Reading order: hero → supporting context → exact overlay.
 
-**On-screen text (post-production only):** KNOEDLER · NEW YORK. Source/disclosure label, lower-left: “ILLUSTRATIVE — NOT AN ORIGINAL RECORD.” Do not ask the image model to render factual text.
+**On-screen text (post-production only):** THE DOORS CLOSE. Source/disclosure label, lower-left: “ILLUSTRATIVE RECONSTRUCTION — NOT A HISTORICAL IMAGE.” Do not ask the image model to render factual text.
 
 **Classification:** RECONSTRUCTION. **Asset ID:** EP002-ART-004. **Visual Memory:** NEW. **Source-image provenance:** none; concept derived from locked Script v1.2, Act 1, sentence 4.
 
@@ -146,13 +146,13 @@
 
 **Editorial purpose:** Keep the paintings as the story's subject without fabricating or imitating any disputed artwork.
 
-**Visual idea / hero object:** A single blank canvas-shaped cutout set against a paper-built gallery threshold, with the image area deliberately empty. Hero: Blank canvas panel, gallery doorway geometry, and a restrained paper shadow.
+**Visual idea / hero object:** A row of neutral blank panels is paired with detached artist-attribution tabs, emphasizing the represented authorship without showing any artist's style. Hero: Blank panels beneath separate attribution labels.
 
 **Composition:** 16:9; single-object still life on a broad paper field, using shadow to establish depth. Background: manila file stock with visible fiber and restrained print grain. Middle plane: the supporting paper layers and connectors described above. Foreground: the hero object, with a soft cutout shadow and clear negative space for captions. Reading order: hero → supporting context → exact overlay.
 
-**On-screen text (post-production only):** KNOEDLER · NEW YORK. Source/disclosure label, lower-left: “ILLUSTRATIVE — NOT AN ORIGINAL RECORD.” Do not ask the image model to render factual text.
+**On-screen text (post-production only):** ATTRIBUTED TO MAJOR 20TH-CENTURY ARTISTS. Source/disclosure label, lower-left: “ILLUSTRATIVE — NOT AN ORIGINAL RECORD.” Do not ask the image model to render factual text.
 
-**Classification:** RECONSTRUCTION. **Asset ID:** EP002-ART-006. **Visual Memory:** NEW. **Source-image provenance:** none; concept derived from locked Script v1.2, Act 1, sentence 6.
+**Classification:** DIAGRAM. **Asset ID:** EP002-ART-006. **Visual Memory:** NEW. **Source-image provenance:** none; concept derived from locked Script v1.2, Act 1, sentence 6.
 
 **Handwritten annotations:** NONE.
 
@@ -167,13 +167,13 @@
 
 **Editorial purpose:** Keep the paintings as the story's subject without fabricating or imitating any disputed artwork.
 
-**Visual idea / hero object:** A single blank canvas-shaped cutout set against a paper-built gallery threshold, with the image area deliberately empty. Hero: Blank canvas panel, gallery doorway geometry, and a restrained paper shadow.
+**Visual idea / hero object:** A blank panel moves through three distinct paper hands—collection sleeve, transfer folder, and price card—while no owners or sale amounts are invented. Hero: One blank work passing through three market stages.
 
 **Composition:** 16:9; overhead evidence-table arrangement with a diagonal reading path. Background: bleached newsprint with visible fiber and restrained print grain. Middle plane: the supporting paper layers and connectors described above. Foreground: the hero object, with a soft cutout shadow and clear negative space for captions. Reading order: hero → supporting context → exact overlay.
 
-**On-screen text (post-production only):** KNOEDLER · NEW YORK. Source/disclosure label, lower-left: “ILLUSTRATIVE — NOT AN ORIGINAL RECORD.” Do not ask the image model to render factual text.
+**On-screen text (post-production only):** COLLECTED · TRANSFERRED · VALUED. Source/disclosure label, lower-left: “ILLUSTRATIVE — NOT AN ORIGINAL RECORD.” Do not ask the image model to render factual text.
 
-**Classification:** RECONSTRUCTION. **Asset ID:** EP002-ART-007. **Visual Memory:** NEW. **Source-image provenance:** none; concept derived from locked Script v1.2, Act 1, sentence 7.
+**Classification:** DIAGRAM. **Asset ID:** EP002-ART-007. **Visual Memory:** NEW. **Source-image provenance:** none; concept derived from locked Script v1.2, Act 1, sentence 7.
 
 **Handwritten annotations:** NONE.
 
@@ -186,13 +186,13 @@
 
 **Exact narration:** “They came with histories.”
 
-**Editorial purpose:** Introduce provenance as the history attached to a work, before defining the term.
+**Editorial purpose:** Make the idea of an attached history tangible before the narration names provenance.
 
-**Visual idea / hero object:** A blank canvas-shaped panel carries several translucent provenance tags that trail behind it like layered paper shadows; the tags contain no invented owners or dates. Hero: A blank canvas with layered, empty ownership tags.
+**Visual idea / hero object:** A blank canvas panel casts a sequence of translucent paper shadows, each shadow shaped like an ownership slip but left empty; the slips trail behind rather than form a verified chain. Hero: A blank panel with empty, overlapping ownership shadows.
 
 **Composition:** 16:9; deep layered collage with a dominant central object and restrained side annotations. Background: warm tan stock with visible fiber and restrained print grain. Middle plane: the supporting paper layers and connectors described above. Foreground: the hero object, with a soft cutout shadow and clear negative space for captions. Reading order: hero → supporting context → exact overlay.
 
-**On-screen text (post-production only):** THE HISTORY BEHIND THE CANVAS. Source/disclosure label, lower-left: “ILLUSTRATIVE — NOT AN ORIGINAL RECORD” Do not ask the image model to render factual text.
+**On-screen text (post-production only):** A HISTORY ATTACHED TO THE WORK. Source/disclosure label, lower-left: “ILLUSTRATIVE — NOT AN ORIGINAL RECORD.” Do not ask the image model to render factual text.
 
 **Classification:** DIAGRAM. **Asset ID:** EP002-ART-008. **Visual Memory:** NEW. **Source-image provenance:** none; concept derived from locked Script v1.2, Act 1, sentence 8.
 
@@ -230,13 +230,13 @@
 
 **Editorial purpose:** Keep the paintings as the story's subject without fabricating or imitating any disputed artwork.
 
-**Visual idea / hero object:** A single blank canvas-shaped cutout set against a paper-built gallery threshold, with the image area deliberately empty. Hero: Blank canvas panel, gallery doorway geometry, and a restrained paper shadow.
+**Visual idea / hero object:** A magnified, abstract signature zone is shown only as a blank line field beside a neutral examination loupe; no handwriting or signature is generated. Hero: Empty signature field and inspection loupe.
 
 **Composition:** 16:9; close editorial crop with one hero object and a narrow caption rail. Background: aged cream paper with visible fiber and restrained print grain. Middle plane: the supporting paper layers and connectors described above. Foreground: the hero object, with a soft cutout shadow and clear negative space for captions. Reading order: hero → supporting context → exact overlay.
 
-**On-screen text (post-production only):** KNOEDLER · NEW YORK. Source/disclosure label, lower-left: “ILLUSTRATIVE — NOT AN ORIGINAL RECORD.” Do not ask the image model to render factual text.
+**On-screen text (post-production only):** A SIGNATURE CAN BE EXAMINED. Source/disclosure label, lower-left: “ILLUSTRATIVE — NOT AN ORIGINAL RECORD.” Do not ask the image model to render factual text.
 
-**Classification:** RECONSTRUCTION. **Asset ID:** EP002-ART-010. **Visual Memory:** NEW. **Source-image provenance:** none; concept derived from locked Script v1.2, Act 1, sentence 10.
+**Classification:** DIAGRAM. **Asset ID:** EP002-ART-010. **Visual Memory:** NEW. **Source-image provenance:** none; concept derived from locked Script v1.2, Act 1, sentence 10.
 
 **Handwritten annotations:** NONE.
 
@@ -251,11 +251,11 @@
 
 **Editorial purpose:** Translate the court's summary of the draft report into a clear material question without pretending Proofline performed testing.
 
-**Visual idea / hero object:** Two neutral canvas panels paired with a material-analysis diagram, never an imitation artwork. Hero: A single material clue enlarged as an editorial diagram, separated from the represented paintings.
+**Visual idea / hero object:** A neutral paint-layer cross-section is shown as stacked colorless material bands beside a generic testing tray; no real sample, result, or laboratory record is depicted. Hero: Abstract paint-layer cross-section and test tray.
 
 **Composition:** 16:9; vertical paper-stack composition viewed at a slight oblique angle. Background: manila file stock with visible fiber and restrained print grain. Middle plane: the supporting paper layers and connectors described above. Foreground: the hero object, with a soft cutout shadow and clear negative space for captions. Reading order: hero → supporting context → exact overlay.
 
-**On-screen text (post-production only):** CLAIMED DATES · 1953 / 1955. Source/disclosure label, lower-left: “ILLUSTRATIVE — NOT AN ORIGINAL RECORD.” Do not ask the image model to render factual text.
+**On-screen text (post-production only):** MATERIALS CAN BE TESTED. Source/disclosure label, lower-left: “ILLUSTRATIVE — NOT AN ORIGINAL RECORD.” Do not ask the image model to render factual text.
 
 **Classification:** DIAGRAM. **Asset ID:** EP002-ART-011. **Visual Memory:** NEW. **Source-image provenance:** none; concept derived from locked Script v1.2, Act 1, sentence 11.
 
@@ -333,13 +333,13 @@
 
 **Exact narration:** “They were represented as works by major artists.”
 
-**Editorial purpose:** Show that the works were represented as major artists' paintings without depicting or imitating those artists' work.
+**Editorial purpose:** Show the difference between the physical object and the artist attribution attached to it, without reproducing any named artist's work.
 
-**Visual idea / hero object:** Several blank canvas panels sit beneath removable attribution tabs, making the distinction between a painting and the name attached to it visible without reproducing any artwork. Hero: Blank canvas panels with detachable attribution tabs.
+**Visual idea / hero object:** Three neutral blank panels sit beneath removable attribution tabs; the tabs hover slightly above the panels so representation is visibly separate from the object. Hero: Detachable attribution tabs above blank panels.
 
 **Composition:** 16:9; single-object still life on a broad paper field, using shadow to establish depth. Background: aged cream paper with visible fiber and restrained print grain. Middle plane: the supporting paper layers and connectors described above. Foreground: the hero object, with a soft cutout shadow and clear negative space for captions. Reading order: hero → supporting context → exact overlay.
 
-**On-screen text (post-production only):** REPRESENTED AS WORKS BY MAJOR ARTISTS. Source/disclosure label, lower-left: “ILLUSTRATIVE — NOT AN ORIGINAL RECORD” Do not ask the image model to render factual text.
+**On-screen text (post-production only):** REPRESENTED AS WORKS BY MAJOR ARTISTS. Source/disclosure label, lower-left: “ILLUSTRATIVE — NOT AN ORIGINAL RECORD.” Do not ask the image model to render factual text.
 
 **Classification:** DIAGRAM. **Asset ID:** EP002-ART-015. **Visual Memory:** NEW. **Source-image provenance:** none; concept derived from locked Script v1.2, Act 1, sentence 15.
 
@@ -438,13 +438,13 @@
 
 **Exact narration:** “That distinction matters.”
 
-**Editorial purpose:** Pause on the critical scope distinction before the narration explains what the larger number does not mean.
+**Editorial purpose:** Hold on the scope distinction as a visual pause before the narration corrects the larger number.
 
-**Visual idea / hero object:** Two stacks of differently colored paper cards are separated by a wide blank gutter; a red divider makes the scope distinction impossible to miss. Hero: Two separate record stacks divided by a clean gap.
+**Visual idea / hero object:** Two stacks stop at visibly different boundaries: a compact 32-card Knoedler lane and a separate broader 60-plus lane extending beyond a two-gallery outline. A wide empty gutter prevents them from merging. Hero: Two physically separated count fields with a clear gap.
 
 **Composition:** 16:9; vertical paper-stack composition viewed at a slight oblique angle. Background: aged cream paper with visible fiber and restrained print grain. Middle plane: the supporting paper layers and connectors described above. Foreground: the hero object, with a soft cutout shadow and clear negative space for captions. Reading order: hero → supporting context → exact overlay.
 
-**On-screen text (post-production only):** DIFFERENT RECORDS · DIFFERENT SCOPES. Source/disclosure label, lower-left: “ILLUSTRATIVE — NOT AN ORIGINAL RECORD” Do not ask the image model to render factual text.
+**On-screen text (post-production only):** 32 KNOEDLER WORKS ≠ 60+ BROADER SCHEME. Source/disclosure label, lower-left: “ILLUSTRATIVE — NOT AN ORIGINAL RECORD.” Do not ask the image model to render factual text.
 
 **Classification:** DIAGRAM. **Asset ID:** EP002-ART-020. **Visual Memory:** NEW. **Source-image provenance:** none; concept derived from locked Script v1.2, Act 1, sentence 20.
 
@@ -461,13 +461,13 @@
 
 **Editorial purpose:** Keep the paintings as the story's subject without fabricating or imitating any disputed artwork.
 
-**Visual idea / hero object:** A single blank canvas-shaped cutout set against a paper-built gallery threshold, with the image area deliberately empty. Hero: Blank canvas panel, gallery doorway geometry, and a restrained paper shadow.
+**Visual idea / hero object:** The 60-plus work cards sit inside a two-gallery outline while the separate 32-work Knoedler column remains visibly smaller and isolated. Hero: The wider two-gallery field outside the Knoedler-only column.
 
 **Composition:** 16:9; map-like radial arrangement with a single red signal connector. Background: manila file stock with visible fiber and restrained print grain. Middle plane: the supporting paper layers and connectors described above. Foreground: the hero object, with a soft cutout shadow and clear negative space for captions. Reading order: hero → supporting context → exact overlay.
 
-**On-screen text (post-production only):** KNOEDLER · NEW YORK. Source/disclosure label, lower-left: “ILLUSTRATIVE — NOT AN ORIGINAL RECORD.” Do not ask the image model to render factual text.
+**On-screen text (post-production only):** 60+ IS NOT THE KNOEDLER-ONLY COUNT. Source/disclosure label, lower-left: “ILLUSTRATIVE — NOT AN ORIGINAL RECORD.” Do not ask the image model to render factual text.
 
-**Classification:** RECONSTRUCTION. **Asset ID:** EP002-ART-021. **Visual Memory:** NEW. **Source-image provenance:** none; concept derived from locked Script v1.2, Act 1, sentence 21.
+**Classification:** DIAGRAM. **Asset ID:** EP002-ART-021. **Visual Memory:** NEW. **Source-image provenance:** none; concept derived from locked Script v1.2, Act 1, sentence 21.
 
 **Handwritten annotations:** NONE.
 
@@ -480,13 +480,13 @@
 
 **Exact narration:** “So how did these works enter the market?”
 
-**Editorial purpose:** Turn the opening question into a visual route the investigation will now trace.
+**Editorial purpose:** Turn the question into the beginning of an investigation, moving from the market-facing gallery toward the first unverified source.
 
-**Visual idea / hero object:** A blank canvas begins at the edge of a paper-built studio doorway and moves through a sequence of gallery and collection-shaped frames; the path is schematic, not a claim about actual transfers. Hero: A blank canvas moving through three abstract market-stage frames.
+**Visual idea / hero object:** A blank canvas card enters a paper-built market corridor from the right; the corridor forks toward an empty collector file and an interrupted ownership trail. Hero: A single canvas card at the mouth of a branching paper route.
 
 **Composition:** 16:9; split-field comparison with unequal visual weight to clarify the distinction. Background: bleached newsprint with visible fiber and restrained print grain. Middle plane: the supporting paper layers and connectors described above. Foreground: the hero object, with a soft cutout shadow and clear negative space for captions. Reading order: hero → supporting context → exact overlay.
 
-**On-screen text (post-production only):** HOW DID THE WORKS ENTER THE MARKET?. Source/disclosure label, lower-left: “ILLUSTRATIVE — NOT AN ORIGINAL RECORD” Do not ask the image model to render factual text.
+**On-screen text (post-production only):** HOW DID THE WORKS ENTER THE MARKET?. Source/disclosure label, lower-left: “ILLUSTRATIVE — NOT AN ORIGINAL RECORD.” Do not ask the image model to render factual text.
 
 **Classification:** DIAGRAM. **Asset ID:** EP002-ART-022. **Visual Memory:** NEW. **Source-image provenance:** none; concept derived from locked Script v1.2, Act 1, sentence 22.
 
@@ -501,13 +501,13 @@
 
 **Exact narration:** “And what happened when the stories attached to them began to unravel?”
 
-**Editorial purpose:** Create the act's first visual promise: the story attached to the works is about to unravel.
+**Editorial purpose:** Create a visual turning point: the polished provenance story begins to separate into disconnected pieces.
 
-**Visual idea / hero object:** A paper provenance ribbon begins neatly wound around a blank canvas, then frays into separated fragments and missing links as it crosses the frame. Hero: A fraying ownership ribbon with visible breaks.
+**Visual idea / hero object:** A neat stack of ownership slips loosens at its center; the top layer remains aligned while lower slips slide apart, exposing an empty gap rather than a hidden document. Hero: A provenance stack visibly coming unstitched.
 
 **Composition:** 16:9; long horizontal timeline with one interrupted segment. Background: warm tan stock with visible fiber and restrained print grain. Middle plane: the supporting paper layers and connectors described above. Foreground: the hero object, with a soft cutout shadow and clear negative space for captions. Reading order: hero → supporting context → exact overlay.
 
-**On-screen text (post-production only):** WHEN THE STORY STARTS TO UNRAVEL. Source/disclosure label, lower-left: “ILLUSTRATIVE — NOT AN ORIGINAL RECORD” Do not ask the image model to render factual text.
+**On-screen text (post-production only):** WHEN THE STORIES BEGAN TO UNRAVEL. Source/disclosure label, lower-left: “ILLUSTRATIVE — NOT AN ORIGINAL RECORD.” Do not ask the image model to render factual text.
 
 **Classification:** DIAGRAM. **Asset ID:** EP002-ART-023. **Visual Memory:** NEW. **Source-image provenance:** none; concept derived from locked Script v1.2, Act 1, sentence 23.
 
@@ -606,13 +606,13 @@
 
 **Exact narration:** “After his death, the works had supposedly passed to a son who wanted to sell them discreetly.”
 
-**Editorial purpose:** Show the alleged transfer to a son as an attributed account, not as an established event.
+**Editorial purpose:** Show the alleged inheritance as a claim with a missing evidentiary bridge, not as a verified transfer.
 
-**Visual idea / hero object:** Two blank manila file tabs are connected by a thin, incomplete paper strip; a closed envelope sits between them as a symbol of the account, not as a recreated transfer or document. Hero: Two anonymous file tabs and a sealed blank envelope.
+**Visual idea / hero object:** Two separate empty file folders—one marked only as the deceased collector in post-production, the other as 'son'—face each other across a wide blank gap; a dotted connector stops before reaching the second folder. Hero: Two separated folders and a broken inheritance connector.
 
 **Composition:** 16:9; overhead evidence-table arrangement with a diagonal reading path. Background: manila folder stock with visible fiber and restrained print grain. Middle plane: the supporting paper layers and connectors described above. Foreground: the hero object, with a soft cutout shadow and clear negative space for captions. Reading order: hero → supporting context → exact overlay.
 
-**On-screen text (post-production only):** ACCOUNT ATTRIBUTED TO ROSALES · NOT VERIFIED. Source/disclosure label, lower-left: “ILLUSTRATIVE — NOT AN ORIGINAL RECORD” Do not ask the image model to render factual text.
+**On-screen text (post-production only):** ALLEGED TRANSFER TO A SON · NOT VERIFIED. Source/disclosure label, lower-left: “ILLUSTRATIVE — NOT AN ORIGINAL RECORD.” Do not ask the image model to render factual text.
 
 **Classification:** DIAGRAM. **Asset ID:** EP002-ART-028. **Visual Memory:** NEW. **Source-image provenance:** none; concept derived from locked Script v1.2, Act 2, sentence 5.
 
@@ -629,13 +629,13 @@
 
 **Editorial purpose:** Keep the paintings as the story's subject without fabricating or imitating any disputed artwork.
 
-**Visual idea / hero object:** A single blank canvas-shaped cutout set against a paper-built gallery threshold, with the image area deliberately empty. Hero: Blank canvas panel, gallery doorway geometry, and a restrained paper shadow.
+**Visual idea / hero object:** A narrow market corridor opens onto a blank provenance folder; the folder's path is plausible as an explanation but ends at an unverified boundary. Hero: A market route ending at an unverified source file.
 
 **Composition:** 16:9; deep layered collage with a dominant central object and restrained side annotations. Background: pale newsprint with visible fiber and restrained print grain. Middle plane: the supporting paper layers and connectors described above. Foreground: the hero object, with a soft cutout shadow and clear negative space for captions. Reading order: hero → supporting context → exact overlay.
 
-**On-screen text (post-production only):** THE PAINTINGS. Source/disclosure label, lower-left: “ILLUSTRATIVE — NOT AN ORIGINAL RECORD.” Do not ask the image model to render factual text.
+**On-screen text (post-production only):** AN EXPLANATION FOR AN UNUSUAL MARKET ENTRY. Source/disclosure label, lower-left: “ILLUSTRATIVE — NOT AN ORIGINAL RECORD.” Do not ask the image model to render factual text.
 
-**Classification:** RECONSTRUCTION. **Asset ID:** EP002-ART-029. **Visual Memory:** NEW. **Source-image provenance:** none; concept derived from locked Script v1.2, Act 2, sentence 6.
+**Classification:** DIAGRAM. **Asset ID:** EP002-ART-029. **Visual Memory:** NEW. **Source-image provenance:** none; concept derived from locked Script v1.2, Act 2, sentence 6.
 
 **Handwritten annotations:** NONE.
 
@@ -755,11 +755,11 @@
 
 **Editorial purpose:** Keep the paintings as the story's subject without fabricating or imitating any disputed artwork.
 
-**Visual idea / hero object:** A single blank canvas-shaped cutout set against a paper-built gallery threshold, with the image area deliberately empty. Hero: Blank canvas panel, gallery doorway geometry, and a restrained paper shadow.
+**Visual idea / hero object:** A gallery research desk is suggested through a stack of blank inquiry cards, an open reference book with no legible text, and an empty canvas sleeve. Hero: An active research desk made from neutral paper objects.
 
 **Composition:** 16:9; long horizontal timeline with one interrupted segment. Background: translucent tracing stock with visible fiber and restrained print grain. Middle plane: the supporting paper layers and connectors described above. Foreground: the hero object, with a soft cutout shadow and clear negative space for captions. Reading order: hero → supporting context → exact overlay.
 
-**On-screen text (post-production only):** THE PAINTINGS. Source/disclosure label, lower-left: “ILLUSTRATIVE — NOT AN ORIGINAL RECORD.” Do not ask the image model to render factual text.
+**On-screen text (post-production only):** THE GALLERY TRIED TO INVESTIGATE. Source/disclosure label, lower-left: “ILLUSTRATIVE RECONSTRUCTION — NOT A HISTORICAL IMAGE.” Do not ask the image model to render factual text.
 
 **Classification:** RECONSTRUCTION. **Asset ID:** EP002-ART-035. **Visual Memory:** NEW. **Source-image provenance:** none; concept derived from locked Script v1.2, Act 2, sentence 12.
 
@@ -1007,13 +1007,13 @@
 
 **Editorial purpose:** Keep the paintings as the story's subject without fabricating or imitating any disputed artwork.
 
-**Visual idea / hero object:** A single blank canvas-shaped cutout set against a paper-built gallery threshold, with the image area deliberately empty. Hero: Blank canvas panel, gallery doorway geometry, and a restrained paper shadow.
+**Visual idea / hero object:** A sequence of dated-looking but deliberately blank explanation cards changes order across the frame; the cards are labeled only as successive accounts in post-production. Hero: An evolving set of provenance explanations, with no invented dates or names.
 
 **Composition:** 16:9; deep layered collage with a dominant central object and restrained side annotations. Background: cream provenance paper with visible fiber and restrained print grain. Middle plane: the supporting paper layers and connectors described above. Foreground: the hero object, with a soft cutout shadow and clear negative space for captions. Reading order: hero → supporting context → exact overlay.
 
-**On-screen text (post-production only):** THE PAINTINGS. Source/disclosure label, lower-left: “ILLUSTRATIVE — NOT AN ORIGINAL RECORD.” Do not ask the image model to render factual text.
+**On-screen text (post-production only):** THE EXPLANATION CHANGED OVER TIME. Source/disclosure label, lower-left: “ILLUSTRATIVE — NOT AN ORIGINAL RECORD.” Do not ask the image model to render factual text.
 
-**Classification:** RECONSTRUCTION. **Asset ID:** EP002-ART-047. **Visual Memory:** NEW. **Source-image provenance:** none; concept derived from locked Script v1.2, Act 2, sentence 24.
+**Classification:** DIAGRAM. **Asset ID:** EP002-ART-047. **Visual Memory:** NEW. **Source-image provenance:** none; concept derived from locked Script v1.2, Act 2, sentence 24.
 
 **Handwritten annotations:** NONE.
 
@@ -1194,13 +1194,13 @@
 
 **Exact narration:** “That is a limited conclusion.”
 
-**Editorial purpose:** Make the limitation of the IFAR conclusion visible rather than treating it as a blanket declaration.
+**Editorial purpose:** Visually bound the IFAR conclusion to its actual scope: one attribution question at one point in time.
 
-**Visual idea / hero object:** A narrow paper frame encloses one review card while the surrounding frame remains open and unfinished, visually limiting the reach of the conclusion. Hero: One bounded review card inside an incomplete frame.
+**Visual idea / hero object:** A single blank framed panel sits inside a narrow paper bracket labeled in post-production 'THIS ATTRIBUTION / THIS REVIEW'; the rest of the gallery wall falls outside the bracket in soft focus. Hero: One isolated blank frame inside a sharply bounded review window.
 
 **Composition:** 16:9; deep layered collage with a dominant central object and restrained side annotations. Background: aged tan paper with visible fiber and restrained print grain. Middle plane: the supporting paper layers and connectors described above. Foreground: the hero object, with a soft cutout shadow and clear negative space for captions. Reading order: hero → supporting context → exact overlay.
 
-**On-screen text (post-production only):** A LIMITED ATTRIBUTION CONCLUSION. Source/disclosure label, lower-left: “ILLUSTRATIVE — NOT AN ORIGINAL RECORD” Do not ask the image model to render factual text.
+**On-screen text (post-production only):** A LIMITED CONCLUSION · ONE ATTRIBUTION. Source/disclosure label, lower-left: “ILLUSTRATIVE — NOT AN ORIGINAL RECORD.” Do not ask the image model to render factual text.
 
 **Classification:** DIAGRAM. **Asset ID:** EP002-ART-056. **Visual Memory:** NEW. **Source-image provenance:** none; concept derived from locked Script v1.2, Act 3, sentence 4.
 
@@ -1217,13 +1217,13 @@
 
 **Editorial purpose:** Keep the paintings as the story's subject without fabricating or imitating any disputed artwork.
 
-**Visual idea / hero object:** A single blank canvas-shaped cutout set against a paper-built gallery threshold, with the image area deliberately empty. Hero: Blank canvas panel, gallery doorway geometry, and a restrained paper shadow.
+**Visual idea / hero object:** A single IFAR summary card sits in front of several untouched blank frames, with a clear boundary showing the review does not speak for every work. Hero: One review summary card beside a field of unreviewed blank frames.
 
 **Composition:** 16:9; wide triptych with separated panels and clear negative space between them. Background: pale cream stock with visible fiber and restrained print grain. Middle plane: the supporting paper layers and connectors described above. Foreground: the hero object, with a soft cutout shadow and clear negative space for captions. Reading order: hero → supporting context → exact overlay.
 
-**On-screen text (post-production only):** THE PAINTINGS. Source/disclosure label, lower-left: “ILLUSTRATIVE — NOT AN ORIGINAL RECORD.” Do not ask the image model to render factual text.
+**On-screen text (post-production only):** NOT A REVIEW OF EVERY PAINTING. Source/disclosure label, lower-left: “ILLUSTRATIVE — NOT AN ORIGINAL RECORD.” Do not ask the image model to render factual text.
 
-**Classification:** RECONSTRUCTION. **Asset ID:** EP002-ART-057. **Visual Memory:** NEW. **Source-image provenance:** none; concept derived from locked Script v1.2, Act 3, sentence 5.
+**Classification:** DIAGRAM. **Asset ID:** EP002-ART-057. **Visual Memory:** NEW. **Source-image provenance:** none; concept derived from locked Script v1.2, Act 3, sentence 5.
 
 **Handwritten annotations:** NONE.
 
@@ -1236,13 +1236,13 @@
 
 **Exact narration:** “But it mattered.”
 
-**Editorial purpose:** Give the audience a restrained beat of consequence after the limited conclusion is stated.
+**Editorial purpose:** Give the outside review consequence without exaggerating it into a final finding.
 
-**Visual idea / hero object:** A single hot-red paper marker interrupts an otherwise quiet provenance chain; everything beyond that point remains blank. Hero: One red warning marker at the break in a paper chain.
+**Visual idea / hero object:** A small independent-review card is placed beside—not over—the blank green-edged frame; a red paper pin marks the fact that an external review occurred, while the attribution verdict area remains open. Hero: Review card beside an unresolved framed panel.
 
 **Composition:** 16:9; close editorial crop with one hero object and a narrow caption rail. Background: aged tan paper with visible fiber and restrained print grain. Middle plane: the supporting paper layers and connectors described above. Foreground: the hero object, with a soft cutout shadow and clear negative space for captions. Reading order: hero → supporting context → exact overlay.
 
-**On-screen text (post-production only):** THE WARNING MATTERED. Source/disclosure label, lower-left: “ILLUSTRATIVE — NOT AN ORIGINAL RECORD” Do not ask the image model to render factual text.
+**On-screen text (post-production only):** AN OUTSIDE REVIEW HAD RAISED A QUESTION. Source/disclosure label, lower-left: “ILLUSTRATIVE — NOT AN ORIGINAL RECORD.” Do not ask the image model to render factual text.
 
 **Classification:** DIAGRAM. **Asset ID:** EP002-ART-058. **Visual Memory:** NEW. **Source-image provenance:** none; concept derived from locked Script v1.2, Act 3, sentence 6.
 
@@ -1257,13 +1257,13 @@
 
 **Exact narration:** “An outside research organization had examined the attribution and could not support it.”
 
-**Editorial purpose:** Show that an outside organization could not support the attribution, without turning that into a definitive finding that the work was fake.
+**Editorial purpose:** Show the narrow proposition that an outside organization could not support the attribution, without depicting a definitive forgery finding.
 
-**Visual idea / hero object:** An independent-review card sits beside a blank framed panel; a paper bracket stops at the words reserved for the post overlay, signaling that support was not established. Hero: A separate review card beside an empty attribution frame.
+**Visual idea / hero object:** A blank frame and a separate research-institution card are linked by a thin line that ends at a neutral 'NOT SUPPORTED' boundary; no red FORGERY stamp or final verdict appears. Hero: Independent review card stopping short of an attribution approval.
 
 **Composition:** 16:9; vertical paper-stack composition viewed at a slight oblique angle. Background: pale cream stock with visible fiber and restrained print grain. Middle plane: the supporting paper layers and connectors described above. Foreground: the hero object, with a soft cutout shadow and clear negative space for captions. Reading order: hero → supporting context → exact overlay.
 
-**On-screen text (post-production only):** IFAR COULD NOT SUPPORT THE ATTRIBUTION. Source/disclosure label, lower-left: “ILLUSTRATIVE — NOT AN ORIGINAL RECORD” Do not ask the image model to render factual text.
+**On-screen text (post-production only):** IFAR COULD NOT SUPPORT THE ATTRIBUTION. Source/disclosure label, lower-left: “ILLUSTRATIVE — NOT AN ORIGINAL RECORD.” Do not ask the image model to render factual text.
 
 **Classification:** DIAGRAM. **Asset ID:** EP002-ART-059. **Visual Memory:** NEW. **Source-image provenance:** none; concept derived from locked Script v1.2, Act 3, sentence 7.
 
@@ -1280,13 +1280,13 @@
 
 **Editorial purpose:** Keep the paintings as the story's subject without fabricating or imitating any disputed artwork.
 
-**Visual idea / hero object:** A single blank canvas-shaped cutout set against a paper-built gallery threshold, with the image area deliberately empty. Hero: Blank canvas panel, gallery doorway geometry, and a restrained paper shadow.
+**Visual idea / hero object:** The ownership-route diagram recedes into shadow while the blank framed object comes forward under a narrow inspection light. Hero: A shift from provenance path to the physical painting.
 
 **Composition:** 16:9; map-like radial arrangement with a single red signal connector. Background: aged tan paper with visible fiber and restrained print grain. Middle plane: the supporting paper layers and connectors described above. Foreground: the hero object, with a soft cutout shadow and clear negative space for captions. Reading order: hero → supporting context → exact overlay.
 
-**On-screen text (post-production only):** THE PAINTINGS. Source/disclosure label, lower-left: “ILLUSTRATIVE — NOT AN ORIGINAL RECORD.” Do not ask the image model to render factual text.
+**On-screen text (post-production only):** FROM ORIGIN STORY TO THE OBJECT ITSELF. Source/disclosure label, lower-left: “ILLUSTRATIVE — NOT AN ORIGINAL RECORD.” Do not ask the image model to render factual text.
 
-**Classification:** RECONSTRUCTION. **Asset ID:** EP002-ART-060. **Visual Memory:** NEW. **Source-image provenance:** none; concept derived from locked Script v1.2, Act 3, sentence 8.
+**Classification:** DIAGRAM. **Asset ID:** EP002-ART-060. **Visual Memory:** NEW. **Source-image provenance:** none; concept derived from locked Script v1.2, Act 3, sentence 8.
 
 **Handwritten annotations:** NONE.
 
@@ -1301,13 +1301,13 @@
 
 **Editorial purpose:** Keep the paintings as the story's subject without fabricating or imitating any disputed artwork.
 
-**Visual idea / hero object:** A single blank canvas-shaped cutout set against a paper-built gallery threshold, with the image area deliberately empty. Hero: Blank canvas panel, gallery doorway geometry, and a restrained paper shadow.
+**Visual idea / hero object:** A blank framed panel is surrounded by three neutral inspection windows—surface, material, and attribution—without implying Proofline conducted tests. Hero: One work viewed through separate scrutiny windows.
 
 **Composition:** 16:9; split-field comparison with unequal visual weight to clarify the distinction. Background: pale cream stock with visible fiber and restrained print grain. Middle plane: the supporting paper layers and connectors described above. Foreground: the hero object, with a soft cutout shadow and clear negative space for captions. Reading order: hero → supporting context → exact overlay.
 
-**On-screen text (post-production only):** THE PAINTINGS. Source/disclosure label, lower-left: “ILLUSTRATIVE — NOT AN ORIGINAL RECORD.” Do not ask the image model to render factual text.
+**On-screen text (post-production only):** CAN THE PAINTING WITHSTAND SCRUTINY?. Source/disclosure label, lower-left: “ILLUSTRATIVE — NOT AN ORIGINAL RECORD.” Do not ask the image model to render factual text.
 
-**Classification:** RECONSTRUCTION. **Asset ID:** EP002-ART-061. **Visual Memory:** NEW. **Source-image provenance:** none; concept derived from locked Script v1.2, Act 3, sentence 9.
+**Classification:** DIAGRAM. **Asset ID:** EP002-ART-061. **Visual Memory:** NEW. **Source-image provenance:** none; concept derived from locked Script v1.2, Act 3, sentence 9.
 
 **Handwritten annotations:** NONE.
 
@@ -1446,13 +1446,13 @@
 
 **Exact narration:** “By October, Orion had submitted a draft report.”
 
-**Editorial purpose:** Mark the arrival of Orion's draft report as the hinge between testing and the later dispute.
+**Editorial purpose:** Mark the arrival of Orion's draft report as a hinge between examination and the later dispute about the report.
 
-**Visual idea / hero object:** A manila folder with an oversized DRAFT tab rests on an October-like calendar grid with no readable dates; the pages inside remain blank and visibly illustrative. Hero: A blank draft-report folder with a prominent DRAFT tab.
+**Visual idea / hero object:** A plain, unmarked report-shaped sheet slides into a clear archival sleeve between two neutral blank-panel silhouettes; a small corner tab identifies it as a draft only in post-production. Hero: One blank draft-report sheet entering the evidence sequence.
 
 **Composition:** 16:9; split-field comparison with unequal visual weight to clarify the distinction. Background: warm archival newsprint with visible fiber and restrained print grain. Middle plane: the supporting paper layers and connectors described above. Foreground: the hero object, with a soft cutout shadow and clear negative space for captions. Reading order: hero → supporting context → exact overlay.
 
-**On-screen text (post-production only):** ORION · DRAFT REPORT. Source/disclosure label, lower-left: “ILLUSTRATIVE RECONSTRUCTION — NOT A HISTORICAL IMAGE” Do not ask the image model to render factual text.
+**On-screen text (post-production only):** OCTOBER 2008 · ORION DRAFT REPORT. Source/disclosure label, lower-left: “ILLUSTRATIVE RECONSTRUCTION — NOT A HISTORICAL IMAGE.” Do not ask the image model to render factual text.
 
 **Classification:** RECONSTRUCTION. **Asset ID:** EP002-ART-068. **Visual Memory:** NEW. **Source-image provenance:** none; concept derived from locked Script v1.2, Act 4, sentence 7.
 
@@ -1635,13 +1635,13 @@
 
 **Exact narration:** “We are not presenting an independent forensic examination.”
 
-**Editorial purpose:** Disclose the production's evidence boundary clearly and visually.
+**Editorial purpose:** Disclose the production boundary directly, separating the court's summary from any claim that Proofline performed forensic work.
 
-**Visual idea / hero object:** A court-summary card is held on one side of a clear paper divider; on the other side sits an empty sample tray and untouched blank pages, showing the boundary between a court's summary and Proofline's own inspection. Hero: A court-summary card separated from an empty forensic work surface.
+**Visual idea / hero object:** A clean vertical divider separates a court-opinion summary card on one side from untouched blank laboratory space on the other; the production side contains no instruments, samples, or test results. Hero: A boundary line between a summarized record and an unperformed examination.
 
 **Composition:** 16:9; split-field comparison with unequal visual weight to clarify the distinction. Background: pale cream paper with visible fiber and restrained print grain. Middle plane: the supporting paper layers and connectors described above. Foreground: the hero object, with a soft cutout shadow and clear negative space for captions. Reading order: hero → supporting context → exact overlay.
 
-**On-screen text (post-production only):** COURT SUMMARY ≠ INDEPENDENT EXAMINATION. Source/disclosure label, lower-left: “ILLUSTRATIVE — NOT AN ORIGINAL RECORD” Do not ask the image model to render factual text.
+**On-screen text (post-production only):** NO INDEPENDENT FORENSIC EXAMINATION BY PROOFLINE. Source/disclosure label, lower-left: “ILLUSTRATIVE — NOT AN ORIGINAL RECORD.” Do not ask the image model to render factual text.
 
 **Classification:** DIAGRAM. **Asset ID:** EP002-ART-077. **Visual Memory:** NEW. **Source-image provenance:** none; concept derived from locked Script v1.2, Act 4, sentence 16.
 
@@ -1658,13 +1658,13 @@
 
 **Editorial purpose:** Keep the paintings as the story's subject without fabricating or imitating any disputed artwork.
 
-**Visual idea / hero object:** A single blank canvas-shaped cutout set against a paper-built gallery threshold, with the image area deliberately empty. Hero: Blank canvas panel, gallery doorway geometry, and a restrained paper shadow.
+**Visual idea / hero object:** Two small blank canvas panels sit side by side with a single neutral divider; no surface marks or painterly style are rendered. Hero: Two distinct blank works, presented as objects rather than imitations.
 
 **Composition:** 16:9; long horizontal timeline with one interrupted segment. Background: warm archival newsprint with visible fiber and restrained print grain. Middle plane: the supporting paper layers and connectors described above. Foreground: the hero object, with a soft cutout shadow and clear negative space for captions. Reading order: hero → supporting context → exact overlay.
 
-**On-screen text (post-production only):** THE PAINTINGS. Source/disclosure label, lower-left: “ILLUSTRATIVE — NOT AN ORIGINAL RECORD.” Do not ask the image model to render factual text.
+**On-screen text (post-production only):** TWO PAINTINGS. Source/disclosure label, lower-left: “ILLUSTRATIVE — NOT AN ORIGINAL RECORD.” Do not ask the image model to render factual text.
 
-**Classification:** RECONSTRUCTION. **Asset ID:** EP002-ART-078. **Visual Memory:** NEW. **Source-image provenance:** none; concept derived from locked Script v1.2, Act 4, sentence 17.
+**Classification:** DIAGRAM. **Asset ID:** EP002-ART-078. **Visual Memory:** NEW. **Source-image provenance:** none; concept derived from locked Script v1.2, Act 4, sentence 17.
 
 **Handwritten annotations:** NONE.
 
@@ -1677,13 +1677,13 @@
 
 **Exact narration:** “A draft report.”
 
-**Editorial purpose:** Use a deliberate visual hold to let the phrase 'a draft report' land before the next material clue.
+**Editorial purpose:** Use a restrained pause that lets the provisional status of the document register.
 
-**Visual idea / hero object:** A single manila report folder lies open with several blank sheets visible and one red DRAFT tab; no report text, laboratory marks, or technical data appear. Hero: One open folder marked DRAFT, with blank pages.
+**Visual idea / hero object:** One thin, unmarked sheet rests alone on dark archival stock, with a translucent corner overlay indicating a provisional draft; all surrounding space is empty. Hero: A solitary draft sheet with no fabricated text or markings.
 
 **Composition:** 16:9; single-object still life on a broad paper field, using shadow to establish depth. Background: manila laboratory-folder stock with visible fiber and restrained print grain. Middle plane: the supporting paper layers and connectors described above. Foreground: the hero object, with a soft cutout shadow and clear negative space for captions. Reading order: hero → supporting context → exact overlay.
 
-**On-screen text (post-production only):** DRAFT REPORT. Source/disclosure label, lower-left: “ILLUSTRATIVE RECONSTRUCTION — NOT A HISTORICAL IMAGE” Do not ask the image model to render factual text.
+**On-screen text (post-production only):** A DRAFT REPORT. Source/disclosure label, lower-left: “ILLUSTRATIVE RECONSTRUCTION — NOT A HISTORICAL IMAGE.” Do not ask the image model to render factual text.
 
 **Classification:** RECONSTRUCTION. **Asset ID:** EP002-ART-079. **Visual Memory:** NEW. **Source-image provenance:** none; concept derived from locked Script v1.2, Act 4, sentence 18.
 
@@ -1803,13 +1803,13 @@
 
 **Exact narration:** “Contemporary reports by The Art Newspaper and Artnet described his account.”
 
-**Editorial purpose:** Show that multiple outlets reported the same testimony, not two independent proofs of the fax's contents.
+**Editorial purpose:** Show the reporting trail accurately: two outlets described the same witness account, not two independent confirmations of the fax.
 
-**Visual idea / hero object:** Two neutral newspaper-column shapes sit side by side, both connected to one central witness-account card; the pages contain no invented headlines or article text. Hero: Two press-report cards pointing back to one witness account.
+**Visual idea / hero object:** One central testimony card branches to two small newspaper-shaped clippings, both visibly downstream of the same source card; no outlet mastheads or fabricated headlines. Hero: One witness-account card feeding two secondary-report cards.
 
 **Composition:** 16:9; map-like radial arrangement with a single red signal connector. Background: cool grey newsprint with visible fiber and restrained print grain. Middle plane: the supporting paper layers and connectors described above. Foreground: the hero object, with a soft cutout shadow and clear negative space for captions. Reading order: hero → supporting context → exact overlay.
 
-**On-screen text (post-production only):** TWO REPORTS · ONE WITNESS ACCOUNT. Source/disclosure label, lower-left: “ILLUSTRATIVE — NOT AN ORIGINAL RECORD” Do not ask the image model to render factual text.
+**On-screen text (post-production only):** TWO REPORTS · ONE TESTIMONY ACCOUNT. Source/disclosure label, lower-left: “ILLUSTRATIVE — NOT AN ORIGINAL RECORD.” Do not ask the image model to render factual text.
 
 **Classification:** DIAGRAM. **Asset ID:** EP002-ART-085. **Visual Memory:** NEW. **Source-image provenance:** none; concept derived from locked Script v1.2, Act 5, sentence 4.
 
@@ -1887,13 +1887,13 @@
 
 **Exact narration:** “It is a serious allegation.”
 
-**Editorial purpose:** Communicate seriousness while preserving the allegation's disputed, unresolved status.
+**Editorial purpose:** Communicate the seriousness of the allegation while keeping it visibly unresolved and attributed.
 
-**Visual idea / hero object:** A large but restrained red question mark is cut from translucent paper and suspended above two separated account cards; no person is depicted and no accusation is visually resolved. Hero: A translucent red question mark above two distinct accounts.
+**Visual idea / hero object:** A red-edged testimony card is held apart from an empty verdict panel by a broad white gap; the red is confined to the allegation tab, not spread across the frame as a guilt signal. Hero: An attributed testimony card facing an unfilled verdict space.
 
 **Composition:** 16:9; overhead evidence-table arrangement with a diagonal reading path. Background: cool grey newsprint with visible fiber and restrained print grain. Middle plane: the supporting paper layers and connectors described above. Foreground: the hero object, with a soft cutout shadow and clear negative space for captions. Reading order: hero → supporting context → exact overlay.
 
-**On-screen text (post-production only):** A SERIOUS, UNRESOLVED ALLEGATION. Source/disclosure label, lower-left: “ILLUSTRATIVE — NOT AN ORIGINAL RECORD” Do not ask the image model to render factual text.
+**On-screen text (post-production only):** A SERIOUS ALLEGATION · NOT A JURY FINDING. Source/disclosure label, lower-left: “ILLUSTRATIVE — NOT AN ORIGINAL RECORD.” Do not ask the image model to render factual text.
 
 **Classification:** DIAGRAM. **Asset ID:** EP002-ART-089. **Visual Memory:** NEW. **Source-image provenance:** none; concept derived from locked Script v1.2, Act 5, sentence 8.
 
@@ -2202,13 +2202,13 @@
 
 **Exact narration:** “There was a federal criminal prosecution.”
 
-**Editorial purpose:** Introduce the criminal prosecution as a distinct legal lane before detailing its outcome.
+**Editorial purpose:** Introduce the federal criminal case as a separate procedural lane before describing its outcome.
 
-**Visual idea / hero object:** An abstract courthouse-step silhouette and one federal case-file shape occupy separate planes; no seal, judge, defendant, or actual courthouse is shown. Hero: A courthouse-step cutout beside a federal case-file card.
+**Visual idea / hero object:** A narrow federal-case lane begins with a blank charging-file silhouette and a courthouse-column cutout; the civil-case lane remains physically separate and out of focus. Hero: A distinct federal criminal-proceeding folder at the start of its own track.
 
 **Composition:** 16:9; map-like radial arrangement with a single red signal connector. Background: pale docket-grey stock with visible fiber and restrained print grain. Middle plane: the supporting paper layers and connectors described above. Foreground: the hero object, with a soft cutout shadow and clear negative space for captions. Reading order: hero → supporting context → exact overlay.
 
-**On-screen text (post-production only):** FEDERAL CRIMINAL PROSECUTION. Source/disclosure label, lower-left: “ILLUSTRATIVE — NOT AN ORIGINAL RECORD” Do not ask the image model to render factual text.
+**On-screen text (post-production only):** FEDERAL CRIMINAL PROSECUTION. Source/disclosure label, lower-left: “ILLUSTRATIVE — NOT AN ORIGINAL RECORD.” Do not ask the image model to render factual text.
 
 **Classification:** DIAGRAM. **Asset ID:** EP002-ART-104. **Visual Memory:** NEW. **Source-image provenance:** none; concept derived from locked Script v1.2, Act 6, sentence 2.
 
@@ -2496,13 +2496,13 @@
 
 **Exact narration:** “The financial orders also need to be kept separate.”
 
-**Editorial purpose:** Prepare the audience to understand separate financial obligations without conflating them.
+**Editorial purpose:** Prepare the viewer to distinguish forfeiture, restitution, and civil damages without combining their amounts.
 
-**Visual idea / hero object:** Three clean horizontal paper lanes are separated by broad gutters, each reserved for one type of financial order; no cash, coins, or combined total appears. Hero: Three distinct financial-order lanes.
+**Visual idea / hero object:** Three parallel paper ledgers occupy separate columns with deep gutters and no shared total; each column has its own empty amount window for later verified labels. Hero: Three distinct financial-order columns.
 
 **Composition:** 16:9; deep layered collage with a dominant central object and restrained side annotations. Background: bleached newsprint with visible fiber and restrained print grain. Middle plane: the supporting paper layers and connectors described above. Foreground: the hero object, with a soft cutout shadow and clear negative space for captions. Reading order: hero → supporting context → exact overlay.
 
-**On-screen text (post-production only):** FORFEITURE · RESTITUTION · CIVIL DAMAGES. Source/disclosure label, lower-left: “ILLUSTRATIVE — NOT AN ORIGINAL RECORD” Do not ask the image model to render factual text.
+**On-screen text (post-production only):** FORFEITURE · RESTITUTION · CIVIL DAMAGES. Source/disclosure label, lower-left: “ILLUSTRATIVE — NOT AN ORIGINAL RECORD.” Do not ask the image model to render factual text.
 
 **Classification:** DIAGRAM. **Asset ID:** EP002-ART-118. **Visual Memory:** NEW. **Source-image provenance:** none; concept derived from locked Script v1.2, Act 6, sentence 16.
 
@@ -2664,13 +2664,13 @@
 
 **Exact narration:** “The procedural posture matters.”
 
-**Editorial purpose:** Explain why the procedural posture limits what the default damages order means.
+**Editorial purpose:** Explain why the default posture limits what the damages order means, without inventing docket entries.
 
-**Visual idea / hero object:** A procedural flow diagram shows an initial appearance, an unanswered amended complaint, and a default branch; use abstract nodes only, with no fabricated docket entries or dates. Hero: A three-step civil-procedure flow with a clearly marked default branch.
+**Visual idea / hero object:** A civil-procedure path shows an initial appearance node, an unanswered amended-complaint node, and a default branch; the branch ends at a civil judgment card, not a jury box. Hero: A three-stage procedural path ending in a default judgment.
 
 **Composition:** 16:9; overhead evidence-table arrangement with a diagonal reading path. Background: dark charcoal paper with visible fiber and restrained print grain. Middle plane: the supporting paper layers and connectors described above. Foreground: the hero object, with a soft cutout shadow and clear negative space for captions. Reading order: hero → supporting context → exact overlay.
 
-**On-screen text (post-production only):** APPEARANCE → FAILURE TO ANSWER → DEFAULT. Source/disclosure label, lower-left: “ILLUSTRATIVE — NOT AN ORIGINAL RECORD” Do not ask the image model to render factual text.
+**On-screen text (post-production only):** APPEARANCE → FAILURE TO ANSWER → DEFAULT. Source/disclosure label, lower-left: “ILLUSTRATIVE — NOT AN ORIGINAL RECORD.” Do not ask the image model to render factual text.
 
 **Classification:** DIAGRAM. **Asset ID:** EP002-ART-126. **Visual Memory:** NEW. **Source-image provenance:** none; concept derived from locked Script v1.2, Act 6, sentence 24.
 
@@ -2855,11 +2855,11 @@
 
 **Editorial purpose:** Keep the paintings as the story's subject without fabricating or imitating any disputed artwork.
 
-**Visual idea / hero object:** A single blank canvas-shaped cutout set against a paper-built gallery threshold, with the image area deliberately empty. Hero: Blank canvas panel, gallery doorway geometry, and a restrained paper shadow.
+**Visual idea / hero object:** A gallery threshold from the opening returns as a closed paper doorway, now reduced to a small panel at the edge of a much larger legal-record field. Hero: The closed gallery door as a visual callback.
 
 **Composition:** 16:9; split-field comparison with unequal visual weight to clarify the distinction. Background: translucent tracing stock with visible fiber and restrained print grain. Middle plane: the supporting paper layers and connectors described above. Foreground: the hero object, with a soft cutout shadow and clear negative space for captions. Reading order: hero → supporting context → exact overlay.
 
-**On-screen text (post-production only):** THE PAINTINGS. Source/disclosure label, lower-left: “ILLUSTRATIVE — NOT AN ORIGINAL RECORD.” Do not ask the image model to render factual text.
+**On-screen text (post-production only):** KNOEDLER CLOSED IN 2011. Source/disclosure label, lower-left: “ILLUSTRATIVE RECONSTRUCTION — NOT A HISTORICAL IMAGE.” Do not ask the image model to render factual text.
 
 **Classification:** RECONSTRUCTION. **Asset ID:** EP002-ART-135. **Visual Memory:** NEW. **Source-image provenance:** none; concept derived from locked Script v1.2, Act 7, sentence 1.
 
@@ -2876,13 +2876,13 @@
 
 **Editorial purpose:** Keep the paintings as the story's subject without fabricating or imitating any disputed artwork.
 
-**Visual idea / hero object:** A single blank canvas-shaped cutout set against a paper-built gallery threshold, with the image area deliberately empty. Hero: Blank canvas panel, gallery doorway geometry, and a restrained paper shadow.
+**Visual idea / hero object:** A long paper trail extends beyond the closed gallery doorway into several separate court-file folders, suggesting years of later proceedings. Hero: A continuing legal paper trail beyond the closed door.
 
 **Composition:** 16:9; long horizontal timeline with one interrupted segment. Background: soft tan stock with visible fiber and restrained print grain. Middle plane: the supporting paper layers and connectors described above. Foreground: the hero object, with a soft cutout shadow and clear negative space for captions. Reading order: hero → supporting context → exact overlay.
 
-**On-screen text (post-production only):** THE PAINTINGS. Source/disclosure label, lower-left: “ILLUSTRATIVE — NOT AN ORIGINAL RECORD.” Do not ask the image model to render factual text.
+**On-screen text (post-production only):** THE LEGAL QUESTIONS CONTINUED. Source/disclosure label, lower-left: “ILLUSTRATIVE — NOT AN ORIGINAL RECORD.” Do not ask the image model to render factual text.
 
-**Classification:** RECONSTRUCTION. **Asset ID:** EP002-ART-136. **Visual Memory:** NEW. **Source-image provenance:** none; concept derived from locked Script v1.2, Act 7, sentence 2.
+**Classification:** DIAGRAM. **Asset ID:** EP002-ART-136. **Visual Memory:** NEW. **Source-image provenance:** none; concept derived from locked Script v1.2, Act 7, sentence 2.
 
 **Handwritten annotations:** NONE.
 
@@ -3023,13 +3023,13 @@
 
 **Editorial purpose:** Keep the paintings as the story's subject without fabricating or imitating any disputed artwork.
 
-**Visual idea / hero object:** A single blank canvas-shaped cutout set against a paper-built gallery threshold, with the image area deliberately empty. Hero: Blank canvas panel, gallery doorway geometry, and a restrained paper shadow.
+**Visual idea / hero object:** A blank framed panel sits beside an ownership-chain diagram and a legal-record card; the frame alone is deliberately insufficient to answer the central question. Hero: Painting, provenance chain, and proof record kept distinct.
 
 **Composition:** 16:9; map-like radial arrangement with a single red signal connector. Background: faded cream paper with visible fiber and restrained print grain. Middle plane: the supporting paper layers and connectors described above. Foreground: the hero object, with a soft cutout shadow and clear negative space for captions. Reading order: hero → supporting context → exact overlay.
 
-**On-screen text (post-production only):** THE PAINTINGS. Source/disclosure label, lower-left: “ILLUSTRATIVE — NOT AN ORIGINAL RECORD.” Do not ask the image model to render factual text.
+**On-screen text (post-production only):** MORE THAN WHETHER THE PAINTINGS WERE FORGED. Source/disclosure label, lower-left: “ILLUSTRATIVE — NOT AN ORIGINAL RECORD.” Do not ask the image model to render factual text.
 
-**Classification:** RECONSTRUCTION. **Asset ID:** EP002-ART-143. **Visual Memory:** NEW. **Source-image provenance:** none; concept derived from locked Script v1.2, Act 7, sentence 9.
+**Classification:** DIAGRAM. **Asset ID:** EP002-ART-143. **Visual Memory:** NEW. **Source-image provenance:** none; concept derived from locked Script v1.2, Act 7, sentence 9.
 
 **Handwritten annotations:** NONE.
 
@@ -3065,13 +3065,13 @@
 
 **Editorial purpose:** Keep the paintings as the story's subject without fabricating or imitating any disputed artwork.
 
-**Visual idea / hero object:** A single blank canvas-shaped cutout set against a paper-built gallery threshold, with the image area deliberately empty. Hero: Blank canvas panel, gallery doorway geometry, and a restrained paper shadow.
+**Visual idea / hero object:** A blank canvas travels through a market corridor where provenance slips and gallery folders lend it institutional context; the chain contains a visible break. Hero: A painting moving through a credibility-building market corridor.
 
 **Composition:** 16:9; long horizontal timeline with one interrupted segment. Background: translucent tracing stock with visible fiber and restrained print grain. Middle plane: the supporting paper layers and connectors described above. Foreground: the hero object, with a soft cutout shadow and clear negative space for captions. Reading order: hero → supporting context → exact overlay.
 
-**On-screen text (post-production only):** THE PAINTINGS. Source/disclosure label, lower-left: “ILLUSTRATIVE — NOT AN ORIGINAL RECORD.” Do not ask the image model to render factual text.
+**On-screen text (post-production only):** HOW THE MARKET MADE THE STORY CREDIBLE. Source/disclosure label, lower-left: “ILLUSTRATIVE — NOT AN ORIGINAL RECORD.” Do not ask the image model to render factual text.
 
-**Classification:** RECONSTRUCTION. **Asset ID:** EP002-ART-145. **Visual Memory:** NEW. **Source-image provenance:** none; concept derived from locked Script v1.2, Act 7, sentence 11.
+**Classification:** DIAGRAM. **Asset ID:** EP002-ART-145. **Visual Memory:** NEW. **Source-image provenance:** none; concept derived from locked Script v1.2, Act 7, sentence 11.
 
 **Handwritten annotations:** NONE.
 
@@ -3210,13 +3210,13 @@
 
 **Exact narration:** “The gaps in the record remain important.”
 
-**Editorial purpose:** Make the remaining source gaps tangible without implying they erase the established record.
+**Editorial purpose:** Make the production's remaining source gaps visible while preserving the separate established record.
 
-**Visual idea / hero object:** An archival shelf contains three empty, visibly separated file spaces; thin paper tabs identify the missing categories without pretending the files were ever held by Proofline. Hero: Three empty archive spaces with restrained category tabs.
+**Visual idea / hero object:** Three empty archival bays are labeled in post-production IFAR REPORT, COMPLETE ORION REPORT, and CARMEAN FAX; nearby filled but separate record tabs remain visible, showing that missing materials do not erase other records. Hero: Three empty source bays beside—not replacing—the established record.
 
 **Composition:** 16:9; map-like radial arrangement with a single red signal connector. Background: charcoal archival paper with visible fiber and restrained print grain. Middle plane: the supporting paper layers and connectors described above. Foreground: the hero object, with a soft cutout shadow and clear negative space for captions. Reading order: hero → supporting context → exact overlay.
 
-**On-screen text (post-production only):** IMPORTANT RECORDS REMAIN UNINSPECTED. Source/disclosure label, lower-left: “ILLUSTRATIVE — NOT AN ORIGINAL RECORD” Do not ask the image model to render factual text.
+**On-screen text (post-production only):** IMPORTANT SOURCE MATERIALS REMAIN UNINSPECTED. Source/disclosure label, lower-left: “ILLUSTRATIVE — NOT AN ORIGINAL RECORD.” Do not ask the image model to render factual text.
 
 **Classification:** DIAGRAM. **Asset ID:** EP002-ART-152. **Visual Memory:** NEW. **Source-image provenance:** none; concept derived from locked Script v1.2, Act 7, sentence 18.
 
@@ -3359,13 +3359,13 @@
 
 **Editorial purpose:** Keep the paintings as the story's subject without fabricating or imitating any disputed artwork.
 
-**Visual idea / hero object:** A single blank canvas-shaped cutout set against a paper-built gallery threshold, with the image area deliberately empty. Hero: Blank canvas panel, gallery doorway geometry, and a restrained paper shadow.
+**Visual idea / hero object:** A blank canvas corner is paired with a separate empty signature zone, making clear that a signature is a feature to examine, not proof of ownership history. Hero: Blank canvas edge and unmarked signature field.
 
 **Composition:** 16:9; close editorial crop with one hero object and a narrow caption rail. Background: bleached newsprint with visible fiber and restrained print grain. Middle plane: the supporting paper layers and connectors described above. Foreground: the hero object, with a soft cutout shadow and clear negative space for captions. Reading order: hero → supporting context → exact overlay.
 
-**On-screen text (post-production only):** THE PAINTINGS. Source/disclosure label, lower-left: “ILLUSTRATIVE — NOT AN ORIGINAL RECORD.” Do not ask the image model to render factual text.
+**On-screen text (post-production only):** A SIGNATURE. Source/disclosure label, lower-left: “ILLUSTRATIVE — NOT AN ORIGINAL RECORD.” Do not ask the image model to render factual text.
 
-**Classification:** RECONSTRUCTION. **Asset ID:** EP002-ART-159. **Visual Memory:** NEW. **Source-image provenance:** none; concept derived from locked Script v1.2, Act 7, sentence 25.
+**Classification:** DIAGRAM. **Asset ID:** EP002-ART-159. **Visual Memory:** NEW. **Source-image provenance:** none; concept derived from locked Script v1.2, Act 7, sentence 25.
 
 **Handwritten annotations:** NONE.
 
@@ -3380,13 +3380,13 @@
 
 **Editorial purpose:** Keep the paintings as the story's subject without fabricating or imitating any disputed artwork.
 
-**Visual idea / hero object:** A single blank canvas-shaped cutout set against a paper-built gallery threshold, with the image area deliberately empty. Hero: Blank canvas panel, gallery doorway geometry, and a restrained paper shadow.
+**Visual idea / hero object:** A blank price tag hangs beside a neutral framed panel; the amount window is empty so the image does not invent a sale price. Hero: Empty price tag beside a blank work.
 
 **Composition:** 16:9; vertical paper-stack composition viewed at a slight oblique angle. Background: translucent tracing stock with visible fiber and restrained print grain. Middle plane: the supporting paper layers and connectors described above. Foreground: the hero object, with a soft cutout shadow and clear negative space for captions. Reading order: hero → supporting context → exact overlay.
 
-**On-screen text (post-production only):** THE PAINTINGS. Source/disclosure label, lower-left: “ILLUSTRATIVE — NOT AN ORIGINAL RECORD.” Do not ask the image model to render factual text.
+**On-screen text (post-production only):** A PRICE. Source/disclosure label, lower-left: “ILLUSTRATIVE — NOT AN ORIGINAL RECORD.” Do not ask the image model to render factual text.
 
-**Classification:** RECONSTRUCTION. **Asset ID:** EP002-ART-160. **Visual Memory:** NEW. **Source-image provenance:** none; concept derived from locked Script v1.2, Act 7, sentence 26.
+**Classification:** DIAGRAM. **Asset ID:** EP002-ART-160. **Visual Memory:** NEW. **Source-image provenance:** none; concept derived from locked Script v1.2, Act 7, sentence 26.
 
 **Handwritten annotations:** NONE.
 
@@ -3443,13 +3443,13 @@
 
 **Editorial purpose:** Keep the paintings as the story's subject without fabricating or imitating any disputed artwork.
 
-**Visual idea / hero object:** A single blank canvas-shaped cutout set against a paper-built gallery threshold, with the image area deliberately empty. Hero: Blank canvas panel, gallery doorway geometry, and a restrained paper shadow.
+**Visual idea / hero object:** The image of a blank canvas is cropped away from the viewer while a paper trail and source tabs remain in focus, shifting emphasis from appearance to evidence. Hero: The proof record in focus as the painting recedes.
 
 **Composition:** 16:9; long horizontal timeline with one interrupted segment. Background: faded cream paper with visible fiber and restrained print grain. Middle plane: the supporting paper layers and connectors described above. Foreground: the hero object, with a soft cutout shadow and clear negative space for captions. Reading order: hero → supporting context → exact overlay.
 
-**On-screen text (post-production only):** THE PAINTINGS. Source/disclosure label, lower-left: “ILLUSTRATIVE — NOT AN ORIGINAL RECORD.” Do not ask the image model to render factual text.
+**On-screen text (post-production only):** NOT ONLY WHAT IT LOOKED LIKE. Source/disclosure label, lower-left: “ILLUSTRATIVE — NOT AN ORIGINAL RECORD.” Do not ask the image model to render factual text.
 
-**Classification:** RECONSTRUCTION. **Asset ID:** EP002-ART-163. **Visual Memory:** NEW. **Source-image provenance:** none; concept derived from locked Script v1.2, Act 7, sentence 29.
+**Classification:** DIAGRAM. **Asset ID:** EP002-ART-163. **Visual Memory:** NEW. **Source-image provenance:** none; concept derived from locked Script v1.2, Act 7, sentence 29.
 
 **Handwritten annotations:** NONE.
 
@@ -3485,6 +3485,26 @@
 - [x] Every beat has a story purpose, hero visual, composition, exact overlay text, classification, disclosure, and annotation decision.
 - [x] Evidence and legal-procedure safeguards are explicit.
 - [x] Variable paper stocks and purposeful composition variation are built into the board.
+- [x] The 20 previously flagged weak beats and additional obvious placeholder/mismatch beats were revised.
+- [x] All prompt concepts and hero objects were checked against their paired storyboard beats.
 - [x] No Visual Memory references are invented.
 - [ ] Image-generation QA: not started; no images generated.
 - [ ] Rights / final-cut QA: not started.
+
+
+## Visual consistency review — 2026-12-05
+
+**Scope:** All 164 storyboard beats and all 164 independently pasteable prompt blocks were reviewed against the locked Script v1.2 narration and Channel Bible Sections 10, 10A, and 11. The 20 previously flagged weak beats were rewritten. The wider review also corrected repeated blank-canvas placeholders, generic relationship/record metaphors where they did not match the narration, and prompt concepts that diverged from their corresponding storyboard beat.
+
+**Checks applied:**
+- Exact narration sentence and Visual ID remain one-to-one; no beat merged, omitted, or renumbered.
+- Each revised prompt's visual concept and hero object now match its storyboard beat; factual labels remain post-production overlays.
+- Attribution, provenance, witness testimony, court findings, charges, settlements, default judgments, and financial orders remain visually distinct.
+- No generated Pollock, Motherwell, Rothko, signature, authentic source document, lab report, fax, transcript, court seal, or identifiable real-person likeness is requested.
+- Missing source materials are represented as empty spaces or explicit production boundaries, not fabricated exhibits.
+- Handwritten annotations remain NONE unless a later, beat-specific editorial reason is approved; no decorative annotation system is imposed.
+- Repeated motifs are used only where the underlying idea genuinely recurs; avoid mechanically repeating the same composition or adding red marks without a specific function.
+
+**Residual limits:** This is a storyboard/prompt consistency review, not image-generation QA, source-document inspection, rights clearance, legal clearance, or final-cut review. Generated images may still contain accidental resemblance, pseudo-text, or factual-looking artifacts and must be inspected individually before acceptance.
+
+**Result:** 164/164 narration beats retained; 164/164 prompt blocks retained; 20 original weak beats rewritten; additional obvious visual/prompt mismatches corrected. No images generated. No publication or production gate changed.
