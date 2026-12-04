@@ -41,3 +41,14 @@
 - U.S. Copyright Office, More Information on Fair Use: https://www.copyright.gov/fair-use/more-info.html
 - U.S. Copyright Office, How to Obtain Permission (Circular 16A): https://copyright.gov/circs/circ16a.pdf
 - U.S. Copyright Act §107: https://www.copyright.gov/title17/chapter1.pdf
+
+
+## Research-phase rights closeout — 2026-12-04
+
+**Rights decision: NOT CLEARED.** The research pass did not identify exact third-party image files with a verified rights holder and a completed permission/license or asset-specific fair-use analysis. No artwork reproduction, gallery photograph, courtroom sketch, museum image, news clip, or court exhibit image is approved for the final cut.
+
+The existing 14 candidate rows are asset classes, not cleared assets. Before any third-party visual is used, create an individual row for the exact file and record: work/subject, creator, photographer, source URL/archive, copyright holder(s), license/permission evidence, exact planned use and duration/size, attribution, edits, four-factor fair-use rationale if relied upon, and legal-review status where uncertainty is material. Artwork and photograph copyrights must be checked separately.
+
+A viable production fallback exists but does not waive the gate: prioritize original Proofline timelines, provenance diagrams, relationship maps, present-day location footage, and clearly labeled document reconstructions based on verified facts. Reconstructed documents must not imitate authentic exhibits or invent signatures, letterheads, seals, quotations, or forensic results. Any actual court-document screenshot still needs its own source/rights review, including third-party material embedded in an exhibit.
+
+**Hard-gate result:** rights/access score remains 0/3 (weighted 0/6) until a defensible asset-by-asset plan is documented. Clear credits remain mandatory but do not replace permission or a valid legal basis.
