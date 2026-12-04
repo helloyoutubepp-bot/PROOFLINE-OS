@@ -208,3 +208,11 @@ Repository: `helloyoutubepp-bot/PROOFLINE-OS`, default branch `main`. Repository
 - Production uses original Proofline illustrations, diagrams, timelines, maps, source cards and clearly labeled reconstructions. Uncleared third-party artwork/photos/archive images/exhibits/broadcast clips are excluded.
 - Do not imitate named artists, fabricate authentic-looking records, or imply missing reports/fax/testimony were inspected. Keep legal status and evidentiary caveats intact.
 - Next action: generate and QA VIS-001–VIS-006, then continue through the visual list. Publication remains blocked until all eight QA gates pass.
+
+
+## EP-002 visual production-stage correction (2026-12-04)
+- Prior storyboard v0.2 audited against Channel Bible Sections 10, 10A and 11 and found only partially compliant. Sentence-level count was correct (164), but beat-level collage construction, exact narration coverage and annotation specifications were insufficient.
+- New current baseline: `episodes/EP-002-planning/visuals/STORYBOARD.md` v1.0, 164 sentence-level Visual IDs; previous board archived as `STORYBOARD_v0.2_SUPERSEDED.md`.
+- New prompt baseline: `VISUAL_PROMPTS.md` v1.0 with 164 standalone prompts; new planned asset IDs EP002-G001–G164 recorded in the asset ledger. No generated asset is yet accepted.
+- Visual Memory contains no decoded references; new visual concepts are original (NEW), not reference-derived.
+- Script v1.2 remains locked. Case score/status, rights/claim limitations and publication gates remain unchanged. Continue still-image production from the new prompts only; do not use superseded 36-prompt or v0.2 materials.
