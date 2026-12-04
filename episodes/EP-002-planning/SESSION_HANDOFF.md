@@ -368,3 +368,17 @@ Continue public-source retrieval without asking the user to download records; id
 - No image generation, visual production, recording, editing, or publication is currently authorized by this workflow state. The script remains locked; case score/status and all legal, evidence, rights, and publication gates remain unchanged.
 - **Resume instruction:** when the user later asks to begin the visual stage, start fresh at Storyboarding. Reload Channel Bible Sections 10, 10A and 11, the visual style system, Visual Memory, and annotation workflow before creating any beats. Do not reuse the withdrawn storyboard or prompt set as a starting baseline.
 - This reset does not delete Git history. It removes the withdrawn artifacts from the active branch while preserving the record that this earlier attempt was abandoned.
+
+
+## Recovery checkpoint — fresh storyboard and prompt handoff (2026-12-05)
+
+- **Authoritative stage:** Storyboarding and image-prompt planning complete as a fresh draft; awaiting visual review. This supersedes the prior “storyboard not started” checkpoint but does not revive any withdrawn artifact.
+- **Locked script:** `scripts/SCRIPT_DRAFT_v0.1.md`, Script v1.2; unchanged.
+- **New storyboard:** `visuals/STORYBOARD.md`, v1.0; 164/164 narration sentences mapped exactly once.
+- **New prompt set:** `visuals/VISUAL_PROMPTS.md`, v1.0; 164 standalone prompts, one per storyboard ID.
+- **New asset lane:** `EP002-ART-001–EP002-ART-164` in `visuals/ASSET_LEDGER.md`; all PLANNED only.
+- **No generated assets:** none generated, inspected, accepted, or cleared. The next stage is user review followed by image generation/QA only if accepted.
+- **No ID reuse:** old `EP002-G001–G164`, `EP002-O001–O036`, and former storyboard IDs are withdrawn and not used.
+- **Visual Memory:** no decoded references; all directions are NEW/original. No decoding authorization was inferred.
+- **Rights / case status:** exact third-party asset rights remain uncleared; case remains 18/27 — RESERVE — NOT GREENLIT. The new visual route uses original explanatory illustrations/diagrams and does not resolve case greenlight or publication gates.
+- **Exact next action:** review `visuals/STORYBOARD.md` and `visuals/VISUAL_PROMPTS.md`; after explicit acceptance, generate and QA still images in small batches. Animation, editing, recording, publication, and PR merge remain separate stages/authorizations.
