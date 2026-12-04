@@ -278,6 +278,7 @@ In the end, the question was not only what these paintings looked like.
 
 It was what could be proven about them.
 
+**END**
 
 **EDITORIAL NOTE — C003 / C004 / C005 / C006 / C007 / C009 / C010 / C011 / C012**
 
