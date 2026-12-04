@@ -20,7 +20,7 @@
 - Verified the existing EP-002 branch and starter workspace.
 - Created and updated CASE_EVALUATION.md; provisional score remains 18/27 (reserve band), NOT GREENLIT.
 - Updated memory/PROJECT_STATE.md to record the selected case and active workspace.
-- Seeded evidence/EVIDENCE_LEDGER.md with eight provisional claim rows, source classifications, safe narration, caveats, and retrieval priorities.
+- Seeded evidence/EVIDENCE_LEDGER.md with nine provisional claim rows, source classifications, safe narration, caveats, and retrieval priorities. Added the criminal docket-index lead identifying Rosales's 2017 sentencing, judgment, and $81m restitution order.
 - Seeded visuals/ASSET_LEDGER.md with fourteen candidate asset classes/items, initial rights status, attribution requirements, intended use, and replacement strategies.
 - Updated EPISODE_LOG.md with the research status and links to both matrices.
 - Consulted primary DOJ SDNY announcements (2013 Rosales plea; 2014 indictment announcement), the Rosales indictment, the De Sole v. Knoedler 2015 opinion, Winterthur's Knoedler case page, and U.S. Copyright Office fair-use/permission guidance.
@@ -30,6 +30,7 @@
 - The 2014 indictment's assertions about Pei-Shen Qian and the Bergantinos brothers are allegations; obtain later disposition records before stating guilt.
 - The De Sole opinion cites underlying Rule 56.1 statements, admissions, testimony, and exhibits. Obtain the underlying records rather than counting the opinion and the same source it quotes as independent corroboration.
 - The court opinion describes 2008 forensic testing and an Orion draft report; obtain the actual report and expert testimony before narrating specific test results.
+- A public docket index mirror for U.S. v. Rosales, No. 13-cr-518, identifies the January 31, 2017 sentencing, February 2, 2017 judgment (Doc. 43), and July 5, 2017 restitution order (Doc. 67). Obtain the signed court documents from PACER/RECAP. Do not say restitution was collected or paid.
 - A court filing, publicly accessible webpage, or museum educational page does not automatically clear embedded third-party images or exhibits.
 - No third-party visual assets are cleared for final use. The asset ledger is a candidate list, not an approved shot list.
 - Rosales's guilty plea is established. Do not imply gallery personnel or other named individuals knowingly participated unless supported by adjudicated findings and properly attributed evidence.
@@ -51,7 +52,7 @@
 Retrieve the Rosales criminal docket, plea allocution, judgment, forfeiture and restitution orders; retrieve De Sole/Howard underlying exhibits, testimony, and Orion reports; create exact per-item asset records; improve independent corroboration for each material claim; then reassess the weighted score and every hard gate. Do not begin script or production before explicit user greenlight.
 
 ## Recovery verification
-- Files updated in this research checkpoint: evidence/EVIDENCE_LEDGER.md, visuals/ASSET_LEDGER.md, EPISODE_LOG.md, and this handoff.
+- Files updated in this research checkpoint: evidence/EVIDENCE_LEDGER.md (including the sentencing docket lead), visuals/ASSET_LEDGER.md, EPISODE_LOG.md, and this handoff.
 - CASE_EVALUATION.md and memory/PROJECT_STATE.md already contain the approved asset-rights clarification from the prior checkpoint.
 - No PR opened; no merge to main; no production work started.
 
