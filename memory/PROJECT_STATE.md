@@ -120,3 +120,10 @@ Repository: `helloyoutubepp-bot/PROOFLINE-OS`, default branch `main`. Repository
 - C002/C003/C005/C007 remain partial. Original plea transcript/judgment/restitution schedule, Orion report and lab files, Carmean fax/transcripts, IFAR report, De Sole exhibits, and final dispositions in 14 Cr. 217 remain inaccessible and are not marked inspected.
 - Two-independent-sources-per-key-claim gate remains NOT MET; exact-asset rights gate remains NOT MET. EP-002 remains 18/27 — RESERVE — NOT GREENLIT.
 - No scriptwriting, production, publication, or merge to main authorized.
+
+
+### EP-002 scriptwriting permission — 2026-12-04
+- User expressly granted access to scriptwriting after the public-access research sprint closeout.
+- A provisional draft is saved at `episodes/EP-002-planning/scripts/SCRIPT_DRAFT_v0.1.md`.
+- This scoped permission supersedes the earlier “no scriptwriting authorized” restriction only for provisional drafting. It does not greenlight EP-002, waive source/rights gates, or authorize storyboard, image generation, recording, editing, production, or publication.
+- Current case status remains 18/27 — RESERVE; independent-source and exact-asset rights/access gates remain NOT MET.
