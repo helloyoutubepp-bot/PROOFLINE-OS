@@ -158,3 +158,41 @@ Do not call this a jury verdict or criminal conviction. Do not say $24.9 million
 - Paragraph 9 describes Rosales and Diaz as supplying “dozens” of forged works to Knoedler between approximately **1994 and 2009**. This is a supply-period statement in the damages report; it is not the same metric as the 2015 summary-judgment opinion's statement that Knoedler **sold 32** Rosales-supplied paintings between 1994 and 2008. Preserve both with their distinct verbs, scopes, and source contexts; do not force them into one date/count.
 - Doc. 471's findings of fact are based on the Second Amended Complaint and plaintiffs' written submissions. Under the report's default rule, well-pleaded allegations were taken as true **against Rosales and Diaz only**. This is a civil default adjudication, not testimony tested at a contested trial and not a finding against settled defendants.
 - The report identifies Diaz as **Jose Carlos Bergantinos Diaz** in its introduction and conclusion; Doc. 473 shortens this to Carlos Bergantinos Diaz. Use the full name on first reference and explain the docket/order variant if needed.
+
+
+## Supplemental civil-record findings — Doc. 471 posture, evidentiary basis, and Orion testimony cross-check (2026-12-04)
+
+### Doc. 471 — verified text and procedural boundaries
+The searchable full text of Judge Henry Pitman's July 21, 2016 Report and Recommendation is available at https://app.midpage.ai/document/de-sole-v-knoedler-gallery-1000018946983 (2016 WL 5417880; 2016 U.S. Dist. LEXIS 96196). This reproduction identifies the report date, case number, judge, and complete numbered text. It is not the official ECF/PACER PDF; retain that retrieval task for provenance and pagination confirmation.
+
+- Introduction (¶¶ 1–3): all claims in the De Sole action had been resolved except those against Glafira Rosales and Jose Carlos Bergantinos Diaz. The report expressly says the claims against Ann Freedman, Knoedler, 8-31 Holdings, and Michael Hammer had settled; Judge Gardephe had granted Jaime Andrade summary judgment dismissing all claims against him.
+- Defaults: Rosales and Diaz had appeared earlier and moved against an earlier complaint, but failed to answer or move as to the Second Amended Complaint; defaults were entered in January and February 2014. They did not respond to the damages submissions or request a hearing. The damages inquest therefore proceeded on plaintiffs' written submissions alone.
+- Default doctrine: ¶¶ 33–37 distinguish liability from damages. Well-pleaded liability allegations are deemed conceded against defaulting defendants, but damages must still be established with reasonable certainty; the report relied on plaintiffs' documentary submissions except where internally inconsistent.
+- Findings ¶¶ 9–18: the report describes Rosales and Diaz supplying “dozens” of forged works to Knoedler between approximately 1994 and 2009, allegedly created by a Queens-based forger and sold as genuine. These are findings in a civil default report based on the Second Amended Complaint and plaintiffs' submissions; attribute the procedural posture, and do not present as contested trial testimony.
+- Findings ¶¶ 19–28: the report's De Sole Rothko chronology includes the November 2004 viewing, November 30 invoice, December 7 transfer of $8.4m to intermediary James Kelly, December 9 Kelly letter seeking a provenance/authenticity letter, December 17 $8.3m wire to Knoedler, the work's asserted zero commercial value, and Rosales's September 2013 guilty plea. The report identifies the guilty-plea allocution (criminal Doc. 23) as Crowell Declaration Exhibit B and the superseding indictment (criminal Doc. 14) as Exhibit C.
+- Damages ¶¶ 45–50: $8.3m loss supported by Crowell Decl. Exs. D, E, F, G, H and I; the report notes Knoedler's answer admitted Kelly wired the $8.3m purchase price to Knoedler. It recommends $24.9m civil RICO treble damages jointly and severally against Rosales and Diaz.
+- Interest ¶¶ 65–71: 9% annual prejudgment interest is recommended on the $8.3m fraud-based loss from December 17, 2004 to judgment.
+- Setoff ¶¶ 72–78: the report denies an offset for settlements because the defaulting defendants did not seek one. This does not disclose confidential settlement amounts or establish what settling defendants paid.
+
+### Correct procedural narration
+“By the time of the 2016 damages report, the claims against the gallery, its former director, and the owner had settled; claims against former employee Jaime Andrade had been dismissed on summary judgment. The remaining civil claims were against Rosales and Jose Carlos Bergantinos Diaz, who had defaulted. The judge reviewed the buyers' written evidence and recommended a $24.9 million civil RICO judgment plus interest.”
+
+This must not be shortened to “the court found the gallery guilty” or “the jury found a conspiracy.” Settlements are not admissions; Andrade's summary-judgment dismissal is a distinct disposition; default liability findings apply to Rosales and Diaz only. Doc. 473 later adopted the report after clear-error review.
+
+### Orion / Martin testimony — secondary-source triangulation and counterpoint
+- The 2015 De Sole summary-judgment opinion identifies Orion Report, De Sole Dkt. 236, Ex. 292 and summarizes its October 2008 draft findings on two purported Motherwell works. The report itself remains unavailable in this pass.
+- Laura Gilbert's Feb. 5, 2016 Art Newspaper report records Martin's trial testimony that on Jan. 25, 2009 Carmean faxed a marked-up report requesting removal or softening of negative findings, and that Martin refused: https://www.theartnewspaper.com/2016/02/05/knoedler-asked-forensic-conservator-to-revise-negative-report (accessible mirror: https://production.tan-mgmt.co.uk/2016/02/05/knoedler-asked-forensic-conservator-to-revise-negative-report).
+- Cait Munro and Sarah Cascone's Feb. 4, 2016 Artnet report independently covers Martin's testimony, the requested revisions, his refusal, his analysis of the De Sole Rothko, and his testimony about other Rosales paintings: https://news.artnet.com/market/former-librarian-hot-seat-knoedler-fraud-trial-420161.
+- Center for Art Law's Week 3 trial recap reports Carmean's later deposition testimony and notes conflicts between Carmean's account and Martin's / Dr. Flan's accounts of meetings and information conveyed: https://itsartlaw.org/art-law/wywh-knoedler-trial-cut-short-week-3/. This is a useful counterpoint lead, not the deposition transcript.
+- These are multiple contemporaneous reports of testimony, not independent forensic examinations or substitutes for the trial transcript. Do not say the gallery was judicially found to have ordered falsification. Obtain the Jan. 25 fax, all report versions, Martin's testimony transcript and Carmean's deposition/trial transcript including cross-examination and context. The opposing testimony and defense position must be fairly represented.
+
+### Exact primary exhibit retrieval queue derived from Doc. 471
+Request the official Doc. 471 and Crowell Declaration (D.I. 177) exhibits:
+- Ex. B: Rosales plea allocution transcript, criminal Doc. 23.
+- Ex. C: Rosales superseding indictment, criminal Doc. 14.
+- Exs. D and G: De Sole-to-Kelly and Kelly-to-Knoedler wire records.
+- Ex. E: Kelly's Dec. 9, 2004 invoice.
+- Ex. F: Kelly's Dec. 9, 2004 letter to Freedman re provenance/authenticity.
+- Ex. H: Knoedler answer to the Second Amended Complaint, dated Mar. 3, 2014, ¶ 88.
+- Ex. I: Lake-Ewald appraisal declaration and report (Apr. 16, 2014).
+Also request the Second Amended Complaint (D.I. 118), default orders (D.I. 157 and 164), and Doc. 473 adopting order. The report itself provides a precise map for these records.
