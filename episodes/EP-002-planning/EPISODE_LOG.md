@@ -185,3 +185,13 @@ Sources:
 - Rights status unchanged: no third-party visual asset cleared. The 14-row asset ledger remains a candidate inventory, not a shot list or rights clearance.
 - Research closeout decision: provisional score remains 18/27; rights hard gate fails; two-independent-sources gate fails/partial; naming conditional; title open. EP-002 remains RESERVE — NOT GREENLIT.
 - Next workflow gate: formal greenlight reassessment only after exact-asset rights screening and stronger independent corroboration. No script/storyboard/production/packaging/publication is authorized before separate explicit greenlight.
+
+
+## Final case-greenlight reassessment — 2026-12-04
+- Full assessment: `research/GREENLIGHT_REASSESSMENT.md`.
+- Score revised from 18/27 to **22/27** because an original-only visual strategy makes the rights/access plan feasible without unlicensed third-party imagery.
+- Rights gate: **PASS WITH STRICT ORIGINAL-ONLY SCOPE**. The default visual package is Proofline-created diagrams, timelines, original explanatory illustrations, authored source cards, and Proofline-recorded present-day footage. Third-party artwork images, photographs, courtroom sketches, museum assets, broadcast/news footage, and unlicensed music remain excluded unless separately assessed and approved asset by asset.
+- Independent corroboration gate: **NOT MET**. Several material claims still rely on a single source chain, inaccessible underlying records, or multiple reports of the same testimony. Do not count repeated coverage or a judicial summary of the same exhibit as independent corroboration.
+- Responsible naming: **CONDITIONAL**. Rosales's guilty plea may be stated; do not imply settled gallery defendants or staff were found to have knowingly participated. Distinguish allegations, testimony, settlements, summary judgment, and civil defaults.
+- Final decision: **RESERVE — NOT GREENLIT**. No script, storyboard, production, publication, PR merge, or merge to main authorized.
+- Next action: targeted source retrieval/corroboration for the provenance/IFAR storyline, then a separate greenlight reassessment.
