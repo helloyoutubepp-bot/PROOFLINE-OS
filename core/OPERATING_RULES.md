@@ -36,6 +36,34 @@ At the beginning of a project session:
 
 If repository access is unavailable, say so plainly. Use only supplied files and verified context. Never claim a repository read, sync, commit, or persistent save that did not occur.
 
+## Session continuity and recovery
+
+GitHub is the canonical durable record, not the chat transcript. Apply the shared checkpoint and recovery protocol across Claude, ChatGPT, and Arena.
+
+### Checkpoint policy
+- Save meaningful work as it is completed; do not wait until the end of a long session or workflow stage.
+- Create/update a checkpoint after a meaningful research batch, verified claim/source group, evidence-ledger update, script section, storyboard/prompt handoff, production decision, user approval, or other milestone that changes the recoverable project state.
+- Checkpoint before switching platforms or sessions, before a substantial/risky rewrite, when the user asks to pause, and as soon as a usage/context-limit warning makes interruption foreseeable.
+- Avoid noisy checkpoints for trivial chat. A checkpoint must capture a useful, verifiable state.
+- Save substantive work to its canonical episode/project file first. Then update `episodes/<EP>/SESSION_HANDOFF.md` from `templates/SESSION_HANDOFF.md` and the episode log's continuity fields. For work not tied to an active episode, update `memory/PROJECT_STATE.md` and provide a portable handoff when useful.
+- Mark work as COMPLETED only when the artifact is actually saved and verified. Distinguish completed, in-progress, blocked, and not-started work. Record the exact next action and pending user approvals.
+- If repository write access is unavailable, do not imply a checkpoint was saved. Provide a copyable portable handoff in the response and identify what remains unsaved.
+
+### Recovery procedure
+At every new session, including after a platform or conversation switch:
+1. Read the current `memory/PROJECT_STATE.md`, Channel Bible, Operating Rules, workflow, and relevant episode log.
+2. Locate and read the active episode's `SESSION_HANDOFF.md`, if one exists, plus the actual files it references.
+3. Verify the current branch/commit and compare the handoff with the latest saved artifacts. Treat a stale handoff as a pointer, not authority; reconcile newer commits/files before writing.
+4. Confirm the last completed action, in-progress work, blockers, user decisions, pending approvals, and exact next action.
+5. Resume from the verified next action. Do not ask the user to repeat information already present in canonical records.
+6. If repository access is missing, state that recovery is unverified and use only the portable handoff/files actually supplied.
+
+### Limitations and platform limits
+- Never attempt to bypass Claude, ChatGPT, or Arena usage limits. A usage allowance limit may require waiting for the platform's reset; a conversation/context limit may be resolved by opening a new conversation and reloading saved state.
+- A new conversation cannot restore unsaved chat-only work. Do not claim that it can. Recover only content already saved to the repository or included in a portable handoff.
+- The assistant cannot guarantee background or timer-driven saves. Checkpoints occur during active work when the platform and repository tools permit them.
+- Before a cross-platform write, fetch the latest repository state and reconcile concurrent changes. Never overwrite newer work with a stale local/chat version.
+
 ## Approval discipline
 
 The user has closed the Channel Bible interview. Do not restart the interview or ask them to repeat decisions. Ask a clarification only when an essential factual input blocks the immediate task. For substantive policy/brand changes, present a concise proposal and seek approval.
