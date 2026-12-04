@@ -237,3 +237,14 @@ Sources:
 - Created `scripts/SCRIPT_DRAFT_v0.1.md` with a provisional narrative architecture, opening narration, claim-linked placeholders, editorial safeguards, and required-source checklist.
 - Script is not locked or approved for recording. Do not begin storyboard, image generation, recording, editing, or publication without their separate approvals and gate checks.
 - EP-002 remains 18/27 — RESERVE; independent-source gate and exact-asset rights/access gate remain NOT MET.
+
+
+### Scriptwriting continuation — draft v0.2 (2026-12-04)
+- User approved continuation of the authorized EP-002 scriptwriting phase.
+- Expanded the narrative spine around provenance and the documentary trail; strengthened opening, act transitions, and closing language.
+- Clarified the 32 Knoedler civil-record sales versus the broader 60-plus-work/two-gallery federal prosecution.
+- Preserved distinctions among plea, indictment allegations, testimony, settlements, civil defaults, forfeiture, restitution, and uncollected amounts.
+- Detailed provenance chronology, Orion technical findings, Carmean fax conclusions, and De Sole civil damages remain research holds pending exact source review and claim mapping.
+- Script remains provisional and is not approved for recording. No storyboard, image generation, editing, production, publication, or merge to `main` authorized.
+- File: `scripts/SCRIPT_DRAFT_v0.1.md` (internal version v0.2; filename retained). Commit: `ff23f77aaecb34fc3751a4437b2b384a242aac20`.
+- Gate unchanged: **18/27 — RESERVE — NOT GREENLIT**; rights and episode-wide independent-source gates NOT MET.
