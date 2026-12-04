@@ -52,3 +52,16 @@ The existing 14 candidate rows are asset classes, not cleared assets. Before any
 A viable production fallback exists but does not waive the gate: prioritize original Proofline timelines, provenance diagrams, relationship maps, present-day location footage, and clearly labeled document reconstructions based on verified facts. Reconstructed documents must not imitate authentic exhibits or invent signatures, letterheads, seals, quotations, or forensic results. Any actual court-document screenshot still needs its own source/rights review, including third-party material embedded in an exhibit.
 
 **Hard-gate result:** rights/access score remains 0/3 (weighted 0/6) until a defensible asset-by-asset plan is documented. Clear credits remain mandatory but do not replace permission or a valid legal basis.
+
+## User-approved EP-002 visual policy — 2026-12-04
+
+The user approved a visual approach that may include both actual artwork reproductions and original explanatory illustrations, subject to the controls below. This approval changes the permitted editorial approach; it does **not** clear any particular image or change the current rights-gate result.
+
+1. **Actual artwork reproductions may be considered.** Create one ledger row for each exact painting and exact image file. Identify the artist/work attribution, whether the depicted work is authentic or forged, image creator/photographer, source, underlying artwork copyright holder, photograph/reproduction copyright holder, and the exact intended use.
+2. **Document a defensible rights basis per image.** Record written license/permission, verified public-domain status, or an item-specific fair-use analysis addressing all four statutory factors and why the image is necessary to the criticism/analysis. Credit alone is not permission. A fair-use label or this user approval is not legal clearance.
+3. **Original illustrations are permitted.** They may explain composition, provenance, materials, or a disputed feature, but must not be presented as authentic evidence or as a photograph of the original painting.
+4. **Mandatory disclosure.** Use labels such as “Illustration,” “Illustrative reconstruction — not the original artwork,” or “Reconstruction based on [identified source]” whenever a reasonable viewer could mistake the visual for the actual artwork or an authentic record. Identify actual reproductions as reproductions and provide creator/source/rights attribution as required.
+5. **Preserve evidentiary integrity.** Do not alter a source image in a way that changes color, texture, brushwork, scale, or forensic appearance. Put analytical arrows, circles, highlights, and notes on a separate clearly identified overlay layer; retain the unaltered source.
+6. **No blanket clearance.** Court filing, online availability, educational use, forgery status, and clear attribution do not automatically make an image reusable. Reassess the exact file and final edit before publication.
+
+**Current gate:** NOT MET. No exact artwork image has yet been cleared or supported by a completed asset-specific rights record. The visual policy is approved; individual asset clearance is still outstanding.
