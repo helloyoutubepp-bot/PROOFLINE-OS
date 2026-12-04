@@ -313,3 +313,9 @@ Sources:
 - Script remains a complete editorial draft, not a locked script. EP-002 remains **18/27 — RESERVE — NOT GREENLIT**; rights/access and episode-wide independent-source gates remain unmet.
 - Next phase is not automatic. Script lock requires user approval after review; storyboard and production remain subject to separate rights/greenlight decisions. No image generation, recording, editing, production, publication, or merge to `main` was authorized by this editorial approval.
 - Latest script commit: `e16c9773e7bae6c595bb6dec68827eeffc7e17e9`.
+
+## Script v1.2 approved and locked — 2026-12-04
+- User explicitly approved the complete seven-act EP-002 Script Draft v1.2. Status changed from final editorial draft to **SCRIPT LOCKED**.
+- Locked baseline: `scripts/SCRIPT_DRAFT_v0.1.md`; script content commit: `044140951d5b36f593d2a90c61dd9f8fb2aa9184`.
+- No claim statuses or greenlight score changed. EP-002 remains **18/27 — RESERVE — NOT GREENLIT**; rights/access and episode-wide independent-source gates remain unmet.
+- Script lock does not authorize storyboard, image generation, recording, editing, production, publication, or merge to `main`. Any future correction requires a documented new version.
