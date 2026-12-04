@@ -166,7 +166,7 @@ for phrase in ["ready-to-paste animation prompt", "clip inventory", "timing map"
 # Git workflow must be canonical, referenced, and covered by behavioral scenarios.
 git_workflow = read("core/GIT_WORKFLOW.md").lower()
 for phrase in [
-    "never commit or push directly to it", "episode/ep-<nnn>-<slug>",
+    "do not commit or push directly to it", "episode/ep-<nnn>-<slug>",
     "conventional commits", "pull request", "explicit approval",
     "merge the updated", "legacy branches",
 ]:
