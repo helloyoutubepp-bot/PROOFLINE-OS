@@ -338,3 +338,15 @@ Continue public-source retrieval without asking the user to download records; id
 - Marked the former 36-prompt file as superseded and the EP002-O001–O036 placeholder ledger entries as requiring reconciliation. They are not generated or accepted assets.
 - Next: regenerate `VISUAL_PROMPTS.md` with one standalone prompt per VIS-001–VIS-164, then reconcile the asset ledger. Do not generate from the superseded prompts.
 - This storyboard rebuild does not change the locked script, case evaluation, rights status, or publication gates.
+
+
+## 2026-12-04 — Full visual-stage rebuild to Channel Bible Sections 10, 10A and 11
+
+- Audited the prior storyboard against the actual Channel Bible. Finding: the 164-ID sentence count was correct, but the storyboard only partially operationalized Section 10, lacked per-beat Section 10A annotation specifications, used abbreviated narration anchors, and had a 163/164 header mismatch.
+- Archived the old board at `visuals/STORYBOARD_v0.2_SUPERSEDED.md`; it is not a production source.
+- Rebuilt `visuals/STORYBOARD.md` as v1.0 from locked Script v1.2: 164 exact narration sentences, 164 unique Visual IDs, per-beat editorial purpose, layered 16:9 paper-collage composition, exact text restrictions, explicit annotation decision (including NONE), and evidence classification/safeguards.
+- Rebuilt `visuals/VISUAL_PROMPTS.md` as v1.0: 164 independent ready-to-paste prompts, one per Visual ID, each with full narration link, original visual concept, paper-collage art direction, text handling, disclosure, annotation rules, evidence locks, negative prompt and finishing QA. Image model remains unspecified; prompts are model-agnostic.
+- Reconciled `visuals/ASSET_LEDGER.md`: current planned assets use unique IDs EP002-G001–G164. None is generated or accepted. Old EP002-O001–O036 are superseded placeholders; existing rights-screening records for third-party candidates are retained.
+- Visual Memory was checked and contains no decoded reference images. No reference-derived techniques are claimed; all new designs are NEW/original.
+- Script v1.2 remains locked and unchanged. Case score/status, source limits, rights status and publication gates are unchanged. This is visual production development, not case greenlight or publication clearance.
+- Next: validate file counts and static-integrity check, then generate/inspect original stills against the new prompts. Do not use old 36-prompt or v0.2 storyboard material.
