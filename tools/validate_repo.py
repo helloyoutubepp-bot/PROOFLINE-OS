@@ -13,7 +13,7 @@ REQUIRED_FILES = [
     "platforms/claude/SKILL.md", "platforms/chatgpt/INSTRUCTIONS.md",
     "platforms/arena/INSTRUCTIONS.md", "templates/IMAGE_DECODE.md",
     "templates/PUBLICATION_QA.md", "templates/VISUAL_PROMPTS.md",
-    "templates/ANIMATION_PROMPTS.md", "episodes/README.md",
+    "templates/ANIMATION_PROMPTS.md", "templates/SESSION_HANDOFF.md", "episodes/README.md",
     "tools/decode_images.py",
 ]
 ADAPTERS = [
@@ -95,8 +95,21 @@ check("s12 — animation prompt document" in scenarios, "Missing S12 animation p
 check("s13 — visual intelligence batch learning" in scenarios, "Missing S13 visual intelligence batch-learning scenario.")
 check("s14 — visual intelligence retrieval and qc" in scenarios, "Missing S14 visual intelligence retrieval/QC scenario.")
 check("s15 — handwritten annotation system" in scenarios, "Missing S15 handwritten annotation scenario.")
-check("behavioral scenarios s01–s15" in read("memory/PROJECT_STATE.md").lower(), "Project state has stale behavioral scenario coverage.")
-check("behavioral scenarios s01–s15" in scenarios, "Scenario validation record has stale scenario coverage.")
+check("behavioral scenarios s01–s20" in read("memory/PROJECT_STATE.md").lower(), "Project state has stale behavioral scenario coverage.")
+check("behavioral scenarios s01–s20" in scenarios, "Scenario validation record has stale scenario coverage.")
+for scenario in [
+    "s16 — claude usage allowance interruption",
+    "s17 — chatgpt conversation/context limit",
+    "s18 — unexpected session termination",
+    "s19 — cross-platform handoff",
+    "s20 — repository unavailable during recovery",
+]:
+    check(any(line.startswith("| " + scenario) for line in scenarios.splitlines()),
+          f"Scenario matrix row missing or outside table: {scenario}")
+readme = read("README.md")
+check("version-0.3.8-informational" in readme, "README version badge is stale.")
+check("This repository is at version **0.3.8**." in readme, "README current version is stale.")
+check(read("CHANGELOG.md").lstrip().startswith("# Changelog"), "Changelog heading must precede release entries.")
 check("s01–s14" not in read("memory/PROJECT_STATE.md").lower(), "Project state contains stale S01–S14-only coverage.")
 visual_memory = read("memory/visual/VISUAL_MEMORY.md").lower()
 for phrase in ["visual technique library", "storytelling technique library", "composition recipe library", "visual quality benchmarks", "learning status register", "handwritten arrows", "translucent highlights"]:
@@ -113,6 +126,33 @@ for phrase in ["layer h — storytelling", "layer i — reusable techniques", "l
 learning_protocol = read("workflow/VISUAL_INTELLIGENCE_LEARNING.md").lower()
 for phrase in ["cross-reference learning", "composition recipes", "visual quality benchmarks", "does not inspect, infer, store"]:
     check(phrase in learning_protocol, f"Visual intelligence protocol missing: {phrase}")
+
+# Session continuity must be available and consistent across all adapters.
+for rel in ADAPTERS:
+    content = read(rel).lower()
+    for phrase in ["checkpoint", "handoff", "usage limits", "exact next action"]:
+        check(phrase in content, f"{rel} missing session continuity requirement: {phrase}")
+handoff_template = read("templates/SESSION_HANDOFF.md").lower()
+for phrase in ["verified work completed", "work in progress", "decisions and approvals", "exact next action", "recovery verification"]:
+    check(phrase in handoff_template, f"Session handoff template missing: {phrase}")
+episode_log = read("templates/EPISODE_LOG.md").lower()
+check("## session continuity" in episode_log, "Episode log template missing session continuity fields.")
+workflow_continuity = read("workflow/END_TO_END_WORKFLOW.md").lower()
+for phrase in ["session continuity and recovery", "meaningful milestones", "portable, copyable handoff", "exact next action"]:
+    check(phrase in workflow_continuity, f"Workflow missing session continuity requirement: {phrase}")
+scenarios = read("tests/SCENARIO_TESTS.md").lower()
+for scenario in [
+    "s16 — claude usage allowance interruption",
+    "s17 — chatgpt conversation/context limit",
+    "s18 — unexpected session termination",
+    "s19 — cross-platform handoff",
+    "s20 — repository unavailable during recovery",
+]:
+    check(scenario in scenarios, f"Missing session continuity scenario: {scenario}")
+check("behavioral scenarios s01–s20" in read("memory/PROJECT_STATE.md").lower(),
+      "Project state has stale behavioral scenario coverage.")
+check("behavioral scenarios s01–s20" in scenarios,
+      "Scenario validation record has stale behavioral scenario coverage.")
 
 # Prompt templates must expose explicit copy-ready blocks and evidence safeguards.
 visual_template = read("templates/VISUAL_PROMPTS.md").lower()

@@ -105,6 +105,13 @@ Use the repository templates and save work in the established episodes/EP-<NNN>-
 
 Do not rely on Arena chat history or session memory as the permanent record. At the beginning of each new session, reload the current repository state and relevant episode files. GitHub and the canonical repository files—not an assumed model memory—carry project continuity.
 
+Follow the mandatory session checkpoint and recovery protocol in `core/OPERATING_RULES.md` and `workflow/END_TO_END_WORKFLOW.md`:
+- Save meaningful work to its canonical file throughout the session, checkpointing after research/verification/ledger/script/visual milestones and user decisions, and before pausing, platform switching, substantial rewrites, or foreseeable interruption.
+- Maintain the active episode's `SESSION_HANDOFF.md` from `templates/SESSION_HANDOFF.md`, plus the episode log continuity summary. For channel-level work, update `memory/PROJECT_STATE.md`.
+- On resume, verify the handoff against the latest repository commit and actual files, reconcile newer work, and continue from the exact next action.
+- Distinguish completed-and-saved work from in-progress, blocked, and unsaved work. If GitHub is unavailable, provide a portable handoff and state that it is not saved or verified.
+- A new conversation recovers saved repository state only; it cannot restore unsaved chat-only work. Do not promise background saves or bypass usage limits. Usage allowance limits may require waiting for reset; context limits may permit a new conversation.
+
 ## 7. Interaction and approvals
 
 The Channel Bible interview is closed. Do not ask broad setup questions or repeat settled decisions. Ask only one concise clarification when an essential factual input blocks the task.

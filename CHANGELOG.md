@@ -1,11 +1,18 @@
+# Changelog
+
+## 0.3.8 — 2026-12-04
+- Added a platform-neutral Session Continuity & Recovery Protocol with meaningful-milestone checkpoints, verified recovery, and explicit safeguards for unsaved work and platform limits.
+- Added `templates/SESSION_HANDOFF.md` and episode-log continuity fields to record completed/saved work, in-progress work, decisions, blockers, latest verified commit, and the exact next action.
+- Integrated checkpoint and recovery instructions into the shared operating rules, end-to-end workflow, and Claude, ChatGPT, and Arena adapters; corrected Claude startup reading to include current project state.
+- Added behavioral acceptance scenarios S16–S20 for Claude usage allowance interruption, ChatGPT context limits, unexpected termination, cross-platform switching, and repository unavailability.
+- Extended static validation to enforce the handoff template, adapter recovery parity, and S16–S20 coverage. Existing Channel Bible, research philosophy, visual identity, animation system, production stages, and approval gates remain unchanged.
+
 ## 0.3.7 — 2026-12-03
 - Added an approved optional Handwritten Annotation System for fine arrows, irregular circles, translucent highlights, underlines, concise notes, connectors, and labels within Proofline's existing paper-collage identity.
 - Defined selective editorial use, visual materials, exact prompt specifications, non-destructive evidence overlays, source/authorship distinction, and visual QA safeguards.
 - Integrated the standard into the Channel Bible, Operating Rules, workflow, visual intelligence, image-decode and visual-prompt templates, Visual Memory, and all three platform adapters.
 - Explicitly limited the addition to still-image design and compositing; the established Made by AI Playbook animation system remains unchanged.
 - Completed a cross-file alignment audit: removed duplicated annotation instructions, synchronized the S15 scenario and v0.3.7 validation records, and added validator checks against stale scenario coverage.
-
-# Changelog
 
 ## 0.3.6 — 2026-12-03
 - Expanded opt-in still-image decoding into cumulative visual intelligence: storytelling analysis, reusable visual techniques, modular composition recipes, and reference-derived visual quality benchmarks.

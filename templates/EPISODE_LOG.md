@@ -42,6 +42,17 @@
 - Title:
 - Description / source list:
 
+## Session continuity
+- Latest checkpoint timestamp (include timezone):
+- Repository revision read before this checkpoint (base commit):
+- Active platform:
+- Current workflow stage:
+- Handoff file: `SESSION_HANDOFF.md`
+- Last verified completed action:
+- Current in-progress item:
+- Exact next action:
+- Pending user approvals / blockers:
+
 ## QA
 - Factual accuracy:
 - Source integrity:
