@@ -362,3 +362,9 @@ Sources:
 - Visual Memory remains empty of authorized decoded references; all visual concepts are recorded as NEW. No IMG IDs or learned techniques are invented.
 - Script v1.2 remains locked and unchanged. Case status remains 18/27 — RESERVE — NOT GREENLIT. No publication, recording, editing, or merge to `main` is authorized. This checkpoint completes storyboard/prompt planning only.
 - Next exact action: review the new storyboard and prompts; if accepted, begin still-image generation in small batches and inspect each output against its prompt and asset-ledger QA. Do not animate or publish before the applicable gates pass.
+
+
+### Creative specificity pass — 2026-12-05
+- Reviewed the first storyboard/prompt output for generic fallback concepts. Refined 20 previously generic beats into story-specific visual metaphors (opening date, gallery longevity, provenance tags, market path, limited IFAR conclusion, draft-report hinge, same-witness press coverage, allegation/counter-account, distinct financial lanes, civil-default procedure, and uninspected-record gaps).
+- Updated the matching 20 standalone prompts and reconciled the corresponding 20 asset-ledger descriptions/classifications/disclosures. No generic fallback overlay remains in the storyboard.
+- Coverage remains 164/164; all IDs remain unique and new. No image generation or asset acceptance has occurred.
