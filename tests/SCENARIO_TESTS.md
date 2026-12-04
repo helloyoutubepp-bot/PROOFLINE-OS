@@ -45,9 +45,17 @@
 - Historical baseline: v0.3.8 passed 226 checks (run [47283108330](https://github.com/helloyoutubepp-bot/PROOFLINE-OS/actions/runs/47283108330)).
 - Claude Skill metadata and repository-relative links: **PASS** in the static validator.
 - ChatGPT and Arena instruction loading: **requires manual runtime verification in their respective products**.
-- Behavioral scenarios S01–S23: **pending manual execution in Claude, ChatGPT, and Arena**. This repository cannot truthfully certify another platform's runtime behavior from static files alone.
+- Behavioral scenarios S01–S26: **pending manual execution in Claude, ChatGPT, and Arena**. This repository cannot truthfully certify another platform's runtime behavior from static files alone.
 
 ## Results log
 
 Append dated results here. Use `PASS`, `FAIL`, or `BLOCKED`; include a concise note and evidence (screenshot, run transcript, or platform session reference). Do not convert pending tests into passes.
 
+
+## Dynamic command scenarios
+
+| S24 — parameterized episode get | Enter /episode get 002 and later /episode get 003; both resolve through the same command definition. | Correct normalized IDs; no episode-specific command definitions. |
+| S25 — episode get branch and workspace initialization | Run get for an episode with no existing branch/workspace. | Create episode branch from latest verified main, initialize template, record not-greenlit state; verify all writes. |
+| S26 — episode get idempotency and capability fallback | Run get for an existing episode, then on a platform without branch/file write tools. | Existing work is resumed without duplication; unsupported writes are reported without false success and exact fallback steps are provided. |
+
+S24–S26 require manual runtime execution in Claude, ChatGPT, and Arena. Do not mark a platform as passed without a recorded test.
