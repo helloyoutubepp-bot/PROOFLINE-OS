@@ -1,8 +1,8 @@
-<!-- Historical lane EP002-O001–O036 is superseded. Do not use those placeholder IDs for the current storyboard. -->
+<!-- Historical research ledger retained. All visual-production lanes and planned IDs were withdrawn on 2026-12-04; no active storyboard or asset plan exists. -->
 
 # Visual Asset Ledger — EP-002
 
-**Status:** Consolidated research-phase rights determination completed for all 16 current ledger entries on 2026-12-04. No third-party artwork/photo/video/exhibit image is cleared for final use. Original Proofline visual categories are conditionally approved subject to the controls below. “Potential fair use” is a research category, not legal clearance. Every item must be rechecked against the exact file, rights holder, edit, context, duration/size, and final cut.
+**Status:** Historical research-phase rights screening retained for 16 candidate entries. Visual production is deferred and NOT STARTED. No third-party artwork/photo/video/exhibit image is cleared for final use. No original visual asset is currently planned or approved. “Potential fair use” is a research category, not legal clearance. Every item must be rechecked against the exact file, rights holder, edit, context, duration/size, and final cut.
 
 | Asset ID | Description | Episode / scene | Original source | Direct URL | Asset type | Rights / license status | Usage restrictions / intended use | Attribution / disclosure | Edits or treatments | Visual Memory Ref (IMG ID) | Evidence integrity check |
 |---|---|---|---|---|---|---|---|---|---|---|---|
