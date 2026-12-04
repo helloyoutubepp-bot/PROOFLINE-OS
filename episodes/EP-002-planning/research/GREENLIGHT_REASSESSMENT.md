@@ -16,13 +16,13 @@ The principal unresolved blocker is the two-independent-sources-per-key-claim ga
 
 ## 2. Updated weighted score
 
-The Content Playbook bands are 21+ greenlight, 17–20 reserve, below 17 reject. Hard gates override the score. The current verified score remains **18/27** because the original-only visual strategy is a proposed fallback, not yet an approved and itemized production asset plan. If that strategy is formally adopted and all key visuals are created/recorded as original Proofline assets, the rights/access criterion could be reassessed to 2/3, yielding a conditional scenario score of 22/27. That conditional score is not the current score.
+The Content Playbook bands are 21+ greenlight, 17–20 reserve, below 17 reject. Hard gates override the score. The current verified score remains **18/27** because no exact visual asset plan has been itemized and no third-party artwork image has a completed rights record. If the exact asset plan is documented and every planned visual has a defensible rights basis (including any item-specific fair-use analysis relied upon), the rights/access criterion could be reassessed to 2/3, yielding a conditional scenario score of 22/27. That conditional score is not the current score.
 
 | Criterion | Score | Weight | Weighted | Reason |
 |---|---:|---:|---:|---|
 | Proof spine | 3/3 | ×2 | 6 | Criminal plea and civil docket spine, IFAR challenge, court opinions, and identified expert-report/testimony leads. Several exact underlying records remain inaccessible. |
 | Novelty / fresh angle | 2/3 | ×1 | 2 | A provenance/authentication-system story is viable, but distinctiveness versus existing long-form coverage is not fully demonstrated. |
-| Rights and access | 0/3 | ×2 | 0 | No exact third-party asset has been cleared and the proposed original-only fallback has not yet been adopted and itemized as the production asset plan. |
+| Rights and access | 0/3 | ×2 | 0 | No exact third-party asset has been cleared and the mixed visual asset plan has not yet been itemized with rights bases for each proposed image. |
 | Ethical / legal resolution | 2/3 | ×1 | 2 | Rosales's guilty plea is established; the gallery-side civil cases ended through a mixture of settlements and claim-specific summary judgment, not a jury verdict resolving all knowledge allegations. |
 | Title specificity | 3/3 | ×1 | 3 | A source-supported provenance/authentication title can be developed; no title is approved. |
 | Verifiable aftermath | 3/3 | ×1 | 3 | Gallery closure, Rosales sentencing, civil default judgment, settlements, and later case endpoint are mapped with procedural caveats. |
@@ -110,6 +110,6 @@ The current access route did not provide authenticated official ECF/PACER copies
 
 ## 8. Next decision
 
-**No production greenlight is recommended now.** The next permissible action is a targeted, claim-specific retrieval/corroboration pass for the narrow provenance/IFAR storyline and formal adoption or replacement of the proposed original-only visual strategy. If the required independent evidence cannot be obtained, narrow the story further or reject the case; do not relax the source standard. Once every planned key claim has two genuinely independent sources, the exact title promise is supportable, and the asset plan has a defensible rights basis, submit a separate explicit greenlight request to the user.
+**No production greenlight is recommended now.** The next permissible action is a targeted, claim-specific retrieval/corroboration pass for the narrow provenance/IFAR storyline, alongside itemization and rights review of the approved mixed visual approach. If the required independent evidence cannot be obtained, narrow the story further or reject the case; do not relax the source standard. Once every planned key claim has two genuinely independent sources, the exact title promise is supportable, and every planned visual has a defensible rights basis, submit a separate explicit greenlight request to the user.
 
 No script or production work should begin before that separate approval.
