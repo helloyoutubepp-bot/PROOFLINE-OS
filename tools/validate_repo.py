@@ -95,7 +95,7 @@ check("s12 — animation prompt document" in scenarios, "Missing S12 animation p
 check("s13 — visual intelligence batch learning" in scenarios, "Missing S13 visual intelligence batch-learning scenario.")
 check("s14 — visual intelligence retrieval and qc" in scenarios, "Missing S14 visual intelligence retrieval/QC scenario.")
 check("s15 — handwritten annotation system" in scenarios, "Missing S15 handwritten annotation scenario.")
-check("behavioral scenarios s01–s23" in read("memory/PROJECT_STATE.md").lower(), "Project state has stale behavioral scenario coverage.")
+check("behavioral scenarios s01–s26" in read("memory/PROJECT_STATE.md").lower(), "Project state has stale behavioral scenario coverage.")
 check("behavioral scenarios s01–s23" in scenarios, "Scenario validation record has stale scenario coverage.")
 for scenario in [
     "s16 — claude usage allowance interruption",
@@ -187,8 +187,8 @@ for scenario in [
 ]:
     check(any(line.startswith("| " + scenario) for line in scenarios.splitlines()),
           f"Git workflow scenario missing or outside table: {scenario}")
-check("version-0.3.9-informational" in read("README.md"), "README version badge is stale.")
-check("This repository is at version **0.3.9**." in read("README.md"), "README current version is stale.")
+check("version-0.4.0-informational" in read("README.md"), "README version badge is stale.")
+check("This repository is at version **0.4.0**." in read("README.md"), "README current version is stale.")
 
 
 # Shared dynamic command registry and adapter parity.
