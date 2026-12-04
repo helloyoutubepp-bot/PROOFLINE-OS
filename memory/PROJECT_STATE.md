@@ -194,7 +194,17 @@ Repository: `helloyoutubepp-bot/PROOFLINE-OS`, default branch `main`. Repository
 ## EP-002 current checkpoint — script locked (2026-12-04)
 - Selected case: The Knoedler Gallery forgery scandal; working branch `episode/ep-002-planning`; review PR #9 remains open and unmerged.
 - The seven-act Script Draft v1.2 is user-approved and SCRIPT LOCKED. Preserve the baseline; any correction requires a new documented version.
-- Case status remains **18/27 — RESERVE — NOT GREENLIT**. Rights/access and two-independent-sources-per-key-claim gates remain NOT MET; responsible naming remains conditional.
+- User has directed EP-002 into **production development** rather than leaving it in reserve. The script remains locked; production is constrained to an original-visual-first route. Rights and claim-level corroboration limitations remain explicit and must not be misrepresented as cleared.
 - The public-access research sprint is closed. Do not repeat broad research. Any further retrieval must be bounded to the named outstanding primary records in the episode's research closeout and greenlight reassessment.
 - No storyboard, image generation, recording, editing, production, publication, or PR merge is authorized. Script approval is not a case greenlight.
 - PR #9 latest static-integrity check passed (GitHub Actions run 47339078820); PR remains unmerged. Next gate: documented satisfaction of the remaining rights and independent-source requirements, or retain reserve / select a different case.
+
+
+## EP-002 production-development update (2026-12-04)
+- User rejected reserve-only status and directed EP-002 into the production layer.
+- Visual storyboard v0.1 is saved at `episodes/EP-002-planning/visuals/STORYBOARD.md`; 36 visual beats cover all narration paragraphs in the approved seven-act script v1.2.
+- 36 standalone image prompts are saved at `episodes/EP-002-planning/visuals/VISUAL_PROMPTS.md`.
+- Original asset lane EP002-O001–O036 is recorded in `visuals/ASSET_LEDGER.md`; these are planned assets, not generated/accepted files yet.
+- Production uses original Proofline illustrations, diagrams, timelines, maps, source cards and clearly labeled reconstructions. Uncleared third-party artwork/photos/archive images/exhibits/broadcast clips are excluded.
+- Do not imitate named artists, fabricate authentic-looking records, or imply missing reports/fax/testimony were inspected. Keep legal status and evidentiary caveats intact.
+- Next action: generate and QA VIS-001–VIS-006, then continue through the visual list. Publication remains blocked until all eight QA gates pass.
