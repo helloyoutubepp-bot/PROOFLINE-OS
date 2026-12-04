@@ -119,3 +119,20 @@ The user approved a visual approach that may include both actual artwork reprodu
 - **Exclude as historical evidence:** A016.
 
 **Rights gate for the episode remains NOT MET.** The research phase has now screened every existing ledger entry, but the asset list still contains no cleared third-party artwork reproduction, photograph, courtroom sketch, museum image, broadcast clip, or exhibit image. This is a complete screening of the current ledger, not blanket clearance for images that have not yet been identified. Before publication, recheck exact files, the final edit, the territories in which the video will be made available, and any applicable legal review.
+
+
+## Original Proofline production lane — VIS-001–VIS-036 (2026-12-04)
+
+**Status:** Planned original assets; not yet generated or accepted. This production lane implements the user's direction to move EP-002 into visual production development without relying on uncleared third-party artwork or archival imagery.
+
+| Asset ID range | Visual IDs | Asset class | Rights / source status | Production controls |
+|---|---|---|---|---|
+| EP002-O001–O006 | VIS-001–VIS-006 | Original illustration, diagram, typography | Planned from scratch; no third-party source image planned | Check for accidental resemblance to protected artwork, logos or archival layouts; factual labels must match the locked script. |
+| EP002-O007–O012 | VIS-007–VIS-012 | Original maps, provenance diagrams, timelines, reconstruction | Planned from scratch; no authentic document or portrait | Mr. X remains unidentified; map route is only the account attributed to Rosales; Ossorio/Herbert links remain unverified. |
+| EP002-O013–O015 | VIS-013–VIS-015 | Original abstract illustration and source card | Planned from scratch; no Pollock reproduction | Do not imitate Pollock; label the green abstract plate as illustrative, not the painting. IFAR wording remains qualified. |
+| EP002-O016–O021 | VIS-016–VIS-021 | Original timelines, material diagrams and source cards | Planned from scratch; no Motherwell reproduction or forensic image | All technical details must be attributed to the Orion draft report as summarized by the 2015 court opinion; no independent Proofline forensic claim. |
+| EP002-O022–O025 | VIS-022–VIS-025 | Clearly labeled fax reconstruction and testimony diagrams | Planned from scratch; no authentic fax or transcript | No invented fax text, transcript, handwriting or verdict; keep witness accounts distinct. |
+| EP002-O026–O031 | VIS-026–VIS-031 | Original legal process and financial diagrams | Planned from scratch; no authentic legal-document facsimile | Keep plea, indictment, settlements, default judgment, forfeiture and restitution distinct; do not imply collection. |
+| EP002-O032–O036 | VIS-032–VIS-036 | Original evidence hierarchy, recap and closing graphics | Planned from scratch | Preserve legal/evidentiary caveats and all unresolved-record disclosures. |
+
+**Rights determination for this lane:** These are commissioned/generated original Proofline visual concepts, not cleared third-party assets. Once created, inspect each output for accidental reproduction, misleading evidence appearance, trademarks/logos, and factual inaccuracies. Keep source prompts and final files. If any third-party artwork, photograph, archive image, court exhibit, or clip is later introduced, create a separate exact-asset record and complete its rights review before use. Attribution alone is not permission.
