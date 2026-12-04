@@ -183,3 +183,9 @@ Repository: `helloyoutubepp-bot/PROOFLINE-OS`, default branch `main`. Repository
 - Script remains a complete editorial draft, not a locked script. EP-002 remains **18/27 — RESERVE — NOT GREENLIT**; rights/access and episode-wide independent-source gates remain unmet.
 - Next phase is not automatic. Script lock requires user approval after review; storyboard and production remain subject to separate rights/greenlight decisions. No image generation, recording, editing, production, publication, or merge to `main` was authorized by this editorial approval.
 - Latest script commit: `e16c9773e7bae6c595bb6dec68827eeffc7e17e9`.
+
+## EP-002 script approval and lock — 2026-12-04
+- User explicitly approved **EP-002 Script Draft v1.2** on 2026-12-04. The seven-act narration is now **SCRIPT LOCKED** and is the approved baseline.
+- Script path: `episodes/EP-002-planning/scripts/SCRIPT_DRAFT_v0.1.md`; lock commit: `044140951d5b36f593d2a90c61dd9f8fb2aa9184`.
+- Script lock is not episode greenlight or production authorization. Case remains **18/27 — RESERVE — NOT GREENLIT**; rights/access and episode-wide two-independent-source gates remain NOT MET. No storyboard, image generation, recording, editing, production, publication, or merge to `main` is authorized.
+- Any later correction or revision must be versioned and documented; preserve the locked baseline.
