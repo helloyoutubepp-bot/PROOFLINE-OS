@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.4.0 — 2026-12-04
+- Added a canonical parameterized command registry shared by Claude, ChatGPT, and Arena; episode commands accept dynamic IDs rather than hardcoded per-episode shortcuts.
+- Defined /episode get <id> startup behavior: normalize ID, inspect existing work, create a dedicated branch from latest verified main, initialize the episode template, and record a truthful not-greenlit state.
+- Added common command families, side-effect classes, approval boundaries, capability-aware fallbacks, and a consistent operational response contract.
+- Synchronized all three platform adapters, Operating Rules, episode workspace guidance, README, tests, project state, and static validation. Commands are shared prompt conventions; native slash-command registration is not assumed.
+
 ## 0.3.9 — 2026-12-04
 - Established `core/GIT_WORKFLOW.md` as the canonical cross-platform Git policy: protected-by-process `main`, focused OS branches, dedicated episode branches, Conventional Commits, milestone checkpoints, PR requirements, and non-destructive synchronization of active episode branches.
 - Synchronized Operating Rules, README, episode workspace guidance, and Claude, ChatGPT, and Arena adapters with the same branch/commit requirements.
