@@ -1,3 +1,5 @@
+<!-- SUPERSEDED: These 36 prompts were authored for Storyboard v0.1. They do not map to the rebuilt sentence-level Storyboard v0.2 (VIS-001–VIS-164). Do not use them for image generation. Regenerate one standalone prompt for each new Visual ID before production. -->
+
 # VISUAL PROMPTS — EP-002
 
 **Status:** DRAFT — production development authorized by user; 36 original visual prompts prepared from locked script v1.2
