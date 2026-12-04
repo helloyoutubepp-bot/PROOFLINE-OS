@@ -7,6 +7,7 @@
 - Repository: helloyoutubepp-bot/PROOFLINE-OS
 - Branch: episode/ep-002-planning
 - Repository revision read before this checkpoint (base commit): 4db0c3825b9a6b9d27558fd6e17244c5dbdc1d5a
+- Verified branch head after initial workspace setup: 9630cbbcbaff1a53b5f6ce5759dc083cdcd46864
 - Episode ID / working title: EP-002 / Not selected
 - Workflow stage: Workspace initialized; case development not started
 
@@ -18,12 +19,12 @@
 - Verified latest main commit: `4db0c3825b9a6b9d27558fd6e17244c5dbdc1d5a`.
 - Verified no existing branch matching EP-002 and no EP-002 planning episode log on main.
 - Created dedicated branch `episode/ep-002-planning` from that main commit.
-- Initialized episode log and copied required starter templates into the episode workspace. Final file-write verification is recorded after writes complete.
+- Initialized the episode log, session handoff, evidence ledger, asset ledger, visual prompt template, and animation prompt template. Updated the project-state index. All seven target files were fetched successfully from the episode branch after writing.
 
 ## Work in progress
 - Current item: None.
-- Exact point reached: Workspace initialized; no case selected.
-- What remains: Verify branch head and starter files, then ask the user to select/propose a case.
+- Exact point reached: Workspace initialized; all starter files and branch head verified.
+- What remains: Ask the user to select/propose a case.
 
 ## Decisions and approvals
 - User-approved decisions: Use EP-002 as the episode ID and initialize its workspace.
@@ -40,7 +41,7 @@ Ask which documentary case EP-002 should investigate, or invite a case proposal.
 
 ## Recovery verification
 - Files read: `commands/COMMAND_REGISTRY.md`, `core/GIT_WORKFLOW.md`, `episodes/README.md`, starter templates, and `memory/PROJECT_STATE.md`.
-- Partial or failed writes: Record actual outcomes in the next verified checkpoint; do not assume success.
+- Partial or failed writes: One initial project-state update attempt failed schema validation; it was retried successfully. All final target files were subsequently fetched and verified.
 - Unsaved chat-only work: None claimed.
 
 ## Resume instructions
