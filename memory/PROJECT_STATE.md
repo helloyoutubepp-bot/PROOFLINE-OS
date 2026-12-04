@@ -72,3 +72,12 @@ Repository: `helloyoutubepp-bot/PROOFLINE-OS`, default branch `main`. Repository
 - Claim-level independent corroboration, exact provenance and individual knowledge chronology remain incomplete. Rosales criminal docket documents, Crowell D.I. 177 exhibits B–I, Orion Ex. 292, the Carmean fax, and full testimony transcripts remain retrieval blockers requiring PACER/RECAP/SDNY Clerk access.
 - No third-party visual asset is cleared. The asset rights gate remains unmet; credit is not permission. Original Proofline graphics, original location footage, and clearly labeled reconstructions remain possible alternatives after fact verification.
 - No script, storyboard, production, PR, PR merge, or merge to main is authorized. Separate explicit greenlight remains required.
+
+
+### EP-002 research closeout refresh — 2026-12-04
+- Research phase is **CLOSED AT THE CURRENT PUBLIC-ACCESS BOUNDARY**. Full bounded chronology, source classifications, safe narration, exclusions, rights status, and unresolved primary records are documented in `episodes/EP-002-planning/research/RESEARCH_CLOSEOUT.md`.
+- Added a searchable reproduction of the May 8, 2019 Hilti/White Doc. 253 opinion and inspected a third-party-hosted copy of Rosales Criminal Dkt. 26. The latter records a $33.2m consent money judgment and subject-property forfeiture; official ECF comparison remains outstanding.
+- The 2019 opinion adds the court's account of the 2003 IFAR report and provenance shift, and clarifies claim-specific summary-judgment outcomes in the Hilti/White actions. It quotes the same plea transcript and is not independent corroboration of that plea.
+- Corrected Rosales docket interpretation: Docs. 59 and 61 are listed as Jan. 31, 2017 sentencing transcripts; Doc. 62 is a notice for a Jan. 3 transcript, not itself a transcript. Signed Docs. 33, 43, 67 and the restitution schedule remain uninspected.
+- Final civil chronology includes the 2016 De Sole settlement/default-damages process and the later 2019 settlement of the final federal case. Settlements are not admissions; claim-specific summary judgments and defaults must remain distinguished.
+- EP-002 remains **RESERVE — NOT GREENLIT**, 18/27. Rights and independent-corroboration hard gates remain unmet. No script/storyboard/production/packaging/publication/PR or merge to main is authorized.
