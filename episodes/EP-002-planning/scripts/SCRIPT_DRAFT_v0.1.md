@@ -133,7 +133,7 @@ The next section should reconstruct the provenance chain only after the original
 [RESEARCH HOLD — C003]
 Do not fill this section from repeated summaries of the same complaint or indictment. Build a dated chronology from original records, identify who created each document, and test whether supposedly independent accounts share the same source.
 
-## ACT 3 — WHEN AUTHENTICITY WAS TESTED
+## ACT 4 — WHEN AUTHENTICITY WAS TESTED
 
 **NARRATION**
 
@@ -162,7 +162,7 @@ It arrives through people: the experts who conduct the work, the lawyers who que
 
 And that brings us to a document whose story would later be told under oath.
 
-## ACT 4 — THE TESTIMONY ABOUT THE FAX
+## ACT 5 — THE TESTIMONY ABOUT THE FAX
 
 **NARRATION**
 
@@ -185,7 +185,7 @@ The question is what the original document and the complete testimony actually s
 [EDITORIAL NOTE — C007]
 Attribute every statement to Martin's testimony as reported by The Art Newspaper. Obtain the original Jan. 25, 2009 fax, surrounding correspondence, full Martin and Carmean testimony/depositions, and cross-examination. Map the differing accounts before deciding how much of this beat survives. No conclusion of report tampering is established by the current reviewed sources.
 
-## ACT 5 — WHAT THE COURTS ESTABLISHED
+## ACT 6 — WHAT THE COURTS ESTABLISHED
 
 **NARRATION**
 
@@ -221,7 +221,7 @@ The court record also contains a separate civil damages judgment arising from on
 [RESEARCH HOLD — NEW CLAIM REQUIRED]
 Before adding the De Sole civil damages figure to narration, create a new claim ID and map the full Report and Recommendation, adopting order, cited exhibits, procedural posture, and any collection record. Do not merge that judgment with Rosales's criminal forfeiture or restitution orders.
 
-## ACT 6 — THE AFTERMATH, AND THE LIMITS OF THE RECORD
+## ACT 7 — THE AFTERMATH, AND THE LIMITS OF THE RECORD
 
 **NARRATION**
 
@@ -295,7 +295,7 @@ C009 supports the narrow sentence outcome, but the signed judgment and transcrip
 7. Obtain De Sole D.I. 177 exhibits and Dkt. 236 materials, including the source documents cited in the court opinions.
 8. Verify final dispositions for Qian and both Bergantinos defendants in the 2014 prosecution.
 9. Create a separate claim ID for the De Sole civil damages judgment and map the R&R, adopting order, cited exhibits, default posture, and collection status.
-10. Reassess every material narration sentence against the two-independent-source rule. Where it cannot be met, narrow, attribute, label as disputed, or remove it.
+10. Obtain the original IFAR Green Pollock report (Dkt. 236, Ex. 140), its supporting research file and correspondence; compare its precise scope and conclusion with the court's summary and independent reporting.\n11. Reassess every material narration sentence against the two-independent-source rule. Where it cannot be met, narrow, attribute, label as disputed, or remove it.
 
 ## Editorial safeguards
 
@@ -311,4 +311,4 @@ C009 supports the narrow sentence outcome, but the signed judgment and transcrip
 ## Revision log
 
 - **v0.1 — 2026-12-04:** First provisional narrative draft after express scriptwriting authorization.
-- **v0.2 — 2026-12-04:** Strengthened the narrative spine, clarified provenance as the central dramatic question, improved transitions and closing language, separated legal outcomes, and explicitly held unsupported provenance/forensic/civil-damages beats pending original records. No research or rights gate was waived.
+- **v0.2 — 2026-12-04:** Strengthened the narrative spine, clarified provenance as the central dramatic question, improved transitions and closing language, separated legal outcomes, and explicitly held unsupported provenance/forensic/civil-damages beats pending original records. No research or rights gate was waived.\n- **v0.3 — 2026-12-04:** Added a carefully attributed Green Pollock / IFAR warning beat based on the 2015 court opinion's summary of the 2003 report and distinct contemporary reporting. Added claim C010 and retained the original-report retrieval hold. No research or rights gate was waived.
