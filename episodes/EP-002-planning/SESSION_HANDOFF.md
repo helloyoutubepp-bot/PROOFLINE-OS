@@ -164,3 +164,14 @@ The next research operator must obtain the enumerated records from PACER, RECAP,
 
 ## Exact next action
 Continue public-source retrieval without asking the user to download records; identify a limited set of exact visuals and assess each rights basis; strengthen independent corroboration for key claims; then present a formal greenlight-gate reassessment. Do not begin scriptwriting or production before a separate explicit greenlight.
+
+
+## Final greenlight reassessment checkpoint — 2026-12-04
+- Added `research/GREENLIGHT_REASSESSMENT.md` with updated weighted score, claim-level source audit, hard-gate decisions, and an original-only visual rights strategy.
+- Current weighted score: **22/27**. Rights/access score improved to 2/3 because a workable original-only plan is documented; no third-party assets have been cleared.
+- Rights gate: **PASS WITH STRICT ORIGINAL-ONLY SCOPE**. Use original Proofline diagrams, timelines, explanatory illustrations, authored source cards, and original present-day footage. Exclude third-party artwork reproductions, photographs, courtroom sketches, museum imagery, news/broadcast footage, and unlicensed music unless a new exact-asset rights review is completed.
+- Independent-source gate: **NOT MET**. Some key claims remain dependent on a single underlying report, court synthesis, prosecution announcement, or repeated coverage of the same testimony. Exact provenance and individual knowledge chronology remain incomplete.
+- Responsible naming remains conditional. Rosales's plea may be stated; no inference of knowing participation by settled gallery defendants/staff.
+- Decision: **RESERVE — NOT GREENLIT**. No script, storyboard, production, publication, PR merge, or merge to main.
+- Current active next action: targeted retrieval/corroboration of the narrow provenance/IFAR storyline; then a separate explicit greenlight decision.
+- Repository branch at the time of this checkpoint: `episode/ep-002-planning`. The commit containing this checkpoint must be verified on resume rather than predicted in advance.
