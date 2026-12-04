@@ -313,7 +313,7 @@ Continue public-source retrieval without asking the user to download records; id
 - Research sprint is closed at the current public-access boundary. Do not reopen broad repetitive research. The specifically named originals and records still outstanding are listed in `research/GREENLIGHT_REASSESSMENT.md` and `research/RESEARCH_SPRINT_CLOSEOUT.md`.
 - The approved visual strategy in principle is original Proofline diagrams/illustrations and source cards, with no third-party artwork/photos/footage by default. Exact third-party assets remain uncleared; credit alone is not permission.
 - **Current authorization:** production development is user-directed and active, beginning with storyboard and original-visual planning. Publication is not authorized until all QA gates pass; PR merge still requires separate explicit approval.
-- PR #9's latest static-integrity check passed (GitHub Actions run 47339078820); PR remains open, mergeable, and unmerged. No merge approval has been given.
+- PR #9's latest static-integrity check passed (GitHub Actions run 47340634925); PR remains open, mergeable, and unmerged. No merge approval has been given.
 - **Superseded next action:** the earlier reserve-only instruction is superseded by the user's later direction to enter production development. Continue with the saved original-visual storyboard and prompt pipeline; retain all factual and legal caveats.
 
 
@@ -325,5 +325,5 @@ Continue public-source retrieval without asking the user to download records; id
 - Added original-visual asset lane EP002-O001–O036 to `visuals/ASSET_LEDGER.md`. Planned assets are not yet generated or accepted; each output still needs factual, visual-integrity and accidental-resemblance QA.
 - **Production constraints remain:** no generated work may imitate a named artist or be passed off as authentic evidence; no fake court documents, fax, lab report or archive image; witness accounts and legal outcomes remain attributed; final claims must retain their script caveats. Third-party assets are excluded unless exact rights are independently established.
 - This is not a declaration that all original evidence gaps or legal/rights questions are resolved, and it does not authorize publication. Continue into original asset creation and storyboard QA without reopening broad research.
-- PR #9 remains open and unmerged. Latest static-integrity validation for prior checkpoint was successful; new commits will trigger fresh checks.
+- PR #9 remains open and unmerged. Latest static-integrity validation passed on current head (GitHub Actions run 47340634925).
 - **Exact next action:** generate original visual assets beginning with VIS-001–VIS-006, inspect them against the storyboard and prompts, record outputs/QA in the asset ledger, then continue through the remaining visual IDs. After still-image QA, prepare restrained animation prompts only for beats that benefit from motion.
