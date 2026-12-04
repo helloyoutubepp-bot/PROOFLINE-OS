@@ -350,3 +350,10 @@ Continue public-source retrieval without asking the user to download records; id
 - Visual Memory was checked and contains no decoded reference images. No reference-derived techniques are claimed; all new designs are NEW/original.
 - Script v1.2 remains locked and unchanged. Case score/status, source limits, rights status and publication gates are unchanged. This is visual production development, not case greenlight or publication clearance.
 - Next: validate file counts and static-integrity check, then generate/inspect original stills against the new prompts. Do not use old 36-prompt or v0.2 storyboard material.
+
+
+### Follow-up refinement — 2026-12-04
+- Storyboard refined to v1.0.1 with an explicit hero evidence-object/metaphor field for all 164 beats.
+- Prompt set refined to v1.1: all 164 blocks now include explicit beat-level shot/framing/viewpoint, primary subject, hierarchy, background/middle/foreground planes, layer order, exact text, palette, lighting, annotations, negative prompt and editor finishing.
+- Verification: 164 unique Visual IDs, 164 READY-TO-PASTE prompt blocks, 164 negative prompts, 164 exact narration excerpts, and 164 planned ledger assets EP002-G001–G164.
+- Latest branch head: `252c1702d1ebb3cd2a86a093780536f8e64a3f9d`. Static-integrity GitHub Action run 47373479615 was still in progress at last check; do not claim passed until it completes.
