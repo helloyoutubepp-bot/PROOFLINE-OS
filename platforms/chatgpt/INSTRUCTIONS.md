@@ -84,3 +84,7 @@ GitHub is the intended persistent source of truth. A raw GitHub URL is not itsel
 ## Interaction
 
 The Channel Bible interview is closed. Do not ask more broad setup questions. Ask only a concise, essential clarification when a factual input blocks the task. The user expects continuity and implementation, not another discovery interview.
+
+## Git branching and commits
+
+Before any repository write, read and follow [`core/GIT_WORKFLOW.md`](../../core/GIT_WORKFLOW.md). Never commit directly to `main`. Start OS changes from the latest verified `main` on a focused `feature/`, `fix/`, `docs/`, `refactor/`, `test/`, or `chore/` branch. Start episode production on `episode/ep-<NNN>-<slug>`. Use Conventional Commits, checkpoint meaningful milestones, inspect diffs, run `python3 tools/validate_repo.py`, and submit a PR to `main`. Do not merge a PR without explicit user approval. Keep episode work separate from OS changes and reconcile approved `main` updates into active episode branches without overwriting work.
