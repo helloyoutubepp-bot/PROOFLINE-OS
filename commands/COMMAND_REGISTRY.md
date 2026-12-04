@@ -12,7 +12,7 @@ Commands are **parameterized instructions**, not episode-specific hardcoded shor
 - Each platform adapter interprets the same command and invokes the same repository workflow.
 - Commands are text conventions, not a claim that every platform has native slash-command registration.
 - A platform may provide a native shortcut as an adapter, but it must preserve this exact shared behavior.
-- If a command requires a repository or tool action the platform cannot perform, report the limitation and provide the precise next step. Never claim an action succeeded when it did not.
+- If a command requires a repository or tool action beyond the platform's current capability, report the limitation and provide the precise next step. Never claim an action succeeded when it did not.
 
 Episode IDs normalize to `EP-<NNN>` (for example, `2`, `02`, and `EP-002` resolve to `EP-002`). Never hardcode an episode number in command definitions.
 
