@@ -63,3 +63,7 @@ Each episode is produced on its own branch from the latest verified `main`: `epi
 - **Prompt documents are production handoffs.** VISUAL_PROMPTS.md and ANIMATION_PROMPTS.md must contain complete, standalone, ready-to-paste prompts, not notes pointing elsewhere.
 - **QA gates publication.** No episode publishes before `publication/` holds a passed QA record.
 - **Don't invent new per-episode folders** beyond this layout without user approval; if a stage needs a home that doesn't exist, record it in the episode log and propose the addition.
+
+## Command-driven episode startup
+
+Use the shared command /episode get <id> for any episode number. It normalizes the ID, checks for an existing workspace/branch, and either resumes existing work or initializes a dedicated branch from latest verified main and copies the episode template. If the case is not yet selected, the provisional suffix is planning; this does not imply greenlight. Exact behavior and capability fallbacks are in [commands/COMMAND_REGISTRY.md](../commands/COMMAND_REGISTRY.md).
