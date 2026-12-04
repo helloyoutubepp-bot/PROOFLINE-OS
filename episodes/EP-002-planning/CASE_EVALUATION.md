@@ -115,3 +115,14 @@ See [research/GREENLIGHT_REASSESSMENT.md](research/GREENLIGHT_REASSESSMENT.md) f
 - Rights/access remains **NOT MET**. The user has approved considering actual artwork reproductions and original explanatory illustrations, but no exact third-party image is cleared. Each actual artwork image and other third-party visual requires an item-specific rights review; illustrations must be clearly labelled.
 - **Decision remains RESERVE — NOT GREENLIT.** No script, storyboard, production, publication, PR merge, or merge to main is authorized.
 - Next action: targeted source retrieval and independent corroboration for the narrow provenance/IFAR storyline; then request a separate greenlight decision.
+
+
+## User-directed production development decision — 2026-12-04
+
+The prior 18/27 reserve-band score and hard-gate assessment remain the historical case-evaluation record; they are not rewritten as cleared. The user has now explicitly directed that EP-002 proceed into the production-development layer rather than remain idle in reserve.
+
+**Operational decision:** proceed with storyboard, original Proofline visual design, original asset creation, and pre-production planning using only original diagrams, timelines, maps, source cards, abstract explanatory illustrations and clearly labeled reconstructions. Do not rely on uncleared artwork reproductions, archival photographs, courtroom sketches, broadcast clips or third-party exhibits.
+
+**What this direction does not change:** it does not make missing sources inspected, does not upgrade partial claims, does not turn an indictment into a conviction, does not establish disputed witness accounts, does not clear third-party rights, and does not authorize publication. Every final factual statement remains subject to the locked script's caveats and the publication QA gates.
+
+This operational production-development path supersedes the previous instruction to stop at reserve for purposes of storyboard and original-visual development. If a claim cannot be responsibly supported, retain the script's existing qualification or exclude the claim from on-screen emphasis; do not invent support.
