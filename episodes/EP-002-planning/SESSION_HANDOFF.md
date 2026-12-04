@@ -306,12 +306,12 @@ Continue public-source retrieval without asking the user to download records; id
 
 
 ## Current recovery checkpoint — script locked (2026-12-04)
-- Verified repository: `helloyoutubepp-bot/PROOFLINE-OS`; active branch: `episode/ep-002-planning`; open review PR: #9 to `main`; PR head: `f34a8b7fab33452d214e7b99b19ec1d1e38a0715`.
+- Verified repository: `helloyoutubepp-bot/PROOFLINE-OS`; active branch: `episode/ep-002-planning`; open review PR: #9 to `main`; PR head: `f17cf7499ba4168785a85bbe2c68f31e97e6b86b`.
 - ChatGPT adapter instructions, Channel Bible, Operating Rules, End-to-End Workflow, Git workflow, and command registry were reloaded for this session.
 - The seven-act script v1.2 is explicitly user-approved and SCRIPT LOCKED. Preserve it as the baseline; any correction requires a new documented version.
 - Final case reassessment remains **18/27 — RESERVE — NOT GREENLIT**. Rights/access and two-independent-sources-per-key-claim gates remain NOT MET; responsible naming remains conditional.
 - Research sprint is closed at the current public-access boundary. Do not reopen broad repetitive research. The specifically named originals and records still outstanding are listed in `research/GREENLIGHT_REASSESSMENT.md` and `research/RESEARCH_SPRINT_CLOSEOUT.md`.
 - The approved visual strategy in principle is original Proofline diagrams/illustrations and source cards, with no third-party artwork/photos/footage by default. Exact third-party assets remain uncleared; credit alone is not permission.
 - **Not authorized:** storyboard, image generation, recording, editing, production, publication, or PR merge. Script approval is not a case greenlight.
-- PR #9's static-integrity check passed (GitHub Actions run 47336221347); PR remains open, mergeable, and unmerged. No merge approval has been given.
+- PR #9's latest static-integrity check passed (GitHub Actions run 47339078820); PR remains open, mergeable, and unmerged. No merge approval has been given.
 - **Exact next action:** keep EP-002 at the reserve gate. Do not start storyboard or production. A further greenlight review is possible only after a genuinely bounded acquisition of the identified missing primary records and/or a documented narrowing of the story so every retained key claim meets the independent-source standard, and the exact planned visual set has a defensible rights basis. If those conditions cannot be met, retain the reserve decision or select another case.
