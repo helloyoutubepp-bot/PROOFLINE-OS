@@ -113,3 +113,19 @@ The current access route did not provide authenticated official ECF/PACER copies
 **No production greenlight is recommended now.** The next permissible action is a targeted, claim-specific retrieval/corroboration pass for the narrow provenance/IFAR storyline, alongside itemization and rights review of the approved mixed visual approach. If the required independent evidence cannot be obtained, narrow the story further or reject the case; do not relax the source standard. Once every planned key claim has two genuinely independent sources, the exact title promise is supportable, and every planned visual has a defensible rights basis, submit a separate explicit greenlight request to the user. The current corroboration sprint has verified C004's narrow closure wording only; the episode-wide gate remains unmet.
 
 No script or production work should begin before that separate approval.
+
+
+## Public-access research sprint closeout — 2026-12-04
+
+The consolidated research pass is complete at the current public-access boundary. See `research/RESEARCH_SPRINT_CLOSEOUT.md` for the detailed audit and `research/CLAIM_CORROBORATION_MATRIX.md` for updated claim statuses.
+
+- C001: verified for the narrow plea event/date/all-nine-counts fact from the docket index and contemporaneous reporting; Dkt. 23 transcript itself not inspected.
+- C004: verified for narrow closure date/history wording.
+- C006: original indictment inspected; verified only that charges were filed, not guilt or conviction.
+- C008: $33.2m money judgment and $81m restitution order verified as separate obligations; no collection/payment proof.
+- C009: time-served sentence and supervised-release terms verified from docket entry and contemporaneous reporting; judgment PDF/transcript not inspected.
+- C002, C003, C005 and C007 remain partial because accessible sources overlap or underlying exhibits/testimony were not directly obtained.
+- Final dispositions in 14 Cr. 217 remain unverified; no conviction statement is permitted.
+- Exact third-party visual rights remain uncleared; the rights/access gate remains NOT MET.
+
+**Final decision remains RESERVE — NOT GREENLIT (18/27).** The two-independent-sources-per-key-claim gate remains NOT MET. The sprint is closed as a bounded retrieval pass, not as a greenlight. Further research requires actual acquisition of the identified missing primary records. No script, storyboard, production, publication, or merge to `main` is authorized.
