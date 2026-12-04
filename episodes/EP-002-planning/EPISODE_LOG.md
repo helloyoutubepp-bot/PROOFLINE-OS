@@ -12,36 +12,50 @@
 
 ## Case greenlight
 - User case-selection approval: Approved 2026-12-04.
-- Proof spine: Promising; indictment, guilty plea record, federal civil opinions, and identifiable paintings. Full source matrix not yet complete.
+- Proof spine: Promising. Initial claim-level evidence matrix seeded with eight claims and source leads. Several claims still depend on a single judicial synthesis or prosecutorial statement; underlying dockets/exhibits and independent corroboration remain outstanding.
 - Novelty / fresh angle: Potentially strong if centered on provenance and the documentary/authentication trail; must be demonstrated against existing coverage.
-- Rights and access: NOT CLEARED. Rights to key artwork reproductions, archival photographs, and footage remain unresolved.
+- Rights and access: NOT CLEARED. Initial 14-row candidate-asset matrix created. No third-party image is approved for final use. Key artwork reproductions, archival photographs, courtroom sketch, Winterthur visuals, news footage, and court exhibits require item-specific rights review.
 - Legal / ethical resolution: Conditional. Rosales's guilty plea is established; claims and knowledge attributed to other individuals require careful legal-status distinctions.
 - Title specificity: Feasible, but no title approved and no unsupported implication permitted.
 - Verifiable aftermath: Promising; criminal and civil proceedings and gallery closure require primary-source verification.
 - Solo feasibility: Feasible with significant research and rights workload.
 - Provisional weighted score: 18/27 — reserve band.
 - Hard gates: Rights gate not met; two independent sources per key claim not yet demonstrated; responsible naming conditional; title claim not yet checked.
-- Decision and rationale: CASE SELECTED, RESERVE — NOT GREENLIT. See `CASE_EVALUATION.md`. The user approved the subject, not production greenlight.
+- Decision and rationale: CASE SELECTED, RESERVE — NOT GREENLIT. See CASE_EVALUATION.md. The user approved the subject, not production greenlight.
 
 ## Research
-- Research plan: Not started; case evaluation and source-gap closure underway.
-- Primary-source leads:
+- Research status: Initial primary-source retrieval and matrix construction underway; not complete.
+- Evidence ledger: evidence/EVIDENCE_LEDGER.md — eight provisional claim rows, source classifications, safe wording, caveats, and retrieval priorities.
+- Asset-rights matrix: visuals/ASSET_LEDGER.md — fourteen candidate asset classes/items, rights screening, attribution requirements, and replacement strategies.
+- Primary sources consulted:
+  - DOJ SDNY, Rosales guilty-plea announcement (2013-09-16): https://www.justice.gov/usao-sdny/pr/art-dealer-pleads-guilty-manhattanfederal-court-80-million-fake-art-scammoney
+  - DOJ SDNY, indictment announcement for Jose Carlos Bergantinos Diaz, Jesus Angel Bergantinos Diaz, and Pei-Shen Qian (2014-04-21): https://www.justice.gov/usao-sdny/pr/three-defendants-charged-manhattan-federal-court-connection-33-million-art-fraud-scheme
   - U.S. v. Glafira Rosales indictment: https://www.justice.gov/sites/default/files/usao-sdny/legacy/2015/03/25/U.S.%20v.%20Glafira%20Rosales%20Indictment.pdf
-  - De Sole et al. v. Knoedler Gallery, LLC et al., 139 F. Supp. 3d 618 (S.D.N.Y. 2015): https://law.justia.com/cases/federal/district-courts/new-york/nysdce/1%3A2012cv02313/394017/262/
-  - Rosales plea allocution is quoted in the De Sole opinion; underlying criminal docket and transcript still need to be obtained.
-- Secondary sources: Not yet collected systematically.
-- Open questions: Full criminal docket and plea/sentencing records; civil trial records; art-authentication evidence; provenance chronology; knowledge and responsibility of each individual; rights-cleared visual strategy; independent corroboration matrix.
+  - De Sole et al. v. Knoedler Gallery, LLC et al., 139 F. Supp. 3d 618 (S.D.N.Y. 2015), Doc. 262: https://law.justia.com/cases/federal/district-courts/new-york/nysdce/1%3A2012cv02313/394017/262/
+- Institutional secondary source consulted:
+  - Winterthur, “Treasures on Trial: The Art and Science of Detecting Fakes,” Knoedler case page: https://treasuresontrial.winterthur.org/intent/knoedler/
+- Copyright references consulted:
+  - U.S. Copyright Office Fair Use Index: https://www.copyright.gov/fair-use/
+  - More Information on Fair Use: https://www.copyright.gov/fair-use/more-info.html
+  - Circular 16A, How to Obtain Permission: https://copyright.gov/circs/circ16a.pdf
+- Key findings / safeguards:
+  - Keep the 60+ works / two-gallery criminal scheme distinct from the 32 Rosales-supplied works sold by Knoedler.
+  - The 2014 indictment's assertions about Qian and the Bergantinos brothers are allegations; verify later dispositions before stating guilt.
+  - The De Sole opinion relies on underlying Rule 56.1 statements, admissions, testimony, and exhibits. Obtain the source records rather than treating every court-opinion citation as independent corroboration.
+  - The court opinion describes 2008 forensic testing and a draft Orion report; obtain the actual report and expert testimony before describing test results.
+  - A public court filing or educational website does not automatically clear embedded third-party images or exhibits.
+- Open questions: Obtain criminal docket, plea agreement/allocution, judgment, forfeiture and restitution orders; retrieve underlying civil exhibits, testimony, Orion reports and related case outcomes; verify provenance chronology and each individual's knowledge; build genuinely independent corroboration; identify exact rights holders for every planned artwork image, photograph, clip and exhibit.
 - Known disputes / unknowns: Do not infer that gallery personnel knowingly sold forgeries. Distinguish conviction, allegations, testimony, settlements, judicial findings, and unknowns.
 
 ## Production links
-- Case evaluation: `CASE_EVALUATION.md`
-- Evidence ledger: `evidence/EVIDENCE_LEDGER.md`
+- Case evaluation: CASE_EVALUATION.md
+- Evidence ledger: evidence/EVIDENCE_LEDGER.md
 - Script: Not started; blocked pending case greenlight
 - Storyboard: Not started
-- Asset ledger: `visuals/ASSET_LEDGER.md`
-- Image prompts: `visuals/VISUAL_PROMPTS.md` (canonical template)
-- Visual memory: Read `memory/visual/VISUAL_MEMORY.md` + relevant sections before beat design; no episode references registered.
-- Animation plan: `animation/ANIMATION_PROMPTS.md` (canonical template; animation system unchanged)
+- Asset ledger / rights matrix: visuals/ASSET_LEDGER.md
+- Image prompts: visuals/VISUAL_PROMPTS.md (canonical template)
+- Visual memory: Read memory/visual/VISUAL_MEMORY.md + relevant sections before beat design; no episode references registered.
+- Animation plan: animation/ANIMATION_PROMPTS.md (canonical template; animation system unchanged)
 - Sound plan: Not started
 - Thumbnail: Not started
 - Title: Not selected
@@ -49,23 +63,23 @@
 
 ## Session continuity
 - Latest checkpoint timestamp: 2026-12-04 (exact time not recorded)
-- Repository revision inspected before this checkpoint: branch `episode/ep-002-planning`; base revision originally `4db0c3825b9a6b9d27558fd6e17244c5dbdc1d5a`.
+- Repository revision inspected before this checkpoint: branch episode/ep-002-planning; base revision originally 4db0c3825b9a6b9d27558fd6e17244c5dbdc1d5a.
 - Active platform: ChatGPT
-- Current workflow stage: Case selected; provisional case evaluation recorded; not greenlit
-- Handoff file: `SESSION_HANDOFF.md`
-- Last verified completed action: Created and verified `CASE_EVALUATION.md` with provisional score, source leads, and hard-gate status.
-- Current in-progress item: Close evaluation gaps, especially rights clearance and independent corroboration.
-- Exact next action: Build a source/rights feasibility matrix and retrieve primary criminal/civil records; then reassess every hard gate before presenting a separate greenlight recommendation.
-- Pending user approvals / blockers: Explicit case greenlight remains pending; rights clearance and claim-level independent corroboration are unresolved.
+- Current workflow stage: Case evaluation and source/rights feasibility.
+- Handoff file: SESSION_HANDOFF.md
+- Last verified completed action: Seeded evidence and asset-rights matrices; primary DOJ announcements, De Sole opinion, Winterthur context page, and U.S. Copyright Office references consulted.
+- Current in-progress item: Retrieve underlying court records and exact asset files/rights metadata; complete independent corroboration and asset-specific legal-basis analysis.
+- Exact next action: Obtain the Rosales criminal docket/plea allocution/judgment/orders; obtain De Sole and Howard underlying exhibits, Orion reports and testimony; create one asset row per exact candidate image/document/clip; update each claim's independent-source status and rights status. Then reassess hard gates.
+- Pending user approvals / blockers: Explicit case greenlight remains pending; no third-party visual assets are cleared for final use.
 
 ## QA
-- Factual accuracy: Not started
-- Source integrity: Preliminary source leads only
+- Factual accuracy: Initial matrix only; claim-level review incomplete.
+- Source integrity: Primary DOJ/court sources and one institutional secondary source identified; underlying records still required.
 - Narrative: Not started
 - Visual integrity: Not started
 - Audio: Not started
 - Packaging: Not started
-- Legal / ethical: Preliminary naming safeguards identified; formal review not started
+- Legal / ethical: Preliminary safeguards recorded; asset-specific review and formal legal review not complete.
 - Technical: Not started
 - Final decision: Not applicable
 
@@ -78,4 +92,4 @@
 - Hypotheses: None
 - Tests: None
 - Lessons: None
-- Next action: Complete case evaluation and hard-gate review; do not begin production before explicit greenlight.
+- Next action: Continue evidence and rights research; do not begin production before explicit greenlight.
