@@ -48,8 +48,8 @@
 - Active platform: ChatGPT
 - Current workflow stage: Workspace initialized; case development not started
 - Handoff file: `SESSION_HANDOFF.md`
-- Last verified completed action: Dedicated episode branch created from latest verified main; workspace files being initialized.
-- Current in-progress item: Verify all created files and branch head.
+- Last verified completed action: Dedicated episode branch created from latest verified main; all six episode starter files and the project-state reference were verified on the branch.
+- Current in-progress item: None.
 - Exact next action: Select or propose a documentary case; evaluate it against the four case-selection hard gates before any greenlight decision.
 - Pending user approvals / blockers: Case selection and explicit greenlight are pending.
 
