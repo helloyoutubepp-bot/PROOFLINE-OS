@@ -131,3 +131,24 @@ The De Sole docket page identifies Filing 473 as the district judge's order adop
 2. Obtain the January 25, 2009 Carmean fax, all versions of the Orion report (including the October 2008 draft and any revised version), and Martin's trial transcript.
 3. Obtain the trial transcript covering Martin's testimony and Carmean's testimony, then compare each witness's account and cross-examination.
 4. Preserve distinction between the De Sole court's summary of the draft report, Martin's reported testimony about proposed edits, and any ultimate judicial finding. None should be substituted for the other.
+
+
+## Supplemental civil-record findings — Doc. 471 full text reviewed (2026-12-04)
+
+**Newly resolved retrieval gap:** The full searchable text of Judge Henry Pitman's July 21, 2016 Report and Recommendation in *De Sole v. Knoedler Gallery*, No. 1:12-cv-02313, is now accessible at https://app.midpage.ai/document/de-sole-v-knoedler-gallery-1000018946983 (2016 WL 5417880; 2016 U.S. Dist. LEXIS 96196). This is a full-text reproduction of the judicial report, not a PACER-hosted signed ECF PDF. The report's contents have been inspected; obtain the official Doc. 471 PDF if possible to confirm document provenance and pagination.
+
+### What Doc. 471 actually decided
+- Rosales and Jose Carlos Bergantinos Diaz had defaulted in the civil action. The report expressly states that well-pleaded liability allegations were taken as true against those defaulting defendants, but damages still required a separate inquiry and proof with reasonable certainty (¶¶ 33–37; note 3).
+- The report says the damages inquest proceeded on plaintiffs' written submissions alone because Rosales and Diaz made no written submission and did not contact the court to request a hearing (¶¶ 58–63).
+- For the De Sole Rothko, the report accepts an $8.3 million out-of-pocket loss. It cites the De Soles' $8.4 million transfer to intermediary James Kelly, the $8,300,015 outgoing transfer from Kelly to Knoedler, a letter requesting a provenance/authenticity statement, and Knoedler's admission that Kelly wired the $8.3 million purchase price to the gallery (¶¶ 139–147).
+- The report recommends **$24.9 million in joint-and-several civil RICO treble damages** (three times the $8.3 million loss) against Rosales and Diaz (¶¶ 148–155).
+- Separately, it recommends **9% annual prejudgment interest on the $8.3 million fraud-based loss**, running from December 17, 2004 to entry of judgment (¶¶ 182–193). The interest is not calculated on the $24.9 million RICO treble-damages amount.
+- It rejects a settlement setoff for these defaulting defendants because neither sought an offset or apportionment and defaulting defendants could not invoke the setoff rule on this record (¶¶ 194–208). This does not disclose the confidential settlement amounts and does not establish how much any settling party paid.
+- The September 28, 2016 Doc. 473 adopting order then adopted the report after clear-error review and directed entry of the $24.9 million judgment plus the specified interest.
+
+### Safe narration and caveats
+“After Rosales and Diaz defaulted in the De Sole civil case, a magistrate judge reviewed the buyers' written evidence. The report treated the Rothko purchase as an $8.3 million loss and recommended $24.9 million in civil RICO treble damages, plus 9% prejudgment interest on the original $8.3 million loss. The district judge later adopted that recommendation.”
+
+Do not call this a jury verdict or criminal conviction. Do not say $24.9 million or the interest was collected. Do not conflate this judgment with Rosales's separate criminal forfeiture or restitution obligations. The report's liability findings against Rosales and Diaz are civil default findings; its treatment of the allegations as true is limited to those defaulting defendants and this civil case. It makes no finding that settled defendants admitted liability.
+
+**Evidence status:** The content of Doc. 471 is now reviewed from a searchable full-text reproduction; official ECF/PACER PDF and underlying exhibits cited in the report remain to be retrieved. The damages arithmetic and legal basis are no longer unknown.
