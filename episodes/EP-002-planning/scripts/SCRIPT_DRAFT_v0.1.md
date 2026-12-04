@@ -1,4 +1,4 @@
-# EP-002 — Script Draft v0.2
+# EP-002 — Script Draft v0.4
 ## Working title: The Knoedler Gallery Forgery Scandal
 
 **Status:** PROVISIONAL SCRIPT — DEVELOPMENT DRAFT  
@@ -132,6 +132,34 @@ The next section should reconstruct the provenance chain only after the original
 
 [RESEARCH HOLD — C003]
 Do not fill this section from repeated summaries of the same complaint or indictment. Build a dated chronology from original records, identify who created each document, and test whether supposedly independent accounts share the same source.
+
+## ACT 3 — THE FIRST WARNING
+
+**NARRATION**
+
+The provenance question had already surfaced around a painting attributed to Jackson Pollock.
+
+It became known as the Green Pollock.
+
+A 2003 review by the International Foundation for Art Research examined the painting. The 2015 *De Sole* court opinion, summarizing that report, says IFAR could not support adding the Green Pollock to Pollock's body of work at that time.
+
+That wording matters.
+
+It does not mean this documentary has inspected the original IFAR report. It does not mean the report made a universal finding about every painting connected to the gallery. And it is not a substitute for examining the evidence and limits described in the report itself.
+
+It does show that questions about the painting's attribution had reached an independent research organization years before the gallery closed.
+
+The warning was not the end of the story. It was another point in the paper trail — one that still has to be read carefully.
+
+[EDITORIAL NOTE — C010]
+
+The safe claim is limited to the 2015 *De Sole* opinion's summary of the October 9, 2003 IFAR report: IFAR could not support adding the Green Pollock to Pollock's oeuvre at that time. The original IFAR report (Dkt. 236, Ex. 140), its supporting research file and correspondence remain uninspected. De Sole Docs. 117 and 262 summarize the same report and are not independent examinations. Do not say IFAR conclusively declared the painting fake, and do not generalize its conclusion to other works. Vanity Fair provides a distinct reporting pathway but does not replace the original report.
+
+**NARRATION — TRANSITION**
+
+A warning about attribution is one thing. A scientific examination of the materials is another.
+
+And in the Knoedler litigation, two works attributed to Robert Motherwell would bring that second question into focus.
 
 ## ACT 4 — WHEN AUTHENTICITY WAS TESTED
 
@@ -276,6 +304,7 @@ C009 supports the narrow sentence outcome, but the signed judgment and transcrip
 | 32 Knoedler paintings | C002 | PARTIAL | Attribute to civil record; verify underlying list |
 | 60+ works / two galleries | C001 | VERIFIED — narrow procedural context | Attribute broader scope to prosecutors/plea record; distinguish from 32 |
 | Mr. X / provenance | C003 | PARTIAL / claim-specific | Explain provenance generally; detailed chronology held |
+| Green Pollock / IFAR review | C010 | PARTIAL | Attribute narrowly to the 2015 court opinion's summary of the 2003 report; no definitive-fake claim |
 | Orion / two Motherwells | C005 | PARTIAL | Attribute to court summary; no unverified technical detail |
 | Carmean fax / Martin testimony | C007 | PARTIAL | Attribute to reported testimony; note missing original and differing accounts |
 | Rosales plea | C001 | VERIFIED — narrow procedural fact | Plea date and nine counts only |
@@ -311,4 +340,5 @@ C009 supports the narrow sentence outcome, but the signed judgment and transcrip
 ## Revision log
 
 - **v0.1 — 2026-12-04:** First provisional narrative draft after express scriptwriting authorization.
-- **v0.2 — 2026-12-04:** Strengthened the narrative spine, clarified provenance as the central dramatic question, improved transitions and closing language, separated legal outcomes, and explicitly held unsupported provenance/forensic/civil-damages beats pending original records. No research or rights gate was waived.\n- **v0.3 — 2026-12-04:** Added a carefully attributed Green Pollock / IFAR warning beat based on the 2015 court opinion's summary of the 2003 report and distinct contemporary reporting. Added claim C010 and retained the original-report retrieval hold. No research or rights gate was waived.
+- **v0.2 — 2026-12-04:** Strengthened the narrative spine, clarified provenance as the central dramatic question, improved transitions and closing language, separated legal outcomes, and explicitly held unsupported provenance/forensic/civil-damages beats pending original records. No research or rights gate was waived.\n- **v0.3 — 2026-12-04:** Intended checkpoint for the Green Pollock / IFAR beat and claim C010. A later branch audit found the claim and revision note had been committed but the narration section was absent from the script body.
+- **v0.4 — 2026-12-04:** Reconciled the script body with the C010 matrix/ledger entry by inserting the missing Green Pollock / IFAR act, adding C010 to the fact-check map, and repairing the duplicated/escaped research-gap text. The original IFAR report remains uninspected; no research or rights gate was waived.
