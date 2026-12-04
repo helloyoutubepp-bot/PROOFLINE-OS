@@ -1,4 +1,4 @@
-# EP-002 — Script Draft v0.9
+# EP-002 — Script Draft v1.0
 ## Working title: The Knoedler Gallery Forgery Scandal
 
 **Status:** PROVISIONAL SCRIPT — DEVELOPMENT DRAFT  
@@ -175,53 +175,65 @@ And in the Knoedler litigation, two works attributed to Robert Motherwell would 
 
 **NARRATION**
 
-The provenance story was not the only part of the paintings that came under scrutiny.
+The provenance story was not the only thing under pressure.
 
-Two works attributed to Robert Motherwell became the focus of forensic examination.
+By late 2007, the questions had reached the paintings themselves.
 
-A later federal court opinion describes testing by Orion Analytical and summarizes an October 2008 draft report. According to that judicial summary, the examination raised questions about whether the materials and physical characteristics were consistent with the dates attributed to the works.
+The Dedalus Foundation, which maintains the Robert Motherwell catalogue raisonné, examined photographs and works attributed to Motherwell that had come through Glafira Rosales. In three meetings between December 2007 and January 2008, its representatives told Ann Freedman they believed seven of the purported Motherwells supplied to Knoedler and another gallery were forged.
 
-That is the limit of what this script can responsibly say at this stage.
+The warning was serious enough that, in January 2008, Knoedler and Freedman asked Rosales to identify the original collector and his son. The 2015 federal court opinion says Rosales did not identify them.
 
-The original Orion report, its complete laboratory records, and the full testimony surrounding the examination are not in Proofline's reviewed source set.
+In March 2008, Knoedler retained forensic conservator James Martin of Orion Analytical to examine two of the alleged Motherwells.
 
-So we are not going to turn a court's summary of a draft report into a claim that we independently inspected the science.
+By October, Orion had submitted a draft report.
 
-The distinction matters because forensic evidence is not just a dramatic reveal. It is a method, a sample, a record of handling, an interpretation, and an expert who can be questioned about each step.
+The 2015 *De Sole* opinion summarizes what that draft said. The paintings were represented as works from 1953 and 1955. But the report described pigments that did not exist until roughly a decade later. It also identified the same acrylic polymer emulsion in both works — something the report characterized as inconsistent with what was known about Motherwell's use of acrylic paint. And it described circular abrasions, visible under magnification, that pointed to the use of an electric sander.
+
+Those are specific warning signs. But we need to be precise about what we have seen.
+
+Proofline has reviewed the court's account of Orion's draft report. We have not inspected the complete report, its laboratory notes, the samples, or the chain-of-custody records. The technical findings are therefore attributed to the report as summarized by the court — not presented as our independent forensic examination.
+
+Two paintings. A draft report. Materials and surface features that raised questions about the dates they were said to carry.
+
+The science did not end the story. It created another question: what happened when the findings were taken back to the gallery?
 
 [EDITORIAL NOTE — C005 / C007]
-The original Orion Ex. 292, all report versions, lab notes, sample records, chain-of-custody records and complete Martin testimony/cross-examination remain unavailable. Do not narrate specific pigments, polymer chemistry, abrasion patterns, or other technical findings as independently verified. Do not describe a draft as a final report.
+C005 is PARTIAL. The 2015 *De Sole* opinion (Doc. 262) summarizes the litigation record: Dedalus's concerns about seven purported Motherwells; the January 2008 request to Rosales for the purported collector's identity; Orion's March 2008 engagement; and its October 2008 draft report on two paintings. C007's specific details are also from the court's summary of Orion Report, De Sole Dkt. 236, Ex. 292, especially KG-2614–15. The report itself, all versions, lab notes, sample records and chain-of-custody records remain uninspected. Use attribution such as “the court's summary of Orion's draft report described…” Do not call this Proofline's forensic finding, do not call the draft a final report, and do not generalize the two tested works' findings to all Rosales paintings.
 
 **NARRATION — TRANSITION**
 
-But a scientific report does not enter a courtroom on its own.
+But the next part of the story was no longer only about what the laboratory had found.
 
-It arrives through people: the experts who conduct the work, the lawyers who question it, and the witnesses who explain what happened around it.
-
-And that brings us to a document whose story would later be told under oath.
+It was about what the laboratory was asked to say.
 
 ## ACT 5 — THE TESTIMONY ABOUT THE FAX
 
 **NARRATION**
 
-Years after the examination, forensic conservator James Martin testified about a fax he said he received from E.A. Carmean in January 2009.
+On January 25, 2009, E.A. Carmean sent James Martin a fax, according to Martin's testimony years later.
 
-Contemporary reporting on the trial described Martin's account that the fax contained proposed changes to the Orion draft report, including requests to remove observations that raised concerns about the paintings.
+At the 2016 De Sole trial, Martin testified that the fax contained a marked-up copy of his Orion report. Contemporary reports by *The Art Newspaper* and Artnet described his account: Carmean had marked passages for removal or revision, including the report's concerns about materials inconsistent with the paintings' claimed 1950s dates, the pigments, and the apparent sanding. Martin said Carmean also wanted language added saying that no conclusions could yet be drawn.
 
-The same reporting described Martin's testimony that he refused those requests.
+Martin testified that he refused.
 
-That is a significant account. But it is still an account of testimony.
+That account is important. It is also not the whole record.
 
-Proofline has not directly inspected the fax, the complete report versions, or the full testimony and cross-examination. Other reporting from the trial indicates that accounts surrounding the exchange were not identical.
+On February 8, 2016, the jury heard an edited video deposition from Carmean. The Center for Art Law's contemporaneous trial report says parts of Carmean's account conflicted with Martin's and another expert's accounts of meetings and information conveyed. It specifically describes a disagreement over whether Martin's comments about red paint concerned the De Sole Rothko or the two Motherwell works.
 
-So this documentary cannot present the fax as a document we have examined, or the reported exchange as a judicial finding that someone altered scientific evidence.
+That report is a summary of testimony, not the deposition transcript. We have not inspected the fax, the full deposition, Martin's complete testimony, or either witness's cross-examination. We therefore cannot resolve the differences from the material currently available.
 
-The question is not whether the story sounds suspicious.
+And there was no jury verdict resolving this dispute. The De Sole case ended in settlements before Ann Freedman and Michael Hammer were due to testify.
 
-The question is what the original document and the complete testimony actually show.
+So the responsible conclusion is narrower than the most dramatic version of the story.
+
+Martin testified that he was asked to change a report and said he refused. Carmean's later account, as summarized by a legal observer at trial, differed on aspects of the forensic discussion. The original fax and full testimony are needed to establish exactly what was requested, what each witness understood, and what the exchange meant.
+
+A marked-up report can raise a serious question.
+
+It cannot answer every question by itself.
 
 [EDITORIAL NOTE — C007]
-Attribute every statement to Martin's testimony as reported by The Art Newspaper. Obtain the original Jan. 25, 2009 fax, surrounding correspondence, full Martin and Carmean testimony/depositions, and cross-examination. Map the differing accounts before deciding how much of this beat survives. No conclusion of report tampering is established by the current reviewed sources.
+Attribute the requested revisions and Martin's refusal to Martin's 2016 trial testimony as reported by *The Art Newspaper* (Feb. 5, 2016) and Artnet (Feb. 4, 2016). Those outlets report the same witness testimony; they are not independent proof of the fax's contents. The Center for Art Law's Feb. 16, 2016 Week 3 account reports Carmean's edited video deposition and identifies differences between Carmean's and Martin's accounts, including the scope of the red-paint discussion. It is a contemporaneous secondary summary, not the transcript. The Jan. 25, 2009 fax, surrounding correspondence, all Orion report versions, full Martin testimony and cross-examination, and Carmean deposition/trial testimony and cross-examination remain outstanding. The case settled before Freedman and Hammer testified; no jury verdict determined whether anyone improperly sought to alter scientific findings. Do not narrate misconduct as an adjudicated fact.
 
 ## ACT 6 — WHAT THE COURTS ESTABLISHED
 
@@ -329,8 +341,8 @@ C009 supports the narrow sentence outcome, but the signed judgment and transcrip
 | Mr. X / provenance | C003 | PARTIAL / claim-specific | Attribute the collector story to Rosales / civil record; no verified ownership chain |
 | Provenance story shift: Ossorio to Herbert | C012 | PARTIAL — attributed chronology | Attribute to deposition testimony as summarized in court opinions and contemporaneous reporting; do not treat either provenance as true |
 | Green Pollock / IFAR review | C010 | PARTIAL | Attribute narrowly to the 2015 court opinion's summary of the 2003 report; no definitive-fake claim |
-| Orion / two Motherwells | C005 | PARTIAL | Attribute to court summary; no unverified technical detail |
-| Carmean fax / Martin testimony | C007 | PARTIAL | Attribute to reported testimony; note missing original and differing accounts |
+| Orion / two Motherwells | C005 | PARTIAL | Attribute Dedalus concerns, engagement and October 2008 draft to the 2015 court summary; identify two works only |
+| Carmean fax / Martin testimony | C007 | PARTIAL | Attribute requested revisions and refusal to Martin's reported testimony; include Carmean counterpoint and settlement/no verdict |
 | Rosales plea | C001 | VERIFIED — narrow procedural fact | Plea date and nine counts only |
 | Qian / Bergantinos indictment | C006 | VERIFIED — charging event only | Allegations only; no guilt/conviction claim |
 | $33.2m / $81m | C008 | VERIFIED — separate obligations | Do not imply collection/payment |
@@ -373,3 +385,4 @@ C009 supports the narrow sentence outcome, but the signed judgment and transcrip
 - **v0.7 — 2026-12-04:** Attempted Markdown newline cleanup; a follow-up audit found two literal escape sequences remained.
 - **v0.8 — 2026-12-04:** Replaced the remaining literal escaped newline sequences in the research-gap list and revision history with real line breaks. No substantive claim or gate status changed.
 - **v0.9 — 2026-12-04:** Used additional court-opinion summaries of deposition and civil-record evidence, plus distinct contemporaneous reporting, to replace the empty Mr. X development hold with a carefully attributed account of the provenance story's evolution from Ossorio to David Herbert. Added claim C012 to the matrix and ledger. The full ownership chain remains unverified; no original provenance forms or complete testimony were inspected. No greenlight or production gate changed.
+- **v1.0 — 2026-12-04:** Expanded Acts 4–5 using the 2015 *De Sole* opinion's summary of the Dedalus warnings and Orion's October 2008 draft report; added the reported material findings with explicit attribution and two-work limitation. Cross-checked Martin's January 25, 2009 fax testimony against *The Art Newspaper* and Artnet, then incorporated the Center for Art Law's contemporaneous summary of Carmean's edited deposition and the reported differences between accounts. Clarified that the De Sole trial settled before Freedman and Hammer testified and produced no jury verdict on the fax dispute. C005/C007 remain PARTIAL; original report, fax and full transcripts remain outstanding.
