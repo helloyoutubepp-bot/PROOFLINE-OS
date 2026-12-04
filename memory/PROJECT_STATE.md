@@ -176,3 +176,10 @@ Repository: `helloyoutubepp-bot/PROOFLINE-OS`, default branch `main`. Repository
 - Preserved the source attribution and safeguards for C001–C012. No new claims or research sprint were opened; claim statuses and the weighted score are unchanged.
 - This is a complete narrative draft, not a script lock. EP-002 remains **18/27 — RESERVE — NOT GREENLIT**; rights/access and episode-wide two-independent-source gates remain unmet.
 - User authorization remains scriptwriting only. No storyboard, image generation, recording, editing, production, publication, or merge to `main` is authorized.
+
+## Final editorial pass — script v1.2 (2026-12-04)
+- User approved the final editorial pass. Revised the complete seven-act narration for a stronger opening, clearer act-to-act handoffs, less repeated provenance exposition, tighter legal exposition, more natural American-English TTS phrasing, and a sharper ending.
+- Preserved the seven-act structure, claim alignment map, editorial notes, and safeguards. No claim status was upgraded; no new research sprint was opened.
+- Script remains a complete editorial draft, not a locked script. EP-002 remains **18/27 — RESERVE — NOT GREENLIT**; rights/access and episode-wide independent-source gates remain unmet.
+- Next phase is not automatic. Script lock requires user approval after review; storyboard and production remain subject to separate rights/greenlight decisions. No image generation, recording, editing, production, publication, or merge to `main` was authorized by this editorial approval.
+- Latest script commit: `e16c9773e7bae6c595bb6dec68827eeffc7e17e9`.
