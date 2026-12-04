@@ -119,3 +119,9 @@
 - Retrieved the September 28, 2016 De Sole Doc. 473 court order: after default entries against Rosales and Carlos Bergantinos Diaz, the court adopted the damages recommendation and directed judgment against those two defendants jointly and severally for $24.9m plus prejudgment interest on $8.3m at 9%.
 - Added these distinctions to the evidence ledger. Settlements are not admissions; a civil default judgment is not a criminal conviction; no payment/collection is established.
 - No case score or greenlight status changed.
+
+### Supplemental forensic testimony and damages-record checkpoint — 2026-12-04
+- Added a contemporaneous February 5, 2016 Art Newspaper account of James Martin's sworn testimony: Martin said Carmean faxed a marked-up Orion report in January 2009 requesting deletions of key negative findings; Martin testified he refused. This is currently secondary reporting of testimony, not the transcript or original fax. The ledger records precise attribution and limits.
+- Confirmed Doc. 471 is the July 21, 2016 De Sole v. Knoedler Report and Recommendation by Magistrate Judge Henry Pitman, based on the September 28, 2016 adopting order (Doc. 473). The adopting order says no party objected and the district judge reviewed and adopted the damages recommendation. The R&R itself remains uninspected; do not state its detailed damages analysis as reviewed.
+- Direct retrieval attempt for Doc. 471 failed. The adopting order confirms a $24.9m recommendation under 18 U.S.C. §1964(c), plus 9% prejudgment interest on $8.3m from Dec. 17, 2004.
+- Next retrieval targets: Doc. 471, original Carmean fax, every Orion report version, and full Martin/Carmean trial transcripts.
