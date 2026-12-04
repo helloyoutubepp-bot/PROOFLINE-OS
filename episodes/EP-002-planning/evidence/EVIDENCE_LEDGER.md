@@ -264,3 +264,19 @@ Artnet reported on August 28, 2019 that the tenth and final federal lawsuit aris
 - The 2016 De Sole action ended in settlement for the gallery-side defendants and a default damages process against Rosales and Jose Carlos Bergantinos Diaz. The 2019 Hilti/White action ended later in a separate settlement. No settlement is an admission unless the agreement expressly says so; terms were confidential.
 
 **Research disposition:** CLOSED AT THE CURRENT PUBLIC-ACCESS BOUNDARY. The research phase is complete as a bounded record of verified, qualified, disputed, and unknown claims. The independent-source and asset-rights hard gates remain unmet; EP-002 remains RESERVE — NOT GREENLIT.
+
+
+## Public-access research sprint closeout — 2026-12-04
+
+See `research/RESEARCH_SPRINT_CLOSEOUT.md` for the full retrieval log and source links. Claim matrix statuses have been updated.
+
+- **C001:** docket index confirms the 16 September 2013 plea to all nine counts; Art Newspaper coverage corroborates the plea event. Dkt. 23 transcript itself was not obtained.
+- **C002:** 32-work figure remains tied to the De Sole civil-record list / Rule 56.1 statement; Art Newspaper's list reporting draws from the same court-filed document family. Do not count these as wholly independent sources.
+- **C003:** “Mr. X” provenance details remain claim-specific and partly allegation-based. Do not narrate as established fact without original correspondence and provenance records.
+- **C004:** narrow closure wording remains verified.
+- **C005/C007:** De Sole Doc. 262 summarizes Orion Ex. 292; Art Newspaper reports Martin's 2016 testimony about the Carmean fax. Neither the original report nor fax nor full testimony transcript was retrieved. Attribute the report and testimony; do not claim direct inspection.
+- **C006:** original 2014 indictment and DOJ unsealing release inspected. This verifies charges only. No final dispositions for Qian or either Bergantinos defendant were verified.
+- **C008:** docket records the $33.2m consent money judgment and $81m restitution order as separate obligations. The restitution schedule and actual collection/distribution evidence remain unavailable.
+- **C009:** docket index records time served and supervised-release terms; contemporaneous Art Newspaper report corroborates the sentence. Signed judgment PDF and transcript were not obtained.
+
+**Sprint disposition:** closed at current public-access boundary. The independent-source and exact-asset rights gates remain unmet. EP-002 remains **18/27 — RESERVE — NOT GREENLIT**. No script or production authorization.
