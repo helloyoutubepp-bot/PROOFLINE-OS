@@ -152,3 +152,9 @@ The De Sole docket page identifies Filing 473 as the district judge's order adop
 Do not call this a jury verdict or criminal conviction. Do not say $24.9 million or the interest was collected. Do not conflate this judgment with Rosales's separate criminal forfeiture or restitution obligations. The report's liability findings against Rosales and Diaz are civil default findings; its treatment of the allegations as true is limited to those defaulting defendants and this civil case. It makes no finding that settled defendants admitted liability.
 
 **Evidence status:** The content of Doc. 471 is now reviewed from a searchable full-text reproduction; official ECF/PACER PDF and underlying exhibits cited in the report remain to be retrieved. The damages arithmetic and legal basis are no longer unknown.
+
+
+### Additional chronology and posture clarification from Doc. 471
+- Paragraph 9 describes Rosales and Diaz as supplying “dozens” of forged works to Knoedler between approximately **1994 and 2009**. This is a supply-period statement in the damages report; it is not the same metric as the 2015 summary-judgment opinion's statement that Knoedler **sold 32** Rosales-supplied paintings between 1994 and 2008. Preserve both with their distinct verbs, scopes, and source contexts; do not force them into one date/count.
+- Doc. 471's findings of fact are based on the Second Amended Complaint and plaintiffs' written submissions. Under the report's default rule, well-pleaded allegations were taken as true **against Rosales and Diaz only**. This is a civil default adjudication, not testimony tested at a contested trial and not a finding against settled defendants.
+- The report identifies Diaz as **Jose Carlos Bergantinos Diaz** in its introduction and conclusion; Doc. 473 shortens this to Carlos Bergantinos Diaz. Use the full name on first reference and explain the docket/order variant if needed.
