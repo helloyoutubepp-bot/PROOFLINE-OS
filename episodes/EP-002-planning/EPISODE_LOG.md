@@ -195,3 +195,12 @@ Sources:
 - Responsible naming: **CONDITIONAL**. Rosales's guilty plea may be stated; do not imply settled gallery defendants or staff were found to have knowingly participated. Distinguish allegations, testimony, settlements, summary judgment, and civil defaults.
 - Final decision: **RESERVE — NOT GREENLIT**. No script, storyboard, production, publication, PR merge, or merge to main authorized.
 - Next action: targeted source retrieval/corroboration for the provenance/IFAR storyline, then a separate greenlight reassessment.
+
+
+## User-approved visual policy update — 2026-12-04
+- The user approved considering both actual artwork reproductions and original explanatory illustrations for EP-002.
+- Actual artwork reproductions require exact-file, asset-by-asset rights review (permission/license, verified public-domain status, or documented item-specific fair-use analysis); artwork and photograph rights must be checked separately.
+- Original illustrations are permitted but must be clearly labelled where viewers could mistake them for the actual artwork or authentic evidence.
+- Attribution remains mandatory where applicable; credit alone is not permission. Preserve source images and use separate analytical overlays.
+- This approval does not clear any asset or greenlight production. Rights gate remains NOT MET; episode remains RESERVE — NOT GREENLIT.
+- Next action: identify exact candidate artworks/images and record source, creator/photographer, rights holder, intended use, attribution, and rights basis; continue independent claim corroboration. No script or production before separate greenlight.
