@@ -1,4 +1,4 @@
-# EP-002 — Script Draft v0.6
+# EP-002 — Script Draft v0.7
 ## Working title: The Knoedler Gallery Forgery Scandal
 
 **Status:** PROVISIONAL SCRIPT — DEVELOPMENT DRAFT  
@@ -357,3 +357,4 @@ C009 supports the narrow sentence outcome, but the signed judgment and transcrip
 - **v0.4 — 2026-12-04:** Reconciled the script body with the C010 matrix/ledger entry by inserting the missing Green Pollock / IFAR act, adding C010 to the fact-check map, and repairing duplicated/escaped research-gap text. The original IFAR report remains uninspected; no research or rights gate was waived.
 - **v0.5 — 2026-12-04:** Added a separately attributed De Sole civil-default damages beat after reviewing the searchable text of Doc. 471 and the adopting order Doc. 473. Created claim C011 in the corroboration matrix and evidence ledger. Distinguished the $24.9m civil RICO judgment and interest from criminal forfeiture/money judgment and restitution; no collection is claimed. Official Doc. 471 PDF and underlying exhibits remain outstanding.
 - **v0.6 — 2026-12-04:** Tightened the C011 procedural description: Rosales and Jose Carlos Bergantinos Diaz had appeared earlier but defaulted after failing to answer the amended complaint; the district judge adopted the damages recommendation and directed judgment against those two defendants jointly and severally. Removed the obsolete C011 research hold, updated the final recap, and retained the no-collection caveat.
+- **v0.7 — 2026-12-04:** Corrected literal escaped newline artifacts in the revision history so the Markdown renders as intended. No substantive claim or gate status changed.
