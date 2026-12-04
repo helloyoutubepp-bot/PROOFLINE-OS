@@ -49,7 +49,7 @@ Repository: `helloyoutubepp-bot/PROOFLINE-OS`, default branch `main`. Repository
 - The repository exposes the three adapter entry-point files and the shared paths they reference. Static metadata, link, and policy-parity checks are codified in the validator.
 - Historical baseline: the v0.3.4 CI run caught and corrected Claude's missing explicit TTS-only statement; the subsequent v0.3.7 validation passed 100 static integrity checks. For v0.3.8, the validator adds checks for the session handoff template, cross-platform checkpoint/recovery instructions, and S16–S20 coverage. The final alignment run passed 226 static integrity checks in GitHub Actions (run [47283108330](https://github.com/helloyoutubepp-bot/PROOFLINE-OS/actions/runs/47283108330)); the result is recorded in `tests/SCENARIO_TESTS.md`.
 - Claude Skill packaging/import, ChatGPT instruction installation, and Arena Agent session loading cannot be confirmed from this repository connection; they require execution in each product.
-- Behavioral scenarios S01–S20 remain pending in Claude, ChatGPT, and Arena. Do not report platform runtime passes until actual transcripts/results are recorded in `tests/SCENARIO_TESTS.md`.
+- Behavioral scenarios S01–S23 remain pending in Claude, ChatGPT, and Arena. Do not report platform runtime passes until actual transcripts/results are recorded in `tests/SCENARIO_TESTS.md`.
 
 ## Next implementation actions
 1. Run the v0.3.9 GitHub Actions/static validation and record the confirmed result; do not carry forward the v0.3.8 check count as a new pass.
