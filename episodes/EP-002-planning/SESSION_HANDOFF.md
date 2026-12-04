@@ -196,3 +196,11 @@ Continue public-source retrieval without asking the user to download records; id
 - Global distribution caveat: U.S. Government-work rules do not automatically settle rights in Pakistan or every territory. See the cited U.S. §105 and Pakistan Copyright Ordinance references in the ledger.
 - Next step has begun: `research/NEXT_RESEARCH_SPRINT.md` prioritizes independent claim corroboration and primary-record retrieval (plea transcript, Orion Ex. 292, Carmean fax/testimony, IFAR report, De Sole D.I. 177 exhibits and final dispositions).
 - EP-002 remains RESERVE — NOT GREENLIT. No script, storyboard, visual generation, edit, publication, PR, or merge to main is authorized.
+
+
+## Next-phase corroboration progress — 2026-12-04
+- Created `research/CLAIM_CORROBORATION_MATRIX.md` and `research/NEXT_RESEARCH_SPRINT.md`.
+- C004 now has distinct contemporary and institutional sources for the narrow wording: Knoedler announced closure effective Nov. 30, 2011, ending roughly 165 years in business. Sources include Observer's Dec. 5, 2011 report reproducing the gallery announcement, The Art Newspaper's 2013 chronology, Getty Research Institute's archive statement, and De Sole Doc. 262's internal-record chronology.
+- This is one claim only; C001–C003 and C005–C009 remain partial, disputed, or allegation-only as detailed in the matrix. Multiple reports of the same testimony and court opinions quoting the same exhibit do not count as independent corroboration.
+- Episode-wide two-independent-sources gate remains NOT MET. Score remains 18/27; rights gate remains NOT MET; EP-002 remains RESERVE — NOT GREENLIT.
+- Next retrieval targets: Criminal Dkt. 23/43/67; Orion Ex. 292 and lab notes; Jan. 25, 2009 Carmean fax and witness transcripts; full IFAR report; De Sole D.I. 177 Exs. B–I and Dkt. 236 materials; final criminal dispositions for Qian/Bergantinos.
