@@ -99,3 +99,10 @@ Repository: `helloyoutubepp-bot/PROOFLINE-OS`, default branch `main`. Repository
 - Credit is not permission. No specific image has been cleared; EP-002 rights/access gate remains NOT MET and the case remains RESERVE — NOT GREENLIT.
 - This is a visual-policy approval only, not a production greenlight. No script, storyboard, image generation, edit, publication, PR, or merge to main is authorized.
 - Next: itemize exact candidate artwork images and rights records, while continuing claim-level independent-source retrieval/corroboration.
+
+
+### EP-002 rights screening and next research sprint — 2026-12-04
+- Completed consolidated rights screening for all 16 existing asset-ledger entries; see `episodes/EP-002-planning/visuals/ASSET_LEDGER.md`.
+- No third-party artwork/photo/sketch/museum image/news clip/exhibit image cleared. A001–A004 government-authored U.S. source text conditionally usable as text only, with third-party content excluded and territorial review needed for global release. A009/A014 original graphics approved in principle; A010 labelled reconstruction only; A011 subject to capture-specific rights/privacy review.
+- Rights gate remains NOT MET; score 18/27; EP-002 remains RESERVE — NOT GREENLIT.
+- Next active work: `episodes/EP-002-planning/research/NEXT_RESEARCH_SPRINT.md` — primary-record retrieval and claim-level independent corroboration (Orion report, Carmean fax/testimony, IFAR report, Rosales plea/judgment/restitution, De Sole exhibits and final dispositions).
