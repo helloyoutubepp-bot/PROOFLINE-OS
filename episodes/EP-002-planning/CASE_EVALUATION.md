@@ -110,8 +110,8 @@ The expanded public-record pass is documented in research/RESEARCH_CLOSEOUT.md a
 
 See [research/GREENLIGHT_REASSESSMENT.md](research/GREENLIGHT_REASSESSMENT.md) for the full source audit, score, hard-gate decisions, and rights strategy.
 
-- Current verified weighted score remains **18/27** (reserve band). A 22/27 score is only a conditional scenario if the user adopts the original-only strategy and the exact original asset plan is itemized.
+- Current verified weighted score remains **18/27** (reserve band). A 22/27 score is only a conditional scenario if the mixed visual asset plan is itemized and every proposed image has a defensible rights basis.
 - The score does **not** authorize production. The two-independent-sources-per-key-claim gate remains **NOT MET**; responsible naming remains conditional; no title is approved.
-- Rights/access remains **NOT MET**. An original-only visual strategy is a viable proposed fallback, not an approved or itemized asset plan. No third-party artwork/photo/sketch/museum/news footage is approved.
+- Rights/access remains **NOT MET**. The user has approved considering actual artwork reproductions and original explanatory illustrations, but no exact third-party image is cleared. Each actual artwork image and other third-party visual requires an item-specific rights review; illustrations must be clearly labelled.
 - **Decision remains RESERVE — NOT GREENLIT.** No script, storyboard, production, publication, PR merge, or merge to main is authorized.
 - Next action: targeted source retrieval and independent corroboration for the narrow provenance/IFAR storyline; then request a separate greenlight decision.
