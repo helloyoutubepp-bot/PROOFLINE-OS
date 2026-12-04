@@ -43,7 +43,7 @@ No completed episode archive or channel analytics are established in this packag
 ## GitHub status
 Repository: `helloyoutubepp-bot/PROOFLINE-OS`, default branch `main`. Repository contents and the three platform entry points were checked during the 0.3.3 alignment audit. Platform import-path validation and end-to-end scenario tests remain pending; repository presence alone does not prove a platform has imported or loaded the Skill.
 
-## Validation status — v0.3.7
+## Validation status — v0.3.8
 - Added `tools/validate_repo.py` for repeatable static integrity checks and `tests/SCENARIO_TESTS.md` for fifteen behavioral acceptance scenarios.
 - The repository exposes the three adapter entry-point files and the shared paths they reference. Static metadata, link, and policy-parity checks are codified in the validator.
 - The initial CI run caught one real adapter omission (Claude's explicit TTS-only statement); it was corrected. The follow-up GitHub Actions run passed all 100 static integrity checks, including required files, Claude metadata, adapter policy parity, local Markdown links, episode workspace paths, and the single-file Visual Memory rule. Version 0.3.8 adds static checks for the session handoff template, cross-platform checkpoint/recovery instructions, and S16–S20 scenario coverage; run the validator to confirm the updated check count.
