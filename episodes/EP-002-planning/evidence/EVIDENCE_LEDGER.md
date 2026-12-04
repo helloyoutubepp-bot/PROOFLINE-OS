@@ -36,3 +36,21 @@
 - Do not attribute knowledge or criminal intent to gallery personnel beyond findings, admissions, or clearly attributed evidence.
 - Keep the 60+ works / two-gallery criminal scheme distinct from the 32 works sold by Knoedler.
 - Each script claim must map to this ledger and to the exact supporting page, paragraph, exhibit, or timestamp before script approval.
+
+
+## Supplemental docket verification — 2026-12-04
+
+A fresh review of the public docket index mirror for **United States v. Rosales, No. 1:13-cr-00518-KPF** identifies the following entries. The mirror is a locator/transcription aid, not the authoritative court docket; linked ECF PDFs could not be retrieved in this research pass. Do not mark the underlying signed documents as directly inspected.
+
+- **Doc. 23 — plea transcript:** docket entry records a transcript of the September 16, 2013 plea proceeding, filed October 17, 2013. This is the highest-priority source for Rosales's precise admissions and allocution wording.
+- **Doc. 26 — consent preliminary order of forfeiture / money judgment:** signed June 12, 2014 and entered June 13, 2014. The docket text states a $33.2 million money judgment, joint and several with forfeiture orders in related cases. A 17-page PDF copy is hosted by the docket mirror at https://uniset.ca/fatca2/rosales_order-forfeiture_05eIymF5.pdf. Its content corroborates the amount and consent nature, but provenance remains a third-party docket mirror copy; obtain/compare the official ECF document.
+- **Doc. 33 — final order of forfeiture:** signed November 13, 2014; docket text says the subject properties were forfeited and vested in the United States. This is distinct from the $33.2m money judgment and should not be narrated as proof that the full sum was recovered.
+- **Doc. 43 — criminal judgment:** signed February 1, 2017 and entered February 2, 2017. Docket text records time served and concurrent supervised-release terms (three years on Counts 1–4, 8 and 9; one year on Counts 5–7), plus a $900 special assessment. The signed judgment PDF remains to be obtained.
+- **Docs. 59 and 61 — sentencing transcript entries:** both are listed as transcripts of the January 31, 2017 sentencing proceeding (filed February 28 and March 1, 2017 respectively). **Doc. 62** is separately described as a transcript of a January 3, 2017 sentence proceeding. Confirm the actual transcript contents and docket metadata before selecting a citation; do not assume Docs. 59–61 are three parts of one transcript.
+- **Doc. 67 — restitution order:** signed July 5, 2017. Docket text states Rosales was obligated to pay a total of $81,000,000 to victims, with a schedule of victims and amounts attached. The order and schedule have not been directly inspected. Narrate as an order, never as money collected or paid.
+
+### Claim-row status corrections
+- **EP002-C008:** split the concepts in narration and research notes: Doc. 26 is a 2014 consent $33.2m forfeiture/money judgment; Doc. 67 is a 2017 $81m restitution order. The two are legally distinct obligations and should not be collapsed into a single “fine” or “recovery.” Status remains PARTIAL until official signed PDFs and the restitution schedule are reviewed.
+- **EP002-C009:** docket index records the January 31, 2017 sentencing hearing, time-served sentence, supervised-release terms, and February 2 judgment entry. Status remains PARTIAL pending direct inspection of Doc. 43 and the actual sentencing transcript(s).
+
+**Docket locator:** https://uniset.ca/fatca2/rosales_docket.html (entries around 2013-10-17, 2014-06-12, 2014-11-13, 2017-01-31 to 2017-03-01, and 2017-07-05). ECF links were attempted but were inaccessible through the current retrieval route. PACER/RECAP or the court clerk is still required for authoritative copies.
