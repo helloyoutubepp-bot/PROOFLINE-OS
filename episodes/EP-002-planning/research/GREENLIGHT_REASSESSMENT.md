@@ -129,3 +129,10 @@ The consolidated research pass is complete at the current public-access boundary
 - Exact third-party visual rights remain uncleared; the rights/access gate remains NOT MET.
 
 **Final decision remains RESERVE — NOT GREENLIT (18/27).** The two-independent-sources-per-key-claim gate remains NOT MET. The sprint is closed as a bounded retrieval pass, not as a greenlight. Further research requires actual acquisition of the identified missing primary records. No script, storyboard, production, publication, or merge to `main` is authorized.
+
+
+## Superseding user authorization — 2026-12-04
+
+The user subsequently and expressly granted access to **scriptwriting**. This supersedes the earlier “no scriptwriting authorized” restriction only to that limited extent. A provisional script draft now exists at `episodes/EP-002-planning/scripts/SCRIPT_DRAFT_v0.1.md`.
+
+This is **not** a case greenlight and does not change the weighted score or hard-gate status: EP-002 remains **18/27 — RESERVE**; the two-independent-source gate and exact-asset rights/access gate remain **NOT MET**. The draft must retain claim attribution, placeholders/omissions for unsupported details, and source-linked fact-checking. Script lock, storyboard, image generation, recording, editing, production and publication are not authorized by the scriptwriting permission alone.
