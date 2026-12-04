@@ -85,3 +85,22 @@ A provenance mystery: a secretive collection story, a chain of representations a
 - Responsible naming: **CONDITIONAL**; do not imply knowing participation by settled gallery defendants or staff.
 
 The case-selection approval remains in force, and the EP-002-specific attribution/rights policy remains in force. Neither is a production greenlight. No script, storyboard, production, publication, PR, or merge is authorized by this closeout.
+
+## Final research-gate reassessment — 2026-12-04
+
+The expanded public-record pass is documented in research/RESEARCH_CLOSEOUT.md and the evidence ledger addendum. The research phase is now **CLOSED AT THE CURRENT PUBLIC-ACCESS BOUNDARY**; unresolved records are formally classified as limitations/exclusions rather than silently treated as verified.
+
+### Material additions
+- Inspected a third-party-hosted 17-page copy of Rosales Criminal Dkt. 26 (June 12, 2014 consent preliminary forfeiture/money judgment): $33.2m money judgment plus subject-property forfeiture. Official ECF comparison remains outstanding.
+- Inspected the searchable May 8, 2019 Hilti/White Doc. 253 opinion. It recounts the 2003 IFAR report and provenance shift, quotes Rosales's plea, and clarifies later summary-judgment outcomes: Hammer obtained summary judgment on RICO and common-law fraud claims; 8-31 did not obtain summary judgment on alter-ego claims; Knoedler LLC did not obtain summary judgment on White's successor-liability claim.
+- Artnet's August 28, 2019 report records that the tenth and final federal Knoedler-related lawsuit settled and was dismissed with prejudice; terms were undisclosed. This is secondary reporting, not an admission or jury verdict.
+- Corrected docket metadata: Docs. 59 and 61 are both listed as Jan. 31, 2017 sentencing transcripts; Doc. 62 is a notice concerning a Jan. 3, 2017 transcript, not itself the transcript.
+
+### Score and hard gates
+- Provisional weighted score remains **18/27 — reserve band**.
+- Rights/access hard gate: **FAIL** — no exact third-party asset has been cleared or assigned a documented defensible use basis.
+- Two independent sources per key claim: **FAIL / PARTIAL** — multiple claims still trace to the same plea, judicial synthesis, or inaccessible underlying evidence.
+- Legal/ethical naming: **CONDITIONAL** — distinguish Rosales's plea, indictment allegations, civil defaults, claim-specific summary judgments, and confidential settlements.
+- Title claim: **OPEN** — no title selected or approved.
+
+**Decision remains RESERVE — NOT GREENLIT.** Case-selection approval is not production approval. No script, storyboard, production, packaging, publication, PR, or merge to main is authorized. The next workflow gate is formal greenlight reassessment after the rights and independent-corroboration gates can be met.
