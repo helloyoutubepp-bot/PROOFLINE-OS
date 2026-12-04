@@ -1,4 +1,4 @@
-# EP-002 — Script Draft v0.8
+# EP-002 — Script Draft v0.9
 ## Working title: The Knoedler Gallery Forgery Scandal
 
 **Status:** PROVISIONAL SCRIPT — DEVELOPMENT DRAFT  
@@ -113,25 +113,35 @@ A sequence of owners, transfers, records, and other evidence that connects a wor
 
 Sometimes that trail is incomplete. Sometimes it depends on documents that must themselves be checked. And sometimes the most important question is not whether a document exists, but whether the events it describes actually happened.
 
-In the Knoedler litigation, court records recount an account involving an unnamed private collector referred to as “Mr. X.”
+In the mid-1990s, Rosales told Knoedler's director, Ann Freedman, that she represented the son of a wealthy collector who had died.
 
-The civil record and later federal charging documents describe versions of a provenance story used to explain how paintings attributed to well-known artists had entered the market.
+The collector was called “Mr. X.”
 
-But a court complaint, an indictment, and a guilty plea do not have the same evidentiary meaning.
+According to the account Rosales gave the gallery, Mr. X had moved between Mexico and Switzerland, knew the mid-century art world, and had acquired paintings directly from artists' studios. After his death, the works had supposedly passed to a son who wanted to sell them discreetly.
 
-A complaint contains allegations by plaintiffs. An indictment contains allegations by prosecutors. A guilty plea establishes what a defendant admits in that proceeding. And a court opinion may summarize evidence without reproducing every underlying document.
+That is the story the gallery was being asked to accept. It is not proof that the collector existed, owned the paintings, or passed them to his son.
 
-That distinction is not a technicality. It is the difference between telling the story that was alleged and telling the story the evidence can actually support.
+A 2015 court opinion recounting the buyers' allegations says Rosales had no documents to corroborate the collection's provenance. The explanation attributed to her was that Mr. X paid in cash and that his son likely destroyed the correspondence. Those statements were allegations in the civil pleadings, not a finding that the missing records once existed.
 
-[EDITORIAL NOTE — C003]
-The “Mr. X” narrative is only partially established at the claim level. Do not dramatize the collector, invent meetings or correspondence, or state every provenance detail as fact. Obtain original provenance forms, correspondence, invoices, plea transcript and relevant testimony. For each detail, identify whether it is an allegation, admission, testimony, judicial finding, or unresolved assertion.
+The gallery tried to investigate. In 2000, Freedman retained art historian E.A. Carmean to lead provenance research.
 
-**NARRATION — DEVELOPMENT HOLD**
+A later federal court opinion, drawing on deposition testimony and the litigation record, describes how a possible connection to Alfonso Ossorio entered the story. Ossorio was a well-known artist and collector. Rosales told Freedman that Mr. X had known him, and the gallery represented to clients that Ossorio had helped acquire at least some of the paintings.
 
-The next section should reconstruct the provenance chain only after the original records have been acquired and compared. Until then, do not narrate a detailed sequence of owners, handoffs, or private conversations.
+Then the story changed.
 
-[RESEARCH HOLD — C003]
-Do not fill this section from repeated summaries of the same complaint or indictment. Build a dated chronology from original records, identify who created each document, and test whether supposedly independent accounts share the same source.
+In 2003, IFAR's report on the Green Pollock rejected the gallery's proposed Ossorio connection. In testimony later summarized by the court, Freedman said she pressed Rosales for more information. The answer, she said, came back the following month: the advisor was David Herbert, another figure in the New York art world.
+
+The 2015 and 2019 court opinions describe the shift from Ossorio to Herbert. The 2015 opinion also says the gallery's search of Herbert-related archives found no evidence connecting him to the Rosales paintings. Vanity Fair's 2012 reporting separately described Freedman's account that the provenance story had changed or broadened after questions arose about Ossorio.
+
+That gives us a documented sequence in the story told to the gallery and its clients. It does not give us a verified chain of ownership.
+
+The distinction is crucial. We can trace how the explanation evolved. We cannot fill in the missing collector, the missing transfers, or the missing years as if they had been established.
+
+[EDITORIAL NOTE — C003 / C012]
+C003 remains PARTIAL: the existence, identity, ownership and transfer history of Mr. X are not established by these sources. C012 supports the narrower fact that the gallery's reported provenance account shifted from Ossorio to David Herbert after the 2003 IFAR report. The 2015 De Sole opinion summarizes Freedman's deposition and the gallery's archival search; the 2019 Hilti/White opinion independently summarizes the later civil summary-judgment record and cites deposition material. Vanity Fair's 2012 reporting is a distinct contemporaneous journalistic account, including Freedman's version, but does not prove the collector or the underlying ownership chain. Do not state the replacement story was true, invent private conversations, or imply the court adjudicated every allegation in the civil pleadings.
+
+[RESEARCH LIMIT — C003]
+The original provenance forms, Rosales correspondence, invoices, internal provenance files and complete testimony remain important for testing the full chain. The current script narrates only the reported evolution of the story and the limits of the available record; it does not invent a dated ownership chain.
 
 ## ACT 3 — THE FIRST WARNING
 
@@ -304,7 +314,7 @@ In the end, the question was not only what these paintings looked like.
 
 It was what could be proven about them.
 
-[EDITORIAL NOTE — C004 / C009 / C003 / C005 / C006 / C007 / C010 / C011]
+[EDITORIAL NOTE — C004 / C009 / C003 / C005 / C006 / C007 / C010 / C011 / C012]
 C009 supports the narrow sentence outcome, but the signed judgment and transcript remain uninspected. C004 supports only the closure date/history, not motive. C011 supports the separate civil judgment against Rosales and Jose Carlos Bergantinos Diaz, not collection. The final paragraphs are thematic narration, not a factual finding. Do not imply all provenance questions or every defendant's knowledge were resolved.
 
 ---
@@ -316,8 +326,8 @@ C009 supports the narrow sentence outcome, but the signed judgment and transcrip
 | Closing date/history | C004 | VERIFIED — narrow | Narrate directly; no motive inference |
 | 32 Knoedler paintings | C002 | PARTIAL | Attribute to civil record; verify underlying list |
 | 60+ works / two galleries | C001 | VERIFIED — narrow procedural context | Attribute broader scope to prosecutors/plea record; distinguish from 32 |
-| Mr. X / provenance | C003 | PARTIAL / claim-specific | Explain provenance generally; detailed chronology held |
-| Green Pollock / IFAR review | C010 | PARTIAL | Attribute narrowly to the 2015 court opinion's summary of the 2003 report; no definitive-fake claim |
+| Mr. X / provenance | C003 | PARTIAL / claim-specific | Attribute the collector story to Rosales / civil record; no verified ownership chain |
+| Provenance story shift: Ossorio to Herbert | C012 | PARTIAL — attributed chronology | Attribute to deposition testimony as summarized in court opinions and contemporaneous reporting; do not treat either provenance as true |\n| Green Pollock / IFAR review | C010 | PARTIAL | Attribute narrowly to the 2015 court opinion's summary of the 2003 report; no definitive-fake claim |
 | Orion / two Motherwells | C005 | PARTIAL | Attribute to court summary; no unverified technical detail |
 | Carmean fax / Martin testimony | C007 | PARTIAL | Attribute to reported testimony; note missing original and differing accounts |
 | Rosales plea | C001 | VERIFIED — narrow procedural fact | Plea date and nine counts only |
@@ -328,7 +338,7 @@ C009 supports the narrow sentence outcome, but the signed judgment and transcrip
 
 ## Narrative and evidence gaps that remain open
 
-1. Build a source-backed provenance chronology from original forms, correspondence, invoices, and testimony. Identify the author and source chain for each document.
+1. The current draft narrates the reported Ossorio-to-Herbert change under C012. Continue seeking original provenance forms, correspondence, invoices, internal files and testimony to test the full ownership chain under C003; do not invent missing owners or dates.
 2. Obtain and inspect Rosales Criminal Dkt. 23 plea transcript and Dkt. 43 signed judgment before expanding beyond the narrow plea and sentence wording.
 3. Obtain Dkt. 67 signed restitution order and victim schedule; separately seek collection/distribution records.
 4. Obtain Orion Ex. 292 in full, every report version, lab notes, sample records and chain-of-custody documentation; inspect Martin's full testimony and cross-examination.
@@ -360,4 +370,4 @@ C009 supports the narrow sentence outcome, but the signed judgment and transcrip
 - **v0.5 — 2026-12-04:** Added a separately attributed De Sole civil-default damages beat after reviewing the searchable text of Doc. 471 and the adopting order Doc. 473. Created claim C011 in the corroboration matrix and evidence ledger. Distinguished the $24.9m civil RICO judgment and interest from criminal forfeiture/money judgment and restitution; no collection is claimed. Official Doc. 471 PDF and underlying exhibits remain outstanding.
 - **v0.6 — 2026-12-04:** Tightened the C011 procedural description: Rosales and Jose Carlos Bergantinos Diaz had appeared earlier but defaulted after failing to answer the amended complaint; the district judge adopted the damages recommendation and directed judgment against those two defendants jointly and severally. Removed the obsolete C011 research hold, updated the final recap, and retained the no-collection caveat.
 - **v0.7 — 2026-12-04:** Attempted Markdown newline cleanup; a follow-up audit found two literal escape sequences remained.
-- **v0.8 — 2026-12-04:** Replaced the remaining literal escaped newline sequences in the research-gap list and revision history with real line breaks. No substantive claim or gate status changed.
+- **v0.8 — 2026-12-04:** Replaced the remaining literal escaped newline sequences in the research-gap list and revision history with real line breaks. No substantive claim or gate status changed.\n- **v0.9 — 2026-12-04:** Used additional court-opinion summaries of deposition and civil-record evidence, plus distinct contemporaneous reporting, to replace the empty Mr. X development hold with a carefully attributed account of the provenance story's evolution from Ossorio to David Herbert. Added claim C012 to the matrix and ledger. The full ownership chain remains unverified; no original provenance forms or complete testimony were inspected. No greenlight or production gate changed.
