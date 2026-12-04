@@ -387,3 +387,17 @@ Continue public-source retrieval without asking the user to download records; id
 ### Creative specificity refinement — 2026-12-05
 - Refined 20 beats and matching prompts that initially used broad fallback compositions. The storyboard now has no generic “PROOFLINE · RECORD / CONTEXT” placeholder overlays; corresponding asset-ledger rows were reconciled.
 - Coverage remains 164/164. No images generated. Continue with user review, then generation/QA if accepted.
+
+
+## Latest handoff — 2026-12-05 (visual consistency revision)
+
+- **Current stage:** Revised storyboard and image-prompt planning draft; consistency review complete, awaiting user review/acceptance. This checkpoint supersedes the earlier handoff wording that said the visual stage was deferred/not started.
+- **Locked script:** `scripts/SCRIPT_DRAFT_v0.1.md`, Script v1.2; unchanged.
+- **Storyboard:** `visuals/STORYBOARD.md`, v1.1; 164 exact narration sentences and 164 unique IDs.
+- **Prompts:** `visuals/VISUAL_PROMPTS.md`, v1.1; 164 complete, independently pasteable prompts, each paired to its storyboard ID.
+- **Asset ledger:** `visuals/ASSET_LEDGER.md`; 164 planned visual rows, with descriptions/classifications/disclosures synchronized to the storyboard.
+- **Consistency review:** 117 beat concepts were revised across the 164-beat set to remove the 20 flagged weak beats, additional placeholders/mismatches, and mechanical repetition in provenance, relationship, testimony, and legal-record visuals. Exact narration and prompt concept alignment were read back and validated.
+- **Validation:** 164/164 beat IDs; 164/164 prompt IDs; 164/164 ledger rows; no duplicates, missing prompts, extra prompts, narration mismatches, concept mismatches, or withdrawn IDs reused.
+- **No generated assets:** no image has been generated, inspected, accepted, or rights-cleared. Do not begin image generation unless the user accepts the revised visual plan.
+- **Gates unchanged:** EP-002 remains 18/27 — RESERVE — NOT GREENLIT; no publication authorization. No animation, editing, recording, or merge to `main` is authorized. PR #9 remains open unless a later verified status says otherwise.
+- **Next action:** user reviews/accepts the revised storyboard and prompts; only then proceed to image generation and per-image QA.
