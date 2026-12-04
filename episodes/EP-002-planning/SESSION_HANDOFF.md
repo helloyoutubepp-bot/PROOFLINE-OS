@@ -382,3 +382,8 @@ Continue public-source retrieval without asking the user to download records; id
 - **Visual Memory:** no decoded references; all directions are NEW/original. No decoding authorization was inferred.
 - **Rights / case status:** exact third-party asset rights remain uncleared; case remains 18/27 — RESERVE — NOT GREENLIT. The new visual route uses original explanatory illustrations/diagrams and does not resolve case greenlight or publication gates.
 - **Exact next action:** review `visuals/STORYBOARD.md` and `visuals/VISUAL_PROMPTS.md`; after explicit acceptance, generate and QA still images in small batches. Animation, editing, recording, publication, and PR merge remain separate stages/authorizations.
+
+
+### Creative specificity refinement — 2026-12-05
+- Refined 20 beats and matching prompts that initially used broad fallback compositions. The storyboard now has no generic “PROOFLINE · RECORD / CONTEXT” placeholder overlays; corresponding asset-ledger rows were reconciled.
+- Coverage remains 164/164. No images generated. Continue with user review, then generation/QA if accepted.
