@@ -1,0 +1,41 @@
+# EP-002 — Claim-Level Corroboration Matrix
+
+**Review date:** 2026-12-04  
+**Purpose:** Begin the next research phase after the consolidated rights screen.  
+**Current decision:** RESERVE — NOT GREENLIT. This matrix does not authorize scripting.
+
+## Independence-group rule
+
+Sources are grouped by the underlying evidence they repeat. Two publications do not count as independent if both report the same testimony, repeat the same press release, or summarize the same exhibit. A second judicial opinion is not independent corroboration of an exhibit it merely quotes. A distinct contemporaneous record or witness with direct knowledge may form a separate chain, subject to reliability and procedural context.
+
+## Claim-by-claim status
+
+| Claim | Existing evidence chains | Independence assessment | Current status | What closes the gap |
+|---|---|---|---|---|
+| C001 — Rosales's September 2013 guilty plea and scope of scheme | DOJ SDNY press release; De Sole Doc. 262 quoting plea allocution; 2019 Hilti opinion citing Criminal Dkt. 23; contemporaneous art-press reports repeating DOJ | All currently trace to the same plea event / official announcement. The transcript is identified but not directly inspected. Multiple summaries do not create independent corroboration. | **PARTIAL** — plea fact strongly supported, precise allocution and scope not directly verified | Obtain Criminal Dkt. 23 transcript and Dkt. 43 judgment; compare exact counts/admissions to DOJ release. |
+| C002 — 32 Rosales-supplied paintings sold by Knoedler, 1994–2008; all were forgeries in the civil record | De Sole Doc. 262, citing Rule 56.1 statements and admissions; Doc. 471 / Hilti opinions summarize related civil records | Multiple opinions are judicial syntheses of civil filings/admissions, not independent primary sources. Distinguish “sold” from “supplied” and the 32 Knoedler works from the broader two-gallery scheme. | **PARTIAL** — strong civil-record support; underlying admissions and work list not directly inspected | Obtain De Sole Dkt. 236 Rule 56.1 statements, responses/admissions and exact painting schedule; cross-check against gallery invoices and purchaser records. |
+| C003 — secret “Mr. X” / private-collector provenance narrative | De Sole opinion and civil complaints; 2014 DOJ indictment/release alleging false provenance and nonexistent purported clients; reported testimony | Different proceedings, but one source is civil pleadings summarized by the court and the other is prosecutorial allegations. They support a common theory but are not yet two independently verified primary chains for every detail. | **PARTIAL / CLAIM-SPECIFIC** | Retrieve original provenance forms, Rosales correspondence, invoices, Kelly letters, plea transcript and exact indictment; distinguish established plea facts from unadjudicated allegations. |
+| C004 — Knoedler closed November 30, 2011 after roughly 165 years | De Sole Doc. 262 (court record); The Art Newspaper timeline (2013); Observer contemporaneous report (Dec. 5, 2011); Getty Research Institute archive announcement | Distinct contemporaneous reporting and institutional archive record independently support the closure date and 165-year history. Court record adds a separate documentary chain, though it cites internal records. | **VERIFIED for narrow wording** — “Knoedler announced it would close effective November 30, 2011, after about 165 years.” | Keep the claim narrow. Do not infer closure motive from date/history alone. Cite contemporary announcement/report and Getty archive; preserve the gallery's stated “business decision” wording where relevant. |
+| C005 — 2008 authenticity challenge and Orion testing of two alleged Motherwells | De Sole Doc. 262; Hilti/White Doc. 132; Art Newspaper report of Martin's 2016 trial testimony; Artnet report of same testimony | Both judicial opinions summarize litigation material; Art Newspaper and Artnet report the same Martin testimony. These are not independent forensic tests. | **PARTIAL** | Obtain Dedalus Foundation correspondence, Orion engagement documents, original report and Martin transcript; identify each work tested and test scope. |
+| C006 — 2014 charges against Qian and the Bergantinos brothers | DOJ press release and linked indictment | Same prosecution source chain. The indictment establishes what prosecutors charged, not whether allegations were proved. Final criminal dispositions not verified. | **VERIFIED ONLY AS AN ALLEGATION** | Obtain indictment itself and final docket/judgment/disposition for each defendant before making any conviction statement. |
+| C007 — Orion draft's pigment, polymer and abrasion observations | De Sole Doc. 262 quoting Ex. 292; Hilti opinion summaries; Art Newspaper and Artnet accounts of Martin's testimony | All currently depend on the same Orion examination/report and Martin's testimony. The two news reports are not independent expert corroboration. The original report and lab notes remain unavailable. | **PARTIAL — DO NOT NARRATE TECHNICAL DETAIL AS DIRECTLY VERIFIED** | Obtain Ex. 292 (especially KG-2614–15), complete report versions, lab notes, sample records and Martin transcript/cross-examination. |
+| C008 — $33.2m forfeiture/money judgment and $81m restitution order | DOJ plea release; third-party mirror of Criminal Dkt. 26; docket mirror entry for Dkt. 67; court summaries | Dkt. 26 copy is a primary document reproduction but not authenticated against official ECF; Dkt. 67 is docket metadata only. These are distinct legal obligations, not one “fine.” No payment/recovery evidence. | **PARTIAL** — amounts as orders/obligations only | Compare Dkt. 26 to official ECF; obtain signed Dkt. 67 and victim schedule; separately obtain payment/recovery accounting if claiming money was collected. |
+| C009 — Rosales sentence in 2017 | Criminal docket mirror entries 43, 59, 61, 62; Winterthur educational summary | Docket mirror and Winterthur summary are not verified as independent primary sources; signed judgment and transcript have not been inspected. | **PARTIAL** | Obtain official Dkt. 43 and relevant sentencing transcript(s); verify exact sentence and supervised-release terms. |
+
+## New independent-source improvement: C004
+
+The gallery closure claim can now be stated narrowly with more than one genuinely distinct source pathway:
+- The Art Newspaper's 2013 chronology records the November 2011 closure after 165 years: https://www.theartnewspaper.com/archive/who-sued-whom-a-comprehensive-timeline-of-the-knoedler-lawsuits
+- Observer's contemporaneous December 5, 2011 report reproduces the gallery's own closure announcement effective November 30: https://observer.com/2011/12/more-details-on-the-closing-of-knoedler-co-art-gallery-12052011/
+- Getty Research Institute's archive announcement independently states that Knoedler closed in 2011 after 165 continuous years: https://www.getty.edu/news/getty-acquires-knoedler-and-company-gallery-archives/
+- The 2015 De Sole opinion gives the precise November 30, 2011 decision/announcement chronology and cites the Knoedler resolution: https://cases.justia.com/federal/district-courts/new-york/nysdce/1%3A2012cv02313/394017/262/0.pdf#page=24
+
+Safe wording: **“Knoedler announced that it would close effective November 30, 2011, ending roughly 165 years in business.”** This does not establish why the owners closed the gallery or prove any individual's knowledge.
+
+## Sprint conclusion
+
+- C004 is now independently corroborated for its narrow date/history wording.
+- C006 is verified only as a charging allegation, not as guilt.
+- C001, C002, C003, C005, C007, C008 and C009 remain partial or claim-specific; no claim should be upgraded merely because multiple sites repeat the same source chain.
+- The next primary-record retrieval priorities remain: Criminal Dkt. 23 and 43; Orion Ex. 292 and lab notes; January 25, 2009 Carmean fax and testimony; full IFAR report; De Sole D.I. 177 exhibits and Dkt. 236 materials; final dispositions in separate criminal cases.
+- The two-independent-sources-per-key-claim gate remains **NOT MET**. The single verified closure claim is not enough to satisfy the episode-wide gate.
