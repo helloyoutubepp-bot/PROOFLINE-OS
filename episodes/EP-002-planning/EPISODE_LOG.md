@@ -4,7 +4,7 @@
 - Episode ID: EP-002
 - Working title: Not selected
 - Case / subject: The Knoedler Gallery forgery scandal
-- Status: SCRIPT LOCKED — CASE RESERVE (18/27); NOT GREENLIT
+- Status: SCRIPT LOCKED — PRODUCTION DEVELOPMENT ACTIVE (USER-DIRECTED; ORIGINAL-VISUAL-FIRST)
 - Target geography: New York, United States
 - Created: 2026-12-04
 - Last updated: 2026-12-04
@@ -327,3 +327,14 @@ Sources:
 - Research sprint is closed at the current public-access boundary. Do not repeat broad research; any future retrieval must target the exact outstanding records documented in the research closeout and greenlight reassessment.
 - No storyboard, image generation, recording, editing, production, publication, or PR merge is authorized. Script lock is not a production greenlight.
 - PR #9 is open for review on `episode/ep-002-planning`; its latest static-integrity check passed (run 47339078820). It has not been merged to `main`.
+
+
+## Production development opened — 2026-12-04
+- User explicitly directed that EP-002 move into the production layer rather than remain in reserve.
+- The seven-act narration v1.2 remains locked. No script rewrite was made.
+- Storyboard v0.1 created at `visuals/STORYBOARD.md`: 36 visual beats map every narration paragraph across seven acts.
+- 36 standalone image prompts created at `visuals/VISUAL_PROMPTS.md`.
+- Original Proofline asset lane EP002-O001–O036 added to `visuals/ASSET_LEDGER.md`; assets are planned, not yet generated or accepted.
+- Production route excludes uncleared third-party artwork, photographs, archive images, courtroom sketches, exhibits and broadcast clips. It uses original diagrams, timelines, maps, source cards, abstract explanatory illustrations and clearly disclosed reconstructions.
+- Rights and claim-corroboration limitations remain recorded. The original-visual route does not imply that missing primary records were inspected or that third-party rights are cleared. Publication remains subject to the full QA gates.
+- Next: generate and QA VIS-001–VIS-006, then proceed sequentially through the 36 visual IDs.
