@@ -78,3 +78,12 @@ Retrieve the Rosales criminal docket, plea allocution, judgment, forfeiture and 
 - Civil opinion also reports default judgments against Rosales and Jose Carlos Bergantinos Diaz in the civil cases. Do not confuse these with criminal convictions or outcomes.
 - No change to case score, case-greenlight status, or production authorization. Still NOT GREENLIT; no script or production work.
 - Exact next action: obtain official criminal docket documents and Orion Ex. 292 / underlying civil exhibits, then verify trial outcomes, individual knowledge chronology, and independent corroboration.
+
+
+## Supplemental checkpoint — 2026-12-04 (civil case outcomes)
+- Found that Howard's civil action settled in December 2015 before trial; terms confidential.
+- Found that Freedman settled with the De Soles on February 7, 2016, and Knoedler / 8-31 Holdings settled shortly afterward. The De Sole trial ended without a jury verdict on the central knowledge allegations and before anticipated testimony from Freedman and Michael Hammer.
+- Retrieved De Sole Doc. 473 (September 28, 2016): after default entries against Rosales and Carlos Bergantinos Diaz, the court directed a joint-and-several $24.9m judgment plus prejudgment interest on $8.3m at 9% against those two defendants.
+- Legal distinctions: settlements are not admissions; civil default judgment is not criminal conviction; judgment/order amounts are not proof of collection.
+- Evidence ledger and episode log updated. Case remains CASE SELECTED — EVALUATION IN PROGRESS; NOT GREENLIT.
+- Next: obtain Doc. 471 damages report, Howard settlement dismissal filing, De Sole settlement notices, Orion Ex. 292, and direct criminal court documents; research any later recovery/payment evidence.
