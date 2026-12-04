@@ -189,8 +189,8 @@ Sources:
 
 ## Final case-greenlight reassessment — 2026-12-04
 - Full assessment: `research/GREENLIGHT_REASSESSMENT.md`.
-- Current verified score remains **18/27**. A 22/27 score is conditional only if the user adopts the original-only visual strategy and the exact original assets are itemized.
-- Rights gate: **NOT MET**. An original-only visual package is a viable proposed fallback, but has not been adopted and itemized. Third-party artwork images, photographs, courtroom sketches, museum assets, broadcast/news footage, and unlicensed music remain excluded unless separately assessed and approved asset by asset.
+- Current verified score remains **18/27**. A 22/27 score is conditional only if the exact mixed visual asset plan is itemized and every planned image has a defensible rights basis.
+- Rights gate: **NOT MET**. The user has approved considering actual artwork reproductions and original explanatory illustrations. No exact third-party image is cleared; each requires item-specific rights review, and illustrations must be clearly labelled. Other third-party visuals require the same asset-by-asset review.
 - Independent corroboration gate: **NOT MET**. Several material claims still rely on a single source chain, inaccessible underlying records, or multiple reports of the same testimony. Do not count repeated coverage or a judicial summary of the same exhibit as independent corroboration.
 - Responsible naming: **CONDITIONAL**. Rosales's guilty plea may be stated; do not imply settled gallery defendants or staff were found to have knowingly participated. Distinguish allegations, testimony, settlements, summary judgment, and civil defaults.
 - Final decision: **RESERVE — NOT GREENLIT**. No script, storyboard, production, publication, PR merge, or merge to main authorized.
