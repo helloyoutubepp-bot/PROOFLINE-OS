@@ -46,13 +46,14 @@ Repository: `helloyoutubepp-bot/PROOFLINE-OS`, default branch `main`. Repository
 
 ## Validation status — v0.3.9
 - Added `tools/validate_repo.py` for repeatable static integrity checks and `tests/SCENARIO_TESTS.md` for twenty-three behavioral acceptance scenarios; Git workflow checks now cover branch naming/isolation, synchronization, commit format, and PR approval discipline.
-- The repository exposes the three adapter entry-point files and the shared paths they reference. Static metadata, link, and policy-parity checks are codified in the validator.
+- The repository exposes the three adapter entry-point files and the shared paths they reference. Static metadata, link, policy-parity, and Git workflow checks are codified in the validator.
+- v0.3.9 GitHub Actions validation passed 251 static integrity checks (run [47285563337](https://github.com/helloyoutubepp-bot/PROOFLINE-OS/actions/runs/47285563337)).
 - Historical baseline: the v0.3.4 CI run caught and corrected Claude's missing explicit TTS-only statement; the subsequent v0.3.7 validation passed 100 static integrity checks. For v0.3.8, the validator adds checks for the session handoff template, cross-platform checkpoint/recovery instructions, and S16–S20 coverage. The final alignment run passed 226 static integrity checks in GitHub Actions (run [47283108330](https://github.com/helloyoutubepp-bot/PROOFLINE-OS/actions/runs/47283108330)); the result is recorded in `tests/SCENARIO_TESTS.md`.
 - Claude Skill packaging/import, ChatGPT instruction installation, and Arena Agent session loading cannot be confirmed from this repository connection; they require execution in each product.
 - Behavioral scenarios S01–S23 remain pending in Claude, ChatGPT, and Arena. Do not report platform runtime passes until actual transcripts/results are recorded in `tests/SCENARIO_TESTS.md`.
 
 ## Next implementation actions
-1. Run the v0.3.9 GitHub Actions/static validation and record the confirmed result; do not carry forward the v0.3.8 check count as a new pass.
+1. v0.3.9 static integrity validation passed in GitHub Actions: 251 checks (run [47285563337](https://github.com/helloyoutubepp-bot/PROOFLINE-OS/actions/runs/47285563337)).
 2. Static integrity validation passed in GitHub Actions for v0.3.8 (226 checks); a local checkout run is optional.
 3. Import/load the adapters in Claude, ChatGPT, and Arena, then execute scenarios S01–S23 and record platform-specific results, including the new interruption and recovery cases.
 4. When the user explicitly authorizes decoding of their editorial VOX-style paper-collage reference images, run the visual intelligence pipeline: decode each authorized image, append its IMG record, synthesize verified batch patterns when requested, and update the four knowledge libraries in `memory/visual/VISUAL_MEMORY.md`. Keep candidate learning distinct from user-approved standards. The memory remains empty until authorized references arrive.
