@@ -62,16 +62,9 @@
 ## Production links
 - Case evaluation: CASE_EVALUATION.md
 - Evidence ledger: evidence/EVIDENCE_LEDGER.md
-- Script: Not started; blocked pending case greenlight
-- Storyboard: Not started
-- Asset ledger / rights matrix: visuals/ASSET_LEDGER.md
-- Image prompts: visuals/VISUAL_PROMPTS.md (canonical template)
-- Visual memory: Read memory/visual/VISUAL_MEMORY.md + relevant sections before beat design; no episode references registered.
-- Animation plan: animation/ANIMATION_PROMPTS.md (canonical template; animation system unchanged)
-- Sound plan: Not started
-- Thumbnail: Not started
-- Title: Not selected
-- Description / source list: Not started
+- Script: scripts/SCRIPT_DRAFT_v0.1.md — v1.2 locked and approved
+- Storyboard / visual stage: NOT STARTED — explicitly deferred; no active storyboard or prompt set
+- Rights research: visuals/ASSET_LEDGER.md — historical candidate screening only; no visual assets cleared
 
 ## Session continuity
 - Latest checkpoint timestamp: 2026-12-04 (exact time not recorded)
