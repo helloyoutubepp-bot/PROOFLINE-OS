@@ -8,6 +8,17 @@ Optional handwritten annotation direction is defined in `workflow/HANDWRITTEN_AN
 
 Episode-specific work is saved under `episodes/EP-<NNN>-<short-slug>/`; `episodes/README.md` defines the layout and the stage-to-folder mapping.
 
+## Session continuity and recovery (applies throughout stages 0–12)
+
+The repository—not the chat transcript—is the durable production record. Follow the mandatory protocol in `core/OPERATING_RULES.md`.
+
+- **Checkpoint at meaningful milestones:** after a substantive research batch, verified claim/source group, ledger update, script section, storyboard or prompt handoff, production decision, user approval, or other work that changes the recoverable state. Also checkpoint before a session/platform switch, a substantial rewrite, a user-requested pause, or a foreseeable usage/context interruption.
+- Save the actual work to its canonical episode file first. Then update `episodes/<EP>/SESSION_HANDOFF.md` using `templates/SESSION_HANDOFF.md` and update the episode log's continuity summary. For channel-level work, update `memory/PROJECT_STATE.md`.
+- The handoff records verified completed work, in-progress work, decisions/approvals, blockers, latest verified repository commit, and one exact next action. Never mark unsaved or partially completed work as complete.
+- At a new session, reload the project state and relevant episode files, verify the handoff against the latest repository version, reconcile newer work, and resume the verified next action. This applies when switching between Claude, ChatGPT, and Arena.
+- If the repository cannot be read or written, say so; provide a portable, copyable handoff and do not claim it is saved. No platform can recover chat-only work that was never checkpointed, and no assistant should promise background saves.
+- Usage-limit recovery must respect each platform's limits. A usage allowance may require waiting for reset; a conversation/context limit may allow a new conversation immediately. Neither case authorizes bypassing the platform limit.
+
 ## 0. Project state and analytics review
 - Read the latest repository state and episode history.
 - Review latest available YouTube analytics before planning a new episode.
