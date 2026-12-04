@@ -81,3 +81,12 @@ Repository: `helloyoutubepp-bot/PROOFLINE-OS`, default branch `main`. Repository
 - Corrected Rosales docket interpretation: Docs. 59 and 61 are listed as Jan. 31, 2017 sentencing transcripts; Doc. 62 is a notice for a Jan. 3 transcript, not itself a transcript. Signed Docs. 33, 43, 67 and the restitution schedule remain uninspected.
 - Final civil chronology includes the 2016 De Sole settlement/default-damages process and the later 2019 settlement of the final federal case. Settlements are not admissions; claim-specific summary judgments and defaults must remain distinguished.
 - EP-002 remains **RESERVE — NOT GREENLIT**, 18/27. Rights and independent-corroboration hard gates remain unmet. No script/storyboard/production/packaging/publication/PR or merge to main is authorized.
+
+
+### EP-002 final greenlight reassessment — 2026-12-04
+- Full decision and source audit: `episodes/EP-002-planning/research/GREENLIGHT_REASSESSMENT.md`.
+- Score: **22/27** after documenting an original-only visual strategy (rights/access 2/3). Hard gates override score.
+- Rights/access: **PASS WITH STRICT ORIGINAL-ONLY SCOPE**. Third-party art reproductions, archival photos, courtroom sketches, museum images, news/broadcast footage, and unlicensed music are excluded unless reviewed and approved individually.
+- Independent-source gate: **NOT MET**; legal/naming gate conditional; no title approved.
+- EP-002 remains **RESERVE — NOT GREENLIT**. No script, storyboard, production, publication, PR merge, or merge to main authorized.
+- Next: targeted retrieval and independent corroboration for the provenance/IFAR storyline, followed by a separate greenlight reassessment.
