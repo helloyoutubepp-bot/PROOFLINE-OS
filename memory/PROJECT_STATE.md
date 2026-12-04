@@ -112,3 +112,11 @@ Repository: `helloyoutubepp-bot/PROOFLINE-OS`, default branch `main`. Repository
 - Created claim-level independence matrix and next research sprint plan under `episodes/EP-002-planning/research/`.
 - C004 narrow gallery closure/date/history claim now has independent contemporary/institutional source pathways; other key claims remain partial or allegation-only. Episode-wide two-independent-sources gate remains NOT MET.
 - Rights gate remains NOT MET; score 18/27; EP-002 remains RESERVE — NOT GREENLIT.
+
+
+### EP-002 public-access research sprint closeout — 2026-12-04
+- Closed the consolidated public-access research pass; detailed audit: `episodes/EP-002-planning/research/RESEARCH_SPRINT_CLOSEOUT.md`.
+- Narrowly strengthened C001 (plea event/all nine counts), C008 (separate $33.2m money judgment and $81m restitution order), and C009 (sentence outcome); C004 closure claim remains narrowly verified; C006 verified as indictment/charges only.
+- C002/C003/C005/C007 remain partial. Original plea transcript/judgment/restitution schedule, Orion report and lab files, Carmean fax/transcripts, IFAR report, De Sole exhibits, and final dispositions in 14 Cr. 217 remain inaccessible and are not marked inspected.
+- Two-independent-sources-per-key-claim gate remains NOT MET; exact-asset rights gate remains NOT MET. EP-002 remains 18/27 — RESERVE — NOT GREENLIT.
+- No scriptwriting, production, publication, or merge to main authorized.
