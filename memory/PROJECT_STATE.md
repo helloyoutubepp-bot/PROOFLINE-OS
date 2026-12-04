@@ -1,7 +1,7 @@
 # PROOFLINE OS — Project State
 
 **As of:** 2026-12-04  
-**Implementation version:** 0.3.8
+**Implementation version:** 0.3.9
 
 ## Project
 Build a cross-platform Proofline production Skill for Claude, ChatGPT, and Arena Agent. GitHub is intended to be the persistent source of truth for channel standards, episode history, analytics, production state, and learning.
@@ -10,6 +10,7 @@ Build a cross-platform Proofline production Skill for Claude, ChatGPT, and Arena
 Implementation. Channel Bible interview is closed. Do not restart it or ask the user to repeat approved decisions.
 
 ## Completed in this package
+- **0.3.9:** established the mandatory cross-platform Git workflow in `core/GIT_WORKFLOW.md`: focused OS branches, dedicated episode branches, Conventional Commits, milestone checkpoint commits, PR review, explicit merge approval, and safe synchronization of active episode branches. Synchronized README, Operating Rules, episode guidance, all three platform adapters, changelog, scenario tests, and static validation. Existing branches were preserved; GitHub branch-protection settings were not changed.
 - Consolidated approved Channel Bible.
 - Platform-neutral operating rules.
 - End-to-end production workflow.
@@ -43,14 +44,15 @@ No completed episode archive or channel analytics are established in this packag
 ## GitHub status
 Repository: `helloyoutubepp-bot/PROOFLINE-OS`, default branch `main`. Repository contents and the three platform entry points were checked during the 0.3.3 alignment audit. Platform import-path validation and end-to-end scenario tests remain pending; repository presence alone does not prove a platform has imported or loaded the Skill.
 
-## Validation status — v0.3.8
-- Added `tools/validate_repo.py` for repeatable static integrity checks and `tests/SCENARIO_TESTS.md` for twenty behavioral acceptance scenarios.
+## Validation status — v0.3.9
+- Added `tools/validate_repo.py` for repeatable static integrity checks and `tests/SCENARIO_TESTS.md` for twenty-three behavioral acceptance scenarios; Git workflow checks now cover branch naming/isolation, synchronization, commit format, and PR approval discipline.
 - The repository exposes the three adapter entry-point files and the shared paths they reference. Static metadata, link, and policy-parity checks are codified in the validator.
 - Historical baseline: the v0.3.4 CI run caught and corrected Claude's missing explicit TTS-only statement; the subsequent v0.3.7 validation passed 100 static integrity checks. For v0.3.8, the validator adds checks for the session handoff template, cross-platform checkpoint/recovery instructions, and S16–S20 coverage. The final alignment run passed 226 static integrity checks in GitHub Actions (run [47283108330](https://github.com/helloyoutubepp-bot/PROOFLINE-OS/actions/runs/47283108330)); the result is recorded in `tests/SCENARIO_TESTS.md`.
 - Claude Skill packaging/import, ChatGPT instruction installation, and Arena Agent session loading cannot be confirmed from this repository connection; they require execution in each product.
 - Behavioral scenarios S01–S20 remain pending in Claude, ChatGPT, and Arena. Do not report platform runtime passes until actual transcripts/results are recorded in `tests/SCENARIO_TESTS.md`.
 
 ## Next implementation actions
+1. Run the v0.3.9 GitHub Actions/static validation and record the confirmed result; do not carry forward the v0.3.8 check count as a new pass.
 1. Static integrity validation passed in GitHub Actions for v0.3.8 (226 checks); a local checkout run is optional.
 2. Import/load the adapters in Claude, ChatGPT, and Arena, then execute scenarios S01–S20 and record platform-specific results, including the new interruption and recovery cases.
 3. When the user explicitly authorizes decoding of their editorial VOX-style paper-collage reference images, run the visual intelligence pipeline: decode each authorized image, append its IMG record, synthesize verified batch patterns when requested, and update the four knowledge libraries in `memory/visual/VISUAL_MEMORY.md`. Keep candidate learning distinct from user-approved standards. The memory remains empty until authorized references arrive.
