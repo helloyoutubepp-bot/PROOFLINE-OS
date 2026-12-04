@@ -1,4 +1,4 @@
-# EP-002 — Script Draft v0.5
+# EP-002 — Script Draft v0.6
 ## Working title: The Knoedler Gallery Forgery Scandal
 
 **Status:** PROVISIONAL SCRIPT — DEVELOPMENT DRAFT  
@@ -241,9 +241,9 @@ They are not proof that the same amount of money was recovered, paid, or distrib
 
 A separate civil case brought by Domenico and Eleanore De Sole followed a different path.
 
-In 2016, a federal magistrate judge recommended a $24.9 million civil RICO damages award against Rosales and Jose Carlos Bergantinos Diaz. Both had defaulted in that case. The recommendation calculated the award as three times the De Soles' $8.3 million loss on a Rothko painting.
+In 2016, a federal magistrate judge recommended a $24.9 million civil RICO damages award against Rosales and Jose Carlos Bergantinos Diaz. Both had appeared earlier in the case, but defaults were entered after they failed to answer the amended complaint. The recommendation calculated the award as three times the De Soles' $8.3 million loss on a Rothko painting.
 
-The report also recommended nine percent annual prejudgment interest on the original $8.3 million, running from December 17, 2004. A district judge later adopted the recommendation.
+The report also recommended nine percent annual prejudgment interest on the original $8.3 million, running from December 17, 2004. On September 28, 2016, the district judge adopted the recommendation and directed entry of judgment against those two defendants, jointly and severally.
 
 This was a civil default judgment process. It was not a jury verdict, and it was not a criminal conviction. The report treated well-pleaded liability allegations as admitted against those two defaulting defendants; it separately examined the evidence for the amount of damages.
 
@@ -259,11 +259,6 @@ The July 21, 2016 Report and Recommendation (Doc. 471; 2016 WL 5417880 / 2016 U.
 Use exact legal wording from the docket. C001 supports the narrow plea event/all-nine-count statement; do not quote or expand the allocution. C006 supports the 2014 charging event only. C008 supports separate obligations, not collection. Do not conflate forfeiture, restitution, civil damages, settlement amounts, or recovered funds.
 
 **NARRATION — DEVELOPMENT HOLD**
-
-The court record also contains a separate civil damages judgment arising from one buyer's loss. That proceeding must be explained on its own terms, with the default posture, the parties covered, and the difference between damages awarded and money collected made explicit.
-
-[RESEARCH HOLD — NEW CLAIM REQUIRED]
-Before adding the De Sole civil damages figure to narration, create a new claim ID and map the full Report and Recommendation, adopting order, cited exhibits, procedural posture, and any collection record. Do not merge that judgment with Rosales's criminal forfeiture or restitution orders.
 
 ## ACT 7 — THE AFTERMATH, AND THE LIMITS OF THE RECORD
 
@@ -291,6 +286,8 @@ A federal court opinion summarized a draft forensic report, but the original rep
 
 And testimony about a fax remains testimony about a document that this production has not yet examined.
 
+A separate civil court order also directed Rosales and Jose Carlos Bergantinos Diaz to pay a $24.9 million RICO damages judgment, plus prejudgment interest. That order is not evidence that the money was collected.
+
 The record is substantial.
 
 It is also uneven.
@@ -308,7 +305,7 @@ In the end, the question was not only what these paintings looked like.
 It was what could be proven about them.
 
 [EDITORIAL NOTE — C004 / C009 / C003 / C005 / C006 / C007 / C010 / C011]
-C009 supports the narrow sentence outcome, but the signed judgment and transcript remain uninspected. C004 supports only the closure date/history, not motive. The final paragraphs are thematic narration, not a factual finding. Do not imply all provenance questions or every defendant's knowledge were resolved.
+C009 supports the narrow sentence outcome, but the signed judgment and transcript remain uninspected. C004 supports only the closure date/history, not motive. C011 supports the separate civil judgment against Rosales and Jose Carlos Bergantinos Diaz, not collection. The final paragraphs are thematic narration, not a factual finding. Do not imply all provenance questions or every defendant's knowledge were resolved.
 
 ---
 
@@ -359,3 +356,4 @@ C009 supports the narrow sentence outcome, but the signed judgment and transcrip
 - **v0.2 — 2026-12-04:** Strengthened the narrative spine, clarified provenance as the central dramatic question, improved transitions and closing language, separated legal outcomes, and explicitly held unsupported provenance/forensic/civil-damages beats pending original records. No research or rights gate was waived.\n- **v0.3 — 2026-12-04:** Intended checkpoint for the Green Pollock / IFAR beat and claim C010. A later branch audit found the claim and revision note had been committed but the narration section was absent from the script body.
 - **v0.4 — 2026-12-04:** Reconciled the script body with the C010 matrix/ledger entry by inserting the missing Green Pollock / IFAR act, adding C010 to the fact-check map, and repairing duplicated/escaped research-gap text. The original IFAR report remains uninspected; no research or rights gate was waived.
 - **v0.5 — 2026-12-04:** Added a separately attributed De Sole civil-default damages beat after reviewing the searchable text of Doc. 471 and the adopting order Doc. 473. Created claim C011 in the corroboration matrix and evidence ledger. Distinguished the $24.9m civil RICO judgment and interest from criminal forfeiture/money judgment and restitution; no collection is claimed. Official Doc. 471 PDF and underlying exhibits remain outstanding.
+- **v0.6 — 2026-12-04:** Tightened the C011 procedural description: Rosales and Jose Carlos Bergantinos Diaz had appeared earlier but defaulted after failing to answer the amended complaint; the district judge adopted the damages recommendation and directed judgment against those two defendants jointly and severally. Removed the obsolete C011 research hold, updated the final recap, and retained the no-collection caveat.
