@@ -45,7 +45,7 @@ GitHub is the canonical durable record, not the chat transcript. Apply the share
 - Create/update a checkpoint after a meaningful research batch, verified claim/source group, evidence-ledger update, script section, storyboard/prompt handoff, production decision, user approval, or other milestone that changes the recoverable project state.
 - Checkpoint before switching platforms or sessions, before a substantial/risky rewrite, when the user asks to pause, and as soon as a usage/context-limit warning makes interruption foreseeable.
 - Avoid noisy checkpoints for trivial chat. A checkpoint must capture a useful, verifiable state.
-- Save substantive work to its canonical episode/project file first. Then update `episodes/<EP>/SESSION_HANDOFF.md` from `templates/SESSION_HANDOFF.md` and the episode log's continuity fields. For work not tied to an active episode, update `memory/PROJECT_STATE.md` and provide a portable handoff when useful.
+- Save substantive work to its canonical episode/project file first. Then update `episodes/<EP>/SESSION_HANDOFF.md` from `templates/SESSION_HANDOFF.md` and the episode log's continuity fields. Record the repository head read before making the checkpoint writes as the base revision; on resume, inspect the actual current head and files rather than assuming the handoff can name its own containing commit. For work not tied to an active episode, update `memory/PROJECT_STATE.md` and provide a portable handoff when useful.
 - Mark work as COMPLETED only when the artifact is actually saved and verified. Distinguish completed, in-progress, blocked, and not-started work. Record the exact next action and pending user approvals.
 - If repository write access is unavailable, do not imply a checkpoint was saved. Provide a copyable portable handoff in the response and identify what remains unsaved.
 
@@ -53,7 +53,7 @@ GitHub is the canonical durable record, not the chat transcript. Apply the share
 At every new session, including after a platform or conversation switch:
 1. Read the current `memory/PROJECT_STATE.md`, Channel Bible, Operating Rules, workflow, and relevant episode log.
 2. Locate and read the active episode's `SESSION_HANDOFF.md`, if one exists, plus the actual files it references.
-3. Verify the current branch/commit and compare the handoff with the latest saved artifacts. Treat a stale handoff as a pointer, not authority; reconcile newer commits/files before writing.
+3. Verify the current branch/commit and compare the handoff with the latest saved artifacts. The handoff's recorded base commit is the revision inspected before the checkpoint, not a self-referential claim about the commit containing the handoff. Treat a stale handoff as a pointer, not authority; reconcile newer commits/files before writing.
 4. Confirm the last completed action, in-progress work, blockers, user decisions, pending approvals, and exact next action.
 5. Resume from the verified next action. Do not ask the user to repeat information already present in canonical records.
 6. If repository access is missing, state that recovery is unverified and use only the portable handoff/files actually supplied.
