@@ -237,3 +237,30 @@ Retrieval routes: PACER / SDNY Clerk's Office or a complete RECAP archive copy. 
 - No claim should say the $33.2m forfeiture/money judgment or $81m restitution order was paid or recovered without separate payment/recovery records.
 
 **Next permissible research task:** acquire the named source documents from PACER/RECAP/court clerk and update individual claim rows with exact pages/exhibits. Until then, mark unresolved technical, chronology, corroboration, and rights questions as OPEN.
+
+## Research closeout addendum — expanded public-record pass (2026-12-04)
+
+### New judicial source: 2019 Hilti / White opinion (Doc. 253)
+A 68-page searchable PDF reproduction of the May 8, 2019 Memorandum Opinion & Order was retrieved and inspected: https://blog.sullivanlaw.com/hubfs/Knoedler%20MSJ%20decision.pdf. It concerns the Martin Hilti Family Trust and Frances Hamilton White actions, not the De Sole action. Important findings and boundaries:
+- The opinion says Rosales supplied dozens of previously undiscovered works to Knoedler over roughly fifteen years and that all were forgeries; it cites Rosales's September 16, 2013 plea transcript, Criminal Dkt. 23, pp. 27:11–18. This is another judicial synthesis of the same plea, not independent corroboration of the plea itself.
+- It recounts the 2003 IFAR report on the purported Green Pollock: rejection of the asserted Ossorio connection, no documentary material linking the painting to Pollock or Ossorio, and serious concerns about materials, signature, and style. The original IFAR report is still not in hand. Attribute these findings to the court's account of the report.
+- It records that the gallery refunded the $2 million Green Pollock purchase price to Jack Levy after the IFAR report, and it describes the later shift in the provenance story from Ossorio to David Herbert. Underlying report and correspondence remain uninspected.
+- It records the September 2009 grand-jury subpoena, Freedman's administrative leave/resignation, and the November 30, 2011 gallery closure. The court expressly notes that the subpoena itself was not part of that record.
+- In the Hilti/White actions, Hammer obtained summary judgment on RICO and common-law fraud claims. The court did not grant 8-31 summary judgment on alter-ego claims or Knoedler LLC summary judgment on White's successor-liability claim. Do not flatten these claim-specific outcomes into a blanket exoneration or finding of guilt.
+
+### 2019 civil-case endpoint
+Artnet reported on August 28, 2019 that the tenth and final federal lawsuit arising from the Knoedler scandal, the Hilti Trust matter over a purported $5.5m Rothko, had settled earlier that month and was dismissed with prejudice; settlement terms were undisclosed: https://news.artnet.com/art-world/final-knoedler-forgery-lawsuit-settled-1637302. This is secondary reporting of the final settlement/dismissal, not a disclosed settlement agreement. Do not imply an admission or a jury verdict.
+
+### Rosales criminal docket / Doc. 26 inspection and correction
+- The 17-page third-party-hosted copy of Criminal Dkt. 26 was directly opened and inspected: https://uniset.ca/fatca2/rosales_order-forfeiture_05eIymF5.pdf. It is a June 12, 2014 consent preliminary order of forfeiture/money judgment. It stipulates to a $33.2m money judgment and identifies subject property for forfeiture. This is stronger than docket-text-only evidence but remains a mirror copy, not an authenticated official ECF download.
+- The docket mirror records Doc. 33 as the November 2014 final forfeiture order; Doc. 43 as the February 2017 criminal judgment imposing time served and supervised-release terms; Doc. 67 as the July 2017 $81m restitution order with a victim schedule. The signed PDFs and victim schedule remain uninspected.
+- Dkt. 59 and Dkt. 61 are both listed as sentencing transcripts for the January 31, 2017 proceeding. Dkt. 62 is a notice of filing of an official transcript for a January 3, 2017 proceeding; it is not itself the transcript. The actual January 3 transcript document was not identified in this pass. Source: https://uniset.ca/fatca2/rosales_docket.html
+
+### Claim and narration safeguards
+- Keep 60+ works / two galleries (DOJ criminal-scheme figure) separate from the 32 works sold by Knoedler (De Sole/Howard civil record).
+- Keep the $33.2m consent money judgment/forfeiture, $81m restitution order, $8.3m De Sole loss, and $24.9m civil RICO judgment distinct. None proves collection or payment.
+- The 2014 Qian/Bergantinos indictment remains allegations; no conviction claim is supported by the records reviewed.
+- The 2015 and 2019 judicial opinions are summaries of litigation records. Where they cite the same plea, report, testimony, or exhibits, do not count the opinion and its cited source as independent corroboration.
+- The 2016 De Sole action ended in settlement for the gallery-side defendants and a default damages process against Rosales and Jose Carlos Bergantinos Diaz. The 2019 Hilti/White action ended later in a separate settlement. No settlement is an admission unless the agreement expressly says so; terms were confidential.
+
+**Research disposition:** CLOSED AT THE CURRENT PUBLIC-ACCESS BOUNDARY. The research phase is complete as a bounded record of verified, qualified, disputed, and unknown claims. The independent-source and asset-rights hard gates remain unmet; EP-002 remains RESERVE — NOT GREENLIT.
