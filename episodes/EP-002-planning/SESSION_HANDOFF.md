@@ -260,3 +260,13 @@ Continue public-source retrieval without asking the user to download records; id
 - C011 remains **PARTIAL** because the R&R was reviewed in searchable reproduced text, official Doc. 471 and underlying D.I. 177 exhibits have not been inspected, and no collection record is available. Doc. 473 is the adopting order.
 - Next authorized scriptwriting work: improve transitions and pacing while preserving the C003 provenance reconstruction hold; do not invent a dated ownership chain without the original provenance forms, correspondence, invoices and testimony.
 - EP-002 remains **18/27 — RESERVE — NOT GREENLIT**. Two-independent-sources and rights/access gates remain unmet. Scriptwriting authorization only; no script lock, storyboard, image generation, recording, editing, production, publication, or merge to `main`.
+
+
+## Scriptwriting continuation — v0.9 / provenance chronology (2026-12-04)
+- User authorized continued scriptwriting; this update uses additional accessible sources rather than treating unavailable originals as a complete stop.
+- Reviewed the May 8, 2019 *Martin Hilti Family Trust v. Knoedler* Doc. 253 and the provenance discussion in the 2015 *De Sole* Doc. 262, including the section “Substitution of David Herbert for Ossorio.” Cross-checked the account against Michael Shnayerson's April 23, 2012 Vanity Fair reporting.
+- Added **C012** to the claim matrix and evidence ledger: the reported provenance account shifted from Alfonso Ossorio to David Herbert after the 2003 IFAR report challenged the Ossorio connection. The court opinions summarize related deposition/civil-record evidence; Vanity Fair is a distinct contemporaneous reporting path, but none of these sources proves that Mr. X existed or establishes the full ownership chain.
+- Replaced the empty Act 2 development hold with a carefully attributed narrative of the story Rosales presented, the gallery's provenance research, the Ossorio account, the IFAR challenge, and the later Herbert account. The script explicitly states that this is a history of the explanation, not a verified chain of title.
+- Original provenance forms, Rosales correspondence, internal provenance files, complete depositions and archive-search records remain outstanding. No missing owner, transfer, date, or private conversation has been invented.
+- Latest script: `scripts/SCRIPT_DRAFT_v0.1.md` (internal v0.9). Research status and greenlight score unchanged: **18/27 — RESERVE — NOT GREENLIT**; rights and episode-wide two-independent-source gates remain NOT MET.
+- Authorization remains scriptwriting only. No script lock, storyboard, image generation, recording, editing, production, publication, or merge to `main` is authorized.
