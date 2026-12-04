@@ -1,0 +1,111 @@
+# EP-002 — Final Case-Greenlight Reassessment
+
+**Assessment date:** 2026-12-04  
+**Case:** The Knoedler Gallery forgery scandal  
+**Decision:** **RESERVE — NOT GREENLIT**  
+**Research phase:** Closed at the current public-access boundary; this reassessment incorporates a further public-source cross-check.  
+**Production authorization:** None. No script, storyboard, visual generation, edit, publication, PR merge, or merge to main is authorized by this document.
+
+## 1. Executive decision
+
+The case remains viable for a tightly scoped, evidence-led documentary about provenance claims, authentication challenges, and the documentary record. It is not ready for production greenlight.
+
+A meaningful rights/access improvement is now available: the episode can be designed around original Proofline diagrams, timelines, transaction graphics, explanatory illustrations, and original present-day location footage. The production should not depend on reproducing copyrighted paintings, museum images, courtroom sketches, archival photographs, or broadcast footage. Any proposed third-party image must remain excluded until its exact rights basis is documented and approved.
+
+The principal unresolved blocker is the two-independent-sources-per-key-claim gate. Some claims now have multiple source pathways, but others still depend on one judicial synthesis, one underlying exhibit/report, a prosecution announcement, or multiple outlets reporting the same testimony. Those are not automatically independent corroboration. The exact provenance and individual-knowledge chronology also remain incomplete. The episode must not imply that settled gallery defendants or staff were judicially found to have knowingly participated in fraud.
+
+## 2. Updated weighted score
+
+The Content Playbook bands are 21+ greenlight, 17–20 reserve, below 17 reject. Hard gates override the score.
+
+| Criterion | Score | Weight | Weighted | Reason |
+|---|---:|---:|---:|---|
+| Proof spine | 3/3 | ×2 | 6 | Criminal plea and civil docket spine, IFAR challenge, court opinions, and identified expert-report/testimony leads. Several exact underlying records remain inaccessible. |
+| Novelty / fresh angle | 2/3 | ×1 | 2 | A provenance/authentication-system story is viable, but distinctiveness versus existing long-form coverage is not fully demonstrated. |
+| Rights and access | 2/3 | ×2 | 4 | A practical original-only visual strategy avoids reliance on unlicensed third-party imagery. Exact third-party assets remain excluded; this score assumes the restriction is followed. |
+| Ethical / legal resolution | 2/3 | ×1 | 2 | Rosales's guilty plea is established; the gallery-side civil cases ended through a mixture of settlements and claim-specific summary judgment, not a jury verdict resolving all knowledge allegations. |
+| Title specificity | 3/3 | ×1 | 3 | A source-supported provenance/authentication title can be developed; no title is approved. |
+| Verifiable aftermath | 3/3 | ×1 | 3 | Gallery closure, Rosales sentencing, civil default judgment, settlements, and later case endpoint are mapped with procedural caveats. |
+| Solo feasibility | 2/3 | ×1 | 2 | Feasible with original graphics and a narrow scope; remaining primary-record and fact-checking work is substantial. |
+| **Total** |  |  | **22/27** | **Nominal greenlight score; hard gates override.** |
+
+The increase from 18/27 to 22/27 reflects a documented, viable original-only rights strategy—not clearance of any third-party artwork or archival asset. If production later requires third-party visual material, reassess that exact item before use.
+
+## 3. Hard-gate results
+
+| Hard gate | Result | Reason / condition |
+|---|---|---|
+| Defensible rights/access plan for key assets | **PASS WITH STRICT ORIGINAL-ONLY SCOPE** | Use Proofline-created diagrams, timelines, abstract explanatory illustrations, text-based source cards, and footage captured by Proofline. No third-party artwork reproduction, photo, sketch, museum image, news clip, or music track is authorized by this plan. If any such asset is proposed, the gate reopens for that exact asset. |
+| At least two genuinely independent sources per key claim | **NOT MET — BLOCKER** | The source audit below identifies claims with useful corroboration and claims still resting on one source chain. Do not count repeated coverage of the same testimony or a court opinion quoting the same exhibit as independent corroboration. |
+| Resolution supports responsible naming | **CONDITIONAL** | Rosales may be described according to her guilty plea and conviction. For others, distinguish indictment allegations, civil default findings, summary-judgment rulings, testimony, and settlements. Do not imply settled parties admitted liability or were found by a jury to have knowingly participated. |
+| No unsupported title claim | **OPEN** | No title selected or approved. Final title must be checked against the actual script and evidence. |
+
+**Final gate decision: NOT GREENLIT.** The source-corroboration gate remains failed and the legal/naming gate remains conditional. A score of 22/27 does not override those failures.
+
+## 4. Claim-level source audit and scope controls
+
+### Claims that can be retained with carefully bounded wording
+
+**A. Rosales's guilty plea and the broad scheme**
+- Primary source located: SDNY U.S. Attorney's Office announcement, September 16, 2013: https://www.justice.gov/archive/usao/nys/pressreleases/September13/RosalesGlafiraPleaPR.php
+- Docket locator: U.S. v. Rosales, No. 1:13-cr-00518-KPF, docket index: https://uniset.ca/fatca2/rosales_docket.html. It records the September 16, 2013 change-of-plea minute entry and Doc. 23 plea transcript.
+- Contemporary independent reporting lead: The Art Newspaper, September 16, 2013: https://www.theartnewspaper.com/2013/09/16/dealer-pleads-guilty-to-selling-abstract-expressionist-fakes
+- Limitation: the full Doc. 23 transcript was not directly inspected in this pass; the Art Newspaper report partly relies on the official announcement. Do not claim this exact count/value has passed the independent-source gate. Keep “more than 60 works sold to two galleries” distinct from “32 Rosales-supplied paintings sold by Knoedler.”
+
+**B. False provenance story / purported anonymous collector**
+- Official source: DOJ SDNY guilty-plea announcement above, which states that the Swiss client did not exist and the purported Spanish collector did not own the works.
+- Independent pre-plea reporting: Michael Shnayerson, Vanity Fair, “A Question of Provenance,” April 23, 2012: https://www.vanityfair.com/culture/2012/05/knoedler-gallery-forgery-scandal-investigation
+- Judicial source: De Sole v. Knoedler, Doc. 262 (2015), and Hilti/White Doc. 253 (2019), both of which describe the provenance narrative in the civil record.
+- Limitation: the judicial opinions and DOJ announcement overlap in the underlying criminal/civil record. Vanity Fair is a distinct pre-plea reporting pathway, but individual provenance details still require original letters, invoices, and testimony before being presented as a complete chronology.
+
+**C. 2003 IFAR challenge to the purported “Green Pollock”**
+- Judicial record: De Sole v. Knoedler, Doc. 117 (September 30, 2013), including the court's account of the IFAR report: https://law.justia.com/cases/federal/district-courts/new-york/nysdce/1%3A2012cv02313/394017/117/
+- Independent reporting: Vanity Fair, April 23, 2012, which reports the IFAR review and quotes an IFAR spokesperson explaining that the limited provenance could not be substantiated.
+- Limitation: the original IFAR report and the complete related correspondence were not directly obtained. The story may say the court record and contemporary reporting describe an adverse IFAR review; it must not imply that Proofline inspected the original report.
+
+**D. Knoedler's closure**
+- Vanity Fair, April 23, 2012: https://www.vanityfair.com/culture/2012/05/knoedler-gallery-forgery-scandal-investigation
+- The Art Newspaper, September 30, 2013, lawsuit timeline: https://www.theartnewspaper.com/archive/who-sued-whom-a-comprehensive-timeline-of-the-knoedler-lawsuits
+- Judicial source: Hilti/White Doc. 253 (2019).
+- Safe wording: “Knoedler closed in November 2011, after approximately 165 years.” Do not imply the gallery admitted that the closure was caused by the forgery allegations; it described the closure as a business decision.
+
+### Claims to exclude, qualify, or keep out of the core narrative until further records are obtained
+
+- **32 paintings / 1994–2008:** the exact figure currently rests primarily on the 2015 De Sole/Howard judicial synthesis and its cited Rule 56.1 statements/admissions. Obtain the underlying docket filings before treating it as independently corroborated.
+- **Specific Orion laboratory findings:** Doc. 262 describes Orion Report, Dkt. 236, Ex. 292. The Art Newspaper's February 5, 2016 account reports James Martin's trial testimony about the report and requested revisions: https://www.theartnewspaper.com/2016/02/05/knoedler-asked-forensic-conservator-to-revise-negative-report. These are useful but tied to the same report/testimony chain. The actual report, lab notes, fax, all report versions, and transcript remain outstanding. Do not narrate the precise pigment, polymer, or abrasion findings as independently established by Proofline.
+- **Knowledge or intent of gallery personnel:** contested civil allegations, testimony, and inferences must not be converted into a finding of criminal knowledge. The De Sole action ended in settlements for several defendants; Jaime Andrade received summary judgment; Rosales and Jose Carlos Bergantinos Diaz were subject to civil default findings. The defaults apply to those defendants only.
+- **Qian and the Bergantinos brothers' criminal responsibility:** the 2014 indictment is a charging document. Do not state conviction or guilt without verified final disposition records.
+- **$33.2m forfeiture/money judgment, $81m restitution, $24.9m civil judgment:** keep each legally distinct. Do not say any amount was collected or paid without recovery records.
+- **Detailed provenance chain and individual knowledge chronology:** remain unresolved; do not invent or infer missing links.
+
+## 5. Approved rights/access strategy for the next stage
+
+The following is the only visual strategy supported by this reassessment:
+
+1. **Original Proofline graphics:** provenance flow diagrams, transaction/money-flow charts, dated timelines, gallery/collector relationship diagrams, and court-procedure explainers. Every factual node and arrow must map to a claim ID.
+2. **Original explanatory illustrations:** abstract, non-specific painting/canvas/pigment concepts. Do not reproduce, imitate, or imply they are any of the actual forged paintings or authentic works by the named artists. Label as illustrative where a viewer could mistake them for evidence.
+3. **Original present-day footage:** Proofline-recorded exterior/location footage with capture date and location logged. Do not add fabricated historic signage or imply present-day footage is archival.
+4. **Text-based source cards:** authored summaries, short quotations where necessary, source name/date/document number, and direct links. Avoid copying full pages or reproducing embedded third-party exhibits.
+5. **No third-party visuals by default:** no artwork photographs, courtroom sketches, museum diagrams/photos, broadcast footage, news photographs, or stock imagery. If an exact third-party visual later becomes essential, create a new asset row with creator, photographer, rights holder, exact file/source, planned use, license/permission evidence or item-specific four-factor fair-use analysis, attribution, edits, and legal-review status. No asset is cleared by credit alone.
+6. **Audio:** original TTS narration and properly licensed/original music and effects. Any generated animation sound remains documentary ASMR only, per Channel Bible.
+
+The U.S. Copyright Office states that fair use is fact-specific, considers all four statutory factors, and has no fixed safe percentage or duration. Sources: https://www.copyright.gov/fair-use/ and 17 U.S.C. §107 https://uscode.house.gov/us/usc/119-136/t17/s107/. This document is an editorial rights-control plan, not a legal opinion or a guarantee that any proposed use is fair.
+
+## 6. Remaining retrieval queue
+
+These records remain useful but cannot be represented as already obtained:
+- Rosales criminal Doc. 23 plea transcript; Doc. 33 final forfeiture order; Doc. 43 signed judgment; sentencing transcript(s); Doc. 67 restitution order and victim schedule.
+- De Sole D.I. 177 Crowell Declaration and Exhibits B–I, especially wire records, Kelly invoice/letter, Knoedler answer, and valuation materials.
+- De Sole Dkt. 236, Ex. 292 Orion report; January 25, 2009 Carmean fax; report versions; Martin and Carmean testimony/deposition transcripts including cross-examination.
+- Original IFAR report and complete correspondence regarding the purported Green Pollock.
+- Underlying Rule 56.1 statements, admissions, and exhibit lists supporting the 32-work figure.
+- Final disposition records for each person named in the 2014 indictment.
+- Exact individual provenance and knowledge chronology for any painting selected for the episode.
+
+The current access route did not provide authenticated official ECF/PACER copies for these items. Use PACER, RECAP where complete, or the SDNY Clerk/court reporter. Do not mark a source as directly inspected until the file itself is obtained and provenance checked.
+
+## 7. Next decision
+
+**No production greenlight is recommended now.** The next permissible action is a targeted, claim-specific retrieval/corroboration pass for the narrow provenance/IFAR storyline. If the required independent evidence cannot be obtained, narrow the script further or reject the case; do not relax the source standard. Once every planned key claim has two genuinely independent sources, the exact title promise is supportable, and the original-only visual scope is accepted in the production plan, submit a separate explicit greenlight request to the user.
+
+No script or production work should begin before that separate approval.
