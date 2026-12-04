@@ -61,3 +61,6 @@ Repository: `helloyoutubepp-bot/PROOFLINE-OS`, default branch `main`. Repository
 5. Add episode records only when supported by actual user or source data.
 6. Apply the optional still-image handwritten annotation standard in `workflow/HANDWRITTEN_ANNOTATIONS.md` when it improves clarity; it is not a mandatory visual element and does not modify animation.
 7. At first greenlight, create `episodes/EP-001-<short-slug>/` from `episodes/_TEMPLATE/`, copy the needed templates into it, and record the path here.
+
+## Active episode workspaces
+- **EP-002:** `episodes/EP-002-planning/` on branch `episode/ep-002-planning`, based on main commit `4db0c3825b9a6b9d27558fd6e17244c5dbdc1d5a`. Status: PLANNED — NOT GREENLIT. No case selected; no research or production claims made. Next action: user selects/proposes a case, followed by hard-gate evaluation and explicit greenlight decision.
