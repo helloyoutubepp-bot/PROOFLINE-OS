@@ -1,3 +1,5 @@
+<!-- RECONCILIATION REQUIRED: EP002-O001–O036 were planning placeholders for the superseded 36-beat storyboard. They are not generated/accepted assets and must not be silently reused. Reconcile the ledger against Storyboard v0.2 (VIS-001–VIS-164) when the new prompts are built. -->
+
 # Visual Asset Ledger — EP-002
 
 **Status:** Consolidated research-phase rights determination completed for all 16 current ledger entries on 2026-12-04. No third-party artwork/photo/video/exhibit image is cleared for final use. Original Proofline visual categories are conditionally approved subject to the controls below. “Potential fair use” is a research category, not legal clearance. Every item must be rechecked against the exact file, rights holder, edit, context, duration/size, and final cut.
