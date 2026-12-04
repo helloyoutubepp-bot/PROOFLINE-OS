@@ -95,3 +95,14 @@ Retrieve the Rosales criminal docket, plea allocution, judgment, forfeiture and 
 - A contemporaneous Art Newspaper account of James Martin's February 2016 testimony reports that he said Carmean faxed a marked-up Orion report requesting deletion of several negative findings and that he refused. This is secondary reporting of testimony; obtain the fax, report versions, and transcript. Do not narrate as an adjudicated finding or assert fraudulent intent.
 - Evidence ledger and episode log updated. Case remains NOT GREENLIT; no script/production authorization.
 - Next: retrieve Doc. 471, January 2009 Carmean fax, October 2008 and later Orion report versions, and Martin/Carmean trial transcripts; then reconcile the record.
+
+## Supplemental checkpoint — Doc. 471 damages methodology (2026-12-04)
+
+- Retrieved and reviewed the full searchable text of Judge Henry Pitman's July 21, 2016 Report and Recommendation in *De Sole v. Knoedler*, 1:12-cv-02313 (2016 WL 5417880; 2016 U.S. Dist. LEXIS 96196): https://app.midpage.ai/document/de-sole-v-knoedler-gallery-1000018946983
+- The report says Rosales and Jose Carlos Bergantinos Diaz defaulted; well-pleaded liability allegations were treated as true against those two defendants, but damages required a separate reasonable-certainty inquiry. The inquest relied on plaintiffs' written submissions because the defaulting defendants did not respond or request a hearing.
+- Damages methodology now understood: $8.3m out-of-pocket loss on the De Sole Rothko, supported by transfer records and Knoedler's admission of the $8.3m wire; $24.9m civil RICO treble damages (3×); plus 9% annual prejudgment interest on the original $8.3m from Dec. 17, 2004 to judgment.
+- The report rejected a settlement setoff because the defaulting defendants did not seek one. It does not reveal confidential settlement amounts or prove collection/payment.
+- Doc. 473 adopted Doc. 471 after clear-error review. This is a civil default judgment process, not a jury verdict or criminal conviction; no liability admission should be attributed to settled defendants.
+- The searchable report text was reviewed, but an official PACER/ECF PDF is still desirable to verify the document copy and pagination. Underlying exhibits supporting the transfer, purchase, and valuation remain retrieval targets.
+- Evidence ledger, episode log, and this handoff updated. EP-002 remains CASE SELECTED — EVALUATION IN PROGRESS; NOT GREENLIT. No script, production, PR, or merge authorized.
+- Next retrieval: obtain Doc. 471 official PDF and the cited Crowell Declaration exhibits (especially bank transfer records, Kelly letter, Knoedler answer, and valuation declaration); then resume Orion Ex. 292, fax, and trial transcript retrieval.
