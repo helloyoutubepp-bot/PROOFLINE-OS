@@ -9,6 +9,7 @@ Top-level home for **episode-specific production work**. Channel-level standards
 ```text
 episodes/EP-<NNN>-<short-slug>/
 ├── EPISODE_LOG.md        ← from templates/EPISODE_LOG.md; the episode's spine
+├── SESSION_HANDOFF.md    ← current verified checkpoint and exact next action
 ├── research/             ← research plan, primary/secondary source notes, open questions
 ├── evidence/             ← EVIDENCE_LEDGER.md, source metadata, claim-to-source references
 ├── scripts/              ← TTS-ready narration, fact-check notes, revision history
@@ -42,8 +43,12 @@ episodes/EP-<NNN>-<short-slug>/
 ## Starting an episode
 
 1. At greenlight, create `episodes/EP-<NNN>-<short-slug>/` (copy the `episodes/_TEMPLATE/` skeleton).
-2. Copy the needed templates into the folder: `EPISODE_LOG.md`, `EVIDENCE_LEDGER.md`, `ASSET_LEDGER.md`, `VISUAL_PROMPTS.md` (into visuals/), `ANIMATION_PROMPTS.md` (into animation/), and later `PUBLICATION_QA.md` / `ANALYTICS_REVIEW.md`. Fill, don't pre-fill with invented data.
+2. Copy the needed templates into the folder: `EPISODE_LOG.md`, `SESSION_HANDOFF.md` (from `templates/SESSION_HANDOFF.md`), `EVIDENCE_LEDGER.md`, `ASSET_LEDGER.md`, `VISUAL_PROMPTS.md` (into visuals/), `ANIMATION_PROMPTS.md` (into animation/), and later `PUBLICATION_QA.md` / `ANALYTICS_REVIEW.md`. Fill, don't pre-fill with invented data.
 3. Record the folder path in `memory/PROJECT_STATE.md` and in the episode log's production links.
+
+## Session continuity
+
+Update `SESSION_HANDOFF.md` after meaningful production milestones and before a planned session/platform switch or pause. Keep it aligned with actual saved files and the latest verified repository commit. Git history preserves prior handoff versions; never mark unsaved work complete. On resume, verify the handoff against newer episode files before continuing.
 
 ## Rules
 
