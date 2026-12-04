@@ -221,3 +221,12 @@ Sources:
 - This is one claim only; C001–C003 and C005–C009 remain partial, disputed, or allegation-only as detailed in the matrix. Multiple reports of the same testimony and court opinions quoting the same exhibit do not count as independent corroboration.
 - Episode-wide two-independent-sources gate remains NOT MET. Score remains 18/27; rights gate remains NOT MET; EP-002 remains RESERVE — NOT GREENLIT.
 - Next retrieval targets: Criminal Dkt. 23/43/67; Orion Ex. 292 and lab notes; Jan. 25, 2009 Carmean fax and witness transcripts; full IFAR report; De Sole D.I. 177 Exs. B–I and Dkt. 236 materials; final criminal dispositions for Qian/Bergantinos.
+
+
+## Public-access research sprint closeout — 2026-12-04
+- Completed bounded retrieval pass; see `research/RESEARCH_SPRINT_CLOSEOUT.md`.
+- Updated claim matrix and evidence ledger with narrow verified facts and unresolved source-access gaps.
+- C001 plea event/all nine counts, C008 separate money judgment/restitution orders, and C009 sentence outcome strengthened; C004 remains narrow verified closure fact; C006 verified as charges only.
+- C002/C003/C005/C007 remain partial; original Orion, Carmean, IFAR, and De Sole docket exhibits not obtained. Final 14 Cr. 217 dispositions remain unverified.
+- Sprint closed at current public-access boundary. EP-002 remains 18/27 — RESERVE — NOT GREENLIT; rights and episode-wide independent-source gates remain unmet.
+- No scriptwriting or production authorized.
