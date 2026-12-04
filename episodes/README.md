@@ -50,6 +50,10 @@ episodes/EP-<NNN>-<short-slug>/
 
 Update `SESSION_HANDOFF.md` after meaningful production milestones and before a planned session/platform switch or pause. Keep it aligned with actual saved files and the latest verified repository commit. Git history preserves prior handoff versions; never mark unsaved work complete. On resume, verify the handoff against newer episode files before continuing.
 
+## Branch and commit policy
+
+Each episode is produced on its own branch from the latest verified `main`: `episode/ep-<NNN>-<slug>` (for example, `episode/ep-002-case-slug`). Keep every episode artifact inside its matching `episodes/EP-<NNN>-<slug>/` folder. Do not mix OS implementation changes into an episode branch; make those on a separate OS branch and merge them through a PR to `main`. When an approved OS update lands during production, merge the updated `main` into the active episode branch and resolve conflicts without discarding either side. Use Conventional Commit messages and meaningful milestone checkpoints. Submit the episode branch through a PR; it may remain draft during production. Merge only after repository review and explicit user approval. The episode's publication remains subject to all eight publication QA gates and separate user authorization. See [`core/GIT_WORKFLOW.md`](../core/GIT_WORKFLOW.md) for the complete policy.
+
 ## Rules
 
 - **Never fabricate.** Research, evidence, scripts, analytics, and publication records contain only real, sourced, verified content.
