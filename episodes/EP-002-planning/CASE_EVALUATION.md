@@ -104,3 +104,14 @@ The expanded public-record pass is documented in research/RESEARCH_CLOSEOUT.md a
 - Title claim: **OPEN** — no title selected or approved.
 
 **Decision remains RESERVE — NOT GREENLIT.** Case-selection approval is not production approval. No script, storyboard, production, packaging, publication, PR, or merge to main is authorized. The next workflow gate is formal greenlight reassessment after the rights and independent-corroboration gates can be met.
+
+
+## Final greenlight reassessment — 2026-12-04
+
+See [research/GREENLIGHT_REASSESSMENT.md](research/GREENLIGHT_REASSESSMENT.md) for the full source audit, score, hard-gate decisions, and rights strategy.
+
+- Updated weighted score: **22/27**, reflecting a viable original-only visual strategy (rights/access 2/3 rather than 0/3).
+- The score does **not** authorize production. The two-independent-sources-per-key-claim gate remains **NOT MET**; responsible naming remains conditional; no title is approved.
+- Rights/access is **PASS WITH STRICT ORIGINAL-ONLY SCOPE**: use original Proofline diagrams, timelines, explanatory illustrations, authored source cards, and original location footage. No third-party artwork/photo/sketch/museum/news footage is approved. Any proposed third-party visual reopens the item-specific rights gate.
+- **Decision remains RESERVE — NOT GREENLIT.** No script, storyboard, production, publication, PR merge, or merge to main is authorized.
+- Next action: targeted source retrieval and independent corroboration for the narrow provenance/IFAR storyline; then request a separate greenlight decision.
