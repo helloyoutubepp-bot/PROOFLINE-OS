@@ -6,7 +6,7 @@ import sys
 
 ROOT = Path(__file__).resolve().parents[1]
 REQUIRED_FILES = [
-    "README.md", "CHANGELOG.md", "bible/CHANNEL_BIBLE.md",
+    "README.md", "CHANGELOG.md", "commands/COMMAND_REGISTRY.md", "bible/CHANNEL_BIBLE.md",
     "core/OPERATING_RULES.md", "core/GIT_WORKFLOW.md", "workflow/END_TO_END_WORKFLOW.md",
     "workflow/IMAGE_INTAKE_AND_VISUAL_MEMORY.md", "workflow/VISUAL_INTELLIGENCE_LEARNING.md", "workflow/HANDWRITTEN_ANNOTATIONS.md",
     "memory/PROJECT_STATE.md", "memory/visual/VISUAL_MEMORY.md",
@@ -107,8 +107,8 @@ for scenario in [
     check(any(line.startswith("| " + scenario) for line in scenarios.splitlines()),
           f"Scenario matrix row missing or outside table: {scenario}")
 readme = read("README.md")
-check("version-0.3.9-informational" in readme, "README version badge is stale.")
-check("This repository is at version **0.3.9**." in readme, "README current version is stale.")
+check("version-0.4.0-informational" in readme, "README version badge is stale.")
+check("This repository is at version **0.4.0**." in readme, "README current version is stale.")
 check(read("CHANGELOG.md").lstrip().startswith("# Changelog"), "Changelog heading must precede release entries.")
 check("s01–s14" not in read("memory/PROJECT_STATE.md").lower(), "Project state contains stale S01–S14-only coverage.")
 visual_memory = read("memory/visual/VISUAL_MEMORY.md").lower()
@@ -189,6 +189,22 @@ for scenario in [
           f"Git workflow scenario missing or outside table: {scenario}")
 check("version-0.3.9-informational" in read("README.md"), "README version badge is stale.")
 check("This repository is at version **0.3.9**." in read("README.md"), "README current version is stale.")
+
+
+# Shared dynamic command registry and adapter parity.
+command_registry = read("commands/COMMAND_REGISTRY.md").lower()
+for phrase in ["/episode get <id>", "parameterized", "latest verified", "not greenlit", "capability", "approval"]:
+    check(phrase in command_registry, f"Command registry missing required contract: {phrase}")
+for rel in ADAPTERS:
+    check("commands/command_registry.md" in read(rel).lower(), f"{rel} does not reference the shared command registry.")
+    check("/episode get" in read(rel).lower(), f"{rel} does not expose dynamic episode startup.")
+for scenario in [
+    "s24 — parameterized episode get",
+    "s25 — episode get branch and workspace initialization",
+    "s26 — episode get idempotency and capability fallback",
+]:
+    check(any(line.startswith("| " + scenario) for line in scenarios.splitlines()),
+          f"Command scenario missing or outside table: {scenario}")
 
 # Confirm repository-relative Markdown links resolve to existing files or folders.
 md_files = [p for p in ROOT.rglob("*.md") if ".git" not in p.parts]
