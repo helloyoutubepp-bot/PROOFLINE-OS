@@ -216,3 +216,12 @@ Repository: `helloyoutubepp-bot/PROOFLINE-OS`, default branch `main`. Repository
 - New prompt baseline: `VISUAL_PROMPTS.md` v1.0 with 164 standalone prompts; new planned asset IDs EP002-G001–G164 recorded in the asset ledger. No generated asset is yet accepted.
 - Visual Memory contains no decoded references; new visual concepts are original (NEW), not reference-derived.
 - Script v1.2 remains locked. Case score/status, rights/claim limitations and publication gates remain unchanged. Continue still-image production from the new prompts only; do not use superseded 36-prompt or v0.2 materials.
+
+
+## EP-002 workflow reset — 2026-12-04
+- User explicitly withdrew the prior storyboard/visual-production attempt and deferred the entire Storyboarding / Visual stage until a later time.
+- Current authoritative state: **Scripting complete; approved Script v1.2 locked; Storyboarding / Visual stage NOT STARTED.**
+- Previously generated storyboard versions and visual prompt set were removed from the active episode workspace. Their Git history is retained, but they are withdrawn and must not be reused.
+- Planned visual asset lanes EP002-O001–O036 and EP002-G001–G164 are withdrawn. No image was generated or accepted.
+- Existing candidate rights research remains historical research context only; it does not mean visual production has begun or that any asset is cleared.
+- On resumption, start the storyboard stage from zero after reloading Channel Bible Sections 10, 10A and 11, the visual style system, Visual Memory, and annotation workflow. Do not carry forward the abandoned board/prompts.
