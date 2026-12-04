@@ -1,7 +1,7 @@
 # EP-002 — Next Research Sprint: Independent Corroboration & Primary-Record Retrieval
 
 **Opened:** 2026-12-04  
-**Current status:** Research only; EP-002 remains RESERVE — NOT GREENLIT.  
+**Current status:** CLOSED AT THE CURRENT PUBLIC-ACCESS BOUNDARY on 2026-12-04. EP-002 remains RESERVE — NOT GREENLIT.  
 **Predecessor completed:** Consolidated rights screening of all 16 current visual-ledger entries.  
 **Production authorization:** None.
 
@@ -52,3 +52,12 @@ For every material claim, record:
 - If no independent source chain exists for a key claim, state that limitation and do not script it as a settled fact.
 - No script, storyboard, image generation, edit, publication, PR merge, or merge to main before a separate explicit greenlight.
 - Rights status must be rechecked against exact files and the final cut even after this research sprint.
+
+
+## Closeout — 2026-12-04
+
+This sprint is now **closed as a bounded public-access research pass**. The accessible Rosales docket index, the 2014 SDNY indictment, De Sole Docs. 117/262, and relevant contemporary reporting were inspected. The full findings are in `research/RESEARCH_SPRINT_CLOSEOUT.md`; the claim-by-claim statuses are updated in `research/CLAIM_CORROBORATION_MATRIX.md`.
+
+The closure does **not** mean every target record was obtained. Dkt. 23/43/67 PDFs and restitution schedule, Orion Ex. 292 and lab records, the Carmean fax and full witness transcripts, IFAR Ex. 140, De Sole D.I. 177 and Dkt. 236 materials, and final dispositions in 14 Cr. 217 remain unavailable through the current access route. Those are now acquisition tasks requiring PACER/RECAP, court-reporter or clerk access, or original archive/rights-holder access. Do not mark them inspected until actual files are reviewed.
+
+**Final sprint result:** some narrow procedural facts strengthened; the episode-wide two-independent-sources gate remains **NOT MET**; rights/access gate remains **NOT MET**; EP-002 remains **18/27 — RESERVE — NOT GREENLIT**. No scripting or production is authorized.
