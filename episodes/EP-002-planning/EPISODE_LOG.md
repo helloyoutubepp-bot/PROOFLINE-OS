@@ -125,3 +125,19 @@
 - Confirmed Doc. 471 is the July 21, 2016 De Sole v. Knoedler Report and Recommendation by Magistrate Judge Henry Pitman, based on the September 28, 2016 adopting order (Doc. 473). The adopting order says no party objected and the district judge reviewed and adopted the damages recommendation. The R&R itself remains uninspected; do not state its detailed damages analysis as reviewed.
 - Direct retrieval attempt for Doc. 471 failed. The adopting order confirms a $24.9m recommendation under 18 U.S.C. §1964(c), plus 9% prejudgment interest on $8.3m from Dec. 17, 2004.
 - Next retrieval targets: Doc. 471, original Carmean fax, every Orion report version, and full Martin/Carmean trial transcripts.
+
+## Supplemental research checkpoint — Doc. 471 damages report (2026-12-04)
+
+Reviewed the full searchable text of Judge Henry Pitman's July 21, 2016 Report and Recommendation in *De Sole v. Knoedler*, No. 1:12-cv-02313 (2016 WL 5417880; 2016 U.S. Dist. LEXIS 96196). This resolves the previous content gap around Doc. 471, although an official ECF/PACER PDF is still desirable to verify the document copy and pagination.
+
+Key verified contents:
+- Rosales and Jose Carlos Bergantinos Diaz defaulted in the civil case. The report states well-pleaded liability allegations were taken as true against them, but damages still had to be established with reasonable certainty.
+- The damages inquest relied on plaintiffs' written submissions; the defaulting defendants did not respond or request a hearing.
+- The report supports the De Sole Rothko's $8.3m out-of-pocket loss with transfer records, a provenance/authenticity letter, and Knoedler's admission about the $8.3m wire.
+- It recommends $24.9m joint-and-several civil RICO treble damages (3 × $8.3m), plus 9% annual prejudgment interest on the original $8.3m from Dec. 17, 2004 to judgment.
+- It rejects a setoff for settlements because the defaulting defendants did not seek one. It does not disclose settlement values or establish what was paid.
+- Doc. 473 adopted the recommendation after clear-error review.
+
+Critical framing: this is a civil default judgment process, not a jury verdict or criminal conviction. It does not establish admissions by defendants who settled. Do not claim the judgment was collected. Keep the $24.9m civil RICO judgment separate from Rosales's criminal $33.2m forfeiture/money judgment and $81m restitution order.
+
+Source: https://app.midpage.ai/document/de-sole-v-knoedler-gallery-1000018946983
