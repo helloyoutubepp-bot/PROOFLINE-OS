@@ -39,3 +39,22 @@ Safe wording: **“Knoedler announced that it would close effective November 30,
 - C001, C002, C003, C005, C007, C008 and C009 remain partial or claim-specific; no claim should be upgraded merely because multiple sites repeat the same source chain.
 - The next primary-record retrieval priorities remain: Criminal Dkt. 23 and 43; Orion Ex. 292 and lab notes; January 25, 2009 Carmean fax and testimony; full IFAR report; De Sole D.I. 177 exhibits and Dkt. 236 materials; final dispositions in separate criminal cases.
 - The two-independent-sources-per-key-claim gate remains **NOT MET**. The single verified closure claim is not enough to satisfy the episode-wide gate.
+
+
+## Public-access sprint closeout — 2026-12-04
+
+The bounded public-source retrieval pass is complete. See `research/RESEARCH_SPRINT_CLOSEOUT.md` for the full source-by-source audit, safe wording, links and unresolved acquisition list.
+
+| Claim | Updated status | New evidence / limit |
+|---|---|---|
+| C001 — Rosales plea | **VERIFIED — narrow procedural fact** | Rosales criminal docket index records the 16 Sep 2013 plea to all nine counts; contemporaneous Art Newspaper coverage confirms the plea. Dkt. 23 transcript itself remains inaccessible, so do not quote or expand the allocution beyond the accessible court/opinion text. |
+| C002 — 32 Knoedler paintings | **PARTIAL** | Art Newspaper examined a gallery-prepared court-filed list; De Sole Doc. 262 cites the same civil-record list and Rule 56.1 statement. The source pathways overlap; the exact list and admissions were not separately inspected. |
+| C003 — Mr. X / provenance | **PARTIAL / CLAIM-SPECIFIC** | De Sole Docs. 117/262 and the 2014 indictment establish the narrative's role in civil allegations and criminal charges, not independent proof of every private-collector detail. |
+| C004 — gallery closure | **VERIFIED — narrow wording** | Announced effective 30 Nov 2011; roughly 165 years. Do not infer motive or individual knowledge. |
+| C005 — Orion / Motherwells | **PARTIAL** | De Sole Doc. 262 summarizes the October 2008 draft; Martin's 2016 testimony is reported by Art Newspaper. Actual Ex. 292, lab notes and cross-examination remain unavailable. |
+| C006 — Qian / Bergantinos charges | **VERIFIED — charging event only** | Original 2014 indictment and DOJ unsealing release inspected. These are allegations; no final disposition/conviction verified. |
+| C007 — Orion findings / Carmean fax | **PARTIAL** | The 2016 report describes Martin's account of the 25 Jan 2009 fax. It is one testimony chain, not independent inspection of the fax. |
+| C008 — $33.2m / $81m | **VERIFIED — separate court-ordered obligations** | Rosales docket records the signed money judgment and restitution order; contemporaneous reporting supports amounts. Actual victim schedule and collection/distribution records remain unavailable. |
+| C009 — Rosales sentence | **VERIFIED — narrow procedural outcome** | Docket records time served and supervised-release terms; contemporaneous Art Newspaper report confirms the sentence. Signed judgment PDF and transcript not inspected. |
+
+**Gate result unchanged:** the two-independent-sources-per-key-claim standard remains **NOT MET** episode-wide. C001/C004/C008/C009 are strengthened only for narrow procedural or order facts. C002/C003/C005/C007 remain partial. C006 remains allegation-only.
