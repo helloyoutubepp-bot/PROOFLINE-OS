@@ -248,3 +248,12 @@ Sources:
 - Script remains provisional and is not approved for recording. No storyboard, image generation, editing, production, publication, or merge to `main` authorized.
 - File: `scripts/SCRIPT_DRAFT_v0.1.md` (internal version v0.2; filename retained). Commit: `ff23f77aaecb34fc3751a4437b2b384a242aac20`.
 - Gate unchanged: **18/27 — RESERVE — NOT GREENLIT**; rights and episode-wide independent-source gates NOT MET.
+
+
+### Scriptwriting continuation — draft v0.3 / IFAR beat (2026-12-04)
+- User approved continued development of the provisional script.
+- Added a Green Pollock / IFAR section as a new narrative beat, using narrow attribution to the 2015 De Sole opinion's summary of the 2003 IFAR report. The script does not say IFAR conclusively declared the painting fake and does not generalize the conclusion to other works.
+- Added claim **EP002-C010** to `research/CLAIM_CORROBORATION_MATRIX.md` and `evidence/EVIDENCE_LEDGER.md`.
+- Original IFAR report (Dkt. 236, Ex. 140), supporting research file and correspondence remain uninspected. C010 remains PARTIAL; court opinions summarize the same report and are not independent examinations.
+- Script file remains `scripts/SCRIPT_DRAFT_v0.1.md` (internal version v0.3; filename retained). Commit: `3ac9622c145e66b8e2774bc37371a2c1bb9e9166`.
+- No gate or authority changed: scriptwriting only; no script lock, storyboard, image generation, recording, editing, production, publication, or merge to `main`. EP-002 remains 18/27 — RESERVE — NOT GREENLIT; rights and episode-wide independent-source gates remain unmet.
