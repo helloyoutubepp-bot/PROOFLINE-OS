@@ -107,8 +107,8 @@ for scenario in [
     check(any(line.startswith("| " + scenario) for line in scenarios.splitlines()),
           f"Scenario matrix row missing or outside table: {scenario}")
 readme = read("README.md")
-check("version-0.3.8-informational" in readme, "README version badge is stale.")
-check("This repository is at version **0.3.8**." in readme, "README current version is stale.")
+check("version-0.3.9-informational" in readme, "README version badge is stale.")
+check("This repository is at version **0.3.9**." in readme, "README current version is stale.")
 check(read("CHANGELOG.md").lstrip().startswith("# Changelog"), "Changelog heading must precede release entries.")
 check("s01–s14" not in read("memory/PROJECT_STATE.md").lower(), "Project state contains stale S01–S14-only coverage.")
 visual_memory = read("memory/visual/VISUAL_MEMORY.md").lower()
