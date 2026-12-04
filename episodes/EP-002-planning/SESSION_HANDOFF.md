@@ -297,3 +297,9 @@ Continue public-source retrieval without asking the user to download records; id
 - Script remains a complete editorial draft, not a locked script. EP-002 remains **18/27 — RESERVE — NOT GREENLIT**; rights/access and episode-wide independent-source gates remain unmet.
 - Next phase is not automatic. Script lock requires user approval after review; storyboard and production remain subject to separate rights/greenlight decisions. No image generation, recording, editing, production, publication, or merge to `main` was authorized by this editorial approval.
 - Latest script commit: `e16c9773e7bae6c595bb6dec68827eeffc7e17e9`.
+
+## Script v1.2 approval and lock — 2026-12-04
+- User explicitly approved **EP-002 Script Draft v1.2** on 2026-12-04. The seven-act narration is now **SCRIPT LOCKED**; this is the approved narration baseline.
+- Locked script: `episodes/EP-002-planning/scripts/SCRIPT_DRAFT_v0.1.md` (internal version v1.2). Script content commit: `044140951d5b36f593d2a90c61dd9f8fb2aa9184`.
+- Lock scope is narration only. EP-002 remains **18/27 — RESERVE — NOT GREENLIT**; rights/access and episode-wide two-independent-source gates remain NOT MET. No storyboard, image generation, recording, editing, production, publication, or merge to `main` is authorized by script approval.
+- Any material correction or later change must be documented as a new version; do not silently edit the locked baseline.
