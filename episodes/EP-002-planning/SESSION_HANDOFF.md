@@ -222,3 +222,14 @@ Continue public-source retrieval without asking the user to download records; id
 - **Current stage:** Scriptwriting — provisional draft. No storyboard, image generation, recording, editing, or publication authorized.
 - **Research status remains:** 18/27 — RESERVE; two-independent-source gate NOT MET; exact-asset rights/access gate NOT MET.
 - **Exact next action:** Continue developing the narrative only from claims whose source status and safe wording are mapped in the evidence ledger; revise or hold any beat dependent on missing records. Acquire and inspect missing primary documents before script lock.
+
+
+## Scriptwriting continuation checkpoint — 2026-12-04
+- User approved continuing the already-authorized scriptwriting phase.
+- Script file `scripts/SCRIPT_DRAFT_v0.1.md` now contains internal draft version **v0.2**. Filename retained to preserve existing references.
+- v0.2 strengthens the provenance-centered narrative, clarifies the 32 Knoedler civil-record sales versus the broader 60-plus-work/two-gallery prosecution, and improves transitions and closing language.
+- Detailed provenance chronology, Orion technical findings, the Carmean fax exchange, and De Sole civil damages remain held or carefully attributed pending original-record review.
+- This checkpoint supersedes earlier stale statements in this handoff that scriptwriting was not authorized or had not started. The bounded research sprint is closed at the current public-access boundary; missing primary records remain unresolved.
+- Authority remains limited to scriptwriting. No script lock, storyboard, image generation, recording, editing, production, publication, or merge to `main` is authorized.
+- Episode remains **18/27 — RESERVE — NOT GREENLIT**; episode-wide independent-source and exact-asset rights gates remain NOT MET.
+- Script update commit: `ff23f77aaecb34fc3751a4437b2b384a242aac20`.
