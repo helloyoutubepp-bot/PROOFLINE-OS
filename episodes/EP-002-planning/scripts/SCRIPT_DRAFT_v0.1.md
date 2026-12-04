@@ -1,7 +1,7 @@
-# EP-002 — Script Draft v1.1
+# EP-002 — Script Draft v1.2
 ## Working title: The Knoedler Gallery Forgery Scandal
 
-**Status:** COMPLETE NARRATIVE DRAFT — EDITORIAL REVIEW VERSION  
+**Status:** COMPLETE NARRATIVE DRAFT — FINAL EDITORIAL REVIEW  
 **Stage:** Scriptwriting authorized by user on 2026-12-04  
 **Case status:** RESERVE — NOT GREENLIT (18/27)  
 **Rights status:** Exact third-party assets not cleared  
@@ -32,48 +32,30 @@ No inaccessible primary document is represented as inspected. No dialogue, priva
 ## ACT 1 — THE CLOSING DOOR
 
 **NARRATION**
+November 30, 2011. One of New York's oldest art galleries announced it was closing.
 
-On November 30, 2011, a New York art gallery announced that it was closing.
+Knoedler had been in business for roughly 165 years. Its doors were closing. But the questions surrounding paintings it had sold were only beginning to reach the courts.
 
-Knoedler had been in business for roughly 165 years.
+Those paintings had been presented as works by some of the most important artists of the twentieth century. They had entered collections, changed hands, and commanded prices built on more than the images on their canvases.
 
-For generations, the gallery had occupied a place in the city's art world. Its closing was the end of a long institutional story.
+They came with histories.
 
-But outside the gallery, another story was still unfolding.
+In the art market, that history is called provenance: the record of who owned a work, how it changed hands, and what evidence connects it to the past.
 
-It concerned paintings attributed to some of the most important artists of the twentieth century. Paintings that had been bought, sold, displayed, and discussed as works by famous names.
+A signature can be examined. Materials can be tested. But provenance asks a different question: can the story of a painting's ownership be supported?
 
-And it concerned something less visible than the paint on the canvas.
+In the Knoedler scandal, that question became central.
 
-The history attached to each work.
+The civil record describes 32 paintings supplied to Knoedler by dealer Glafira Rosales and sold by the gallery between 1994 and 2008. They were represented as works by major artists.
 
-In the art market, that history is called provenance: the trail of ownership and transfers that connects a painting in front of you to the people and places that came before it.
+The federal criminal case described a broader scheme involving more than 60 works sold through two New York galleries.
 
-A signature can be examined. A canvas can be studied. Materials can be tested.
+Thirty-two paintings in the Knoedler civil record. More than sixty works in the broader prosecution. Different records, different scopes.
 
-But provenance asks a different set of questions.
+That distinction matters. The larger number is not the number of paintings sold by Knoedler.
 
-Who owned the painting? How did they acquire it? Who transferred it? What records support the story? And can those records be trusted?
+So how did these works enter the market? And what happened when the stories attached to them began to unravel?
 
-In the Knoedler scandal, the story behind the paintings would become as important as the paintings themselves.
-
-The civil record describes 32 paintings supplied to Knoedler by dealer Glafira Rosales and sold by the gallery between 1994 and 2008.
-
-They were represented as works by major artists.
-
-The federal criminal case described a broader scheme: more than 60 works sold through two New York galleries.
-
-Thirty-two paintings in the Knoedler civil record.
-
-More than sixty works in the broader prosecution.
-
-Those numbers describe different scopes. They are not competing counts of the same group, and the larger figure should not be mistaken for the number sold by Knoedler.
-
-The distinction matters. This story is complicated enough without turning separate legal records into one.
-
-So how did these paintings enter the market?
-
-And what happened when the story explaining their origins began to come apart?
 
 **EDITORIAL NOTE — C001 / C002 / C004**
 
@@ -84,56 +66,38 @@ Keep the 32-work Knoedler civil-record figure separate from the 60-plus-work, tw
 ## ACT 2 — THE STORY OF ORIGIN
 
 **NARRATION**
+The story began with a collector who was never publicly identified.
 
-A painting's provenance is supposed to be a trail.
+In the mid-1990s, Rosales told Knoedler's director, Ann Freedman, that she represented the son of a wealthy collector who had died. The collector was known as “Mr. X.”
 
-A sequence of owners, transfers, records, and other evidence that connects a work in front of you to its earlier life.
+According to the account Rosales gave the gallery, Mr. X moved between Mexico and Switzerland, knew the mid-century art world, and acquired paintings directly from artists' studios. After his death, the works had supposedly passed to a son who wanted to sell them discreetly.
 
-Sometimes that trail is incomplete. A document may be missing. A date may be uncertain. An owner may be difficult to identify.
-
-But when a painting is worth millions, the gaps matter.
-
-In the mid-1990s, Rosales told Knoedler's director, Ann Freedman, that she represented the son of a wealthy collector who had died.
-
-The collector was known as “Mr. X.”
-
-According to the account Rosales gave the gallery, Mr. X had moved between Mexico and Switzerland, knew the mid-century art world, and had acquired paintings directly from artists' studios.
-
-After his death, the works had supposedly passed to a son who wanted to sell them discreetly.
-
-It was an explanation for why important paintings had appeared outside the usual channels.
-
-But an explanation is not the same thing as proof.
+It was an explanation for why important paintings had appeared outside the usual channels. But an explanation is not proof.
 
 A 2015 court opinion recounting the buyers' allegations says Rosales had no documents to corroborate the collection's provenance. The explanation attributed to her was that Mr. X paid in cash and that his son had likely destroyed the correspondence.
 
-Those details appeared in the civil pleadings. They do not prove that the collector existed, that he owned the paintings, or that the missing documents ever existed.
+Those details appeared in civil pleadings. They do not establish that the collector existed, that he owned the paintings, or that the missing documents ever existed.
 
-The gallery did try to investigate.
-
-In 2000, Freedman retained art historian E.A. Carmean to lead provenance research.
+The gallery did try to investigate. In 2000, Freedman retained art historian E.A. Carmean to lead provenance research.
 
 A possible connection to Alfonso Ossorio, a well-known artist and collector, entered the story. Rosales told Freedman that Mr. X had known Ossorio, and the gallery represented to clients that Ossorio had helped acquire at least some of the paintings.
 
 Then that explanation came under pressure.
 
-In 2003, the International Foundation for Art Research reviewed a painting attributed to Jackson Pollock, later known as the Green Pollock. The 2015 court opinion says the IFAR report could not support the gallery's proposed Ossorio connection.
+In 2003, the International Foundation for Art Research examined a painting attributed to Jackson Pollock, later known as the Green Pollock. The 2015 court opinion says the IFAR report could not support the gallery's proposed Ossorio connection.
 
-In testimony later summarized by the court, Freedman said she pressed Rosales for more information. The answer, she said, came back the following month: the advisor was David Herbert, another figure in the New York art world.
+In testimony later summarized by the court, Freedman said she pressed Rosales for more information. The answer, she said, came the following month: the advisor was David Herbert, another figure in the New York art world.
 
-The 2015 and 2019 court opinions describe that shift from Ossorio to Herbert. The 2015 opinion also says the gallery's search of Herbert-related archives found no evidence connecting him to the Rosales paintings. Vanity Fair's 2012 reporting separately described Freedman's account that the provenance story had changed or broadened after questions arose about Ossorio.
+The 2015 and 2019 court opinions describe that shift. The 2015 opinion also says a search of Herbert-related archives found no evidence connecting him to the Rosales paintings. Vanity Fair's 2012 reporting separately described Freedman's account that the provenance story changed or broadened after questions arose about Ossorio.
 
-That is an important distinction.
+What the record allows us to trace is the evolution of the explanation presented to the gallery and its clients.
 
-The record allows us to trace how the explanation presented to the gallery and its clients evolved.
+What it does not provide is a verified chain of ownership.
 
-It does not give us a verified chain of ownership.
+We cannot fill in the missing collector, transfers, or years as if they had been established. We cannot say that Ossorio or Herbert actually handled the paintings.
 
-We cannot fill in the missing collector, the missing transfers, or the missing years as if they had been established. We cannot say that either Ossorio or Herbert actually handled the paintings.
+The provenance story was meant to explain where the paintings came from. Instead, the story itself became part of the investigation.
 
-The provenance story was supposed to explain where the paintings came from.
-
-Instead, the story itself became something that had to be examined.
 
 **EDITORIAL NOTE — C003 / C012**
 
@@ -144,24 +108,20 @@ C003 remains partial and claim-specific. The existence, identity, ownership, and
 ## ACT 3 — THE FIRST WARNING
 
 **NARRATION**
+The first major warning in this account concerned a painting attributed to Jackson Pollock.
 
-The Green Pollock became one of the early public tests of the story.
+Known as the Green Pollock, it was examined by the International Foundation for Art Research in 2003.
 
-The painting had been attributed to Jackson Pollock. In 2003, the International Foundation for Art Research examined it.
+The 2015 De Sole court opinion, summarizing the IFAR report, says the organization could not support adding the painting to Pollock's body of work at that time.
 
-The 2015 De Sole court opinion, summarizing the IFAR report, says the organization could not support adding the Green Pollock to Pollock's body of work at that time.
+That is a limited conclusion. It does not mean this production has inspected the original report, and it is not a finding about every painting connected to the gallery.
 
-That wording is careful.
+But it mattered.
 
-It is not the same as saying this documentary has inspected the original report. It is not a universal finding about every painting connected to the gallery. And it should not be turned into a conclusion broader than the one the report made.
+An outside research organization had examined the attribution and could not support it. The question was no longer only where the painting had supposedly come from.
 
-But it was a warning.
+The question was whether the painting itself could withstand scrutiny.
 
-The attribution was no longer resting only on the story supplied with the painting. An outside research organization had examined the claim and could not support it.
-
-The provenance question had moved beyond an incomplete paper trail.
-
-Now the question was whether the paintings themselves could withstand scrutiny.
 
 **EDITORIAL NOTE — C010**
 
@@ -172,24 +132,19 @@ The safe claim is limited to the 2015 court opinion's summary of the October 9, 
 ## ACT 4 — WHEN THE MATERIALS WERE TESTED
 
 **NARRATION**
-
-The provenance story was not the only thing under pressure.
-
 By late 2007, questions had reached another group of paintings attributed to Robert Motherwell.
 
 The Dedalus Foundation, which maintains the Motherwell catalogue raisonné, examined photographs and works attributed to Motherwell that had come through Rosales.
 
 In three meetings between December 2007 and January 2008, its representatives told Freedman they believed seven of the purported Motherwells supplied to Knoedler and another gallery were forged.
 
-The warning was serious.
-
 In January 2008, Knoedler and Freedman asked Rosales to identify the original collector and his son. The 2015 court opinion says Rosales did not identify them.
 
-Two months later, in March 2008, Knoedler retained forensic conservator James Martin of Orion Analytical to examine two of the alleged Motherwells.
+Two months later, in March, Knoedler retained forensic conservator James Martin of Orion Analytical to examine two of the alleged Motherwells.
 
 By October, Orion had submitted a draft report.
 
-The 2015 De Sole opinion summarizes what that draft said.
+The 2015 De Sole opinion summarizes three important observations in that draft.
 
 The paintings were represented as works from 1953 and 1955. But the report described pigments that did not exist until roughly a decade later.
 
@@ -197,21 +152,14 @@ It also identified the same acrylic polymer emulsion in both works, which the re
 
 And it described circular abrasions, visible under magnification, that pointed to the use of an electric sander.
 
-These were not vague doubts about style or taste. They were specific observations about materials and surfaces.
+These were specific observations about materials and surfaces, not simply questions of style.
 
-But there is a limit to what we can claim.
+The findings must be understood for what they are: details from a draft report as summarized by the court. Proofline has not inspected the complete report, its laboratory notes, the samples, or the chain-of-custody records. We are not presenting an independent forensic examination.
 
-Proofline has reviewed the court's account of Orion's draft report. We have not inspected the complete report, its laboratory notes, the samples, or the chain-of-custody records.
+Two paintings. A draft report. Materials and surface features that raised questions about the dates claimed for the works.
 
-So these technical findings must be attributed to the draft report as summarized by the court. They are not presented as our independent forensic examination.
+And after the report was delivered, another dispute emerged — this time about what happened to the report itself.
 
-Two paintings. A draft report. Materials and surface features that raised questions about the dates the paintings were said to carry.
-
-The examination had created a serious problem for the provenance story.
-
-But the next chapter was not only about what the laboratory found.
-
-It was about what happened after the findings were delivered.
 
 **EDITORIAL NOTE — C005 / C007**
 
@@ -222,10 +170,7 @@ The 2015 De Sole opinion summarizes the litigation record: Dedalus's concerns ab
 ## ACT 5 — THE TESTIMONY ABOUT THE FAX
 
 **NARRATION**
-
-On January 25, 2009, E.A. Carmean sent James Martin a fax.
-
-That is how Martin described it years later.
+On January 25, 2009, E.A. Carmean sent James Martin a fax. That is how Martin described it years later.
 
 At the 2016 De Sole trial, Martin testified that the fax contained a marked-up copy of his Orion report.
 
@@ -235,31 +180,20 @@ Martin also testified that Carmean wanted language added saying that no conclusi
 
 Martin said he refused.
 
-It is a striking account: a forensic report, a request to change its language, and an examiner saying he would not do it.
+It is a serious allegation. But it remains a witness's account, not a finding by a jury.
 
-But a documentary has to distinguish a witness's account from a finding made by a court.
+The jury also heard an edited video deposition from Carmean. The Center for Art Law's contemporaneous trial report says parts of Carmean's account differed from Martin's and another expert's accounts of meetings and information conveyed. It describes a disagreement over whether Martin's comments about red paint concerned the De Sole Rothko or the two Motherwell works.
 
-The jury also heard an edited video deposition from Carmean. The Center for Art Law's contemporaneous trial report says parts of Carmean's account differed from Martin's and another expert's accounts of meetings and information conveyed.
+That is a summary of testimony, not the deposition transcript. The fax, full deposition, Martin's complete testimony, and cross-examinations have not been inspected for this production.
 
-The report describes a disagreement over whether Martin's comments about red paint concerned the De Sole Rothko or the two Motherwell works.
+The De Sole case ended in settlements before Freedman and Michael Hammer were due to testify. There was no jury verdict resolving the dispute over the fax.
 
-That is a summary of testimony, not the deposition transcript.
+So the record supports a careful account: Martin testified that he was asked to change the report and said he refused. Carmean's later account, as summarized by a legal observer at trial, differed on aspects of the forensic discussion.
 
-We have not inspected the fax, the full deposition, Martin's complete testimony, or either witness's cross-examination. We cannot resolve the differences from the material currently available.
+The original fax and full testimony would be needed to establish exactly what was requested and how the witnesses' accounts fit together.
 
-And there was no jury verdict resolving this dispute.
+The testimony raised a question. The trial did not deliver a verdict answering it.
 
-The De Sole case ended in settlements before Freedman and Michael Hammer were due to testify.
-
-So what can we responsibly say?
-
-Martin testified that he was asked to change a report and said he refused. Carmean's later account, as summarized by a legal observer at trial, differed on aspects of the forensic discussion.
-
-The original fax and full testimony would be needed to establish exactly what was requested, what each witness understood, and what the exchange meant.
-
-A marked-up report can raise a serious question.
-
-It cannot answer every question by itself.
 
 **EDITORIAL NOTE — C007**
 
@@ -270,68 +204,42 @@ Attribute the requested revisions and Martin's refusal to Martin's 2016 trial te
 ## ACT 6 — WHAT THE COURTS DID, AND DID NOT, DECIDE
 
 **NARRATION**
+The legal record did not unfold in one courtroom or one case.
 
-The legal record did not unfold in one courtroom or in one case.
-
-There was a federal criminal prosecution. There were civil lawsuits brought by buyers. And there were separate proceedings over money, forfeiture, restitution, and damages.
+There was a federal criminal prosecution. There were civil lawsuits brought by buyers. And there were separate proceedings over forfeiture, restitution, and damages.
 
 Those proceedings answered different questions.
 
-On September 16, 2013, Glafira Rosales pleaded guilty in federal court to all nine counts of the superseding indictment.
-
-Her plea was a major development. It established her criminal responsibility for the offenses to which she pleaded guilty.
+On September 16, 2013, Glafira Rosales pleaded guilty in federal court to all nine counts of the superseding indictment. Her plea established her criminal responsibility for the offenses to which she pleaded guilty.
 
 The broader scheme described in the plea and by prosecutors involved more than 60 fake modern-art works sold through two New York galleries.
 
-But that criminal case should not be used to erase the distinctions between every painting, every buyer, and every other person connected to the story.
+In April 2014, federal prosecutors announced charges against Pei-Shen Qian and the Bergantinos brothers. The indictment set out the government's allegations. An indictment is not a conviction, and the final dispositions for those defendants have not been verified in the records reviewed for this script.
 
-In April 2014, federal prosecutors announced charges against Pei-Shen Qian and the Bergantinos brothers.
+The civil cases followed different paths. Some claims ended in settlements. Others proceeded through default and damages rulings. A settlement is not automatically an admission of wrongdoing, and a civil default judgment is not a criminal conviction.
 
-The indictment set out the government's allegations. An indictment is not a conviction.
-
-The final dispositions for those defendants have not been verified in the records reviewed for this script. So we will not tell the audience that they were convicted.
-
-The civil cases followed different paths.
-
-Some claims ended in settlements. Other claims proceeded through default and damages rulings.
-
-A settlement is not automatically an admission of wrongdoing. A civil default judgment is not a criminal conviction. And a ruling against one defendant does not establish the knowledge or liability of a different defendant who settled.
-
-The money figures also belong to separate legal categories.
+The financial orders also need to be kept separate.
 
 In 2014, a consent order in Rosales's criminal case recorded a 33.2-million-dollar money judgment tied to forfeiture.
 
 In 2017, a separate order required 81 million dollars in restitution to victims.
 
-Those were different court-ordered obligations.
+Those were different court-ordered obligations. Neither amount, by itself, tells us how much money was ultimately recovered, paid, or distributed.
 
-Neither amount, by itself, tells us how much money was ultimately recovered, paid, or distributed.
+Then there was the civil case brought by Domenico and Eleanore De Sole, who had purchased a painting represented as a Mark Rothko for 8.3 million dollars.
 
-Then there was the civil case brought by Domenico and Eleanore De Sole.
+In 2016, a federal magistrate judge recommended a 24.9-million-dollar civil RICO damages award against Rosales and Jose Carlos Bergantinos Diaz. The calculation trebled the De Soles' 8.3-million-dollar loss, with nine percent annual prejudgment interest on the original loss running from December 17, 2004.
 
-The De Soles had purchased a painting represented as a Mark Rothko for 8.3 million dollars.
+The procedural posture matters. Rosales and Bergantinos Diaz had appeared earlier in the civil case, but defaults were entered after they failed to answer the amended complaint. The district judge adopted the recommendation and directed entry of judgment against those two defendants, jointly and severally.
 
-In 2016, a federal magistrate judge recommended a 24.9-million-dollar civil RICO damages award against Rosales and Jose Carlos Bergantinos Diaz. The calculation trebled the De Soles' 8.3-million-dollar loss.
-
-The report also recommended nine percent annual prejudgment interest on the original 8.3 million dollars, running from December 17, 2004.
-
-The procedural posture matters.
-
-Rosales and Bergantinos Diaz had appeared earlier in the civil case, but defaults were entered after they failed to answer the amended complaint. The district judge adopted the recommendation and directed entry of judgment against those two defendants, jointly and severally.
-
-The claims against other defendants had settled or otherwise ended.
-
-That judgment was a civil default damages process. It was not a jury verdict. It was not a criminal conviction. And it does not turn the settlements of other defendants into admissions.
-
-Nor does a judgment prove that the money was collected.
+That was a civil default damages process. It was not a jury verdict or a criminal conviction. It does not turn settlements involving other defendants into admissions, and it does not prove that the money was collected.
 
 Rosales was sentenced in 2017 to time served, with supervised-release terms recorded in the criminal docket.
 
-That is another procedural outcome. It does not resolve every question about the paintings, the provenance documents, or what each person knew at each point in time.
+Taken together, the proceedings established important outcomes: Rosales's guilty plea, charges brought against other defendants, civil settlements, default judgments, and separate forfeiture and restitution orders.
 
-The courts established important facts. Rosales pleaded guilty. Prosecutors brought charges against other defendants. Buyers pursued civil claims. Some cases settled. Some claims resulted in default judgments. Separate orders addressed forfeiture and restitution.
+But they did not produce one all-encompassing verdict answering every question about every painting and every person.
 
-But the proceedings did not produce one all-encompassing verdict answering every question about every painting and every person.
 
 **EDITORIAL NOTE — C001 / C006 / C008 / C009 / C011**
 
@@ -342,52 +250,25 @@ C001 supports the narrow plea event and nine counts; do not expand beyond the ac
 ## ACT 7 — THE LIMITS OF THE RECORD
 
 **NARRATION**
+Knoedler's doors closed in 2011. The legal questions surrounding the paintings continued for years.
 
-By the time Knoedler announced its closure, the gallery's long history had reached a sudden end.
-
-But the legal and factual questions continued for years.
-
-The story left behind a record made up of different kinds of evidence.
-
-A guilty plea.
-
-An indictment.
-
-Civil complaints and court opinions.
-
-Expert examinations described in litigation.
-
-Witness testimony.
-
-Settlements.
-
-Default judgments.
-
-And documents that still have not been made available for this production to inspect.
+What remained was not one neat account, but a record made up of different kinds of evidence: a guilty plea, an indictment, civil complaints and court opinions, expert examinations described in litigation, witness testimony, settlements, and default judgments.
 
 Those records do not all carry the same weight.
 
-A plea is not the same as an allegation. A witness's testimony is not the same as a jury finding. A court's summary of a laboratory report is not the same as an independent examination of the original report.
+A plea is not an allegation. An indictment is not a conviction. A witness's testimony is not a jury finding. And a court's summary of a laboratory report is not the same as an independent examination of the original report.
 
-And a financial order is not proof that the money changed hands.
+The central question is not simply whether the paintings were forged. The legal proceedings describe a large-scale fake-art scheme.
 
-The central question in this story is not simply whether paintings were forged. The legal record and the proceedings describe a large-scale fake-art scheme.
+The harder question is how paintings could move through the art market with stories that made them appear credible.
 
-The harder question is how the paintings were able to travel through the art market with stories that made them appear credible.
+The provenance account offered a private collector. The explanation shifted when one proposed connection was challenged. An outside organization raised concerns about a Pollock attribution. The Dedalus Foundation raised concerns about purported Motherwells. And a forensic examination, as summarized by a court, described materials and surface features inconsistent with the dates claimed for two works.
 
-The provenance account offered a private collector. The explanation shifted when one proposed connection was challenged. An outside organization raised concerns about a Pollock attribution. The Dedalus Foundation raised concerns about purported Motherwells. A forensic examination, as summarized by a court, described materials and surface features inconsistent with the dates claimed for two works.
+Then came the testimony about a fax — a dispute the civil trial did not resolve with a jury verdict.
 
-Then came the testimony about a fax — a dispute that the civil trial did not resolve with a jury verdict.
+The gaps in the record remain important. There is no verified ownership chain for Mr. X. The original IFAR report, complete Orion report, and Carmean fax have not been inspected for this production. The full testimony needed to resolve every disagreement is not available in the reviewed record. Nor have we verified the final dispositions of every defendant in the separate 2014 prosecution or the amount ultimately collected and distributed.
 
-Each stage added evidence.
-
-Each stage also had limits.
-
-We do not have a verified ownership chain for Mr. X. We have not inspected the original IFAR report, the complete Orion report, or the Carmean fax. We do not have the full testimony needed to resolve every disagreement. And the records reviewed for this script do not establish the final dispositions of every defendant in the separate 2014 prosecution or the amount ultimately collected and distributed.
-
-Those limits do not erase what the record does establish.
-
-They define what can be said honestly.
+Those limits do not erase what the record establishes. They define what can be said honestly.
 
 A painting can carry a signature. It can carry a price. It can carry a story about the people who owned it before.
 
@@ -397,7 +278,6 @@ In the end, the question was not only what these paintings looked like.
 
 It was what could be proven about them.
 
-**END**
 
 **EDITORIAL NOTE — C003 / C004 / C005 / C006 / C007 / C009 / C010 / C011 / C012**
 
@@ -445,5 +325,6 @@ No new research sprint is required to use this draft. Any later source acquisiti
 
 ## REVISION LOG
 
-- **v0.1–v1.0 — 2026-12-04:** Prior development checkpoints documented in the preceding repository history.
-- **v1.1 — 2026-12-04:** Completed the seven-act narrative as one continuous script; replaced the empty Act 6 development hold with a full, legally differentiated account of the criminal and civil proceedings; strengthened the Act 7 conclusion; removed the open-ended research backlog as a blocker; retained concise claim alignment and bounded source limitations. No research, rights, greenlight, script-lock, or production gate was waived.
+- **v0.1–v1.0 — 2026-12-04:** Prior development checkpoints documented in repository history.
+- **v1.1 — 2026-12-04:** Completed all seven acts and added the full criminal/civil proceedings account.
+- **v1.2 — 2026-12-04:** Completed the final editorial pass: strengthened the opening hook, removed repeated provenance explanation, improved act-to-act handoffs, tightened legal exposition and spoken phrasing, reduced repeated caveats in narration while preserving them in editorial notes, and sharpened the final thematic payoff. Claim boundaries and evidence status were not changed. No research, rights, greenlight, script-lock, or production gate was waived.
