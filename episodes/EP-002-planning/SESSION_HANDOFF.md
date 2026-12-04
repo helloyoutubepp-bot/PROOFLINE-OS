@@ -233,3 +233,11 @@ Continue public-source retrieval without asking the user to download records; id
 - Authority remains limited to scriptwriting. No script lock, storyboard, image generation, recording, editing, production, publication, or merge to `main` is authorized.
 - Episode remains **18/27 — RESERVE — NOT GREENLIT**; episode-wide independent-source and exact-asset rights gates remain NOT MET.
 - Script update commit: `ff23f77aaecb34fc3751a4437b2b384a242aac20`.
+
+
+## Scriptwriting continuation checkpoint — v0.3 (2026-12-04)
+- User approved continued development of the provisional script.
+- Added a Green Pollock / IFAR beat, narrowly attributed to the 2015 De Sole opinion's summary of the 2003 IFAR report. No claim that IFAR conclusively declared the painting fake; no generalization to other works.
+- Added claim C010 to the claim corroboration matrix and evidence ledger. C010 remains PARTIAL; original IFAR Ex. 140, supporting research and correspondence remain uninspected. De Sole Docs. 117 and 262 summarize the same report and do not count as independent examinations.
+- Script file: `scripts/SCRIPT_DRAFT_v0.1.md` (internal version v0.3; filename retained). Script update commit: `3ac9622c145e66b8e2774bc37371a2c1bb9e9166`.
+- This is scriptwriting only. No script lock, storyboard, image generation, recording, editing, production, publication, or merge to `main` authorized. Episode remains 18/27 — RESERVE — NOT GREENLIT; rights and episode-wide independent-source gates remain NOT MET.
