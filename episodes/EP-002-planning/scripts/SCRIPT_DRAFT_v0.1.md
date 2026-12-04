@@ -1,4 +1,4 @@
-# EP-002 — Script Draft v0.4
+# EP-002 — Script Draft v0.5
 ## Working title: The Knoedler Gallery Forgery Scandal
 
 **Status:** PROVISIONAL SCRIPT — DEVELOPMENT DRAFT  
@@ -239,7 +239,23 @@ Those are distinct court-ordered obligations.
 
 They are not proof that the same amount of money was recovered, paid, or distributed to victims.
 
-[EDITORIAL NOTE — C001 / C006 / C008]
+A separate civil case brought by Domenico and Eleanore De Sole followed a different path.
+
+In 2016, a federal magistrate judge recommended a $24.9 million civil RICO damages award against Rosales and Jose Carlos Bergantinos Diaz. Both had defaulted in that case. The recommendation calculated the award as three times the De Soles' $8.3 million loss on a Rothko painting.
+
+The report also recommended nine percent annual prejudgment interest on the original $8.3 million, running from December 17, 2004. A district judge later adopted the recommendation.
+
+This was a civil default judgment process. It was not a jury verdict, and it was not a criminal conviction. The report treated well-pleaded liability allegations as admitted against those two defaulting defendants; it separately examined the evidence for the amount of damages.
+
+The case had settled as to other defendants. The default judgment against Rosales and Bergantinos Diaz does not turn those settlements into admissions.
+
+And the judgment is not proof that the money was collected.
+
+[EDITORIAL NOTE — C011]
+
+The July 21, 2016 Report and Recommendation (Doc. 471; 2016 WL 5417880 / 2016 U.S. Dist. LEXIS 96196) was reviewed in searchable reproduced text, not an official ECF/PACER PDF. The September 28, 2016 adopting order (Doc. 473) was inspected. The report identifies Rosales and Jose Carlos Bergantinos Diaz as the defaulting defendants; other claims had settled or been dismissed. It recommends $24.9m in civil RICO treble damages based on $8.3m out-of-pocket loss, plus 9% annual prejudgment interest on the original $8.3m from Dec. 17, 2004. Do not describe the judgment as collected, do not imply settled defendants admitted liability, and do not conflate this civil award with the separate $33.2m criminal money judgment or $81m restitution order. Underlying Crowell Declaration exhibits remain to be directly inspected.
+
+[EDITORIAL NOTE — C001 / C006 / C008 / C011]
 Use exact legal wording from the docket. C001 supports the narrow plea event/all-nine-count statement; do not quote or expand the allocution. C006 supports the 2014 charging event only. C008 supports separate obligations, not collection. Do not conflate forfeiture, restitution, civil damages, settlement amounts, or recovered funds.
 
 **NARRATION — DEVELOPMENT HOLD**
@@ -291,7 +307,7 @@ In the end, the question was not only what these paintings looked like.
 
 It was what could be proven about them.
 
-[EDITORIAL NOTE — C004 / C009 / C003 / C005 / C006 / C007]
+[EDITORIAL NOTE — C004 / C009 / C003 / C005 / C006 / C007 / C010 / C011]
 C009 supports the narrow sentence outcome, but the signed judgment and transcript remain uninspected. C004 supports only the closure date/history, not motive. The final paragraphs are thematic narration, not a factual finding. Do not imply all provenance questions or every defendant's knowledge were resolved.
 
 ---
@@ -311,7 +327,7 @@ C009 supports the narrow sentence outcome, but the signed judgment and transcrip
 | Qian / Bergantinos indictment | C006 | VERIFIED — charging event only | Allegations only; no guilt/conviction claim |
 | $33.2m / $81m | C008 | VERIFIED — separate obligations | Do not imply collection/payment |
 | Rosales sentence | C009 | VERIFIED — narrow procedural outcome | Time served and supervised release; no unsourced reasoning |
-| De Sole civil damages | New claim ID required | Not yet in current claim matrix | Research hold; do not narrate amount yet |
+| De Sole civil damages judgment | C011 | PARTIAL — narrow civil procedural/damages record | Attribute to Doc. 471 recommendation and Doc. 473 adoption; default applies only to Rosales and Jose Carlos Bergantinos Diaz; no collection claim |
 
 ## Narrative and evidence gaps that remain open
 
@@ -341,4 +357,5 @@ C009 supports the narrow sentence outcome, but the signed judgment and transcrip
 
 - **v0.1 — 2026-12-04:** First provisional narrative draft after express scriptwriting authorization.
 - **v0.2 — 2026-12-04:** Strengthened the narrative spine, clarified provenance as the central dramatic question, improved transitions and closing language, separated legal outcomes, and explicitly held unsupported provenance/forensic/civil-damages beats pending original records. No research or rights gate was waived.\n- **v0.3 — 2026-12-04:** Intended checkpoint for the Green Pollock / IFAR beat and claim C010. A later branch audit found the claim and revision note had been committed but the narration section was absent from the script body.
-- **v0.4 — 2026-12-04:** Reconciled the script body with the C010 matrix/ledger entry by inserting the missing Green Pollock / IFAR act, adding C010 to the fact-check map, and repairing the duplicated/escaped research-gap text. The original IFAR report remains uninspected; no research or rights gate was waived.
+- **v0.4 — 2026-12-04:** Reconciled the script body with the C010 matrix/ledger entry by inserting the missing Green Pollock / IFAR act, adding C010 to the fact-check map, and repairing duplicated/escaped research-gap text. The original IFAR report remains uninspected; no research or rights gate was waived.
+- **v0.5 — 2026-12-04:** Added a separately attributed De Sole civil-default damages beat after reviewing the searchable text of Doc. 471 and the adopting order Doc. 473. Created claim C011 in the corroboration matrix and evidence ledger. Distinguished the $24.9m civil RICO judgment and interest from criminal forfeiture/money judgment and restitution; no collection is claimed. Official Doc. 471 PDF and underlying exhibits remain outstanding.
