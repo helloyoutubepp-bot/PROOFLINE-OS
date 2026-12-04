@@ -197,4 +197,4 @@ Repository: `helloyoutubepp-bot/PROOFLINE-OS`, default branch `main`. Repository
 - Case status remains **18/27 — RESERVE — NOT GREENLIT**. Rights/access and two-independent-sources-per-key-claim gates remain NOT MET; responsible naming remains conditional.
 - The public-access research sprint is closed. Do not repeat broad research. Any further retrieval must be bounded to the named outstanding primary records in the episode's research closeout and greenlight reassessment.
 - No storyboard, image generation, recording, editing, production, publication, or PR merge is authorized. Script approval is not a case greenlight.
-- PR #9 static-integrity check passed (GitHub Actions run 47336221347); PR remains unmerged. Next gate: documented satisfaction of the remaining rights and independent-source requirements, or retain reserve / select a different case.
+- PR #9 latest static-integrity check passed (GitHub Actions run 47339078820); PR remains unmerged. Next gate: documented satisfaction of the remaining rights and independent-source requirements, or retain reserve / select a different case.
