@@ -16,20 +16,20 @@ The principal unresolved blocker is the two-independent-sources-per-key-claim ga
 
 ## 2. Updated weighted score
 
-The Content Playbook bands are 21+ greenlight, 17–20 reserve, below 17 reject. Hard gates override the score.
+The Content Playbook bands are 21+ greenlight, 17–20 reserve, below 17 reject. Hard gates override the score. The current verified score remains **18/27** because the original-only visual strategy is a proposed fallback, not yet an approved and itemized production asset plan. If that strategy is formally adopted and all key visuals are created/recorded as original Proofline assets, the rights/access criterion could be reassessed to 2/3, yielding a conditional scenario score of 22/27. That conditional score is not the current score.
 
 | Criterion | Score | Weight | Weighted | Reason |
 |---|---:|---:|---:|---|
 | Proof spine | 3/3 | ×2 | 6 | Criminal plea and civil docket spine, IFAR challenge, court opinions, and identified expert-report/testimony leads. Several exact underlying records remain inaccessible. |
 | Novelty / fresh angle | 2/3 | ×1 | 2 | A provenance/authentication-system story is viable, but distinctiveness versus existing long-form coverage is not fully demonstrated. |
-| Rights and access | 2/3 | ×2 | 4 | A practical original-only visual strategy avoids reliance on unlicensed third-party imagery. Exact third-party assets remain excluded; this score assumes the restriction is followed. |
+| Rights and access | 0/3 | ×2 | 0 | No exact third-party asset has been cleared and the proposed original-only fallback has not yet been adopted and itemized as the production asset plan. |
 | Ethical / legal resolution | 2/3 | ×1 | 2 | Rosales's guilty plea is established; the gallery-side civil cases ended through a mixture of settlements and claim-specific summary judgment, not a jury verdict resolving all knowledge allegations. |
 | Title specificity | 3/3 | ×1 | 3 | A source-supported provenance/authentication title can be developed; no title is approved. |
 | Verifiable aftermath | 3/3 | ×1 | 3 | Gallery closure, Rosales sentencing, civil default judgment, settlements, and later case endpoint are mapped with procedural caveats. |
 | Solo feasibility | 2/3 | ×1 | 2 | Feasible with original graphics and a narrow scope; remaining primary-record and fact-checking work is substantial. |
-| **Total** |  |  | **22/27** | **Nominal greenlight score; hard gates override.** |
+| **Total** |  |  | **18/27** | **Reserve band.** |
 
-The increase from 18/27 to 22/27 reflects a documented, viable original-only rights strategy—not clearance of any third-party artwork or archival asset. If production later requires third-party visual material, reassess that exact item before use.
+The original-only strategy is a viable proposed route, not an approved or completed clearance. It does not increase the current score until the user adopts the constraint and the production asset plan identifies the exact original assets to be created/recorded. If production later requires third-party visual material, reassess that exact item before use.
 
 ## 3. Hard-gate results
 
@@ -40,7 +40,7 @@ The increase from 18/27 to 22/27 reflects a documented, viable original-only rig
 | Resolution supports responsible naming | **CONDITIONAL** | Rosales may be described according to her guilty plea and conviction. For others, distinguish indictment allegations, civil default findings, summary-judgment rulings, testimony, and settlements. Do not imply settled parties admitted liability or were found by a jury to have knowingly participated. |
 | No unsupported title claim | **OPEN** | No title selected or approved. Final title must be checked against the actual script and evidence. |
 
-**Final gate decision: NOT GREENLIT.** The source-corroboration gate remains failed and the legal/naming gate remains conditional. A score of 22/27 does not override those failures.
+**Final gate decision: NOT GREENLIT.** The rights/access and source-corroboration gates remain unmet and the legal/naming gate remains conditional. The current score is 18/27.
 
 ## 4. Claim-level source audit and scope controls
 
@@ -91,7 +91,11 @@ The following is the only visual strategy supported by this reassessment:
 
 The U.S. Copyright Office states that fair use is fact-specific, considers all four statutory factors, and has no fixed safe percentage or duration. Sources: https://www.copyright.gov/fair-use/ and 17 U.S.C. §107 https://uscode.house.gov/us/usc/119-136/t17/s107/. This document is an editorial rights-control plan, not a legal opinion or a guarantee that any proposed use is fair.
 
-## 6. Remaining retrieval queue
+## 6. Gemini retrieval-manifest integration
+
+The repository's `evidence/GEMINI_PACKAGE_AUDIT.md` was re-read during this reassessment. It records a 35-row retrieval manifest: 8 reported retrieved/inspected, 1 partial, 24 located but inaccessible, and 2 not located. The actual Gemini ZIP/source-document archive was not supplied with the manifest. The audit also records that Dkts. 23, 26, 33, 43, 59, 61, 62, 67; De Sole D.I. 177 and Exhibits B–I; Orion Ex. 292; and trial transcripts Dkts. 400–442 remain located but inaccessible in the supplied package. This confirms that the index is a retrieval map, not the missing evidence archive. The audit's procedural clarification concerning Hammer is retained: specified claims were resolved by summary judgment in Doc. 262; claims against Hammer, Knoedler, and 8-31 were later voluntarily dismissed with prejudice pursuant to confidential settlement (Doc. 443). A settlement is not an admission.
+
+## 7. Remaining retrieval queue
 
 These records remain useful but cannot be represented as already obtained:
 - Rosales criminal Doc. 23 plea transcript; Doc. 33 final forfeiture order; Doc. 43 signed judgment; sentencing transcript(s); Doc. 67 restitution order and victim schedule.
@@ -104,8 +108,8 @@ These records remain useful but cannot be represented as already obtained:
 
 The current access route did not provide authenticated official ECF/PACER copies for these items. Use PACER, RECAP where complete, or the SDNY Clerk/court reporter. Do not mark a source as directly inspected until the file itself is obtained and provenance checked.
 
-## 7. Next decision
+## 8. Next decision
 
-**No production greenlight is recommended now.** The next permissible action is a targeted, claim-specific retrieval/corroboration pass for the narrow provenance/IFAR storyline. If the required independent evidence cannot be obtained, narrow the script further or reject the case; do not relax the source standard. Once every planned key claim has two genuinely independent sources, the exact title promise is supportable, and the original-only visual scope is accepted in the production plan, submit a separate explicit greenlight request to the user.
+**No production greenlight is recommended now.** The next permissible action is a targeted, claim-specific retrieval/corroboration pass for the narrow provenance/IFAR storyline and formal adoption or replacement of the proposed original-only visual strategy. If the required independent evidence cannot be obtained, narrow the story further or reject the case; do not relax the source standard. Once every planned key claim has two genuinely independent sources, the exact title promise is supportable, and the asset plan has a defensible rights basis, submit a separate explicit greenlight request to the user.
 
 No script or production work should begin before that separate approval.
