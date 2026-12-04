@@ -266,3 +266,13 @@ Sources:
 - C011 is PARTIAL and narrowly attributed: $24.9m civil RICO treble-damages recommendation based on $8.3m loss, plus 9% annual prejudgment interest on the original $8.3m from Dec. 17, 2004; adopted Sept. 28, 2016. Default posture applies only to Rosales and Jose Carlos Bergantinos Diaz. This is not a jury verdict or criminal conviction; no collection is claimed. Official Doc. 471 PDF and underlying Crowell Declaration exhibits remain outstanding.
 - Latest script: `scripts/SCRIPT_DRAFT_v0.1.md` (internal v0.5; filename retained). Latest commit: `cd3d4fad1bcbe7133156661e286da7de7c095beb`.
 - Authority remains limited to scriptwriting. No script lock, storyboard, image generation, recording, editing, production, publication, or merge to `main` is authorized. EP-002 remains **18/27 — RESERVE — NOT GREENLIT**; independent-source and rights gates remain NOT MET.
+
+
+## Scriptwriting continuation — v0.6 (2026-12-04)
+- Tightened C011 after checking the adopting order (Doc. 473): Rosales and Jose Carlos Bergantinos Diaz had appeared earlier but defaulted after failing to answer the amended complaint. The district judge adopted the July 21, 2016 damages recommendation and directed entry of judgment against those two defendants jointly and severally.
+- Removed the obsolete C011 “new claim required” development hold; C011 is already mapped in the claim corroboration matrix and evidence ledger.
+- Updated the Act 7 recap to distinguish the civil $24.9m RICO judgment plus prejudgment interest from criminal money judgment/restitution, and to state expressly that the order does not prove collection.
+- Latest script remains `scripts/SCRIPT_DRAFT_v0.1.md` (internal v0.6; filename retained). Commit: `ade7ce8b864686635a7b848dc4c58161e13947ad`.
+- C011 remains **PARTIAL** because the R&R was reviewed in searchable reproduced text, official Doc. 471 and underlying D.I. 177 exhibits have not been inspected, and no collection record is available. Doc. 473 is the adopting order.
+- Next authorized scriptwriting work: improve transitions and pacing while preserving the C003 provenance reconstruction hold; do not invent a dated ownership chain without the original provenance forms, correspondence, invoices and testimony.
+- EP-002 remains **18/27 — RESERVE — NOT GREENLIT**. Two-independent-sources and rights/access gates remain unmet. Scriptwriting authorization only; no script lock, storyboard, image generation, recording, editing, production, publication, or merge to `main`.
