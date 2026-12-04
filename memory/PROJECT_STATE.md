@@ -1,7 +1,7 @@
 # PROOFLINE OS — Project State
 
-**As of:** 2026-12-03  
-**Implementation version:** 0.3.7
+**As of:** 2026-12-04  
+**Implementation version:** 0.3.8
 
 ## Project
 Build a cross-platform Proofline production Skill for Claude, ChatGPT, and Arena Agent. GitHub is intended to be the persistent source of truth for channel standards, episode history, analytics, production state, and learning.
@@ -18,6 +18,7 @@ Implementation. Channel Bible interview is closed. Do not restart it or ask the 
 - Arena Agent Mode instruction entry point (`platforms/arena/INSTRUCTIONS.md`), using the same central standards and gates.
 - Evidence ledger, asset ledger, episode log, analytics review, publication QA, and corrections templates.
 - **Visual memory system (0.2.0, user-directed; simplified to a single file in 0.2.1 after an intent interview):** image intake protocol (`workflow/IMAGE_INTAKE_AND_VISUAL_MEMORY.md`), layered image decode section template (`templates/IMAGE_DECODE.md`), deterministic Layer A decoder tool (`tools/decode_images.py`, prints facts and writes nothing), the single visual memory file (`memory/visual/VISUAL_MEMORY.md`: intake index + consolidated sections + appended per-image decode sections), Channel Bible §19, visual memory discipline in operating rules, workflow steps 6/7/12 integration, and asset ledger / episode log linkage. Only explicitly authorized still images are decoded (Layer A + semantic Layers B–J). The single memory now includes four searchable libraries: Visual Techniques, Storytelling Techniques, Composition Recipes, and Visual Quality Benchmarks, plus cross-reference learning records. Batch intake compares verified images and records recurring patterns, differences, unique methods, contradictions, recipes, and candidate QC benchmarks. Knowledge begins as LEARNED-CANDIDATE and cannot override approved Proofline standards. It informs storyboard design, image prompting, and visual QA. Animation learning is explicitly excluded.
+- **0.3.8:** added a cross-platform Session Continuity & Recovery Protocol: meaningful-milestone checkpoints, a reusable `SESSION_HANDOFF.md` template, episode-log continuity fields, verified new-session recovery, portable handoffs when GitHub is unavailable, and explicit usage-limit/context-limit distinctions. Added S16–S20 acceptance scenarios and static validator coverage. Existing Channel Bible, research philosophy, visual identity, animation system, production stages, and approval gates remain unchanged.
 - **0.3.7:** added the optional Handwritten Annotation System in `workflow/HANDWRITTEN_ANNOTATIONS.md`; integrated its art direction, prompt fields, evidence-preservation safeguards, visual-memory decoding, QA, tests, and platform instructions. The existing animation system remains unchanged.
 - **User intent decisions recorded 2026-12-03 (interview, one question at a time):** decode output = written layered analysis, exhaustive — background / middle ground / foreground planes, every element, color plates, textures, composition, "everything you see"; memory = one single file (no per-image or fingerprint files); decoding must work on Arena + Claude + ChatGPT (tool optional where code execution is unavailable); persistent intake requires explicit user authorization; image storage = reference-only (originals not committed, referenced by path + SHA-256); the memory is used as a reusable visual/storytelling knowledge base for visual planning, image prompting, and visual QA; animation is excluded.
 - **v0.2.2:** decode schema originally restructured to A–G for exhaustive still-image visual observation and beat ideation.
@@ -45,13 +46,13 @@ Repository: `helloyoutubepp-bot/PROOFLINE-OS`, default branch `main`. Repository
 ## Validation status — v0.3.7
 - Added `tools/validate_repo.py` for repeatable static integrity checks and `tests/SCENARIO_TESTS.md` for fifteen behavioral acceptance scenarios.
 - The repository exposes the three adapter entry-point files and the shared paths they reference. Static metadata, link, and policy-parity checks are codified in the validator.
-- The initial CI run caught one real adapter omission (Claude's explicit TTS-only statement); it was corrected. The follow-up GitHub Actions run passed all 100 static integrity checks, including required files, Claude metadata, adapter policy parity, local Markdown links, episode workspace paths, and the single-file Visual Memory rule.
+- The initial CI run caught one real adapter omission (Claude's explicit TTS-only statement); it was corrected. The follow-up GitHub Actions run passed all 100 static integrity checks, including required files, Claude metadata, adapter policy parity, local Markdown links, episode workspace paths, and the single-file Visual Memory rule. Version 0.3.8 adds static checks for the session handoff template, cross-platform checkpoint/recovery instructions, and S16–S20 scenario coverage; run the validator to confirm the updated check count.
 - Claude Skill packaging/import, ChatGPT instruction installation, and Arena Agent session loading cannot be confirmed from this repository connection; they require execution in each product.
-- Behavioral scenarios S01–S15 remain pending in Claude, ChatGPT, and Arena. Do not report platform runtime passes until actual transcripts/results are recorded in `tests/SCENARIO_TESTS.md`.
+- Behavioral scenarios S01–S20 remain pending in Claude, ChatGPT, and Arena. Do not report platform runtime passes until actual transcripts/results are recorded in `tests/SCENARIO_TESTS.md`.
 
 ## Next implementation actions
 1. Run `python3 tools/validate_repo.py` from a local checkout and record the result.
-2. Import/load the adapters in Claude, ChatGPT, and Arena, then execute scenarios S01–S15 and record platform-specific results.
+2. Import/load the adapters in Claude, ChatGPT, and Arena, then execute scenarios S01–S20 and record platform-specific results, including the new interruption and recovery cases.
 3. When the user explicitly authorizes decoding of their editorial VOX-style paper-collage reference images, run the visual intelligence pipeline: decode each authorized image, append its IMG record, synthesize verified batch patterns when requested, and update the four knowledge libraries in `memory/visual/VISUAL_MEMORY.md`. Keep candidate learning distinct from user-approved standards. The memory remains empty until authorized references arrive.
 4. Add episode records only when supported by actual user or source data.
 5. Apply the optional still-image handwritten annotation standard in `workflow/HANDWRITTEN_ANNOTATIONS.md` when it improves clarity; it is not a mandatory visual element and does not modify animation.
