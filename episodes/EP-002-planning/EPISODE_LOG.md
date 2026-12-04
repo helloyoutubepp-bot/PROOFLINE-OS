@@ -94,3 +94,10 @@
 - Tests: None
 - Lessons: None
 - Next action: Continue evidence and rights research; do not begin production before explicit greenlight.
+
+
+### Supplemental criminal-docket research — 2026-12-04
+- Rechecked U.S. v. Rosales, No. 1:13-cr-00518-KPF docket index. It identifies Doc. 23 (September 16, 2013 plea transcript), Doc. 26 (June 2014 consent $33.2m forfeiture/money judgment), Doc. 33 (November 2014 final forfeiture order), Doc. 43 (February 2017 criminal judgment), Docs. 59 and 61 (sentencing transcript entries), Doc. 62 (separate January 3, 2017 transcript entry), and Doc. 67 (July 2017 $81m restitution order).
+- The $33.2m forfeiture/money judgment and $81m restitution order are distinct. Do not describe either as funds actually recovered or paid. The restitution order's schedule of victims and amounts has not been inspected.
+- A 17-page copy of Doc. 26 is available from a third-party docket mirror; it is not a substitute for checking the official ECF copy. Attempts to open linked ECF documents for Docs. 26 and 43 and the restitution entry were inaccessible in this retrieval session.
+- Research priority is now precise: obtain Doc. 23, official Doc. 26, Doc. 33, Doc. 43, relevant sentencing transcript(s), and Doc. 67 with its victim schedule. Then cross-check exact admissions, sentence conditions, forfeiture scope, restitution beneficiaries, and any later payment/recovery records separately.
