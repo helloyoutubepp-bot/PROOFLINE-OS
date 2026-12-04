@@ -68,3 +68,13 @@ Retrieve the Rosales criminal docket, plea allocution, judgment, forfeiture and 
 - Important distinction: $33.2m forfeiture/money judgment (2014) and $81m restitution order (2017) are separate legal obligations. Neither amount should be described as collected or paid without separate recovery/payment records.
 - Continue with official copies of Docs. 23, 26, 33, 43, relevant sentencing transcript(s), and 67 plus its victim schedule; then retrieve De Sole/Howard underlying exhibits, Rule 56.1 materials, admissions, testimony, and Orion reports.
 - Status remains CASE SELECTED — EVALUATION IN PROGRESS; NOT GREENLIT. No script or production work authorized; no PR opened or merge performed.
+
+
+## Supplemental checkpoint — 2026-12-04 (second research pass)
+- Re-read the full De Sole / Howard opinion and Rosales criminal docket mirror.
+- Evidence ledger now identifies the actual Orion draft-report exhibit (De Sole Dkt. 236, Ex. 292) and the technical findings described by the court. C007 was corrected: the court's summary says pigments used in two purported Motherwell works did not exist until roughly ten years after their claimed 1953/1955 dates; it also describes the same acrylic polymer emulsion in both and circular abrasions consistent with electric-sander use. The actual report, lab notes, and testimony are still outstanding.
+- Important legal nuance: the 2015 De Sole opinion is a summary-judgment ruling. It discusses evidence and inferences, including what Freedman/Knoedler may have known, but it is not a final jury verdict that they knowingly participated.
+- Docket mirror identifies Doc. 23 plea transcript; Doc. 26 consent $33.2m forfeiture/money judgment; Doc. 33 final forfeiture order; Doc. 43 criminal judgment; Docs. 59 and 61 sentencing transcripts and Doc. 62 a separate January 3 transcript; Doc. 67 the July 5, 2017 $81m restitution order and attached victim schedule. Official ECF copies were inaccessible; Doc. 26 third-party copy remains to be compared with ECF.
+- Civil opinion also reports default judgments against Rosales and Jose Carlos Bergantinos Diaz in the civil cases. Do not confuse these with criminal convictions or outcomes.
+- No change to case score, case-greenlight status, or production authorization. Still NOT GREENLIT; no script or production work.
+- Exact next action: obtain official criminal docket documents and Orion Ex. 292 / underlying civil exhibits, then verify trial outcomes, individual knowledge chronology, and independent corroboration.
