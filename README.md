@@ -6,7 +6,7 @@
 
 **Evidence-led true-crime documentaries · Claude + ChatGPT + Arena Agent · Research to publication**
 
-[![Version](https://img.shields.io/badge/version-0.3.9-informational)](CHANGELOG.md)
+[![Version](https://img.shields.io/badge/version-0.4.0-informational)](CHANGELOG.md)
 [![Platforms](https://img.shields.io/badge/platforms-Claude%20%7C%20ChatGPT%20%7C%20Arena-blue)](#platform-adapters)
 [![Language](https://img.shields.io/badge/language-American%20English-lightgrey)](#channel-standards)
 
@@ -272,7 +272,7 @@ The approved Proofline Channel Bible records how those playbooks are applied to 
 
 ## Current project status
 
-This repository is at version **0.3.9**. Version 0.1.0 established the shared Channel Bible, core rules, production workflow, Claude and ChatGPT entry points, templates, and project-state file. Version 0.2.0 added the visual memory system, image intake/decode protocol, deterministic decoder, and initial visual-memory workflow; version 0.3.2 later added explicit authorization for persistent intake. Version 0.2.1 simplified Visual Memory to one canonical file, and version 0.2.2 expanded its schema for exhaustive still-image observation and visual-beat ideation. Version 0.3.0 added the per-episode `episodes/` workspace. Version 0.3.1 corrected five cross-file alignment issues. Version 0.3.3 added Arena Agent as the third platform adapter. Version 0.3.4 added static repository validation and behavioral scenarios. Version 0.3.5 added mandatory standalone image and animation prompt documents. Version 0.3.6 expanded authorized still-image intake into cumulative visual intelligence. Version 0.3.7 added the optional Handwritten Annotation System, with prompt, evidence-integrity, and visual-QA integration. Version 0.3.8 adds cross-platform session checkpoints, verified recovery, a reusable `SESSION_HANDOFF.md` template, and interruption/recovery acceptance scenarios S16–S20. Version 0.3.9 establishes the mandatory Git branching, Conventional Commit, episode-branch isolation, and pull-request workflow. The established animation system remains explicitly excluded from visual-memory learning and unchanged by these additions.
+This repository is at version **0.4.0**. Version 0.1.0 established the shared Channel Bible, core rules, production workflow, Claude and ChatGPT entry points, templates, and project-state file. Version 0.2.0 added the visual memory system, image intake/decode protocol, deterministic decoder, and initial visual-memory workflow; version 0.3.2 later added explicit authorization for persistent intake. Version 0.2.1 simplified Visual Memory to one canonical file, and version 0.2.2 expanded its schema for exhaustive still-image observation and visual-beat ideation. Version 0.3.0 added the per-episode `episodes/` workspace. Version 0.3.1 corrected five cross-file alignment issues. Version 0.3.3 added Arena Agent as the third platform adapter. Version 0.3.4 added static repository validation and behavioral scenarios. Version 0.3.5 added mandatory standalone image and animation prompt documents. Version 0.3.6 expanded authorized still-image intake into cumulative visual intelligence. Version 0.3.7 added the optional Handwritten Annotation System, with prompt, evidence-integrity, and visual-QA integration. Version 0.3.8 adds cross-platform session checkpoints, verified recovery, a reusable `SESSION_HANDOFF.md` template, and interruption/recovery acceptance scenarios S16–S20. Version 0.4.0 establishes the mandatory Git branching, Conventional Commit, episode-branch isolation, and pull-request workflow. The established animation system remains explicitly excluded from visual-memory learning and unchanged by these additions.
 
 The project-state file records two pipeline concepts from the Content Playbook:
 - “The Payroll Records That Hid $26 Million”
@@ -295,3 +295,8 @@ This repository contains Proofline's channel-specific operating instructions, ed
 ---
 
 **PROOFLINE OS — Evidence first. Story with purpose. Every claim traceable.**
+
+
+## Dynamic cross-platform command library
+
+PROOFLINE provides one parameterized command interface for Claude, ChatGPT, and Arena. Commands such as /episode get 002 work for any episode ID; no episode-specific command definitions are needed. The registry defines syntax, ID normalization, branch/workspace initialization, workflow routing, side effects, and approval boundaries: [commands/COMMAND_REGISTRY.md](commands/COMMAND_REGISTRY.md). These are shared prompt conventions; native slash-command registration is platform-specific and is not assumed.
