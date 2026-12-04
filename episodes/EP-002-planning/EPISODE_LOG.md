@@ -368,3 +368,13 @@ Sources:
 - Reviewed the first storyboard/prompt output for generic fallback concepts. Refined 20 previously generic beats into story-specific visual metaphors (opening date, gallery longevity, provenance tags, market path, limited IFAR conclusion, draft-report hinge, same-witness press coverage, allegation/counter-account, distinct financial lanes, civil-default procedure, and uninspected-record gaps).
 - Updated the matching 20 standalone prompts and reconciled the corresponding 20 asset-ledger descriptions/classifications/disclosures. No generic fallback overlay remains in the storyboard.
 - Coverage remains 164/164; all IDs remain unique and new. No image generation or asset acceptance has occurred.
+
+
+## Visual consistency checkpoint — 2026-12-05
+- User authorized revision of the 20 previously flagged weak beats and a complete consistency review across all 164.
+- The review expanded to **117 revised beat concepts**: the original 20 weak beats, additional placeholder/mismatch beats, and repeated provenance, testimony, court-record, and relationship-diagram templates that had become mechanical.
+- `STORYBOARD.md` and `VISUAL_PROMPTS.md` are now v1.1. All 164 exact narration sentences and IDs are retained. Every prompt's exact narration, visual concept, and hero object were checked against its paired storyboard beat.
+- `ASSET_LEDGER.md` contains 164 planned rows; descriptions, classifications, and disclosure labels are synchronized to the storyboard.
+- Structural read-back: 164 storyboard beats; 164 prompt blocks; 164 asset rows; unique IDs; no missing/extra prompt IDs; no narration mismatches; no prompt/storyboard concept mismatches; no withdrawn IDs reused.
+- Repeated visual motifs remain only where the narrative genuinely revisits the same evidence class (e.g., the provenance gap, Green Pollock review, distinct financial orders). They are not evidence of unique source material.
+- No images generated, inspected, accepted, or rights-cleared. Image generation, animation, editing, publication, and PR merge remain separate gates. EP-002 remains 18/27 — RESERVE — NOT GREENLIT.
