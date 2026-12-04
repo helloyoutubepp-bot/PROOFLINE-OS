@@ -106,3 +106,9 @@ Repository: `helloyoutubepp-bot/PROOFLINE-OS`, default branch `main`. Repository
 - No third-party artwork/photo/sketch/museum image/news clip/exhibit image cleared. A001–A004 government-authored U.S. source text conditionally usable as text only, with third-party content excluded and territorial review needed for global release. A009/A014 original graphics approved in principle; A010 labelled reconstruction only; A011 subject to capture-specific rights/privacy review.
 - Rights gate remains NOT MET; score 18/27; EP-002 remains RESERVE — NOT GREENLIT.
 - Next active work: `episodes/EP-002-planning/research/NEXT_RESEARCH_SPRINT.md` — primary-record retrieval and claim-level independent corroboration (Orion report, Carmean fax/testimony, IFAR report, Rosales plea/judgment/restitution, De Sole exhibits and final dispositions).
+
+
+### EP-002 claim-corroboration sprint — 2026-12-04
+- Created claim-level independence matrix and next research sprint plan under `episodes/EP-002-planning/research/`.
+- C004 narrow gallery closure/date/history claim now has independent contemporary/institutional source pathways; other key claims remain partial or allegation-only. Episode-wide two-independent-sources gate remains NOT MET.
+- Rights gate remains NOT MET; score 18/27; EP-002 remains RESERVE — NOT GREENLIT.
