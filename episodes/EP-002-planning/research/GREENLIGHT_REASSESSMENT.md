@@ -10,7 +10,7 @@
 
 The case remains viable for a tightly scoped, evidence-led documentary about provenance claims, authentication challenges, and the documentary record. It is not ready for production greenlight.
 
-A meaningful rights/access improvement is now available: the episode can be designed around original Proofline diagrams, timelines, transaction graphics, explanatory illustrations, and original present-day location footage. The production should not depend on reproducing copyrighted paintings, museum images, courtroom sketches, archival photographs, or broadcast footage. Any proposed third-party image must remain excluded until its exact rights basis is documented and approved.
+The user has approved an editorial approach that may include both actual artwork reproductions and original explanatory illustrations. This does not clear any image. Each exact artwork image must have a documented rights basis (written permission/license, verified public-domain status, or an item-specific fair-use analysis) and accurate creator/source attribution. Original illustrations must be labelled wherever viewers could mistake them for the actual artwork or authentic evidence. Court filing, online availability, forgery status, and credit alone do not establish reuse rights.
 
 The principal unresolved blocker is the two-independent-sources-per-key-claim gate. Some claims now have multiple source pathways, but others still depend on one judicial synthesis, one underlying exhibit/report, a prosecution announcement, or multiple outlets reporting the same testimony. Those are not automatically independent corroboration. The exact provenance and individual-knowledge chronology also remain incomplete. The episode must not imply that settled gallery defendants or staff were judicially found to have knowingly participated in fraud.
 
@@ -29,13 +29,13 @@ The Content Playbook bands are 21+ greenlight, 17–20 reserve, below 17 reject.
 | Solo feasibility | 2/3 | ×1 | 2 | Feasible with original graphics and a narrow scope; remaining primary-record and fact-checking work is substantial. |
 | **Total** |  |  | **18/27** | **Reserve band.** |
 
-The original-only strategy is a viable proposed route, not an approved or completed clearance. It does not increase the current score until the user adopts the constraint and the production asset plan identifies the exact original assets to be created/recorded. If production later requires third-party visual material, reassess that exact item before use.
+The user has approved a mixed visual approach, but this does not increase the current score: the exact asset plan is not yet itemized and no third-party artwork image has been cleared. Reassess the rights/access criterion only after the exact proposed assets and their documented rights bases are reviewed.
 
 ## 3. Hard-gate results
 
 | Hard gate | Result | Reason / condition |
 |---|---|---|
-| Defensible rights/access plan for key assets | **PASS WITH STRICT ORIGINAL-ONLY SCOPE** | Use Proofline-created diagrams, timelines, abstract explanatory illustrations, text-based source cards, and footage captured by Proofline. No third-party artwork reproduction, photo, sketch, museum image, news clip, or music track is authorized by this plan. If any such asset is proposed, the gate reopens for that exact asset. |
+| Defensible rights/access plan for key assets | **NOT MET — ASSET-BY-ASSET REVIEW REQUIRED** | The user has approved considering actual artwork reproductions and original illustrations, but no exact artwork image has yet been cleared or supported by a completed asset-specific rights record. Each image requires permission/license, verified public-domain status, or a documented item-specific fair-use basis; attribution is mandatory but is not permission. Illustrations must be clearly labelled. |
 | At least two genuinely independent sources per key claim | **NOT MET — BLOCKER** | The source audit below identifies claims with useful corroboration and claims still resting on one source chain. Do not count repeated coverage of the same testimony or a court opinion quoting the same exhibit as independent corroboration. |
 | Resolution supports responsible naming | **CONDITIONAL** | Rosales may be described according to her guilty plea and conviction. For others, distinguish indictment allegations, civil default findings, summary-judgment rulings, testimony, and settlements. Do not imply settled parties admitted liability or were found by a jury to have knowingly participated. |
 | No unsupported title claim | **OPEN** | No title selected or approved. Final title must be checked against the actual script and evidence. |
@@ -80,7 +80,7 @@ The original-only strategy is a viable proposed route, not an approved or comple
 
 ## 5. Approved rights/access strategy for the next stage
 
-The following is the only visual strategy supported by this reassessment:
+The following visual strategy is approved in principle by the user, subject to exact-asset review and final-cut verification:
 
 1. **Original Proofline graphics:** provenance flow diagrams, transaction/money-flow charts, dated timelines, gallery/collector relationship diagrams, and court-procedure explainers. Every factual node and arrow must map to a claim ID.
 2. **Original explanatory illustrations:** abstract, non-specific painting/canvas/pigment concepts. Do not reproduce, imitate, or imply they are any of the actual forged paintings or authentic works by the named artists. Label as illustrative where a viewer could mistake them for evidence.
