@@ -88,3 +88,10 @@ The Channel Bible interview is closed. Do not ask more broad setup questions. As
 ## Git branching and commits
 
 Before any repository write, read and follow [`core/GIT_WORKFLOW.md`](../../core/GIT_WORKFLOW.md). Never commit directly to `main`. Start OS changes from the latest verified `main` on a focused `feature/`, `fix/`, `docs/`, `refactor/`, `test/`, or `chore/` branch. Start episode production on `episode/ep-<NNN>-<slug>`. Use Conventional Commits, checkpoint meaningful milestones, inspect diffs, run `python3 tools/validate_repo.py`, and submit a PR to `main`. Do not merge a PR without explicit user approval. Keep episode work separate from OS changes and reconcile approved `main` updates into active episode branches without overwriting work.
+
+
+## Shared dynamic command interface
+
+Before interpreting any Proofline command, read the canonical [commands/COMMAND_REGISTRY.md](../../commands/COMMAND_REGISTRY.md). Commands are parameterized and identical across Claude, ChatGPT, and Arena; never create episode-specific command names. For example, /episode get 002 and /episode get 003 invoke the same startup contract with different IDs.
+
+These are Proofline command conventions, not a claim that this platform natively registers slash commands. Native shortcuts are optional adapters only. The get command must verify repository state, reuse an existing episode if present, or create a dedicated branch from latest verified main and initialize the episode workspace from episodes/_TEMPLATE/. If branch/file tools are unavailable, report the limitation and exact setup steps; never claim success. It does not greenlight a case or bypass any gate. All command behavior, parameter normalization, side effects, and approval boundaries are defined in the shared registry.
