@@ -143,3 +143,22 @@ Critical framing: this is a civil default judgment process, not a jury verdict o
 Source: https://app.midpage.ai/document/de-sole-v-knoedler-gallery-1000018946983
 
 Additional nuance: Doc. 471 ¶9 describes the alleged supply period as approximately 1994–2009; the 2015 summary-judgment opinion's “32 paintings” figure describes works sold by Knoedler in 1994–2008. Supply dates and sale dates are not interchangeable. Doc. 471's findings derive from the complaint and plaintiffs' submissions and are taken as true only against the defaulting defendants Rosales and Jose Carlos Bergantinos Diaz; they are not trial-tested findings against settled defendants.
+
+## Research checkpoint — Doc. 471 and trial testimony cross-check (2026-12-04)
+
+Reviewed the searchable full text of Judge Henry Pitman's July 21, 2016 Report and Recommendation (2016 WL 5417880; 2016 U.S. Dist. LEXIS 96196). It explicitly states:
+- The claims against Ann Freedman, Knoedler, 8-31 Holdings and Michael Hammer had settled; claims against Jaime Andrade were dismissed on summary judgment.
+- The remaining civil claims were against Rosales and Jose Carlos Bergantinos Diaz, who defaulted on the Second Amended Complaint and did not participate in the damages inquest. The report relied on plaintiffs' written submissions.
+- Default admits well-pleaded liability allegations against the defaulting parties, not damages; the judge separately required damages to be established with reasonable certainty.
+- The report describes dozens of works supplied to Knoedler from approximately 1994–2009. This is distinct from the 32 paintings the 2015 opinion says Knoedler sold from 1994–2008.
+- It maps the De Sole Rothko purchase to Crowell Declaration exhibits: bank transfers (D/G), Kelly invoice (E), Kelly provenance/authenticity letter (F), Knoedler answer admitting the $8.3m wire (H), and Lake-Ewald valuation declaration/report (I). It also identifies the plea transcript (B) and superseding indictment (C).
+- Damages: $8.3m out-of-pocket loss, $24.9m civil RICO treble damages, and 9% annual prejudgment interest on the original $8.3m from Dec. 17, 2004. Doc. 473 adopted the recommendation.
+- The report is a searchable reproduction, not the official ECF/PACER PDF. Obtain the official document and the cited exhibits before treating the underlying exhibits as directly inspected.
+
+Trial-reporting cross-check: The Art Newspaper (Feb. 5, 2016) and Artnet (Feb. 4, 2016) both report James Martin's testimony about Carmean's Jan. 25, 2009 marked-up fax and Martin's refusal to delete negative Orion findings. Center for Art Law's Week 3 recap notes Carmean's later deposition account differed from Martin's and Dr. Flan's accounts in some respects. These are contemporaneous secondary reports, not the fax or transcripts; include the defense/counter-testimony and do not narrate an adjudicated finding of report tampering.
+
+Sources:
+- Doc. 471 searchable text: https://app.midpage.ai/document/de-sole-v-knoedler-gallery-1000018946983
+- Art Newspaper: https://www.theartnewspaper.com/2016/02/05/knoedler-asked-forensic-conservator-to-revise-negative-report
+- Artnet: https://news.artnet.com/market/former-librarian-hot-seat-knoedler-fraud-trial-420161
+- Center for Art Law: https://itsartlaw.org/art-law/wywh-knoedler-trial-cut-short-week-3/
