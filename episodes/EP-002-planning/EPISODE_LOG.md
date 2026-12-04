@@ -338,3 +338,11 @@ Sources:
 - Production route excludes uncleared third-party artwork, photographs, archive images, courtroom sketches, exhibits and broadcast clips. It uses original diagrams, timelines, maps, source cards, abstract explanatory illustrations and clearly disclosed reconstructions.
 - Rights and claim-corroboration limitations remain recorded. The original-visual route does not imply that missing primary records were inspected or that third-party rights are cleared. Publication remains subject to the full QA gates.
 - Next: generate and QA VIS-001–VIS-006, then proceed sequentially through the 36 visual IDs.
+
+
+## Visual-stage rebuild — Channel Bible compliance correction (2026-12-04)
+- Audited the prior 164-visual board against Channel Bible Sections 10, 10A and 11. Sentence granularity was aligned, but the visual identity was too generic/global, annotation specifications were incomplete per beat, and narration anchors were abbreviated; header count was inconsistent.
+- Archived the previous storyboard as `visuals/STORYBOARD_v0.2_SUPERSEDED.md`.
+- Rebuilt `visuals/STORYBOARD.md` v1.0 with 164 exact narration sentences and 164 visual IDs, full layered paper-collage direction, exact text handling, annotation decision per beat, and evidence classifications.
+- Rebuilt `visuals/VISUAL_PROMPTS.md` v1.0 with 164 standalone, model-agnostic prompts. Reconciled the asset ledger to EP002-G001–G164, all PLANNED and not yet generated/accepted.
+- Script v1.2 remains locked; case score, rights status and publication gates are unchanged. Next: validate repository checks, then generate and inspect still images.
