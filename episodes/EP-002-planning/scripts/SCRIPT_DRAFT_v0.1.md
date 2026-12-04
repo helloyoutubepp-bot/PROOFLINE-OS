@@ -138,7 +138,7 @@ That gives us a documented sequence in the story told to the gallery and its cli
 The distinction is crucial. We can trace how the explanation evolved. We cannot fill in the missing collector, the missing transfers, or the missing years as if they had been established.
 
 [EDITORIAL NOTE — C003 / C012]
-C003 remains PARTIAL: the existence, identity, ownership and transfer history of Mr. X are not established by these sources. C012 supports the narrower fact that the gallery's reported provenance account shifted from Ossorio to David Herbert after the 2003 IFAR report. The 2015 De Sole opinion summarizes Freedman's deposition and the gallery's archival search; the 2019 Hilti/White opinion independently summarizes the later civil summary-judgment record and cites deposition material. Vanity Fair's 2012 reporting is a distinct contemporaneous journalistic account, including Freedman's version, but does not prove the collector or the underlying ownership chain. Do not state the replacement story was true, invent private conversations, or imply the court adjudicated every allegation in the civil pleadings.
+C003 remains PARTIAL: the existence, identity, ownership and transfer history of Mr. X are not established by these sources. C012 supports the narrower fact that the gallery's reported provenance account shifted from Ossorio to David Herbert after the 2003 IFAR report. The 2015 De Sole and 2019 Hilti/White opinions summarize related civil-record and deposition evidence; they are not independent witnesses. Vanity Fair's 2012 reporting is a distinct contemporaneous journalistic account, including Freedman's version, but does not prove the collector or the underlying ownership chain. Do not state the replacement story was true, invent private conversations, or imply the court adjudicated every allegation in the civil pleadings.
 
 [RESEARCH LIMIT — C003]
 The original provenance forms, Rosales correspondence, invoices, internal provenance files and complete testimony remain important for testing the full chain. The current script narrates only the reported evolution of the story and the limits of the available record; it does not invent a dated ownership chain.
@@ -327,7 +327,8 @@ C009 supports the narrow sentence outcome, but the signed judgment and transcrip
 | 32 Knoedler paintings | C002 | PARTIAL | Attribute to civil record; verify underlying list |
 | 60+ works / two galleries | C001 | VERIFIED — narrow procedural context | Attribute broader scope to prosecutors/plea record; distinguish from 32 |
 | Mr. X / provenance | C003 | PARTIAL / claim-specific | Attribute the collector story to Rosales / civil record; no verified ownership chain |
-| Provenance story shift: Ossorio to Herbert | C012 | PARTIAL — attributed chronology | Attribute to deposition testimony as summarized in court opinions and contemporaneous reporting; do not treat either provenance as true |\n| Green Pollock / IFAR review | C010 | PARTIAL | Attribute narrowly to the 2015 court opinion's summary of the 2003 report; no definitive-fake claim |
+| Provenance story shift: Ossorio to Herbert | C012 | PARTIAL — attributed chronology | Attribute to deposition testimony as summarized in court opinions and contemporaneous reporting; do not treat either provenance as true |
+| Green Pollock / IFAR review | C010 | PARTIAL | Attribute narrowly to the 2015 court opinion's summary of the 2003 report; no definitive-fake claim |
 | Orion / two Motherwells | C005 | PARTIAL | Attribute to court summary; no unverified technical detail |
 | Carmean fax / Martin testimony | C007 | PARTIAL | Attribute to reported testimony; note missing original and differing accounts |
 | Rosales plea | C001 | VERIFIED — narrow procedural fact | Plea date and nine counts only |
