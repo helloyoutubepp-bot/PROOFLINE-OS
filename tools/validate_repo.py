@@ -7,7 +7,7 @@ import sys
 ROOT = Path(__file__).resolve().parents[1]
 REQUIRED_FILES = [
     "README.md", "CHANGELOG.md", "bible/CHANNEL_BIBLE.md",
-    "core/OPERATING_RULES.md", "workflow/END_TO_END_WORKFLOW.md",
+    "core/OPERATING_RULES.md", "core/GIT_WORKFLOW.md", "workflow/END_TO_END_WORKFLOW.md",
     "workflow/IMAGE_INTAKE_AND_VISUAL_MEMORY.md", "workflow/VISUAL_INTELLIGENCE_LEARNING.md", "workflow/HANDWRITTEN_ANNOTATIONS.md",
     "memory/PROJECT_STATE.md", "memory/visual/VISUAL_MEMORY.md",
     "platforms/claude/SKILL.md", "platforms/chatgpt/INSTRUCTIONS.md",
@@ -95,8 +95,8 @@ check("s12 — animation prompt document" in scenarios, "Missing S12 animation p
 check("s13 — visual intelligence batch learning" in scenarios, "Missing S13 visual intelligence batch-learning scenario.")
 check("s14 — visual intelligence retrieval and qc" in scenarios, "Missing S14 visual intelligence retrieval/QC scenario.")
 check("s15 — handwritten annotation system" in scenarios, "Missing S15 handwritten annotation scenario.")
-check("behavioral scenarios s01–s20" in read("memory/PROJECT_STATE.md").lower(), "Project state has stale behavioral scenario coverage.")
-check("behavioral scenarios s01–s20" in scenarios, "Scenario validation record has stale scenario coverage.")
+check("behavioral scenarios s01–s23" in read("memory/PROJECT_STATE.md").lower(), "Project state has stale behavioral scenario coverage.")
+check("behavioral scenarios s01–s23" in scenarios, "Scenario validation record has stale scenario coverage.")
 for scenario in [
     "s16 — claude usage allowance interruption",
     "s17 — chatgpt conversation/context limit",
@@ -107,8 +107,8 @@ for scenario in [
     check(any(line.startswith("| " + scenario) for line in scenarios.splitlines()),
           f"Scenario matrix row missing or outside table: {scenario}")
 readme = read("README.md")
-check("version-0.3.8-informational" in readme, "README version badge is stale.")
-check("This repository is at version **0.3.8**." in readme, "README current version is stale.")
+check("version-0.3.9-informational" in readme, "README version badge is stale.")
+check("This repository is at version **0.3.9**." in readme, "README current version is stale.")
 check(read("CHANGELOG.md").lstrip().startswith("# Changelog"), "Changelog heading must precede release entries.")
 check("s01–s14" not in read("memory/PROJECT_STATE.md").lower(), "Project state contains stale S01–S14-only coverage.")
 visual_memory = read("memory/visual/VISUAL_MEMORY.md").lower()
@@ -149,9 +149,9 @@ for scenario in [
     "s20 — repository unavailable during recovery",
 ]:
     check(scenario in scenarios, f"Missing session continuity scenario: {scenario}")
-check("behavioral scenarios s01–s20" in read("memory/PROJECT_STATE.md").lower(),
+check("behavioral scenarios s01–s23" in read("memory/PROJECT_STATE.md").lower(),
       "Project state has stale behavioral scenario coverage.")
-check("behavioral scenarios s01–s20" in scenarios,
+check("behavioral scenarios s01–s23" in scenarios,
       "Scenario validation record has stale behavioral scenario coverage.")
 
 # Prompt templates must expose explicit copy-ready blocks and evidence safeguards.
@@ -161,6 +161,34 @@ for phrase in ["ready-to-paste image prompt", "narration-to-visual coverage map"
     check(phrase in visual_template, f"Visual prompt template missing: {phrase}")
 for phrase in ["ready-to-paste animation prompt", "clip inventory", "timing map", "source composition lock", "documentary asmr"]:
     check(phrase in animation_template, f"Animation prompt template missing: {phrase}")
+
+
+# Git workflow must be canonical, referenced, and covered by behavioral scenarios.
+git_workflow = read("core/GIT_WORKFLOW.md").lower()
+for phrase in [
+    "do not commit or push directly to it", "episode/ep-<nnn>-<slug>",
+    "conventional commits", "pull request", "explicit approval",
+    "merge the updated", "legacy branches",
+]:
+    check(phrase in git_workflow, f"Git workflow policy missing: {phrase}")
+check("core/git_workflow.md" in read("core/OPERATING_RULES.md").lower(),
+      "Operating Rules do not reference the canonical Git workflow.")
+check("core/git_workflow.md" in read("README.md").lower(),
+      "README does not reference the canonical Git workflow.")
+check("core/git_workflow.md" in read("episodes/README.md").lower(),
+      "Episode workspace does not reference the canonical Git workflow.")
+for rel in ADAPTERS:
+    check("core/git_workflow.md" in read(rel).lower(),
+          f"{rel} does not reference the canonical Git workflow.")
+for scenario in [
+    "s21 — os branch isolation",
+    "s22 — episode branch and os update synchronization",
+    "s23 — commit and pull-request discipline",
+]:
+    check(any(line.startswith("| " + scenario) for line in scenarios.splitlines()),
+          f"Git workflow scenario missing or outside table: {scenario}")
+check("version-0.3.9-informational" in read("README.md"), "README version badge is stale.")
+check("This repository is at version **0.3.9**." in read("README.md"), "README current version is stale.")
 
 # Confirm repository-relative Markdown links resolve to existing files or folders.
 md_files = [p for p in ROOT.rglob("*.md") if ".git" not in p.parts]

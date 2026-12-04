@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.3.9 — 2026-12-04
+- Established `core/GIT_WORKFLOW.md` as the canonical cross-platform Git policy: protected-by-process `main`, focused OS branches, dedicated episode branches, Conventional Commits, milestone checkpoints, PR requirements, and non-destructive synchronization of active episode branches.
+- Synchronized Operating Rules, README, episode workspace guidance, and Claude, ChatGPT, and Arena adapters with the same branch/commit requirements.
+- Added behavioral scenarios S21–S23 and static validator checks for branch isolation, cross-branch synchronization, commit-message format, and PR/approval discipline.
+- Existing branches were preserved; no branch was renamed or deleted. GitHub branch-protection settings were not changed or represented as enforced.
+
 ## 0.3.8 — 2026-12-04
 - Added a platform-neutral Session Continuity & Recovery Protocol with meaningful-milestone checkpoints, verified recovery, and explicit safeguards for unsaved work and platform limits.
 - Added `templates/SESSION_HANDOFF.md` and episode-log continuity fields to record completed/saved work, in-progress work, decisions, blockers, latest verified commit, and the exact next action.

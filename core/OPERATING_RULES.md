@@ -13,6 +13,10 @@ All three adapters must enforce the same Channel Bible, research philosophy, Vis
 
 A direct user instruction to update the repository authorizes focused changes within that request's scope. Material changes to approved identity, research standards, legal/ethical safeguards, Visual Memory policy, or production systems require explicit approval before implementation. Inspect and report changed files and diffs. Do not merge a pull request or publish a release unless the user explicitly asks or approves it. Never claim an operation that the platform has not confirmed.
 
+### Branch and commit policy
+
+The mandatory Git policy is defined in [`core/GIT_WORKFLOW.md`](GIT_WORKFLOW.md). All contributors and platform adapters must follow it. In summary: never work directly on `main`; create a focused branch from the latest verified `main`; use `episode/ep-<NNN>-<slug>` for episode production and the documented prefixes for OS changes; use Conventional Commit messages; checkpoint meaningful work; inspect diffs and validate; submit PRs to `main`; and never merge without explicit user approval. Keep episode artifacts separate from OS changes and synchronize active episode branches with approved `main` updates without overwriting work. Existing legacy branches are not renamed or deleted automatically.
+
 ## Priority order
 
 When instructions conflict, apply this order:
