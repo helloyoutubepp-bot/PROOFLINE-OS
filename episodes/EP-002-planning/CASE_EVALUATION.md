@@ -5,7 +5,7 @@
 - User decision: CASE SELECTED — APPROVED
 - Decision date: 2026-12-04
 - Working title: Not approved; any title below is exploratory only.
-- Workflow status: CASE EVALUATION IN PROGRESS — NOT GREENLIT
+- Workflow status: RESERVE — NOT GREENLIT (18/27); research sprint closed at current public-access boundary; script v1.2 locked
 - Scope: Investigate the forged Abstract Expressionist paintings supplied by Glafira Rosales and sold through Knoedler Gallery; distinguish the criminally established conduct from civil allegations and disputed knowledge by other parties.
 
 ## Core documentary question
