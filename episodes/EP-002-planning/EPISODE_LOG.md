@@ -4,7 +4,7 @@
 - Episode ID: EP-002
 - Working title: Not selected
 - Case / subject: The Knoedler Gallery forgery scandal
-- Status: CASE SELECTED — EVALUATION IN PROGRESS; NOT GREENLIT
+- Status: SCRIPT LOCKED — CASE RESERVE (18/27); NOT GREENLIT
 - Target geography: New York, United States
 - Created: 2026-12-04
 - Last updated: 2026-12-04
@@ -319,3 +319,11 @@ Sources:
 - Locked baseline: `scripts/SCRIPT_DRAFT_v0.1.md`; script content commit: `044140951d5b36f593d2a90c61dd9f8fb2aa9184`.
 - No claim statuses or greenlight score changed. EP-002 remains **18/27 — RESERVE — NOT GREENLIT**; rights/access and episode-wide independent-source gates remain unmet.
 - Script lock does not authorize storyboard, image generation, recording, editing, production, publication, or merge to `main`. Any future correction requires a documented new version.
+
+
+## Current checkpoint — script locked (2026-12-04)
+- EP-002 Script Draft v1.2 is explicitly user-approved and locked as the seven-act narration baseline. Any later correction requires a new documented version.
+- Case decision remains **18/27 — RESERVE — NOT GREENLIT**. Rights/access and two-independent-sources-per-key-claim hard gates remain NOT MET; responsible naming remains conditional.
+- Research sprint is closed at the current public-access boundary. Do not repeat broad research; any future retrieval must target the exact outstanding records documented in the research closeout and greenlight reassessment.
+- No storyboard, image generation, recording, editing, production, publication, or PR merge is authorized. Script lock is not a production greenlight.
+- PR #9 is open for review on `episode/ep-002-planning`; its static-integrity check passed (run 47336221347). It has not been merged to `main`.
