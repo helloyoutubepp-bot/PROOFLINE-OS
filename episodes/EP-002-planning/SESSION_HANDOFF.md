@@ -327,3 +327,14 @@ Continue public-source retrieval without asking the user to download records; id
 - This is not a declaration that all original evidence gaps or legal/rights questions are resolved, and it does not authorize publication. Continue into original asset creation and storyboard QA without reopening broad research.
 - PR #9 remains open and unmerged. Latest static-integrity validation passed on current head (GitHub Actions run 47340634925).
 - **Exact next action:** generate original visual assets beginning with VIS-001–VIS-006, inspect them against the storyboard and prompts, record outputs/QA in the asset ledger, then continue through the remaining visual IDs. After still-image QA, prepare restrained animation prompts only for beats that benefit from motion.
+
+
+## 2026-12-04 — Storyboard rebuilt to Channel Bible sentence-level standard
+
+- Re-read `bible/CHANNEL_BIBLE.md` (including Sections 10, 10A, 11 and 12), `memory/visual/VISUAL_MEMORY.md`, and `workflow/HANDWRITTEN_ANNOTATIONS.md` before rebuilding.
+- Replaced the prior 36-beat storyboard with `visuals/STORYBOARD.md` v0.2: **164 Visual IDs**, one per narration sentence across all seven acts of locked Script v1.2.
+- Applied Proofline's paper-collage art direction, variable cream/newsprint/tan/manila stocks, halftone/cutout construction, restrained red/mustard signals, selective handwritten annotation, 16:9 composition and explicit source/evidence labels.
+- The canonical Visual Memory currently contains no decoded reference images; no reference-derived visual motifs are claimed.
+- Marked the former 36-prompt file as superseded and the EP002-O001–O036 placeholder ledger entries as requiring reconciliation. They are not generated or accepted assets.
+- Next: regenerate `VISUAL_PROMPTS.md` with one standalone prompt per VIS-001–VIS-164, then reconcile the asset ledger. Do not generate from the superseded prompts.
+- This storyboard rebuild does not change the locked script, case evaluation, rights status, or publication gates.
