@@ -149,3 +149,18 @@ The next research operator must obtain the enumerated records from PACER, RECAP,
 - Do not call the $33.2m money judgment or $81m restitution order collected.
 - Do not treat credit as permission or fair-use clearance.
 - No script or production before separate explicit greenlight; no PR/merge to main without separate explicit instruction.
+
+## Final research closeout — 2026-12-04 (expanded public-record pass)
+
+- Research phase status: **CLOSED AT THE CURRENT PUBLIC-ACCESS BOUNDARY**. The full bounded findings and limitations are saved in research/RESEARCH_CLOSEOUT.md; claim-level updates and cautions are in evidence/EVIDENCE_LEDGER.md.
+- Inspected a third-party-hosted copy of Rosales Criminal Dkt. 26: June 12, 2014 consent preliminary forfeiture/money judgment stipulating to $33.2m and subject-property forfeiture. It is not an authenticated official ECF download; official comparison is outstanding.
+- Inspected the searchable May 8, 2019 Hilti/White Doc. 253 opinion. It recounts the 2003 IFAR report and the Ossorio-to-David Herbert provenance shift, quotes the Rosales plea, records the $2m Green Pollock refund and 2011 closure, and clarifies claim-specific summary-judgment outcomes. It quotes the same plea event, so it is not independent corroboration of that plea.
+- Artnet's August 28, 2019 report records settlement/dismissal with prejudice of the tenth and final federal suit; terms were undisclosed. Treat as secondary reporting, not admission or verdict.
+- Docket correction: Docs. 59 and 61 are both listed as Jan. 31, 2017 sentencing transcripts; Doc. 62 is a notice concerning a Jan. 3 transcript, not itself the transcript.
+- Key distinctions: 60+ works / two galleries vs. 32 Knoedler sales; $33.2m consent money judgment/forfeiture vs. $81m restitution order vs. $8.3m De Sole loss vs. $24.9m civil RICO default judgment. No collection/payment evidence was verified.
+- The 2014 Qian/Bergantinos indictment remains allegations; do not say those defendants were convicted. Do not imply gallery personnel knowingly participated. Civil results are defendant- and claim-specific; settlements are not admissions.
+- Score remains 18/27. Rights hard gate fails; two-independent-sources hard gate fails/partial; legal/ethical naming conditional; title open. **EP-002 remains RESERVE — NOT GREENLIT.**
+- The next workflow gate is formal greenlight reassessment after exact-asset rights screening and stronger independent corroboration. No script, storyboard, production, packaging, publication, PR, or merge to main is authorized.
+
+## Exact next action
+Continue public-source retrieval without asking the user to download records; identify a limited set of exact visuals and assess each rights basis; strengthen independent corroboration for key claims; then present a formal greenlight-gate reassessment. Do not begin scriptwriting or production before a separate explicit greenlight.
