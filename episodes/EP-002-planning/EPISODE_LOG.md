@@ -230,3 +230,10 @@ Sources:
 - C002/C003/C005/C007 remain partial; original Orion, Carmean, IFAR, and De Sole docket exhibits not obtained. Final 14 Cr. 217 dispositions remain unverified.
 - Sprint closed at current public-access boundary. EP-002 remains 18/27 — RESERVE — NOT GREENLIT; rights and episode-wide independent-source gates remain unmet.
 - No scriptwriting or production authorized.
+
+
+## Scriptwriting authorized — 2026-12-04
+- User expressly granted access to scriptwriting. This authorizes a provisional script draft despite unresolved research/rights gates; it does not grant greenlight or production/publication approval.
+- Created `scripts/SCRIPT_DRAFT_v0.1.md` with a provisional narrative architecture, opening narration, claim-linked placeholders, editorial safeguards, and required-source checklist.
+- Script is not locked or approved for recording. Do not begin storyboard, image generation, recording, editing, or publication without their separate approvals and gate checks.
+- EP-002 remains 18/27 — RESERVE; independent-source gate and exact-asset rights/access gate remain NOT MET.
