@@ -101,3 +101,13 @@
 - The $33.2m forfeiture/money judgment and $81m restitution order are distinct. Do not describe either as funds actually recovered or paid. The restitution order's schedule of victims and amounts has not been inspected.
 - A 17-page copy of Doc. 26 is available from a third-party docket mirror; it is not a substitute for checking the official ECF copy. Attempts to open linked ECF documents for Docs. 26 and 43 and the restitution entry were inaccessible in this retrieval session.
 - Research priority is now precise: obtain Doc. 23, official Doc. 26, Doc. 33, Doc. 43, relevant sentencing transcript(s), and Doc. 67 with its victim schedule. Then cross-check exact admissions, sentence conditions, forfeiture scope, restitution beneficiaries, and any later payment/recovery records separately.
+
+
+### Supplemental research checkpoint — 2026-12-04 (second pass)
+- Re-opened the full De Sole / Howard summary-judgment opinion and the Rosales criminal docket mirror.
+- Identified Orion Analytical's actual cited exhibit: De Sole Dkt. 236, Ex. 292. The court's summary describes two purported Motherwell works, claimed dates 1953 and 1955, pigments reportedly unavailable until roughly ten years later, a shared acrylic polymer emulsion, and circular abrasions consistent with electric-sander use. The actual report and expert testimony remain uninspected.
+- Corrected EP002-C007: the previous wording implying no anachronistic pigments were found was inaccurate. The ledger now records the court's description and explicitly flags the draft-report limitation.
+- Added an important legal-status safeguard: the De Sole opinion resolves summary-judgment motions, draws inferences in favor of non-movants, and is not a final jury verdict finding that gallery leadership knowingly participated.
+- Located exact criminal docket entries: Doc. 23 plea transcript; Doc. 26 consent $33.2m forfeiture/money judgment; Doc. 33 final forfeiture order; Doc. 43 criminal judgment; Docs. 59/61 sentencing transcript entries and Doc. 62 separate Jan. 3 transcript; Doc. 67 July 5, 2017 $81m restitution order with victim schedule. Official ECF PDFs were inaccessible through the current retrieval route. Doc. 26 has a third-party mirror copy but is not yet compared with official ECF.
+- Clarified that the civil opinion reports default judgments against Rosales and Jose Carlos Bergantinos Diaz in the civil actions; this must not be confused with criminal dispositions.
+- Updated evidence ledger with precise citations, limitations, and retrieval queue. No case score or greenlight status changed.
