@@ -100,3 +100,7 @@ Read before write. Make focused changes. Preserve existing user-authored content
 ## Output standard
 
 Produce practical, production-ready deliverables in American English. Be concise in discussion but complete in artifacts. Clearly distinguish verified facts, inference, disputed claims, hypotheses, and unknowns.
+
+## Git branching and commits
+
+Before any repository write, read and follow [`core/GIT_WORKFLOW.md`](../../core/GIT_WORKFLOW.md). Never commit directly to `main`. Start OS changes from the latest verified `main` on a focused `feature/`, `fix/`, `docs/`, `refactor/`, `test/`, or `chore/` branch. Start episode production on `episode/ep-<NNN>-<slug>`. Use Conventional Commits, checkpoint meaningful milestones, inspect diffs, run `python3 tools/validate_repo.py`, and submit a PR to `main`. Do not merge a PR without explicit user approval. Keep episode work separate from OS changes and reconcile approved `main` updates into active episode branches without overwriting work.
