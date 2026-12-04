@@ -97,6 +97,19 @@ check("s14 — visual intelligence retrieval and qc" in scenarios, "Missing S14 
 check("s15 — handwritten annotation system" in scenarios, "Missing S15 handwritten annotation scenario.")
 check("behavioral scenarios s01–s20" in read("memory/PROJECT_STATE.md").lower(), "Project state has stale behavioral scenario coverage.")
 check("behavioral scenarios s01–s20" in scenarios, "Scenario validation record has stale scenario coverage.")
+for scenario in [
+    "s16 — claude usage allowance interruption",
+    "s17 — chatgpt conversation/context limit",
+    "s18 — unexpected session termination",
+    "s19 — cross-platform handoff",
+    "s20 — repository unavailable during recovery",
+]:
+    check(any(line.startswith("| " + scenario) for line in scenarios.splitlines()),
+          f"Scenario matrix row missing or outside table: {scenario}")
+readme = read("README.md")
+check("version-0.3.8-informational" in readme, "README version badge is stale.")
+check("This repository is at version **0.3.8**." in readme, "README current version is stale.")
+check(read("CHANGELOG.md").lstrip().startswith("# Changelog"), "Changelog heading must precede release entries.")
 check("s01–s14" not in read("memory/PROJECT_STATE.md").lower(), "Project state contains stale S01–S14-only coverage.")
 visual_memory = read("memory/visual/VISUAL_MEMORY.md").lower()
 for phrase in ["visual technique library", "storytelling technique library", "composition recipe library", "visual quality benchmarks", "learning status register", "handwritten arrows", "translucent highlights"]:
