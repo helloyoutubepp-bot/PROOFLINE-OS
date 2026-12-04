@@ -90,3 +90,12 @@ Repository: `helloyoutubepp-bot/PROOFLINE-OS`, default branch `main`. Repository
 - Independent-source gate: **NOT MET**; legal/naming gate conditional; no title approved.
 - EP-002 remains **RESERVE — NOT GREENLIT**. No script, storyboard, production, publication, PR merge, or merge to main authorized.
 - Next: targeted retrieval and independent corroboration for the provenance/IFAR storyline, followed by a separate greenlight reassessment.
+
+
+### EP-002 user-approved visual policy update — 2026-12-04
+- The user approved considering actual artwork reproductions as well as original explanatory illustrations.
+- Actual artwork images require exact-file review and a documented basis (written permission/license, verified public-domain status, or item-specific fair-use analysis). Check copyright in the artwork and the photograph/reproduction separately.
+- Original illustrations must be labelled when a viewer could mistake them for the actual artwork or authentic evidence. Preserve unaltered source images; keep analytical overlays separate.
+- Credit is not permission. No specific image has been cleared; EP-002 rights/access gate remains NOT MET and the case remains RESERVE — NOT GREENLIT.
+- This is a visual-policy approval only, not a production greenlight. No script, storyboard, image generation, edit, publication, PR, or merge to main is authorized.
+- Next: itemize exact candidate artwork images and rights records, while continuing claim-level independent-source retrieval/corroboration.
