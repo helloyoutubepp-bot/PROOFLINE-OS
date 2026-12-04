@@ -326,4 +326,4 @@ Sources:
 - Case decision remains **18/27 — RESERVE — NOT GREENLIT**. Rights/access and two-independent-sources-per-key-claim hard gates remain NOT MET; responsible naming remains conditional.
 - Research sprint is closed at the current public-access boundary. Do not repeat broad research; any future retrieval must target the exact outstanding records documented in the research closeout and greenlight reassessment.
 - No storyboard, image generation, recording, editing, production, publication, or PR merge is authorized. Script lock is not a production greenlight.
-- PR #9 is open for review on `episode/ep-002-planning`; its static-integrity check passed (run 47336221347). It has not been merged to `main`.
+- PR #9 is open for review on `episode/ep-002-planning`; its latest static-integrity check passed (run 47339078820). It has not been merged to `main`.
