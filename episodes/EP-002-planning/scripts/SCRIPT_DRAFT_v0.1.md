@@ -1,5 +1,6 @@
-# EP-002 — Script Draft v0.1
+# EP-002 — Script Draft v0.2
 ## Working title: The Knoedler Gallery Forgery Scandal
+
 **Status:** PROVISIONAL SCRIPT — DEVELOPMENT DRAFT  
 **Stage:** Scriptwriting authorized by user on 2026-12-04  
 **Research status:** Sprint closed at current public-access boundary; episode remains RESERVE (18/27)  
@@ -12,29 +13,37 @@
 
 ## Editorial status and use restrictions
 
-This is a genuine scriptwriting start, not a greenlight or production authorization. The user has expressly authorized scriptwriting despite the unresolved case-selection gates.
+This revision develops the narrative while preserving the evidence limits. It is not a case greenlight, script lock, or production authorization.
 
-The draft uses only narrow, attributable facts currently supported by the evidence ledger and research closeout. It does not claim that Proofline inspected inaccessible primary exhibits. Allegations, testimony, judicial summaries and procedural facts are identified as such. Bracketed production/research notes are not narration.
+The script distinguishes:
+- the 32 paintings described in the Knoedler civil record from the broader 60-plus-work, two-gallery federal prosecution;
+- allegations in complaints and indictments from guilty pleas, testimony, court summaries, judgments, settlements, and default proceedings;
+- a court's description of an exhibit from Proofline's direct inspection of that exhibit;
+- money judgments, forfeiture, restitution, civil damages, and money actually collected.
 
-**Do not record, storyboard, generate episode artwork, edit, or publish this draft yet.** It remains subject to further fact-checking and asset-specific rights review.
+No inaccessible primary document is represented as inspected. No dialogue, private thoughts, composite conversations, or invented document text is used. Bracketed notes are not narration.
+
+**Do not record, storyboard, generate episode artwork, edit, or publish this draft.** Each stage requires separate authorization and applicable gate checks.
 
 ## Story premise
 
-A respected New York gallery with a history stretching back roughly 165 years closed in 2011. The closure came amid a widening dispute over paintings attributed to major Abstract Expressionist artists. The documentary investigates how a group of paintings supplied through Glafira Rosales entered the gallery's sales history, how authenticity questions surfaced, what the court record actually established, and what remains uncertain.
+Knoedler was one of New York's oldest art galleries. It announced that it would close effective November 30, 2011, after roughly 165 years in business. By then, questions about paintings attributed to major Abstract Expressionist artists had become the subject of civil litigation and a federal criminal investigation.
 
-The story must not reduce the case to a simplistic “one dealer fooled everyone” narrative. The record contains distinct proceedings, different groups of paintings, expert evidence with limitations, civil settlements, criminal charges, and unresolved questions about individual knowledge.
+The story is not simply that paintings were fake. It is about the chain of trust around them: the histories offered to explain where they came from, the documents that appeared to support those histories, the scientific examination later described in court, and the limits of what the legal record proves about individual knowledge.
 
-## Provisional narrative architecture
+The central dramatic question is: **When a painting's history is doing as much work as the painting itself, what happens when that history is challenged?**
 
-1. **The closing door** — Knoedler's November 30, 2011 closure; the question the closure did not answer.
-2. **The paintings and the paper trail** — introduce the 32 Rosales-supplied works in the Knoedler civil record; distinguish them from the broader 60-plus-work, two-gallery criminal scheme.
-3. **The story behind the provenance** — introduce the “Mr. X” narrative only through attributed court/prosecution accounts; hold details until original correspondence and plea records are obtained.
-4. **The first cracks** — the Motherwell authenticity challenge and Orion examination; clearly distinguish a draft report summarized by a court from the report itself.
-5. **The evidence becomes contested** — Martin's later testimony about the Carmean fax, attributed to testimony as reported; no assertion that Proofline inspected the fax.
-6. **The legal record** — Rosales's plea, the 2014 indictment of Qian and the Bergantinos brothers as allegations, civil litigation outcomes, and distinct financial orders.
-7. **What the record can and cannot say** — closure, aftermath, unresolved final dispositions and collection/payment questions; finish with what is established, disputed and unknown.
+## Narrative spine
 
-This architecture is provisional. It must change if primary records materially alter chronology, causation, responsibility or the strongest narrative turn.
+1. **The closing door:** begin with the gallery's 2011 closure, then reveal that the deeper story is about provenance and the evidence attached to a work of art.
+2. **Two different counts:** establish the 32 Knoedler sales in the civil record and distinguish them from the broader federal case involving more than 60 works and two galleries.
+3. **The origin story:** explain provenance and introduce the “Mr. X” account as a narrative appearing in civil and prosecutorial records, without treating every detail as independently proved.
+4. **The technical challenge:** introduce two purported Motherwell works and the Orion examination only to the extent described in the court opinion. Hold technical conclusions pending the original report and full testimony.
+5. **The contested document:** explain the reported testimony about the Carmean fax, making clear that Proofline has not inspected the fax and that the testimony is not an adjudicated finding of tampering.
+6. **What the proceedings establish:** distinguish Rosales's guilty plea, the 2014 indictment allegations, civil defaults and settlements, and the separate financial orders.
+7. **The boundary of certainty:** close by showing which facts are established, which remain disputed or dependent on inaccessible records, and which questions cannot responsibly be answered yet.
+
+The order is provisional. If original records change the chronology or the strength of a beat, the script must change with them.
 
 ---
 
@@ -48,160 +57,258 @@ On November 30, 2011, a New York art gallery announced that it was closing.
 
 Knoedler had been in business for roughly 165 years.
 
-The announcement ended the gallery's long history. But it did not, by itself, explain the questions that had gathered around paintings the gallery had sold.
+That announcement marked the end of one of the city's long-running art institutions. But it did not settle the questions that had gathered around paintings the gallery had sold.
 
-Those questions reached beyond the reputation of a single painting.
+Those questions were about more than whether a painting looked like the work of a famous artist.
 
-They reached into the records that accompany art: who owned a work before it arrived, how it moved from one person to another, and what evidence supports the name written beside it.
+They were about the history attached to it.
 
-Because in the art market, a painting is not sold on appearance alone.
+Who had owned it? Where had it been kept? How had it moved from one person to another? And what records could prove any of that?
 
-Its history matters.
+In the art market, that history has a name: provenance.
 
-And in the Knoedler case, that history would become one of the central things examined in court.
+A convincing provenance can help establish a work's identity and value. But a story about a painting's past is only as reliable as the evidence behind it.
+
+In the Knoedler cases, that evidence would become a central battleground.
 
 [EDITORIAL NOTE — C004]
-The closure date and roughly 165-year history are the narrowly verified claim. Do not imply the gallery closed because of a specific person's conduct unless a separate, sourced causal claim is established. The closure is the opening doorway, not proof of guilt.
+The date and roughly 165-year history are independently supported for this narrow wording. Do not say the gallery closed because of the alleged fraud, or imply the closure itself proves anyone's knowledge or responsibility.
 
 **NARRATION**
 
-The civil record describes a group of 32 paintings supplied to Knoedler by a dealer named Glafira Rosales.
+The civil record describes 32 paintings supplied to Knoedler by dealer Glafira Rosales and sold by the gallery between 1994 and 2008.
 
-They were sold between 1994 and 2008, and represented as works by major artists.
+They were represented as works by major artists.
 
-That number matters.
+That figure is important, but it is easy to confuse with a larger number in the federal criminal case.
 
-It is not the total number in the broader criminal case. Federal prosecutors described a larger scheme involving more than 60 works sold to two New York galleries.
+Federal prosecutors described a scheme involving more than 60 works and two New York galleries.
 
 Thirty-two paintings in the Knoedler civil record.
 
-More than sixty in the broader prosecution account.
+More than sixty works in the broader prosecution.
 
-Two different scopes. Two different records.
+Those are not competing counts of the same group. They describe different scopes.
 
-And keeping them separate is essential to understanding what happened.
+And the distinction matters, because a documentary about evidence has to get the boundaries of its evidence right.
 
 [EDITORIAL NOTE — C001 / C002]
-C002 remains partial at the independent-source level. Narration attributes the 32 figure to the civil record. C001's broader 60-plus/two-gallery scope must be attributed to prosecutors and the plea record; do not imply every work passed through Knoedler. Verify the exact artist list and dates against the underlying filings before locking this paragraph.
+C002 remains partial at the independent-source level. Keep the 32 figure attributed to the civil record. Keep the 60-plus/two-gallery figure attributed to prosecutors and the relevant plea record. Do not imply all works in the broader scheme passed through Knoedler. Verify the exact work list and date language against the underlying filings before script lock.
+
+**NARRATION — TRANSITION**
+
+To understand why these paintings became so difficult to authenticate, we have to look at the story that was told about where they came from.
+
+Not just the signatures on the canvases.
+
+The history behind them.
 
 ## ACT 2 — A STORY OF ORIGIN
 
-**NARRATION — DEVELOPMENT PLACEHOLDER**
+**NARRATION**
 
-A painting's provenance is its documented ownership history.
+Provenance is supposed to be a trail.
 
-For the works at the center of this case, that history became a major point of dispute.
+A sequence of owners, transfers, records, and other evidence that connects a work in front of you to its earlier life.
 
-Civil court records recount a story involving an unnamed private collector, referred to as “Mr. X.” Prosecutors later alleged that false provenance narratives had been used to support the paintings' supposed origins.
+Sometimes that trail is incomplete. Sometimes it depends on documents that must themselves be checked. And sometimes the most important question is not whether a document exists, but whether the events it describes actually happened.
 
-But those are not interchangeable sources.
+In the Knoedler litigation, court records recount an account involving an unnamed private collector referred to as “Mr. X.”
 
-A civil complaint tells us what plaintiffs alleged. An indictment tells us what prosecutors charged. A guilty plea establishes what the defendant admitted to in that proceeding. And a court's later summary is not the same thing as independently inspecting every letter, invoice or provenance document it discusses.
+The civil record and later federal charging documents describe versions of a provenance story used to explain how paintings attributed to well-known artists had entered the market.
+
+But a court complaint, an indictment, and a guilty plea do not have the same evidentiary meaning.
+
+A complaint contains allegations by plaintiffs. An indictment contains allegations by prosecutors. A guilty plea establishes what a defendant admits in that proceeding. And a court opinion may summarize evidence without reproducing every underlying document.
+
+That distinction is not a technicality. It is the difference between telling the story that was alleged and telling the story the evidence can actually support.
 
 [EDITORIAL NOTE — C003]
-Do not expand the “Mr. X” story into a scene or quote without original provenance forms, correspondence, plea transcript and relevant testimony. No invented dialogue, private thoughts, or composite conversations. Replace this placeholder only after the underlying documents are acquired and each detail is claim-mapped.
+The “Mr. X” narrative is only partially established at the claim level. Do not dramatize the collector, invent meetings or correspondence, or state every provenance detail as fact. Obtain original provenance forms, correspondence, invoices, plea transcript and relevant testimony. For each detail, identify whether it is an allegation, admission, testimony, judicial finding, or unresolved assertion.
+
+**NARRATION — DEVELOPMENT HOLD**
+
+The next section should reconstruct the provenance chain only after the original records have been acquired and compared. Until then, do not narrate a detailed sequence of owners, handoffs, or private conversations.
+
+[RESEARCH HOLD — C003]
+Do not fill this section from repeated summaries of the same complaint or indictment. Build a dated chronology from original records, identify who created each document, and test whether supposedly independent accounts share the same source.
 
 ## ACT 3 — WHEN AUTHENTICITY WAS TESTED
 
-**NARRATION — DEVELOPMENT PLACEHOLDER**
+**NARRATION**
 
-One of the most important technical questions concerned two paintings attributed to Robert Motherwell.
+The provenance story was not the only part of the paintings that came under scrutiny.
 
-A later federal court opinion describes testing by Orion Analytical and summarizes an October 2008 draft report. The opinion recounts material observations that raised serious questions about the paintings' claimed dates.
+Two works attributed to Robert Motherwell became the focus of forensic examination.
 
-That is what the court's summary says.
+A later federal court opinion describes testing by Orion Analytical and summarizes an October 2008 draft report. According to that judicial summary, the examination raised questions about whether the materials and physical characteristics were consistent with the dates attributed to the works.
 
-The original report, its complete laboratory records, and the full testimony surrounding the examination are not yet in Proofline's reviewed source set.
+That is the limit of what this script can responsibly say at this stage.
 
-So the distinction matters: we can describe what the court said the draft report contained. We cannot say that we independently examined the report or reproduce technical conclusions beyond the record we have actually reviewed.
+The original Orion report, its complete laboratory records, and the full testimony surrounding the examination are not in Proofline's reviewed source set.
+
+So we are not going to turn a court's summary of a draft report into a claim that we independently inspected the science.
+
+The distinction matters because forensic evidence is not just a dramatic reveal. It is a method, a sample, a record of handling, an interpretation, and an expert who can be questioned about each step.
 
 [EDITORIAL NOTE — C005 / C007]
-The original Orion Ex. 292, all versions, lab notes, sample records, chain-of-custody records and full Martin testimony remain unavailable. Avoid technical specifics (pigment chronology, polymer, abrasion marks) in final narration until the original report and expert testimony are inspected. Do not turn a draft into a final report.
+The original Orion Ex. 292, all report versions, lab notes, sample records, chain-of-custody records and complete Martin testimony/cross-examination remain unavailable. Do not narrate specific pigments, polymer chemistry, abrasion patterns, or other technical findings as independently verified. Do not describe a draft as a final report.
+
+**NARRATION — TRANSITION**
+
+But a scientific report does not enter a courtroom on its own.
+
+It arrives through people: the experts who conduct the work, the lawyers who question it, and the witnesses who explain what happened around it.
+
+And that brings us to a document whose story would later be told under oath.
 
 ## ACT 4 — THE TESTIMONY ABOUT THE FAX
 
-**NARRATION — DEVELOPMENT PLACEHOLDER**
+**NARRATION**
 
-Years later, forensic conservator James Martin testified about a fax he said he received from E.A. Carmean in January 2009.
+Years after the examination, forensic conservator James Martin testified about a fax he said he received from E.A. Carmean in January 2009.
 
-Contemporary reporting on the trial described Martin's account of the document and his testimony that he refused requests to remove key observations from the draft.
+Contemporary reporting on the trial described Martin's account that the fax contained proposed changes to the Orion draft report, including requests to remove observations that raised concerns about the paintings.
 
-That account is significant. But the distinction is just as significant: this is a report of testimony about a fax, not Proofline's direct examination of the fax itself.
+The same reporting described Martin's testimony that he refused those requests.
+
+That is a significant account. But it is still an account of testimony.
+
+Proofline has not directly inspected the fax, the complete report versions, or the full testimony and cross-examination. Other reporting from the trial indicates that accounts surrounding the exchange were not identical.
+
+So this documentary cannot present the fax as a document we have examined, or the reported exchange as a judicial finding that someone altered scientific evidence.
+
+The question is not whether the story sounds suspicious.
+
+The question is what the original document and the complete testimony actually show.
 
 [EDITORIAL NOTE — C007]
-Keep every statement attributed to Martin's testimony as reported by The Art Newspaper. Obtain the fax, complete testimony and cross-examination before deciding whether this beat is central, disputed, or should be removed.
+Attribute every statement to Martin's testimony as reported by The Art Newspaper. Obtain the original Jan. 25, 2009 fax, surrounding correspondence, full Martin and Carmean testimony/depositions, and cross-examination. Map the differing accounts before deciding how much of this beat survives. No conclusion of report tampering is established by the current reviewed sources.
 
 ## ACT 5 — WHAT THE COURTS ESTABLISHED
 
-**NARRATION — DEVELOPMENT PLACEHOLDER**
+**NARRATION**
+
+The legal record developed across more than one proceeding.
 
 On September 16, 2013, Glafira Rosales pleaded guilty in federal court to all nine counts of the superseding indictment.
 
 That is a procedural fact recorded in the criminal docket.
 
-It does not mean every claim made in every related civil case was automatically established. Nor does it mean that every person named in later charging documents was convicted.
+It is important. But it does not automatically establish every allegation made in every related civil case, and it does not establish the guilt of every person named in a separate indictment.
 
-In April 2014, federal prosecutors announced charges against Pei-Shen Qian and the Bergantinos brothers. The indictment is a charging document. Its allegations must remain allegations unless a final court disposition establishes otherwise.
+In April 2014, federal prosecutors announced charges against Pei-Shen Qian and the Bergantinos brothers.
 
-The financial orders also need to be kept separate.
+The indictment is a charging document. It records what prosecutors alleged. Without verified final dispositions, this documentary must not describe those defendants as convicted.
 
-The Rosales docket records a $33.2 million money judgment in a forfeiture proceeding. A later order imposed $81 million in restitution. Those are distinct legal obligations. The records reviewed so far do not establish how much was ultimately collected or distributed.
+The civil cases followed their own paths. Some claims ended in settlements. Other claims proceeded through default and damages rulings. A settlement is not automatically an admission. A civil default judgment is not a criminal conviction, and a ruling against a defaulting defendant does not establish the knowledge of a different defendant who settled.
+
+The money figures also belong to separate legal categories.
+
+The Rosales criminal docket records a $33.2 million money judgment in a forfeiture proceeding. A later order imposed $81 million in restitution.
+
+Those are distinct court-ordered obligations.
+
+They are not proof that the same amount of money was recovered, paid, or distributed to victims.
 
 [EDITORIAL NOTE — C001 / C006 / C008]
-Use exact counts and legal descriptions only as written in the docket/indictment. Do not state that Qian or either Bergantinos defendant was convicted. Do not conflate the $33.2m money judgment, forfeiture, $81m restitution, civil damages, or money actually recovered.
+Use exact legal wording from the docket. C001 supports the narrow plea event/all-nine-count statement; do not quote or expand the allocution. C006 supports the 2014 charging event only. C008 supports separate obligations, not collection. Do not conflate forfeiture, restitution, civil damages, settlement amounts, or recovered funds.
+
+**NARRATION — DEVELOPMENT HOLD**
+
+The court record also contains a separate civil damages judgment arising from one buyer's loss. That proceeding must be explained on its own terms, with the default posture, the parties covered, and the difference between damages awarded and money collected made explicit.
+
+[RESEARCH HOLD — NEW CLAIM REQUIRED]
+Before adding the De Sole civil damages figure to narration, create a new claim ID and map the full Report and Recommendation, adopting order, cited exhibits, procedural posture, and any collection record. Do not merge that judgment with Rosales's criminal forfeiture or restitution orders.
 
 ## ACT 6 — THE AFTERMATH, AND THE LIMITS OF THE RECORD
 
-**NARRATION — DEVELOPMENT PLACEHOLDER**
+**NARRATION**
 
-Rosales was eventually sentenced to time served, with supervised-release terms recorded in the criminal judgment.
+Rosales was sentenced to time served, with supervised-release terms recorded in the criminal docket.
 
-But the legal aftermath did not produce one simple answer to every question raised by the paintings.
+That is one part of the legal aftermath.
 
-Different buyers brought different cases. Some civil actions ended in settlements. Some defendants were subject to default proceedings. A settlement is not automatically an admission of liability, and a court's procedural ruling does not answer every question about what each person knew.
+It is not the end of every question raised by the paintings.
+
+The proceedings involved different buyers, different defendants, different claims, and different standards of proof. Some matters settled. Some ended in default judgments. Some allegations were never tested in a trial against the parties who settled.
+
+And the records reviewed for this draft do not answer every question about the final disposition of the separate 2014 criminal case or the amount of money ultimately collected and distributed.
+
+What can be said with confidence is narrower than the full story sometimes told about the scandal.
+
+Knoedler announced its closure in 2011 after roughly 165 years in business.
+
+Rosales pleaded guilty to nine federal counts.
+
+The 2014 indictment set out allegations against other defendants, but an indictment is not a conviction.
+
+A federal court opinion summarized a draft forensic report, but the original report and complete laboratory record have not yet been inspected by Proofline.
+
+And testimony about a fax remains testimony about a document that this production has not yet examined.
 
 The record is substantial.
 
 It is also uneven.
 
-Some facts are established by pleas and court orders. Some claims come from allegations. Some technical evidence is known to us through a court's summary of an exhibit we have not yet obtained. And some questions—including the final dispositions of every defendant in the separate 2014 prosecution and the amount of money ultimately recovered—remain unresolved in the materials reviewed for this draft.
+The responsible story is not the one that removes every uncertainty. It is the one that shows the audience where the evidence is strong, where accounts conflict, and where the record stops.
 
-The responsible story is not the one that sounds most certain.
+**NARRATION — CLOSING OPTION, NOT LOCKED**
 
-It is the one that shows exactly where the evidence is strong, where it is contested, and where the record stops.
+A painting can carry a signature. It can carry a price. It can carry a story about the people who owned it before.
 
-[EDITORIAL NOTE — C009 and close]
-The sentence outcome is verified narrowly through the docket index and contemporary reporting; signed judgment PDF and transcript remain uninspected. Civil settlement/default details require claim-specific source review before final narration. Verify final criminal dispositions and recovery records before the closing section is locked.
+But none of those things, by itself, proves that the story is true.
+
+In the end, the question was not only what these paintings looked like.
+
+It was what could be proven about them.
+
+[EDITORIAL NOTE — C004 / C009 / C003 / C005 / C006 / C007]
+C009 supports the narrow sentence outcome, but the signed judgment and transcript remain uninspected. C004 supports only the closure date/history, not motive. The final paragraphs are thematic narration, not a factual finding. Do not imply all provenance questions or every defendant's knowledge were resolved.
 
 ---
 
 ## Script fact-check map
 
-| Script section | Claim IDs | Current status | Script treatment |
+| Script section | Claim IDs | Current status | Permitted treatment |
 |---|---|---|---|
-| Closing date/history | C004 | VERIFIED — narrow | Narrate directly; do not infer motive |
-| 32 Knoedler works | C002 | PARTIAL | Attribute to civil record; verify exact underlying list |
+| Closing date/history | C004 | VERIFIED — narrow | Narrate directly; no motive inference |
+| 32 Knoedler paintings | C002 | PARTIAL | Attribute to civil record; verify underlying list |
 | 60+ works / two galleries | C001 | VERIFIED — narrow procedural context | Attribute broader scope to prosecutors/plea record; distinguish from 32 |
-| Mr. X / provenance | C003 | PARTIAL / claim-specific | Placeholder; no detailed scene yet |
-| Orion / two Motherwells | C005 | PARTIAL | Attribute to court summary; no technical detail yet |
-| Carmean fax / Martin testimony | C007 | PARTIAL | Attribute to Martin testimony as reported |
-| Rosales plea | C001 | VERIFIED — narrow | Plea date and nine counts only |
-| Qian / Bergantinos indictment | C006 | VERIFIED — charges only | Allegations only; no guilt/conviction claim |
-| $33.2m / $81m | C008 | VERIFIED — separate orders | Do not imply collection/payment |
-| Rosales sentence | C009 | VERIFIED — narrow | Time served and supervised release; avoid unsourced reasoning |
+| Mr. X / provenance | C003 | PARTIAL / claim-specific | Explain provenance generally; detailed chronology held |
+| Orion / two Motherwells | C005 | PARTIAL | Attribute to court summary; no unverified technical detail |
+| Carmean fax / Martin testimony | C007 | PARTIAL | Attribute to reported testimony; note missing original and differing accounts |
+| Rosales plea | C001 | VERIFIED — narrow procedural fact | Plea date and nine counts only |
+| Qian / Bergantinos indictment | C006 | VERIFIED — charging event only | Allegations only; no guilt/conviction claim |
+| $33.2m / $81m | C008 | VERIFIED — separate obligations | Do not imply collection/payment |
+| Rosales sentence | C009 | VERIFIED — narrow procedural outcome | Time served and supervised release; no unsourced reasoning |
+| De Sole civil damages | New claim ID required | Not yet in current claim matrix | Research hold; do not narrate amount yet |
 
-## Required research before script lock
+## Narrative and evidence gaps that remain open
 
-1. Obtain and inspect Rosales Criminal Dkt. 23 plea transcript and Dkt. 43 signed judgment.
-2. Obtain Dkt. 67 signed restitution order and victim schedule; identify whether any collection/distribution records are accessible.
-3. Obtain Orion Ex. 292 in full, all versions, lab notes, sample records and chain-of-custody documentation; inspect Martin's full testimony and cross-examination.
-4. Obtain the January 25, 2009 Carmean fax and the full correspondence around it; inspect Carmean's testimony/deposition and cross-examination.
-5. Obtain IFAR Ex. 140 and the underlying research file before using detailed Green Pollock findings.
-6. Obtain De Sole Dkt. 236 Ex. 53, Rule 56.1 statements/admissions, D.I. 177 exhibits and original provenance correspondence.
-7. Verify final dispositions for Qian and both Bergantinos defendants in the 2014 prosecution.
-8. Recheck all civil settlement/default language against docket orders and available agreements; do not imply admissions.
-9. Reassess every material narration sentence against the two-independent-source rule. Where it cannot be met, narrow, attribute, label as disputed, or remove the claim.
+1. Build a source-backed provenance chronology from original forms, correspondence, invoices, and testimony. Identify the author and source chain for each document.
+2. Obtain and inspect Rosales Criminal Dkt. 23 plea transcript and Dkt. 43 signed judgment before expanding beyond the narrow plea and sentence wording.
+3. Obtain Dkt. 67 signed restitution order and victim schedule; separately seek collection/distribution records.
+4. Obtain Orion Ex. 292 in full, every report version, lab notes, sample records and chain-of-custody documentation; inspect Martin's full testimony and cross-examination.
+5. Obtain the January 25, 2009 Carmean fax and surrounding correspondence; inspect Carmean's testimony/deposition and cross-examination. Reconcile differing accounts without presuming misconduct.
+6. Obtain the full IFAR Green Pollock report and underlying research file before using detailed provenance or technical claims.
+7. Obtain De Sole D.I. 177 exhibits and Dkt. 236 materials, including the source documents cited in the court opinions.
+8. Verify final dispositions for Qian and both Bergantinos defendants in the 2014 prosecution.
+9. Create a separate claim ID for the De Sole civil damages judgment and map the R&R, adopting order, cited exhibits, default posture, and collection status.
+10. Reassess every material narration sentence against the two-independent-source rule. Where it cannot be met, narrow, attribute, label as disputed, or remove it.
+
+## Editorial safeguards
+
+- No invented dialogue, private thoughts, composite conversations, or reconstructed quotations.
+- No claim that Proofline inspected a source document unless the exact document was actually reviewed.
+- No technical forensic detail beyond the source actually inspected.
+- No conflation of the 32 Knoedler sales with the broader 60-plus-work/two-gallery prosecution.
+- No inference that gallery personnel knowingly participated absent appropriately supported and legally precise evidence.
+- No conversion of an indictment, civil complaint, settlement, default judgment, or judicial summary into a criminal conviction or jury finding.
+- No implication that a financial order was collected or distributed without accounting evidence.
+- No third-party image or footage is cleared by this script. Credits alone are not permission.
 
 ## Revision log
 
-- **v0.1 — 2026-12-04:** First provisional narrative draft after the user expressly authorized scriptwriting. Uses narrow verified claims and explicit attribution; leaves unresolved factual sequences as placeholders. Not approved for recording or production.
+- **v0.1 — 2026-12-04:** First provisional narrative draft after express scriptwriting authorization.
+- **v0.2 — 2026-12-04:** Strengthened the narrative spine, clarified provenance as the central dramatic question, improved transitions and closing language, separated legal outcomes, and explicitly held unsupported provenance/forensic/civil-damages beats pending original records. No research or rights gate was waived.
