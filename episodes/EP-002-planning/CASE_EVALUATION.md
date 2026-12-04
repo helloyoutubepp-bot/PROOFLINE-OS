@@ -62,3 +62,26 @@ A provenance mystery: a secretive collection story, a chain of representations a
 
 ## Decision
 **RESERVE — NOT GREENLIT.** The case is selected by the user, but the provisional score is 18/27 and the defensible rights/access plan and other hard gates remain incomplete. Research may proceed to test feasibility and close the gaps; no script, production, or publication is authorized by this record. A separate explicit user greenlight is required after hard-gate review.
+
+
+## Research closeout decision — 2026-12-04
+
+**Decision: RESERVE — NOT GREENLIT.** The current research review is closed at the current-access boundary, but the case does not pass the hard gates. This is not a production authorization.
+
+### Updated gate results
+- **Proof spine:** Strong court-record spine identified, but exact primary records and claim-by-claim independent corroboration remain incomplete. No score increase.
+- **Novelty:** A provenance/authentication/documentary-trail angle remains possible, but a systematic comparison against existing coverage has not established a sufficiently distinct final treatment. No score increase.
+- **Rights and access:** 0/3 remains. No exact third-party image or archival asset has final clearance; asset rows remain candidate classes. Credits alone do not pass the rights gate.
+- **Ethical / legal resolution:** Conditional. The 2016 civil damages report applies default findings to Rosales and Diaz; claims against Freedman, Knoedler, 8-31 Holdings and Hammer settled; Jaime Andrade received summary judgment. No jury verdict adjudicated the central knowledge allegations against the settled gallery defendants. Naming must remain tightly attributed.
+- **Title specificity:** No title approved; any title must be checked against verified claims and legal review.
+- **Verifiable aftermath:** Civil and criminal outcomes are mapped but official criminal orders/transcripts and payment/recovery records remain outstanding.
+- **Solo feasibility:** Still feasible only if the episode relies on a disciplined original-graphics strategy and primary-source retrieval is completed; rights and technical research burden remains substantial.
+
+### Hard-gate result
+- Two genuinely independent sources per key claim: **NOT MET**.
+- Exact provenance chain and individual knowledge chronology: **NOT MET**.
+- Official primary criminal docket records and underlying civil exhibits/testimony: **PARTIAL / OPEN**.
+- Item-specific rights/permission/fair-use analysis for all planned third-party assets: **NOT MET**.
+- Responsible naming: **CONDITIONAL**; do not imply knowing participation by settled gallery defendants or staff.
+
+The case-selection approval remains in force, and the EP-002-specific attribution/rights policy remains in force. Neither is a production greenlight. No script, storyboard, production, publication, PR, or merge is authorized by this closeout.
