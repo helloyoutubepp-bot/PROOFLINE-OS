@@ -85,8 +85,8 @@ Repository: `helloyoutubepp-bot/PROOFLINE-OS`, default branch `main`. Repository
 
 ### EP-002 final greenlight reassessment — 2026-12-04
 - Full decision and source audit: `episodes/EP-002-planning/research/GREENLIGHT_REASSESSMENT.md`.
-- Score: **22/27** after documenting an original-only visual strategy (rights/access 2/3). Hard gates override score.
-- Rights/access: **PASS WITH STRICT ORIGINAL-ONLY SCOPE**. Third-party art reproductions, archival photos, courtroom sketches, museum images, news/broadcast footage, and unlicensed music are excluded unless reviewed and approved individually.
+- Current verified score: **18/27**. A 22/27 score is only a conditional scenario if the user adopts the original-only visual strategy and the exact original asset plan is itemized. Hard gates override score.
+- Rights/access: **NOT MET**. The original-only strategy is a viable proposed fallback, but it has not been adopted and itemized. Third-party art reproductions, archival photos, courtroom sketches, museum images, news/broadcast footage, and unlicensed music remain excluded unless reviewed and approved individually.
 - Independent-source gate: **NOT MET**; legal/naming gate conditional; no title approved.
 - EP-002 remains **RESERVE — NOT GREENLIT**. No script, storyboard, production, publication, PR merge, or merge to main authorized.
 - Next: targeted retrieval and independent corroboration for the provenance/IFAR storyline, followed by a separate greenlight reassessment.
