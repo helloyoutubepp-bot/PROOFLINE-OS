@@ -168,8 +168,8 @@ Continue public-source retrieval without asking the user to download records; id
 
 ## Final greenlight reassessment checkpoint — 2026-12-04
 - Added `research/GREENLIGHT_REASSESSMENT.md` with updated weighted score, claim-level source audit, hard-gate decisions, and an original-only visual rights strategy.
-- Current weighted score: **22/27**. Rights/access score improved to 2/3 because a workable original-only plan is documented; no third-party assets have been cleared.
-- Rights gate: **PASS WITH STRICT ORIGINAL-ONLY SCOPE**. Use original Proofline diagrams, timelines, explanatory illustrations, authored source cards, and original present-day footage. Exclude third-party artwork reproductions, photographs, courtroom sketches, museum imagery, news/broadcast footage, and unlicensed music unless a new exact-asset rights review is completed.
+- Current verified weighted score remains **18/27**. A 22/27 score is only a conditional scenario if the user adopts the original-only strategy and the exact original asset plan is itemized; no third-party assets have been cleared.
+- Rights gate: **NOT MET**. The original-only visual strategy is a viable proposed fallback, but has not been adopted and itemized. Exclude third-party artwork reproductions, photographs, courtroom sketches, museum imagery, news/broadcast footage, and unlicensed music unless a new exact-asset rights review is completed.
 - Independent-source gate: **NOT MET**. Some key claims remain dependent on a single underlying report, court synthesis, prosecution announcement, or repeated coverage of the same testimony. Exact provenance and individual knowledge chronology remain incomplete.
 - Responsible naming remains conditional. Rosales's plea may be stated; no inference of knowing participation by settled gallery defendants/staff.
 - Decision: **RESERVE — NOT GREENLIT**. No script, storyboard, production, publication, PR merge, or merge to main.
