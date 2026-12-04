@@ -213,3 +213,11 @@ Sources:
 - No third-party artwork, photo, sketch, museum image, news footage or court-exhibit image is cleared. A007 needs Elizabeth Williams permission or legally reviewed narrow fair use; A015 remains candidate only; A016 is excluded as historical evidence.
 - Rights gate remains NOT MET; current score remains 18/27; episode remains RESERVE — NOT GREENLIT.
 - Next phase: claim-level independent corroboration and primary-record retrieval, tracked in `research/NEXT_RESEARCH_SPRINT.md`. No script or production authorized.
+
+
+## Next-phase corroboration progress — 2026-12-04
+- Created `research/CLAIM_CORROBORATION_MATRIX.md` and `research/NEXT_RESEARCH_SPRINT.md`.
+- C004 now has distinct contemporary and institutional sources for the narrow wording: Knoedler announced closure effective Nov. 30, 2011, ending roughly 165 years in business. Sources include Observer's Dec. 5, 2011 report reproducing the gallery announcement, The Art Newspaper's 2013 chronology, Getty Research Institute's archive statement, and De Sole Doc. 262's internal-record chronology.
+- This is one claim only; C001–C003 and C005–C009 remain partial, disputed, or allegation-only as detailed in the matrix. Multiple reports of the same testimony and court opinions quoting the same exhibit do not count as independent corroboration.
+- Episode-wide two-independent-sources gate remains NOT MET. Score remains 18/27; rights gate remains NOT MET; EP-002 remains RESERVE — NOT GREENLIT.
+- Next retrieval targets: Criminal Dkt. 23/43/67; Orion Ex. 292 and lab notes; Jan. 25, 2009 Carmean fax and witness transcripts; full IFAR report; De Sole D.I. 177 Exs. B–I and Dkt. 236 materials; final criminal dispositions for Qian/Bergantinos.
