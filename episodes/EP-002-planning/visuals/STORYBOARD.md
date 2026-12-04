@@ -125,7 +125,7 @@
 
 **Editorial purpose:** Make procedural distinctions visible and legible.
 
-**Visual idea / hero object:** A layered stack of different record types arranged as separate, labeled evidence classes rather than one composite case file. Hero: Separate cards for plea, indictment, civil opinion, testimony, settlement, and judgment.
+**Visual idea / hero object:** A gallery-sale folder opens into three separate legal-file tabs—civil claim, court opinion, and later proceedings—showing how questions moved into court. Hero: A gallery record leading into distinct court files.
 
 **Composition:** 16:9; long horizontal timeline with one interrupted segment. Background: aged cream paper with visible fiber and restrained print grain. Middle plane: the supporting paper layers and connectors described above. Foreground: the hero object, with a soft cutout shadow and clear negative space for captions. Reading order: hero → supporting context → exact overlay.
 
@@ -209,7 +209,7 @@
 
 **Editorial purpose:** Turn provenance into a visible question about whether each transfer can be supported.
 
-**Visual idea / hero object:** A chain of ownership cards connected by thin thread, with one conspicuous missing link represented by an empty paper aperture. Hero: A provenance chain with a clean gap; no invented names, dates, invoices, or signatures.
+**Visual idea / hero object:** A left-to-right chain of owner cards uses three distinct transfer connectors—document, date, and source—then stops at an empty aperture where proof is missing. Hero: An ownership chain with a visible evidentiary gap.
 
 **Composition:** 16:9; wide triptych with separated panels and clear negative space between them. Background: dark archival newsprint with visible fiber and restrained print grain. Middle plane: the supporting paper layers and connectors described above. Foreground: the hero object, with a soft cutout shadow and clear negative space for captions. Reading order: hero → supporting context → exact overlay.
 
@@ -272,7 +272,7 @@
 
 **Editorial purpose:** Turn provenance into a visible question about whether each transfer can be supported.
 
-**Visual idea / hero object:** A chain of ownership cards connected by thin thread, with one conspicuous missing link represented by an empty paper aperture. Hero: A provenance chain with a clean gap; no invented names, dates, invoices, or signatures.
+**Visual idea / hero object:** A single blank framed work sits above a question-shaped gap between owner tabs; the composition asks whether the transfers can be supported, not merely narrated. Hero: A provenance question built around one missing transfer.
 
 **Composition:** 16:9; map-like radial arrangement with a single red signal connector. Background: bleached newsprint with visible fiber and restrained print grain. Middle plane: the supporting paper layers and connectors described above. Foreground: the hero object, with a soft cutout shadow and clear negative space for captions. Reading order: hero → supporting context → exact overlay.
 
@@ -419,7 +419,7 @@
 
 **Editorial purpose:** Make procedural distinctions visible and legible.
 
-**Visual idea / hero object:** A layered stack of different record types arranged as separate, labeled evidence classes rather than one composite case file. Hero: Separate cards for plea, indictment, civil opinion, testimony, settlement, and judgment.
+**Visual idea / hero object:** Two differently sized scope cards sit on separate paper fields, one for the Knoedler civil record and one for the broader federal case. Hero: Separate record scopes, not a single combined count.
 
 **Composition:** 16:9; close editorial crop with one hero object and a narrow caption rail. Background: dark archival newsprint with visible fiber and restrained print grain. Middle plane: the supporting paper layers and connectors described above. Foreground: the hero object, with a soft cutout shadow and clear negative space for captions. Reading order: hero → supporting context → exact overlay.
 
@@ -524,7 +524,7 @@
 
 **Editorial purpose:** Turn provenance into a visible question about whether each transfer can be supported.
 
-**Visual idea / hero object:** A chain of ownership cards connected by thin thread, with one conspicuous missing link represented by an empty paper aperture. Hero: A provenance chain with a clean gap; no invented names, dates, invoices, or signatures.
+**Visual idea / hero object:** An unoccupied collector's folder sits at the center of a ring of empty ownership slips; no person, portrait, or confirmed owner identity appears. Hero: An empty collector file surrounded by unverified ownership slips.
 
 **Composition:** 16:9; map-like radial arrangement with a single red signal connector. Background: pale newsprint with visible fiber and restrained print grain. Middle plane: the supporting paper layers and connectors described above. Foreground: the hero object, with a soft cutout shadow and clear negative space for captions. Reading order: hero → supporting context → exact overlay.
 
@@ -545,7 +545,7 @@
 
 **Editorial purpose:** Turn provenance into a visible question about whether each transfer can be supported.
 
-**Visual idea / hero object:** A chain of ownership cards connected by thin thread, with one conspicuous missing link represented by an empty paper aperture. Hero: A provenance chain with a clean gap; no invented names, dates, invoices, or signatures.
+**Visual idea / hero object:** A gallery inquiry card receives an attributed account card from Rosales; the cards are linked by a thin 'told the gallery' connector, not by proof of the collector's existence. Hero: An attributed account entering the gallery's file.
 
 **Composition:** 16:9; split-field comparison with unequal visual weight to clarify the distinction. Background: translucent tracing stock with visible fiber and restrained print grain. Middle plane: the supporting paper layers and connectors described above. Foreground: the hero object, with a soft cutout shadow and clear negative space for captions. Reading order: hero → supporting context → exact overlay.
 
@@ -566,7 +566,7 @@
 
 **Editorial purpose:** Turn provenance into a visible question about whether each transfer can be supported.
 
-**Visual idea / hero object:** A chain of ownership cards connected by thin thread, with one conspicuous missing link represented by an empty paper aperture. Hero: A provenance chain with a clean gap; no invented names, dates, invoices, or signatures.
+**Visual idea / hero object:** A closed manila folder has a removable MR. X tab; the name tab is the only identity cue, and the folder contains no imagined biography. Hero: An anonymous collector file with a removable label.
 
 **Composition:** 16:9; long horizontal timeline with one interrupted segment. Background: aged map paper with visible fiber and restrained print grain. Middle plane: the supporting paper layers and connectors described above. Foreground: the hero object, with a soft cutout shadow and clear negative space for captions. Reading order: hero → supporting context → exact overlay.
 
@@ -671,7 +671,7 @@
 
 **Editorial purpose:** Turn provenance into a visible question about whether each transfer can be supported.
 
-**Visual idea / hero object:** A chain of ownership cards connected by thin thread, with one conspicuous missing link represented by an empty paper aperture. Hero: A provenance chain with a clean gap; no invented names, dates, invoices, or signatures.
+**Visual idea / hero object:** A 2015 court-opinion summary card sits beside an empty provenance sleeve; a red absence marker identifies the lack of corroborating documents as described in the opinion. Hero: Court-summary card and empty provenance sleeve.
 
 **Composition:** 16:9; close editorial crop with one hero object and a narrow caption rail. Background: aged map paper with visible fiber and restrained print grain. Middle plane: the supporting paper layers and connectors described above. Foreground: the hero object, with a soft cutout shadow and clear negative space for captions. Reading order: hero → supporting context → exact overlay.
 
@@ -713,7 +713,7 @@
 
 **Editorial purpose:** Make procedural distinctions visible and legible.
 
-**Visual idea / hero object:** A layered stack of different record types arranged as separate, labeled evidence classes rather than one composite case file. Hero: Separate cards for plea, indictment, civil opinion, testimony, settlement, and judgment.
+**Visual idea / hero object:** A blank civil-pleading silhouette is shown as a filing category beside an empty evidence box; no pleading text or authentic court form is recreated. Hero: A civil-pleading category card.
 
 **Composition:** 16:9; map-like radial arrangement with a single red signal connector. Background: manila folder stock with visible fiber and restrained print grain. Middle plane: the supporting paper layers and connectors described above. Foreground: the hero object, with a soft cutout shadow and clear negative space for captions. Reading order: hero → supporting context → exact overlay.
 
@@ -734,7 +734,7 @@
 
 **Editorial purpose:** Turn provenance into a visible question about whether each transfer can be supported.
 
-**Visual idea / hero object:** A chain of ownership cards connected by thin thread, with one conspicuous missing link represented by an empty paper aperture. Hero: A provenance chain with a clean gap; no invented names, dates, invoices, or signatures.
+**Visual idea / hero object:** Three distinct propositions—existence, ownership, missing correspondence—appear as separate empty boxes, none checked; the image communicates that pleadings did not establish them. Hero: Three unverified provenance propositions.
 
 **Composition:** 16:9; split-field comparison with unequal visual weight to clarify the distinction. Background: pale newsprint with visible fiber and restrained print grain. Middle plane: the supporting paper layers and connectors described above. Foreground: the hero object, with a soft cutout shadow and clear negative space for captions. Reading order: hero → supporting context → exact overlay.
 
@@ -776,7 +776,7 @@
 
 **Editorial purpose:** Turn provenance into a visible question about whether each transfer can be supported.
 
-**Visual idea / hero object:** A chain of ownership cards connected by thin thread, with one conspicuous missing link represented by an empty paper aperture. Hero: A provenance chain with a clean gap; no invented names, dates, invoices, or signatures.
+**Visual idea / hero object:** A research appointment folder opens onto a blank timeline and empty source sleeves, indicating that provenance research was commissioned without implying it succeeded. Hero: A research folder and unfilled provenance timeline.
 
 **Composition:** 16:9; single-object still life on a broad paper field, using shadow to establish depth. Background: aged map paper with visible fiber and restrained print grain. Middle plane: the supporting paper layers and connectors described above. Foreground: the hero object, with a soft cutout shadow and clear negative space for captions. Reading order: hero → supporting context → exact overlay.
 
@@ -797,7 +797,7 @@
 
 **Editorial purpose:** Turn provenance into a visible question about whether each transfer can be supported.
 
-**Visual idea / hero object:** A chain of ownership cards connected by thin thread, with one conspicuous missing link represented by an empty paper aperture. Hero: A provenance chain with a clean gap; no invented names, dates, invoices, or signatures.
+**Visual idea / hero object:** An Ossorio name tab appears at the edge of a provenance map as a proposed connection, joined by a dotted line that does not reach the blank work card. Hero: A proposed Ossorio connection stopping short of the work.
 
 **Composition:** 16:9; overhead evidence-table arrangement with a diagonal reading path. Background: cream provenance paper with visible fiber and restrained print grain. Middle plane: the supporting paper layers and connectors described above. Foreground: the hero object, with a soft cutout shadow and clear negative space for captions. Reading order: hero → supporting context → exact overlay.
 
@@ -881,7 +881,7 @@
 
 **Editorial purpose:** Clarify who is being discussed and whether the connection is reported, alleged, or established.
 
-**Visual idea / hero object:** A neutral relationship diagram made from named paper tabs and interrupted connectors, with no portraits or invented personal interactions. Hero: Name tabs with thin connectors that stop short wherever the script does not establish a verified relationship.
+**Visual idea / hero object:** A court-opinion summary card sits between a blank canvas tab and a dashed Ossorio connection that stops before reaching it; the line is visibly described as unsupported, not disproved. Hero: A court-summary card and a connection line that does not reach the work.
 
 **Composition:** 16:9; vertical paper-stack composition viewed at a slight oblique angle. Background: aged map paper with visible fiber and restrained print grain. Middle plane: the supporting paper layers and connectors described above. Foreground: the hero object, with a soft cutout shadow and clear negative space for captions. Reading order: hero → supporting context → exact overlay.
 
@@ -902,7 +902,7 @@
 
 **Editorial purpose:** Clarify who is being discussed and whether the connection is reported, alleged, or established.
 
-**Visual idea / hero object:** A neutral relationship diagram made from named paper tabs and interrupted connectors, with no portraits or invented personal interactions. Hero: Name tabs with thin connectors that stop short wherever the script does not establish a verified relationship.
+**Visual idea / hero object:** A gallery research desk holds an open question card and a separate reply card; a fine arrow records only that Freedman said she pressed Rosales for more information. Hero: An inquiry card beside an attributed response card.
 
 **Composition:** 16:9; map-like radial arrangement with a single red signal connector. Background: cream provenance paper with visible fiber and restrained print grain. Middle plane: the supporting paper layers and connectors described above. Foreground: the hero object, with a soft cutout shadow and clear negative space for captions. Reading order: hero → supporting context → exact overlay.
 
@@ -923,7 +923,7 @@
 
 **Editorial purpose:** Clarify who is being discussed and whether the connection is reported, alleged, or established.
 
-**Visual idea / hero object:** A neutral relationship diagram made from named paper tabs and interrupted connectors, with no portraits or invented personal interactions. Hero: Name tabs with thin connectors that stop short wherever the script does not establish a verified relationship.
+**Visual idea / hero object:** A second name tab, DAVID HERBERT, is placed later on a paper timeline after an earlier blank connection tab; no portrait or direct link to the paintings is shown. Hero: A later-added advisor name tab on a chronology strip.
 
 **Composition:** 16:9; split-field comparison with unequal visual weight to clarify the distinction. Background: manila folder stock with visible fiber and restrained print grain. Middle plane: the supporting paper layers and connectors described above. Foreground: the hero object, with a soft cutout shadow and clear negative space for captions. Reading order: hero → supporting context → exact overlay.
 
@@ -944,7 +944,7 @@
 
 **Editorial purpose:** Make procedural distinctions visible and legible.
 
-**Visual idea / hero object:** A layered stack of different record types arranged as separate, labeled evidence classes rather than one composite case file. Hero: Separate cards for plea, indictment, civil opinion, testimony, settlement, and judgment.
+**Visual idea / hero object:** Two court-opinion tabs, 2015 and 2019, sit on a chronology rail with a thin line between them; no fake opinion pages are shown. Hero: Two dated court-opinion markers.
 
 **Composition:** 16:9; long horizontal timeline with one interrupted segment. Background: pale newsprint with visible fiber and restrained print grain. Middle plane: the supporting paper layers and connectors described above. Foreground: the hero object, with a soft cutout shadow and clear negative space for captions. Reading order: hero → supporting context → exact overlay.
 
@@ -965,7 +965,7 @@
 
 **Editorial purpose:** Clarify who is being discussed and whether the connection is reported, alleged, or established.
 
-**Visual idea / hero object:** A neutral relationship diagram made from named paper tabs and interrupted connectors, with no portraits or invented personal interactions. Hero: Name tabs with thin connectors that stop short wherever the script does not establish a verified relationship.
+**Visual idea / hero object:** A row of empty archive boxes is paired with a search card; the connector to the paintings remains absent, showing the reported search found no link. Hero: Empty archive bays and a search-result boundary.
 
 **Composition:** 16:9; single-object still life on a broad paper field, using shadow to establish depth. Background: translucent tracing stock with visible fiber and restrained print grain. Middle plane: the supporting paper layers and connectors described above. Foreground: the hero object, with a soft cutout shadow and clear negative space for captions. Reading order: hero → supporting context → exact overlay.
 
@@ -986,7 +986,7 @@
 
 **Editorial purpose:** Turn provenance into a visible question about whether each transfer can be supported.
 
-**Visual idea / hero object:** A chain of ownership cards connected by thin thread, with one conspicuous missing link represented by an empty paper aperture. Hero: A provenance chain with a clean gap; no invented names, dates, invoices, or signatures.
+**Visual idea / hero object:** Two successive explanation cards are laid over a paper timeline; the second broadens the route after the first connection is questioned, with no invented dates or direct evidence. Hero: A provenance explanation that visibly changes across two stages.
 
 **Composition:** 16:9; overhead evidence-table arrangement with a diagonal reading path. Background: aged map paper with visible fiber and restrained print grain. Middle plane: the supporting paper layers and connectors described above. Foreground: the hero object, with a soft cutout shadow and clear negative space for captions. Reading order: hero → supporting context → exact overlay.
 
@@ -1028,7 +1028,7 @@
 
 **Editorial purpose:** Turn provenance into a visible question about whether each transfer can be supported.
 
-**Visual idea / hero object:** A chain of ownership cards connected by thin thread, with one conspicuous missing link represented by an empty paper aperture. Hero: A provenance chain with a clean gap; no invented names, dates, invoices, or signatures.
+**Visual idea / hero object:** An ownership chain ends at a clean break before the present-day gallery card; every earlier transfer remains unfilled. Hero: An unfinished chain ending before the gallery.
 
 **Composition:** 16:9; wide triptych with separated panels and clear negative space between them. Background: manila folder stock with visible fiber and restrained print grain. Middle plane: the supporting paper layers and connectors described above. Foreground: the hero object, with a soft cutout shadow and clear negative space for captions. Reading order: hero → supporting context → exact overlay.
 
@@ -1049,7 +1049,7 @@
 
 **Editorial purpose:** Turn provenance into a visible question about whether each transfer can be supported.
 
-**Visual idea / hero object:** A chain of ownership cards connected by thin thread, with one conspicuous missing link represented by an empty paper aperture. Hero: A provenance chain with a clean gap; no invented names, dates, invoices, or signatures.
+**Visual idea / hero object:** A row of empty transfer cards is deliberately left blank beneath a stop line; no names, dates, or years are supplied to fill the gaps. Hero: Unfilled transfer cards behind an evidence boundary.
 
 **Composition:** 16:9; close editorial crop with one hero object and a narrow caption rail. Background: pale newsprint with visible fiber and restrained print grain. Middle plane: the supporting paper layers and connectors described above. Foreground: the hero object, with a soft cutout shadow and clear negative space for captions. Reading order: hero → supporting context → exact overlay.
 
@@ -1070,7 +1070,7 @@
 
 **Editorial purpose:** Clarify who is being discussed and whether the connection is reported, alleged, or established.
 
-**Visual idea / hero object:** A neutral relationship diagram made from named paper tabs and interrupted connectors, with no portraits or invented personal interactions. Hero: Name tabs with thin connectors that stop short wherever the script does not establish a verified relationship.
+**Visual idea / hero object:** Two name tabs, OSSORIO and HERBERT, remain outside a protective frame around the paintings; neither tab touches the work. Hero: Two unconnected names outside the painting's provenance frame.
 
 **Composition:** 16:9; vertical paper-stack composition viewed at a slight oblique angle. Background: translucent tracing stock with visible fiber and restrained print grain. Middle plane: the supporting paper layers and connectors described above. Foreground: the hero object, with a soft cutout shadow and clear negative space for captions. Reading order: hero → supporting context → exact overlay.
 
@@ -1091,7 +1091,7 @@
 
 **Editorial purpose:** Turn provenance into a visible question about whether each transfer can be supported.
 
-**Visual idea / hero object:** A chain of ownership cards connected by thin thread, with one conspicuous missing link represented by an empty paper aperture. Hero: A provenance chain with a clean gap; no invented names, dates, invoices, or signatures.
+**Visual idea / hero object:** A route diagram begins with a blank painting card and points toward an empty source folder, showing the intended explanatory role of provenance. Hero: A source-route diagram meant to explain origin.
 
 **Composition:** 16:9; map-like radial arrangement with a single red signal connector. Background: aged map paper with visible fiber and restrained print grain. Middle plane: the supporting paper layers and connectors described above. Foreground: the hero object, with a soft cutout shadow and clear negative space for captions. Reading order: hero → supporting context → exact overlay.
 
@@ -1175,7 +1175,7 @@
 
 **Editorial purpose:** Clarify who is being discussed and whether the connection is reported, alleged, or established.
 
-**Visual idea / hero object:** A neutral relationship diagram made from named paper tabs and interrupted connectors, with no portraits or invented personal interactions. Hero: Name tabs with thin connectors that stop short wherever the script does not establish a verified relationship.
+**Visual idea / hero object:** A court-opinion summary card overlays a narrow attribution bracket around one blank framed work; the bracket ends at 'could not support addition at that time,' not a universal verdict. Hero: One bounded attribution review card.
 
 **Composition:** 16:9; overhead evidence-table arrangement with a diagonal reading path. Background: pale cream stock with visible fiber and restrained print grain. Middle plane: the supporting paper layers and connectors described above. Foreground: the hero object, with a soft cutout shadow and clear negative space for captions. Reading order: hero → supporting context → exact overlay.
 
@@ -1343,7 +1343,7 @@
 
 **Editorial purpose:** Clarify who is being discussed and whether the connection is reported, alleged, or established.
 
-**Visual idea / hero object:** A neutral relationship diagram made from named paper tabs and interrupted connectors, with no portraits or invented personal interactions. Hero: Name tabs with thin connectors that stop short wherever the script does not establish a verified relationship.
+**Visual idea / hero object:** A foundation research table separates photographic reproductions from two neutral object cards, with a catalogue-reference book represented by blank pages. Hero: A foundation review table with photo cards and neutral work cards.
 
 **Composition:** 16:9; deep layered collage with a dominant central object and restrained side annotations. Background: warm archival newsprint with visible fiber and restrained print grain. Middle plane: the supporting paper layers and connectors described above. Foreground: the hero object, with a soft cutout shadow and clear negative space for captions. Reading order: hero → supporting context → exact overlay.
 
@@ -1364,7 +1364,7 @@
 
 **Editorial purpose:** Clarify who is being discussed and whether the connection is reported, alleged, or established.
 
-**Visual idea / hero object:** A neutral relationship diagram made from named paper tabs and interrupted connectors, with no portraits or invented personal interactions. Hero: Name tabs with thin connectors that stop short wherever the script does not establish a verified relationship.
+**Visual idea / hero object:** Seven small blank work cards sit beneath a separate FOUNDATION CONCERN tab, while a date strip marks three meetings; the belief is attributed and not shown as a final adjudication. Hero: Seven neutral work cards under an attributed concern marker.
 
 **Composition:** 16:9; wide triptych with separated panels and clear negative space between them. Background: manila laboratory-folder stock with visible fiber and restrained print grain. Middle plane: the supporting paper layers and connectors described above. Foreground: the hero object, with a soft cutout shadow and clear negative space for captions. Reading order: hero → supporting context → exact overlay.
 
@@ -1385,7 +1385,7 @@
 
 **Editorial purpose:** Turn provenance into a visible question about whether each transfer can be supported.
 
-**Visual idea / hero object:** A chain of ownership cards connected by thin thread, with one conspicuous missing link represented by an empty paper aperture. Hero: A provenance chain with a clean gap; no invented names, dates, invoices, or signatures.
+**Visual idea / hero object:** A formal request card points toward two blank identity fields—collector and son—while both fields remain visibly empty. Hero: A request for two identities with no answer filled in.
 
 **Composition:** 16:9; close editorial crop with one hero object and a narrow caption rail. Background: grey technical paper with visible fiber and restrained print grain. Middle plane: the supporting paper layers and connectors described above. Foreground: the hero object, with a soft cutout shadow and clear negative space for captions. Reading order: hero → supporting context → exact overlay.
 
@@ -1406,7 +1406,7 @@
 
 **Editorial purpose:** Clarify who is being discussed and whether the connection is reported, alleged, or established.
 
-**Visual idea / hero object:** A neutral relationship diagram made from named paper tabs and interrupted connectors, with no portraits or invented personal interactions. Hero: Name tabs with thin connectors that stop short wherever the script does not establish a verified relationship.
+**Visual idea / hero object:** An inquiry form has two empty identity fields—collector and son—and a reply area left blank; no fictional names or handwriting appear. Hero: An unanswered identification request.
 
 **Composition:** 16:9; vertical paper-stack composition viewed at a slight oblique angle. Background: dark kraft paper with visible fiber and restrained print grain. Middle plane: the supporting paper layers and connectors described above. Foreground: the hero object, with a soft cutout shadow and clear negative space for captions. Reading order: hero → supporting context → exact overlay.
 
@@ -1427,7 +1427,7 @@
 
 **Editorial purpose:** Clarify who is being discussed and whether the connection is reported, alleged, or established.
 
-**Visual idea / hero object:** A neutral relationship diagram made from named paper tabs and interrupted connectors, with no portraits or invented personal interactions. Hero: Name tabs with thin connectors that stop short wherever the script does not establish a verified relationship.
+**Visual idea / hero object:** A commission folder labeled in post-production ORION ANALYTICAL sits beside exactly two neutral blank panels; no laboratory scene or result is invented. Hero: An examination commission folder and two blank works.
 
 **Composition:** 16:9; map-like radial arrangement with a single red signal connector. Background: pale cream paper with visible fiber and restrained print grain. Middle plane: the supporting paper layers and connectors described above. Foreground: the hero object, with a soft cutout shadow and clear negative space for captions. Reading order: hero → supporting context → exact overlay.
 
@@ -1469,7 +1469,7 @@
 
 **Editorial purpose:** Clarify who is being discussed and whether the connection is reported, alleged, or established.
 
-**Visual idea / hero object:** A neutral relationship diagram made from named paper tabs and interrupted connectors, with no portraits or invented personal interactions. Hero: Name tabs with thin connectors that stop short wherever the script does not establish a verified relationship.
+**Visual idea / hero object:** Three separate blank observation tabs emerge from a court-summary card, each with a distinct paper edge; the details are not rendered as authentic lab findings. Hero: Three court-summarized observation tabs.
 
 **Composition:** 16:9; long horizontal timeline with one interrupted segment. Background: manila laboratory-folder stock with visible fiber and restrained print grain. Middle plane: the supporting paper layers and connectors described above. Foreground: the hero object, with a soft cutout shadow and clear negative space for captions. Reading order: hero → supporting context → exact overlay.
 
@@ -1595,7 +1595,7 @@
 
 **Editorial purpose:** Make procedural distinctions visible and legible.
 
-**Visual idea / hero object:** A layered stack of different record types arranged as separate, labeled evidence classes rather than one composite case file. Hero: Separate cards for plea, indictment, civil opinion, testimony, settlement, and judgment.
+**Visual idea / hero object:** A court-summary card is placed above three blank source sleeves labeled report, notes, and samples; the visual makes the summary's second-hand status explicit. Hero: Court summary separated from underlying technical materials.
 
 **Composition:** 16:9; vertical paper-stack composition viewed at a slight oblique angle. Background: grey technical paper with visible fiber and restrained print grain. Middle plane: the supporting paper layers and connectors described above. Foreground: the hero object, with a soft cutout shadow and clear negative space for captions. Reading order: hero → supporting context → exact overlay.
 
@@ -1616,7 +1616,7 @@
 
 **Editorial purpose:** Make procedural distinctions visible and legible.
 
-**Visual idea / hero object:** A layered stack of different record types arranged as separate, labeled evidence classes rather than one composite case file. Hero: Separate cards for plea, indictment, civil opinion, testimony, settlement, and judgment.
+**Visual idea / hero object:** Four separate empty inspection bays represent the complete report, lab notes, samples, and chain-of-custody records; no forensic lab is simulated. Hero: Four uninspected forensic source categories.
 
 **Composition:** 16:9; map-like radial arrangement with a single red signal connector. Background: dark kraft paper with visible fiber and restrained print grain. Middle plane: the supporting paper layers and connectors described above. Foreground: the hero object, with a soft cutout shadow and clear negative space for captions. Reading order: hero → supporting context → exact overlay.
 
@@ -1742,7 +1742,7 @@
 
 **Editorial purpose:** Clarify who is being discussed and whether the connection is reported, alleged, or established.
 
-**Visual idea / hero object:** A neutral relationship diagram made from named paper tabs and interrupted connectors, with no portraits or invented personal interactions. Hero: Name tabs with thin connectors that stop short wherever the script does not establish a verified relationship.
+**Visual idea / hero object:** A blank sheet is passed between two paper file tabs bearing the sender and recipient names in post-production; the sheet itself remains unmarked and explicitly illustrative. Hero: An unmarked communication sheet between two named role tabs.
 
 **Composition:** 16:9; wide triptych with separated panels and clear negative space between them. Background: translucent tracing paper with visible fiber and restrained print grain. Middle plane: the supporting paper layers and connectors described above. Foreground: the hero object, with a soft cutout shadow and clear negative space for captions. Reading order: hero → supporting context → exact overlay.
 
@@ -1763,7 +1763,7 @@
 
 **Editorial purpose:** Clarify who is being discussed and whether the connection is reported, alleged, or established.
 
-**Visual idea / hero object:** A neutral relationship diagram made from named paper tabs and interrupted connectors, with no portraits or invented personal interactions. Hero: Name tabs with thin connectors that stop short wherever the script does not establish a verified relationship.
+**Visual idea / hero object:** A single witness-account card is placed in front of a calendar strip that moves forward several years; it is clearly an account recalled later, not the original fax. Hero: A later testimony card linked to a dated event marker.
 
 **Composition:** 16:9; close editorial crop with one hero object and a narrow caption rail. Background: cool grey newsprint with visible fiber and restrained print grain. Middle plane: the supporting paper layers and connectors described above. Foreground: the hero object, with a soft cutout shadow and clear negative space for captions. Reading order: hero → supporting context → exact overlay.
 
@@ -1784,7 +1784,7 @@
 
 **Editorial purpose:** Clarify who is being discussed and whether the connection is reported, alleged, or established.
 
-**Visual idea / hero object:** A neutral relationship diagram made from named paper tabs and interrupted connectors, with no portraits or invented personal interactions. Hero: Name tabs with thin connectors that stop short wherever the script does not establish a verified relationship.
+**Visual idea / hero object:** A trial testimony card sits above a blank report-shaped layer with a separate 'fax contents, as testified' label; no marks or wording are fabricated on the sheet. Hero: A witness account card above a blank report silhouette.
 
 **Composition:** 16:9; vertical paper-stack composition viewed at a slight oblique angle. Background: translucent tracing paper with visible fiber and restrained print grain. Middle plane: the supporting paper layers and connectors described above. Foreground: the hero object, with a soft cutout shadow and clear negative space for captions. Reading order: hero → supporting context → exact overlay.
 
@@ -1826,7 +1826,7 @@
 
 **Editorial purpose:** Clarify who is being discussed and whether the connection is reported, alleged, or established.
 
-**Visual idea / hero object:** A neutral relationship diagram made from named paper tabs and interrupted connectors, with no portraits or invented personal interactions. Hero: Name tabs with thin connectors that stop short wherever the script does not establish a verified relationship.
+**Visual idea / hero object:** Three neutral edit bars—materials, pigments, surface—sit on a blank overlay sheet beside an untouched report silhouette; they are editorial categories, not reproduced annotations. Hero: A separate revision-overlay diagram beside a blank report.
 
 **Composition:** 16:9; split-field comparison with unequal visual weight to clarify the distinction. Background: translucent tracing paper with visible fiber and restrained print grain. Middle plane: the supporting paper layers and connectors described above. Foreground: the hero object, with a soft cutout shadow and clear negative space for captions. Reading order: hero → supporting context → exact overlay.
 
@@ -1847,7 +1847,7 @@
 
 **Editorial purpose:** Clarify who is being discussed and whether the connection is reported, alleged, or established.
 
-**Visual idea / hero object:** A neutral relationship diagram made from named paper tabs and interrupted connectors, with no portraits or invented personal interactions. Hero: Name tabs with thin connectors that stop short wherever the script does not establish a verified relationship.
+**Visual idea / hero object:** A proposed caveat card reading only through post-production typography sits beside a separate report outline; it is shown as a requested addition attributed to testimony. Hero: A proposed qualification card outside a blank report.
 
 **Composition:** 16:9; long horizontal timeline with one interrupted segment. Background: cool grey newsprint with visible fiber and restrained print grain. Middle plane: the supporting paper layers and connectors described above. Foreground: the hero object, with a soft cutout shadow and clear negative space for captions. Reading order: hero → supporting context → exact overlay.
 
@@ -1868,7 +1868,7 @@
 
 **Editorial purpose:** Clarify who is being discussed and whether the connection is reported, alleged, or established.
 
-**Visual idea / hero object:** A neutral relationship diagram made from named paper tabs and interrupted connectors, with no portraits or invented personal interactions. Hero: Name tabs with thin connectors that stop short wherever the script does not establish a verified relationship.
+**Visual idea / hero object:** A firm paper boundary separates a request card from a response card; the response side remains a simple stop marker, with no invented dialogue. Hero: A refusal boundary between two attributed procedural cards.
 
 **Composition:** 16:9; single-object still life on a broad paper field, using shadow to establish depth. Background: translucent tracing paper with visible fiber and restrained print grain. Middle plane: the supporting paper layers and connectors described above. Foreground: the hero object, with a soft cutout shadow and clear negative space for captions. Reading order: hero → supporting context → exact overlay.
 
@@ -1910,7 +1910,7 @@
 
 **Editorial purpose:** Distinguish testimony, counter-account, settlement, and absence of a jury finding.
 
-**Visual idea / hero object:** A restrained courtroom geometry made from an empty witness-chair silhouette, two separate testimony cards, and a blank jury-box outline; no real people, courtroom sketch, transcript, or speech bubbles. Hero: Two separated account cards facing an empty verdict space.
+**Visual idea / hero object:** A witness-account card is positioned outside an empty jury-box outline; a narrow divider labels the difference between testimony and a jury finding. Hero: Testimony card outside an unfilled verdict space.
 
 **Composition:** 16:9; deep layered collage with a dominant central object and restrained side annotations. Background: translucent tracing paper with visible fiber and restrained print grain. Middle plane: the supporting paper layers and connectors described above. Foreground: the hero object, with a soft cutout shadow and clear negative space for captions. Reading order: hero → supporting context → exact overlay.
 
@@ -1931,7 +1931,7 @@
 
 **Editorial purpose:** Clarify who is being discussed and whether the connection is reported, alleged, or established.
 
-**Visual idea / hero object:** A neutral relationship diagram made from named paper tabs and interrupted connectors, with no portraits or invented personal interactions. Hero: Name tabs with thin connectors that stop short wherever the script does not establish a verified relationship.
+**Visual idea / hero object:** A blank video-frame strip with a playhead and a separate deposition label represents edited video testimony without depicting a person or inventing transcript text. Hero: An empty video-deposition frame strip.
 
 **Composition:** 16:9; wide triptych with separated panels and clear negative space between them. Background: cool grey newsprint with visible fiber and restrained print grain. Middle plane: the supporting paper layers and connectors described above. Foreground: the hero object, with a soft cutout shadow and clear negative space for captions. Reading order: hero → supporting context → exact overlay.
 
@@ -1952,7 +1952,7 @@
 
 **Editorial purpose:** Clarify who is being discussed and whether the connection is reported, alleged, or established.
 
-**Visual idea / hero object:** A neutral relationship diagram made from named paper tabs and interrupted connectors, with no portraits or invented personal interactions. Hero: Name tabs with thin connectors that stop short wherever the script does not establish a verified relationship.
+**Visual idea / hero object:** Two testimony-summary cards sit on opposite sides of a narrow gap; each carries a different neutral edge pattern, making disagreement visible without declaring either account true. Hero: Two differing attributed account cards.
 
 **Composition:** 16:9; close editorial crop with one hero object and a narrow caption rail. Background: translucent tracing paper with visible fiber and restrained print grain. Middle plane: the supporting paper layers and connectors described above. Foreground: the hero object, with a soft cutout shadow and clear negative space for captions. Reading order: hero → supporting context → exact overlay.
 
@@ -1973,7 +1973,7 @@
 
 **Editorial purpose:** Clarify who is being discussed and whether the connection is reported, alleged, or established.
 
-**Visual idea / hero object:** A neutral relationship diagram made from named paper tabs and interrupted connectors, with no portraits or invented personal interactions. Hero: Name tabs with thin connectors that stop short wherever the script does not establish a verified relationship.
+**Visual idea / hero object:** Two separate neutral artwork-reference cards—ROTHKO and MOTHERWELL—sit under a question bracket about which work the red-paint comment concerned; no paintings are depicted. Hero: Two distinct work-reference cards beneath an unresolved comparison bracket.
 
 **Composition:** 16:9; vertical paper-stack composition viewed at a slight oblique angle. Background: cool grey newsprint with visible fiber and restrained print grain. Middle plane: the supporting paper layers and connectors described above. Foreground: the hero object, with a soft cutout shadow and clear negative space for captions. Reading order: hero → supporting context → exact overlay.
 
@@ -1994,7 +1994,7 @@
 
 **Editorial purpose:** Distinguish testimony, counter-account, settlement, and absence of a jury finding.
 
-**Visual idea / hero object:** A restrained courtroom geometry made from an empty witness-chair silhouette, two separate testimony cards, and a blank jury-box outline; no real people, courtroom sketch, transcript, or speech bubbles. Hero: Two separated account cards facing an empty verdict space.
+**Visual idea / hero object:** A secondary legal-observer summary card sits beside an empty deposition-transcript sleeve; the summary is visible, the underlying transcript is not. Hero: Summary card beside an uninspected transcript sleeve.
 
 **Composition:** 16:9; map-like radial arrangement with a single red signal connector. Background: translucent tracing paper with visible fiber and restrained print grain. Middle plane: the supporting paper layers and connectors described above. Foreground: the hero object, with a soft cutout shadow and clear negative space for captions. Reading order: hero → supporting context → exact overlay.
 
@@ -2015,7 +2015,7 @@
 
 **Editorial purpose:** Clarify who is being discussed and whether the connection is reported, alleged, or established.
 
-**Visual idea / hero object:** A neutral relationship diagram made from named paper tabs and interrupted connectors, with no portraits or invented personal interactions. Hero: Name tabs with thin connectors that stop short wherever the script does not establish a verified relationship.
+**Visual idea / hero object:** Four empty source sleeves are arranged separately for fax, full deposition, complete testimony, and cross-examinations; the labels are editorial overlays, not fake archive records. Hero: Four distinct uninspected-source sleeves.
 
 **Composition:** 16:9; split-field comparison with unequal visual weight to clarify the distinction. Background: cool grey newsprint with visible fiber and restrained print grain. Middle plane: the supporting paper layers and connectors described above. Foreground: the hero object, with a soft cutout shadow and clear negative space for captions. Reading order: hero → supporting context → exact overlay.
 
@@ -2036,7 +2036,7 @@
 
 **Editorial purpose:** Clarify who is being discussed and whether the connection is reported, alleged, or established.
 
-**Visual idea / hero object:** A neutral relationship diagram made from named paper tabs and interrupted connectors, with no portraits or invented personal interactions. Hero: Name tabs with thin connectors that stop short wherever the script does not establish a verified relationship.
+**Visual idea / hero object:** Two separate civil-case folders close with neutral settlement tabs; two empty witness-position cards remain outside the folders to show the case ended before those testimonies. Hero: Settled case folders and uncalled witness cards.
 
 **Composition:** 16:9; long horizontal timeline with one interrupted segment. Background: translucent tracing paper with visible fiber and restrained print grain. Middle plane: the supporting paper layers and connectors described above. Foreground: the hero object, with a soft cutout shadow and clear negative space for captions. Reading order: hero → supporting context → exact overlay.
 
@@ -2078,7 +2078,7 @@
 
 **Editorial purpose:** Clarify who is being discussed and whether the connection is reported, alleged, or established.
 
-**Visual idea / hero object:** A neutral relationship diagram made from named paper tabs and interrupted connectors, with no portraits or invented personal interactions. Hero: Name tabs with thin connectors that stop short wherever the script does not establish a verified relationship.
+**Visual idea / hero object:** One attributed Martin testimony card is placed in the foreground with the verb TESTIFIED as an editorial label; a separate outcome panel remains blank. Hero: A single attributed witness account, not a finding.
 
 **Composition:** 16:9; overhead evidence-table arrangement with a diagonal reading path. Background: translucent tracing paper with visible fiber and restrained print grain. Middle plane: the supporting paper layers and connectors described above. Foreground: the hero object, with a soft cutout shadow and clear negative space for captions. Reading order: hero → supporting context → exact overlay.
 
@@ -2099,7 +2099,7 @@
 
 **Editorial purpose:** Clarify who is being discussed and whether the connection is reported, alleged, or established.
 
-**Visual idea / hero object:** A neutral relationship diagram made from named paper tabs and interrupted connectors, with no portraits or invented personal interactions. Hero: Name tabs with thin connectors that stop short wherever the script does not establish a verified relationship.
+**Visual idea / hero object:** A second account card is set beside the first on a divided paper surface; the cards are marked as later accounts and the differences are not dramatized. Hero: Two separately attributed accounts with a visible gap.
 
 **Composition:** 16:9; deep layered collage with a dominant central object and restrained side annotations. Background: cool grey newsprint with visible fiber and restrained print grain. Middle plane: the supporting paper layers and connectors described above. Foreground: the hero object, with a soft cutout shadow and clear negative space for captions. Reading order: hero → supporting context → exact overlay.
 
@@ -2141,7 +2141,7 @@
 
 **Editorial purpose:** Distinguish testimony, counter-account, settlement, and absence of a jury finding.
 
-**Visual idea / hero object:** A restrained courtroom geometry made from an empty witness-chair silhouette, two separate testimony cards, and a blank jury-box outline; no real people, courtroom sketch, transcript, or speech bubbles. Hero: Two separated account cards facing an empty verdict space.
+**Visual idea / hero object:** A question card emerges from a witness-account strip and stops before an empty verdict panel. Hero: A question raised by testimony, with no verdict supplied.
 
 **Composition:** 16:9; close editorial crop with one hero object and a narrow caption rail. Background: cool grey newsprint with visible fiber and restrained print grain. Middle plane: the supporting paper layers and connectors described above. Foreground: the hero object, with a soft cutout shadow and clear negative space for captions. Reading order: hero → supporting context → exact overlay.
 
@@ -2162,7 +2162,7 @@
 
 **Editorial purpose:** Distinguish testimony, counter-account, settlement, and absence of a jury finding.
 
-**Visual idea / hero object:** A restrained courtroom geometry made from an empty witness-chair silhouette, two separate testimony cards, and a blank jury-box outline; no real people, courtroom sketch, transcript, or speech bubbles. Hero: Two separated account cards facing an empty verdict space.
+**Visual idea / hero object:** An empty jury box occupies the frame while a completed trial calendar strip ends at SETTLEMENT; there is no verdict card. Hero: Empty jury box and a case path ending before verdict.
 
 **Composition:** 16:9; vertical paper-stack composition viewed at a slight oblique angle. Background: translucent tracing paper with visible fiber and restrained print grain. Middle plane: the supporting paper layers and connectors described above. Foreground: the hero object, with a soft cutout shadow and clear negative space for captions. Reading order: hero → supporting context → exact overlay.
 
@@ -2183,7 +2183,7 @@
 
 **Editorial purpose:** Distinguish testimony, counter-account, settlement, and absence of a jury finding.
 
-**Visual idea / hero object:** A restrained courtroom geometry made from an empty witness-chair silhouette, two separate testimony cards, and a blank jury-box outline; no real people, courtroom sketch, transcript, or speech bubbles. Hero: Two separated account cards facing an empty verdict space.
+**Visual idea / hero object:** Three separate paper lanes—criminal case, buyer civil suits, and forfeiture/restitution proceedings—run side by side rather than converging in one courtroom. Hero: Three parallel legal tracks.
 
 **Composition:** 16:9; vertical paper-stack composition viewed at a slight oblique angle. Background: bleached newsprint with visible fiber and restrained print grain. Middle plane: the supporting paper layers and connectors described above. Foreground: the hero object, with a soft cutout shadow and clear negative space for captions. Reading order: hero → supporting context → exact overlay.
 
@@ -2267,7 +2267,7 @@
 
 **Editorial purpose:** Make procedural distinctions visible and legible.
 
-**Visual idea / hero object:** A layered stack of different record types arranged as separate, labeled evidence classes rather than one composite case file. Hero: Separate cards for plea, indictment, civil opinion, testimony, settlement, and judgment.
+**Visual idea / hero object:** Three parallel proceeding lanes each end at a different question marker, making clear that criminal, civil, and financial proceedings did not answer the same thing. Hero: Three proceedings with distinct endpoints.
 
 **Composition:** 16:9; single-object still life on a broad paper field, using shadow to establish depth. Background: cream court-file paper with visible fiber and restrained print grain. Middle plane: the supporting paper layers and connectors described above. Foreground: the hero object, with a soft cutout shadow and clear negative space for captions. Reading order: hero → supporting context → exact overlay.
 
@@ -2288,7 +2288,7 @@
 
 **Editorial purpose:** Clarify who is being discussed and whether the connection is reported, alleged, or established.
 
-**Visual idea / hero object:** A neutral relationship diagram made from named paper tabs and interrupted connectors, with no portraits or invented personal interactions. Hero: Name tabs with thin connectors that stop short wherever the script does not establish a verified relationship.
+**Visual idea / hero object:** A federal plea record is represented by a clean nine-count tally strip and one separate plea tab; no court seal or authentic document is fabricated. Hero: Nine-count tally beside a guilty-plea marker.
 
 **Composition:** 16:9; overhead evidence-table arrangement with a diagonal reading path. Background: bleached newsprint with visible fiber and restrained print grain. Middle plane: the supporting paper layers and connectors described above. Foreground: the hero object, with a soft cutout shadow and clear negative space for captions. Reading order: hero → supporting context → exact overlay.
 
@@ -2351,7 +2351,7 @@
 
 **Editorial purpose:** Clarify who is being discussed and whether the connection is reported, alleged, or established.
 
-**Visual idea / hero object:** A neutral relationship diagram made from named paper tabs and interrupted connectors, with no portraits or invented personal interactions. Hero: Name tabs with thin connectors that stop short wherever the script does not establish a verified relationship.
+**Visual idea / hero object:** A blank charging-file silhouette is paired with three separate allegation tabs and a clear NOT A CONVICTION boundary; no defendant portraits or fake indictment text. Hero: A charging-file outline with an allegation boundary.
 
 **Composition:** 16:9; close editorial crop with one hero object and a narrow caption rail. Background: dark charcoal paper with visible fiber and restrained print grain. Middle plane: the supporting paper layers and connectors described above. Foreground: the hero object, with a soft cutout shadow and clear negative space for captions. Reading order: hero → supporting context → exact overlay.
 
@@ -2435,7 +2435,7 @@
 
 **Editorial purpose:** Distinguish testimony, counter-account, settlement, and absence of a jury finding.
 
-**Visual idea / hero object:** A restrained courtroom geometry made from an empty witness-chair silhouette, two separate testimony cards, and a blank jury-box outline; no real people, courtroom sketch, transcript, or speech bubbles. Hero: Two separated account cards facing an empty verdict space.
+**Visual idea / hero object:** Two civil case folders close with settlement tabs, with no admission or guilt stamp; each remains separate from a verdict panel. Hero: Settled claims without an admission label.
 
 **Composition:** 16:9; long horizontal timeline with one interrupted segment. Background: aged manila stock with visible fiber and restrained print grain. Middle plane: the supporting paper layers and connectors described above. Foreground: the hero object, with a soft cutout shadow and clear negative space for captions. Reading order: hero → supporting context → exact overlay.
 
@@ -2477,7 +2477,7 @@
 
 **Editorial purpose:** Distinguish testimony, counter-account, settlement, and absence of a jury finding.
 
-**Visual idea / hero object:** A restrained courtroom geometry made from an empty witness-chair silhouette, two separate testimony cards, and a blank jury-box outline; no real people, courtroom sketch, transcript, or speech bubbles. Hero: Two separated account cards facing an empty verdict space.
+**Visual idea / hero object:** A settlement card and a civil-default card sit in separate columns, each divided from a criminal-conviction card; the categories never overlap. Hero: Three distinct legal-outcome cards.
 
 **Composition:** 16:9; overhead evidence-table arrangement with a diagonal reading path. Background: cream court-file paper with visible fiber and restrained print grain. Middle plane: the supporting paper layers and connectors described above. Foreground: the hero object, with a soft cutout shadow and clear negative space for captions. Reading order: hero → supporting context → exact overlay.
 
@@ -2519,7 +2519,7 @@
 
 **Editorial purpose:** Clarify who is being discussed and whether the connection is reported, alleged, or established.
 
-**Visual idea / hero object:** A neutral relationship diagram made from named paper tabs and interrupted connectors, with no portraits or invented personal interactions. Hero: Name tabs with thin connectors that stop short wherever the script does not establish a verified relationship.
+**Visual idea / hero object:** A single forfeiture-related money-judgment card is isolated in its own criminal-case lane; the amount is added later as verified text and no cash imagery appears. Hero: One distinct forfeiture judgment card.
 
 **Composition:** 16:9; wide triptych with separated panels and clear negative space between them. Background: pale docket-grey stock with visible fiber and restrained print grain. Middle plane: the supporting paper layers and connectors described above. Foreground: the hero object, with a soft cutout shadow and clear negative space for captions. Reading order: hero → supporting context → exact overlay.
 
@@ -2561,7 +2561,7 @@
 
 **Editorial purpose:** Make procedural distinctions visible and legible.
 
-**Visual idea / hero object:** A layered stack of different record types arranged as separate, labeled evidence classes rather than one composite case file. Hero: Separate cards for plea, indictment, civil opinion, testimony, settlement, and judgment.
+**Visual idea / hero object:** Two separate court-order cards sit in parallel lanes, with no combined total or shared payment bar. Hero: Distinct court-ordered obligations.
 
 **Composition:** 16:9; vertical paper-stack composition viewed at a slight oblique angle. Background: dark charcoal paper with visible fiber and restrained print grain. Middle plane: the supporting paper layers and connectors described above. Foreground: the hero object, with a soft cutout shadow and clear negative space for captions. Reading order: hero → supporting context → exact overlay.
 
@@ -2603,7 +2603,7 @@
 
 **Editorial purpose:** Clarify who is being discussed and whether the connection is reported, alleged, or established.
 
-**Visual idea / hero object:** A neutral relationship diagram made from named paper tabs and interrupted connectors, with no portraits or invented personal interactions. Hero: Name tabs with thin connectors that stop short wherever the script does not establish a verified relationship.
+**Visual idea / hero object:** A neutral blank framed panel sits beside a separate purchase-price tag and two buyer tabs; no Rothko-like image or fabricated sales document. Hero: A blank framed work, two buyer tabs, and a separate price tag.
 
 **Composition:** 16:9; split-field comparison with unequal visual weight to clarify the distinction. Background: bleached newsprint with visible fiber and restrained print grain. Middle plane: the supporting paper layers and connectors described above. Foreground: the hero object, with a soft cutout shadow and clear negative space for captions. Reading order: hero → supporting context → exact overlay.
 
@@ -2624,7 +2624,7 @@
 
 **Editorial purpose:** Clarify who is being discussed and whether the connection is reported, alleged, or established.
 
-**Visual idea / hero object:** A neutral relationship diagram made from named paper tabs and interrupted connectors, with no portraits or invented personal interactions. Hero: Name tabs with thin connectors that stop short wherever the script does not establish a verified relationship.
+**Visual idea / hero object:** A recommendation sheet is shown one step before a final judgment folder, with a magistrate-review tab clearly distinct from the district judge's later action. Hero: A recommendation card preceding a judgment folder.
 
 **Composition:** 16:9; long horizontal timeline with one interrupted segment. Background: pale docket-grey stock with visible fiber and restrained print grain. Middle plane: the supporting paper layers and connectors described above. Foreground: the hero object, with a soft cutout shadow and clear negative space for captions. Reading order: hero → supporting context → exact overlay.
 
@@ -2645,7 +2645,7 @@
 
 **Editorial purpose:** Clarify who is being discussed and whether the connection is reported, alleged, or established.
 
-**Visual idea / hero object:** A neutral relationship diagram made from named paper tabs and interrupted connectors, with no portraits or invented personal interactions. Hero: Name tabs with thin connectors that stop short wherever the script does not establish a verified relationship.
+**Visual idea / hero object:** A simple mathematical paper diagram separates the trebled base loss from the interest line and its start date; values are added as precise post-production typography. Hero: A split calculation showing base loss, trebling, and interest as distinct components.
 
 **Composition:** 16:9; single-object still life on a broad paper field, using shadow to establish depth. Background: aged manila stock with visible fiber and restrained print grain. Middle plane: the supporting paper layers and connectors described above. Foreground: the hero object, with a soft cutout shadow and clear negative space for captions. Reading order: hero → supporting context → exact overlay.
 
@@ -2687,7 +2687,7 @@
 
 **Editorial purpose:** Clarify who is being discussed and whether the connection is reported, alleged, or established.
 
-**Visual idea / hero object:** A neutral relationship diagram made from named paper tabs and interrupted connectors, with no portraits or invented personal interactions. Hero: Name tabs with thin connectors that stop short wherever the script does not establish a verified relationship.
+**Visual idea / hero object:** A procedural path begins at an appearance marker, reaches an amended-complaint tab, then branches to a default marker after an empty answer slot; no docket text is invented. Hero: A civil case path with an unanswered amended-complaint step.
 
 **Composition:** 16:9; deep layered collage with a dominant central object and restrained side annotations. Background: cream court-file paper with visible fiber and restrained print grain. Middle plane: the supporting paper layers and connectors described above. Foreground: the hero object, with a soft cutout shadow and clear negative space for captions. Reading order: hero → supporting context → exact overlay.
 
@@ -2708,7 +2708,7 @@
 
 **Editorial purpose:** Make procedural distinctions visible and legible.
 
-**Visual idea / hero object:** A layered stack of different record types arranged as separate, labeled evidence classes rather than one composite case file. Hero: Separate cards for plea, indictment, civil opinion, testimony, settlement, and judgment.
+**Visual idea / hero object:** A district-judge adoption tab is placed after a magistrate recommendation card and before a civil judgment folder; each procedural stage is distinct. Hero: Recommendation, adoption, and entry-of-judgment sequence.
 
 **Composition:** 16:9; wide triptych with separated panels and clear negative space between them. Background: bleached newsprint with visible fiber and restrained print grain. Middle plane: the supporting paper layers and connectors described above. Foreground: the hero object, with a soft cutout shadow and clear negative space for captions. Reading order: hero → supporting context → exact overlay.
 
@@ -2750,7 +2750,7 @@
 
 **Editorial purpose:** Distinguish testimony, counter-account, settlement, and absence of a jury finding.
 
-**Visual idea / hero object:** A restrained courtroom geometry made from an empty witness-chair silhouette, two separate testimony cards, and a blank jury-box outline; no real people, courtroom sketch, transcript, or speech bubbles. Hero: Two separated account cards facing an empty verdict space.
+**Visual idea / hero object:** A civil order card and an empty jury-verdict card sit on one side; a separate criminal-conviction card sits on the other, showing the procedural distinction. Hero: Civil default order separated from verdict and conviction.
 
 **Composition:** 16:9; vertical paper-stack composition viewed at a slight oblique angle. Background: aged manila stock with visible fiber and restrained print grain. Middle plane: the supporting paper layers and connectors described above. Foreground: the hero object, with a soft cutout shadow and clear negative space for captions. Reading order: hero → supporting context → exact overlay.
 
@@ -2771,7 +2771,7 @@
 
 **Editorial purpose:** Distinguish testimony, counter-account, settlement, and absence of a jury finding.
 
-**Visual idea / hero object:** A restrained courtroom geometry made from an empty witness-chair silhouette, two separate testimony cards, and a blank jury-box outline; no real people, courtroom sketch, transcript, or speech bubbles. Hero: Two separated account cards facing an empty verdict space.
+**Visual idea / hero object:** A settlement folder, a default-judgment card, and an empty collection ledger remain separate; none is connected to an admission or a payment confirmation. Hero: Separate settlement, default, and collection-status records.
 
 **Composition:** 16:9; map-like radial arrangement with a single red signal connector. Background: dark charcoal paper with visible fiber and restrained print grain. Middle plane: the supporting paper layers and connectors described above. Foreground: the hero object, with a soft cutout shadow and clear negative space for captions. Reading order: hero → supporting context → exact overlay.
 
@@ -2792,7 +2792,7 @@
 
 **Editorial purpose:** Clarify who is being discussed and whether the connection is reported, alleged, or established.
 
-**Visual idea / hero object:** A neutral relationship diagram made from named paper tabs and interrupted connectors, with no portraits or invented personal interactions. Hero: Name tabs with thin connectors that stop short wherever the script does not establish a verified relationship.
+**Visual idea / hero object:** A sentencing order tab is placed at the end of a 2017 docket timeline, with separate small markers for time served and supervised release; no prison imagery. Hero: A sentencing timeline and two distinct outcome labels.
 
 **Composition:** 16:9; split-field comparison with unequal visual weight to clarify the distinction. Background: cream court-file paper with visible fiber and restrained print grain. Middle plane: the supporting paper layers and connectors described above. Foreground: the hero object, with a soft cutout shadow and clear negative space for captions. Reading order: hero → supporting context → exact overlay.
 
@@ -2813,7 +2813,7 @@
 
 **Editorial purpose:** Clarify who is being discussed and whether the connection is reported, alleged, or established.
 
-**Visual idea / hero object:** A neutral relationship diagram made from named paper tabs and interrupted connectors, with no portraits or invented personal interactions. Hero: Name tabs with thin connectors that stop short wherever the script does not establish a verified relationship.
+**Visual idea / hero object:** Five separate outcome cards—plea, charges, settlements, defaults, forfeiture/restitution—are arranged in parallel lanes without a single master verdict card. Hero: Parallel legal-outcome lanes.
 
 **Composition:** 16:9; long horizontal timeline with one interrupted segment. Background: bleached newsprint with visible fiber and restrained print grain. Middle plane: the supporting paper layers and connectors described above. Foreground: the hero object, with a soft cutout shadow and clear negative space for captions. Reading order: hero → supporting context → exact overlay.
 
@@ -2834,7 +2834,7 @@
 
 **Editorial purpose:** Distinguish testimony, counter-account, settlement, and absence of a jury finding.
 
-**Visual idea / hero object:** A restrained courtroom geometry made from an empty witness-chair silhouette, two separate testimony cards, and a blank jury-box outline; no real people, courtroom sketch, transcript, or speech bubbles. Hero: Two separated account cards facing an empty verdict space.
+**Visual idea / hero object:** Several distinct outcome cards form a loose perimeter around a large unanswered central question; no single verdict card fills the center. Hero: Multiple legal outcomes around one unresolved global question.
 
 **Composition:** 16:9; single-object still life on a broad paper field, using shadow to establish depth. Background: pale docket-grey stock with visible fiber and restrained print grain. Middle plane: the supporting paper layers and connectors described above. Foreground: the hero object, with a soft cutout shadow and clear negative space for captions. Reading order: hero → supporting context → exact overlay.
 
@@ -2897,7 +2897,7 @@
 
 **Editorial purpose:** Distinguish testimony, counter-account, settlement, and absence of a jury finding.
 
-**Visual idea / hero object:** A restrained courtroom geometry made from an empty witness-chair silhouette, two separate testimony cards, and a blank jury-box outline; no real people, courtroom sketch, transcript, or speech bubbles. Hero: Two separated account cards facing an empty verdict space.
+**Visual idea / hero object:** Six different record forms—plea, indictment, opinion, expert-summary, testimony, settlement/default—are arranged as separate evidence categories with no ranking implied by size. Hero: A plural record assembled from distinct evidence types.
 
 **Composition:** 16:9; single-object still life on a broad paper field, using shadow to establish depth. Background: charcoal archival paper with visible fiber and restrained print grain. Middle plane: the supporting paper layers and connectors described above. Foreground: the hero object, with a soft cutout shadow and clear negative space for captions. Reading order: hero → supporting context → exact overlay.
 
@@ -2918,7 +2918,7 @@
 
 **Editorial purpose:** Make procedural distinctions visible and legible.
 
-**Visual idea / hero object:** A layered stack of different record types arranged as separate, labeled evidence classes rather than one composite case file. Hero: Separate cards for plea, indictment, civil opinion, testimony, settlement, and judgment.
+**Visual idea / hero object:** A balance scale made from two paper strips compares evidence categories without assigning a numerical weight; each record type remains separate. Hero: Different evidentiary categories on a neutral balance.
 
 **Composition:** 16:9; overhead evidence-table arrangement with a diagonal reading path. Background: faded cream paper with visible fiber and restrained print grain. Middle plane: the supporting paper layers and connectors described above. Foreground: the hero object, with a soft cutout shadow and clear negative space for captions. Reading order: hero → supporting context → exact overlay.
 
@@ -2939,7 +2939,7 @@
 
 **Editorial purpose:** Make procedural distinctions visible and legible.
 
-**Visual idea / hero object:** A layered stack of different record types arranged as separate, labeled evidence classes rather than one composite case file. Hero: Separate cards for plea, indictment, civil opinion, testimony, settlement, and judgment.
+**Visual idea / hero object:** A plea card sits on one side of a clean divider and an allegation card on the other; the visual distinguishes an admitted offense from a claim not yet adjudicated. Hero: Plea and allegation kept apart.
 
 **Composition:** 16:9; deep layered collage with a dominant central object and restrained side annotations. Background: bleached newsprint with visible fiber and restrained print grain. Middle plane: the supporting paper layers and connectors described above. Foreground: the hero object, with a soft cutout shadow and clear negative space for captions. Reading order: hero → supporting context → exact overlay.
 
@@ -2981,7 +2981,7 @@
 
 **Editorial purpose:** Distinguish testimony, counter-account, settlement, and absence of a jury finding.
 
-**Visual idea / hero object:** A restrained courtroom geometry made from an empty witness-chair silhouette, two separate testimony cards, and a blank jury-box outline; no real people, courtroom sketch, transcript, or speech bubbles. Hero: Two separated account cards facing an empty verdict space.
+**Visual idea / hero object:** A testimony card faces an empty jury box across a broad white gap; no transcript or juror imagery is shown. Hero: Witness testimony separated from a jury finding.
 
 **Composition:** 16:9; close editorial crop with one hero object and a narrow caption rail. Background: soft tan stock with visible fiber and restrained print grain. Middle plane: the supporting paper layers and connectors described above. Foreground: the hero object, with a soft cutout shadow and clear negative space for captions. Reading order: hero → supporting context → exact overlay.
 
@@ -3002,7 +3002,7 @@
 
 **Editorial purpose:** Make procedural distinctions visible and legible.
 
-**Visual idea / hero object:** A layered stack of different record types arranged as separate, labeled evidence classes rather than one composite case file. Hero: Separate cards for plea, indictment, civil opinion, testimony, settlement, and judgment.
+**Visual idea / hero object:** A court-opinion summary card is placed in the foreground; behind it, a sealed-by-absence outline marks the original laboratory report as not independently inspected. Hero: Court summary in front of an uninspected original report.
 
 **Composition:** 16:9; vertical paper-stack composition viewed at a slight oblique angle. Background: charcoal archival paper with visible fiber and restrained print grain. Middle plane: the supporting paper layers and connectors described above. Foreground: the hero object, with a soft cutout shadow and clear negative space for captions. Reading order: hero → supporting context → exact overlay.
 
@@ -3044,7 +3044,7 @@
 
 **Editorial purpose:** Make procedural distinctions visible and legible.
 
-**Visual idea / hero object:** A layered stack of different record types arranged as separate, labeled evidence classes rather than one composite case file. Hero: Separate cards for plea, indictment, civil opinion, testimony, settlement, and judgment.
+**Visual idea / hero object:** A wide field of neutral blank work cards sits behind separate legal-record tabs, indicating the scale described in proceedings without implying every work passed through one gallery. Hero: Broad scheme represented by many neutral work cards.
 
 **Composition:** 16:9; split-field comparison with unequal visual weight to clarify the distinction. Background: bleached newsprint with visible fiber and restrained print grain. Middle plane: the supporting paper layers and connectors described above. Foreground: the hero object, with a soft cutout shadow and clear negative space for captions. Reading order: hero → supporting context → exact overlay.
 
@@ -3086,7 +3086,7 @@
 
 **Editorial purpose:** Turn provenance into a visible question about whether each transfer can be supported.
 
-**Visual idea / hero object:** A chain of ownership cards connected by thin thread, with one conspicuous missing link represented by an empty paper aperture. Hero: A provenance chain with a clean gap; no invented names, dates, invoices, or signatures.
+**Visual idea / hero object:** A private-collector account is represented by a closed folder outside the verified ownership chain; its position is explicitly 'account offered,' not established fact. Hero: An offered private-collector folder outside the verified chain.
 
 **Composition:** 16:9; single-object still life on a broad paper field, using shadow to establish depth. Background: soft tan stock with visible fiber and restrained print grain. Middle plane: the supporting paper layers and connectors described above. Foreground: the hero object, with a soft cutout shadow and clear negative space for captions. Reading order: hero → supporting context → exact overlay.
 
@@ -3233,7 +3233,7 @@
 
 **Editorial purpose:** Turn provenance into a visible question about whether each transfer can be supported.
 
-**Visual idea / hero object:** A chain of ownership cards connected by thin thread, with one conspicuous missing link represented by an empty paper aperture. Hero: A provenance chain with a clean gap; no invented names, dates, invoices, or signatures.
+**Visual idea / hero object:** A provenance chain has several blank transfer nodes and a final gap beneath an MR. X tab; no owner sequence is invented. Hero: An unverified Mr. X ownership chain with missing links.
 
 **Composition:** 16:9; split-field comparison with unequal visual weight to clarify the distinction. Background: faded cream paper with visible fiber and restrained print grain. Middle plane: the supporting paper layers and connectors described above. Foreground: the hero object, with a soft cutout shadow and clear negative space for captions. Reading order: hero → supporting context → exact overlay.
 
@@ -3254,7 +3254,7 @@
 
 **Editorial purpose:** Clarify who is being discussed and whether the connection is reported, alleged, or established.
 
-**Visual idea / hero object:** A neutral relationship diagram made from named paper tabs and interrupted connectors, with no portraits or invented personal interactions. Hero: Name tabs with thin connectors that stop short wherever the script does not establish a verified relationship.
+**Visual idea / hero object:** Three empty archival sleeves—IFAR report, complete Orion report, Carmean fax—sit beside a fourth open lane labeled reviewed court summaries; the distinction shows what was and was not inspected. Hero: Three uninspected source sleeves beside the reviewed-summary lane.
 
 **Composition:** 16:9; long horizontal timeline with one interrupted segment. Background: bleached newsprint with visible fiber and restrained print grain. Middle plane: the supporting paper layers and connectors described above. Foreground: the hero object, with a soft cutout shadow and clear negative space for captions. Reading order: hero → supporting context → exact overlay.
 
@@ -3275,7 +3275,7 @@
 
 **Editorial purpose:** Distinguish testimony, counter-account, settlement, and absence of a jury finding.
 
-**Visual idea / hero object:** A restrained courtroom geometry made from an empty witness-chair silhouette, two separate testimony cards, and a blank jury-box outline; no real people, courtroom sketch, transcript, or speech bubbles. Hero: Two separated account cards facing an empty verdict space.
+**Visual idea / hero object:** An empty transcript sleeve sits beside two partially overlapping account cards, with the overlap left unresolved to show the reviewed record cannot settle every disagreement. Hero: Missing full testimony and unresolved account comparison.
 
 **Composition:** 16:9; single-object still life on a broad paper field, using shadow to establish depth. Background: translucent tracing stock with visible fiber and restrained print grain. Middle plane: the supporting paper layers and connectors described above. Foreground: the hero object, with a soft cutout shadow and clear negative space for captions. Reading order: hero → supporting context → exact overlay.
 
