@@ -63,3 +63,12 @@ Repository: `helloyoutubepp-bot/PROOFLINE-OS`, default branch `main`. Repository
 
 ## Active episode workspaces
 - **EP-002:** `episodes/EP-002-planning/` on branch `episode/ep-002-planning`, based on main commit `4db0c3825b9a6b9d27558fd6e17244c5dbdc1d5a`. Case: The Knoedler Gallery forgery scandal (user-approved 2026-12-04). Status: CASE SELECTED — EVALUATION IN PROGRESS; NOT GREENLIT. Provisional score: 18/27 (reserve band). The rights gate requires a documented, defensible asset-by-asset basis for use and mandatory attribution; licensing every asset is not assumed to be necessary, and credit alone is not a legal basis. Next action: complete the asset rights/attribution matrix and claim-by-claim source matrix, retrieve primary criminal/civil records, then reassess all hard gates. Script and production remain blocked pending a separate explicit greenlight.
+
+
+### EP-002 research closeout — 2026-12-04
+- The current research review is closed at the current-access boundary; EP-002 remains RESERVE / NOT GREENLIT.
+- Doc. 471's full searchable reproduction was reviewed; official ECF/PACER PDF remains outstanding. Doc. 262 court-opinion PDF reproduction was reviewed; underlying Rule 56.1 statements, admissions, depositions, and exhibits remain separate retrieval targets.
+- Confirmed civil posture: Freedman, Knoedler, 8-31 Holdings and Hammer settled; Jaime Andrade received summary judgment; Rosales and Jose Carlos Bergantinos Diaz defaulted. Doc. 471's damages inquest relied on plaintiffs' written submissions. Do not attribute default findings to settled defendants.
+- Claim-level independent corroboration, exact provenance and individual knowledge chronology remain incomplete. Rosales criminal docket documents, Crowell D.I. 177 exhibits B–I, Orion Ex. 292, the Carmean fax, and full testimony transcripts remain retrieval blockers requiring PACER/RECAP/SDNY Clerk access.
+- No third-party visual asset is cleared. The asset rights gate remains unmet; credit is not permission. Original Proofline graphics, original location footage, and clearly labeled reconstructions remain possible alternatives after fact verification.
+- No script, storyboard, production, PR, PR merge, or merge to main is authorized. Separate explicit greenlight remains required.
