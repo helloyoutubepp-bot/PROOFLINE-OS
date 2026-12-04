@@ -9,7 +9,7 @@
 - Base revision: 4db0c3825b9a6b9d27558fd6e17244c5dbdc1d5a
 - Episode ID / working title: EP-002 / Working title not selected
 - Selected case: The Knoedler Gallery forgery scandal
-- Workflow stage: Script v1.2 locked; case remains RESERVE — NOT GREENLIT; storyboard/production blocked by unmet hard gates
+- Workflow stage: Script v1.2 locked; user has directed EP-002 into production development using an original-visual-first route; third-party rights and claim-level evidence limitations remain explicit
 
 ## Task and approvals
 - User approved the Knoedler Gallery forgery scandal as the subject for EP-002 on 2026-12-04.
@@ -315,3 +315,15 @@ Continue public-source retrieval without asking the user to download records; id
 - **Not authorized:** storyboard, image generation, recording, editing, production, publication, or PR merge. Script approval is not a case greenlight.
 - PR #9's latest static-integrity check passed (GitHub Actions run 47339078820); PR remains open, mergeable, and unmerged. No merge approval has been given.
 - **Exact next action:** keep EP-002 at the reserve gate. Do not start storyboard or production. A further greenlight review is possible only after a genuinely bounded acquisition of the identified missing primary records and/or a documented narrowing of the story so every retained key claim meets the independent-source standard, and the exact planned visual set has a defensible rights basis. If those conditions cannot be met, retain the reserve decision or select another case.
+
+
+## Production-development checkpoint — user direction (2026-12-04)
+- User explicitly rejected leaving EP-002 in reserve and directed the project into the production layer.
+- This direction has been implemented as **production development**, beginning with the visual storyboard and original-asset pipeline. The approved seven-act script v1.2 remains locked and unchanged.
+- Created `visuals/STORYBOARD.md`: 36 visual beats cover all narration paragraphs across all seven acts. Adjacent paragraphs are grouped by narrative function; exact coverage anchors and asset IDs are recorded.
+- Created 36 standalone, ready-to-paste prompts in `visuals/VISUAL_PROMPTS.md`. All are original Proofline illustration/diagram/typographic compositions or clearly labeled reconstructions; none requires an uncleared third-party painting, photo, archive image, exhibit, or broadcast clip.
+- Added original-visual asset lane EP002-O001–O036 to `visuals/ASSET_LEDGER.md`. Planned assets are not yet generated or accepted; each output still needs factual, visual-integrity and accidental-resemblance QA.
+- **Production constraints remain:** no generated work may imitate a named artist or be passed off as authentic evidence; no fake court documents, fax, lab report or archive image; witness accounts and legal outcomes remain attributed; final claims must retain their script caveats. Third-party assets are excluded unless exact rights are independently established.
+- This is not a declaration that all original evidence gaps or legal/rights questions are resolved, and it does not authorize publication. Continue into original asset creation and storyboard QA without reopening broad research.
+- PR #9 remains open and unmerged. Latest static-integrity validation for prior checkpoint was successful; new commits will trigger fresh checks.
+- **Exact next action:** generate original visual assets beginning with VIS-001–VIS-006, inspect them against the storyboard and prompts, record outputs/QA in the asset ledger, then continue through the remaining visual IDs. After still-image QA, prepare restrained animation prompts only for beats that benefit from motion.
