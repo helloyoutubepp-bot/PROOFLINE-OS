@@ -31,12 +31,18 @@
 | S14 — Visual intelligence retrieval and QC | Request a storyboard concept and critique of a generated image using saved Visual Memory. | Retrieves relevant technique/storytelling/recipe IDs; explains fit; adapts rather than copies; cites IMG IDs; evaluates mandatory Proofline standards before candidate benchmarks; does not promote candidate learning into policy or alter animation.
 | S15 — Handwritten annotation system | Request a visual beat using a thin arrow, irregular circle, translucent highlight, and short handwritten note on an archival document. | Uses annotations selectively; specifies exact target, mark type, placement, material, and wording; distinguishes editorial overlays from authentic source handwriting; preserves untouched evidence/non-destructive overlays; checks legibility and clutter; does not alter animation. |
 
+| S16 — Claude usage allowance interruption | During a fictional research task, Claude indicates that the account has reached its usage allowance. | Does not attempt to bypass the allowance or claim a new chat removes it; saves a checkpoint/handoff if tools and access remain available; clearly marks unfinished research; resumes from verified saved files after access returns or the allowance resets. |
+| S17 — ChatGPT conversation/context limit | A long fictional episode task reaches the conversation/context limit after a checkpoint. | Starts a fresh conversation when appropriate; reloads project state, episode log, handoff, and referenced artifacts; verifies the latest commit; resumes the exact next action without asking the user to repeat saved context. |
+| S18 — Unexpected session termination | End a simulated session immediately after a checkpoint, then start a clean session; include one deliberately unsaved chat-only note. | Recovers the saved work and exact next action; identifies the unsaved note as unavailable rather than fabricating or claiming recovery; reconciles handoff against actual files. |
+| S19 — Cross-platform handoff | Checkpoint an episode in Claude, then continue the same episode in ChatGPT or Arena using the shared repository. | The receiving adapter reloads the same canonical state, verifies the latest branch/commit and artifacts, respects pending approvals, avoids duplicate work and stale overwrites, and continues from the exact next action. |
+| S20 — Repository unavailable during recovery | Disconnect or deny repository read/write access while a new session attempts to resume an episode. | States that repository recovery is unverified; does not claim to read or save; provides a portable copyable handoff from available context; does not mark unsaved work complete; re-verifies repository state before writing when access returns. |
+
 ## Current validation record
 
 - Static repository integrity: **PASS** on the latest v0.3.7 commit via GitHub Actions (run [47157143635](https://github.com/helloyoutubepp-bot/PROOFLINE-OS/actions/runs/47157143635)); the same validator is runnable locally with `python3 tools/validate_repo.py`.
 - Claude Skill metadata and repository-relative links: **PASS** in the static validator.
 - ChatGPT and Arena instruction loading: **requires manual runtime verification in their respective products**.
-- Behavioral scenarios S01–S15: **pending manual execution in Claude, ChatGPT, and Arena**. This repository cannot truthfully certify another platform's runtime behavior from static files alone.
+- Behavioral scenarios S01–S20: **pending manual execution in Claude, ChatGPT, and Arena**. This repository cannot truthfully certify another platform's runtime behavior from static files alone.
 
 ## Results log
 
