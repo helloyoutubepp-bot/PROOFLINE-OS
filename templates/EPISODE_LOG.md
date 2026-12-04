@@ -44,7 +44,7 @@
 
 ## Session continuity
 - Latest checkpoint timestamp (include timezone):
-- Latest verified repository commit:
+- Repository revision read before this checkpoint (base commit):
 - Active platform:
 - Current workflow stage:
 - Handoff file: `SESSION_HANDOFF.md`
