@@ -141,3 +141,5 @@ Key verified contents:
 Critical framing: this is a civil default judgment process, not a jury verdict or criminal conviction. It does not establish admissions by defendants who settled. Do not claim the judgment was collected. Keep the $24.9m civil RICO judgment separate from Rosales's criminal $33.2m forfeiture/money judgment and $81m restitution order.
 
 Source: https://app.midpage.ai/document/de-sole-v-knoedler-gallery-1000018946983
+
+Additional nuance: Doc. 471 ¶9 describes the alleged supply period as approximately 1994–2009; the 2015 summary-judgment opinion's “32 paintings” figure describes works sold by Knoedler in 1994–2008. Supply dates and sale dates are not interchangeable. Doc. 471's findings derive from the complaint and plaintiffs' submissions and are taken as true only against the defaulting defendants Rosales and Jose Carlos Bergantinos Diaz; they are not trial-tested findings against settled defendants.
