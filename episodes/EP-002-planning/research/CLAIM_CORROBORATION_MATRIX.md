@@ -58,3 +58,12 @@ The bounded public-source retrieval pass is complete. See `research/RESEARCH_SPR
 | C009 — Rosales sentence | **VERIFIED — narrow procedural outcome** | Docket records time served and supervised-release terms; contemporaneous Art Newspaper report confirms the sentence. Signed judgment PDF and transcript not inspected. |
 
 **Gate result unchanged:** the two-independent-sources-per-key-claim standard remains **NOT MET** episode-wide. C001/C004/C008/C009 are strengthened only for narrow procedural or order facts. C002/C003/C005/C007 remain partial. C006 remains allegation-only.
+
+
+## New claim added during script development — C010: IFAR / Green Pollock
+
+| Claim | Existing evidence chains | Independence assessment | Current status | What closes the gap |
+|---|---|---|---|---|
+| C010 — IFAR's October 9, 2003 review of the Green Pollock and its conclusion | De Sole Doc. 262 quotes/summarizes the IFAR report; De Sole Doc. 117 recounts the same report; Vanity Fair (2012) provides a distinct contemporaneous reporting pathway. | Docs. 117 and 262 are not independent of the underlying IFAR report. Vanity Fair is a distinct reporting chain, but the original report and supporting research file remain unavailable. | **PARTIAL** — safe wording is limited to the 2015 court opinion's summary: IFAR could not support adding the Green Pollock to Pollock's oeuvre at that time. | Obtain Dkt. 236, Ex. 140 (full IFAR report), its source/research file and correspondence; compare the original conclusion, scope and limitations with the court's summary and independent reporting. |
+
+**Script safeguard:** Do not say IFAR conclusively declared the painting fake. Do not generalize its conclusion to other works. Attribute the conclusion to the 2015 court opinion's summary of the 2003 report; Proofline has not directly inspected that report.
