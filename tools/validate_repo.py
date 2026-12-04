@@ -95,8 +95,8 @@ check("s12 — animation prompt document" in scenarios, "Missing S12 animation p
 check("s13 — visual intelligence batch learning" in scenarios, "Missing S13 visual intelligence batch-learning scenario.")
 check("s14 — visual intelligence retrieval and qc" in scenarios, "Missing S14 visual intelligence retrieval/QC scenario.")
 check("s15 — handwritten annotation system" in scenarios, "Missing S15 handwritten annotation scenario.")
-check("behavioral scenarios s01–s15" in read("memory/PROJECT_STATE.md").lower(), "Project state has stale behavioral scenario coverage.")
-check("behavioral scenarios s01–s15" in scenarios, "Scenario validation record has stale scenario coverage.")
+check("behavioral scenarios s01–s20" in read("memory/PROJECT_STATE.md").lower(), "Project state has stale behavioral scenario coverage.")
+check("behavioral scenarios s01–s20" in scenarios, "Scenario validation record has stale scenario coverage.")
 check("s01–s14" not in read("memory/PROJECT_STATE.md").lower(), "Project state contains stale S01–S14-only coverage.")
 visual_memory = read("memory/visual/VISUAL_MEMORY.md").lower()
 for phrase in ["visual technique library", "storytelling technique library", "composition recipe library", "visual quality benchmarks", "learning status register", "handwritten arrows", "translucent highlights"]:
