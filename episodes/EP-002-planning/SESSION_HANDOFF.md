@@ -13,7 +13,7 @@
 
 ## Task and approvals
 - User approved the Knoedler Gallery forgery scandal as the subject for EP-002 on 2026-12-04.
-- User approved clarifying the EP-002 asset-rights gate: clear attribution is mandatory, but credit alone is not permission or a legal basis for use. An asset-by-asset defensible basis is required.
+- User approved the EP-002 visual policy: actual artwork reproductions may be considered with an item-specific defensible rights basis (license/permission, verified public-domain status, or documented fair-use analysis); original explanatory illustrations are also permitted but must be clearly labelled when they could be mistaken for actual artwork or evidence. Attribution is mandatory but credit alone is not permission. This approval does not clear any exact asset or greenlight production.
 - This is case-selection approval only, not production greenlight. No OS-wide policy change was authorized.
 
 ## Verified work completed
@@ -175,3 +175,13 @@ Continue public-source retrieval without asking the user to download records; id
 - Decision: **RESERVE — NOT GREENLIT**. No script, storyboard, production, publication, PR merge, or merge to main.
 - Current active next action: targeted retrieval/corroboration of the narrow provenance/IFAR storyline; then a separate explicit greenlight decision.
 - Repository branch at the time of this checkpoint: `episode/ep-002-planning`. The commit containing this checkpoint must be verified on resume rather than predicted in advance.
+
+
+## User visual-policy decision — 2026-12-04 (latest)
+- Approved: EP-002 may consider actual artwork reproductions and original explanatory illustrations.
+- Each actual artwork image requires its own exact-file record and documented rights basis: written license/permission, verified public-domain status, or item-specific fair-use analysis. Identify artwork copyright and photograph/reproduction copyright separately.
+- Original illustrations must be labelled “Illustration” / “Illustrative reconstruction — not the original artwork” where a viewer could mistake them for actual art or evidence.
+- Preserve unaltered source images; analytical overlays must be separate and must not distort forensic features.
+- Attribution is mandatory where applicable, but attribution is not permission. Online availability, court filing, and forgery status do not automatically authorize reuse.
+- No individual image is cleared yet; rights gate remains NOT MET. This approval is not production greenlight and does not authorize script, storyboard, image generation, editing, publication, PR, or merge to main.
+- Next action: itemize exact candidate artwork images and evaluate their rights/attribution status; continue claim-level independent-source retrieval/corroboration in parallel.
