@@ -213,3 +213,12 @@ Continue public-source retrieval without asking the user to download records; id
 - C002/C003/C005/C007 remain partial. Original plea/judgment/restitution files, Orion report/lab records, Carmean fax/transcripts, IFAR report, De Sole docket exhibits, and final 14 Cr. 217 dispositions remain inaccessible and are not represented as inspected.
 - Sprint closed at current public-access boundary. Episode-wide two-independent-sources gate and exact-asset rights gate remain NOT MET. Score 18/27; EP-002 RESERVE — NOT GREENLIT.
 - No scriptwriting, storyboard, image generation, production, publication, or merge to main authorized. Resume only on acquisition of missing primary records or new reliable independent evidence.
+
+
+## Scriptwriting authorization and checkpoint — 2026-12-04
+- **User authorization:** User expressly granted access to scriptwriting on 2026-12-04. This is a scoped change to the earlier restriction on beginning scriptwriting; it does not waive the independent-source, exact-asset rights, legal/ethical, or publication gates.
+- **Script created:** `episodes/EP-002-planning/scripts/SCRIPT_DRAFT_v0.1.md` (commit `62effed37c8403e55183cc42a705c5f9dd439338`).
+- **Draft scope:** provisional evidence-led narrative with opening act, six-act architecture, attributed/legal-status safeguards, fact-check map, and explicit placeholders for claims dependent on inaccessible primary records.
+- **Current stage:** Scriptwriting — provisional draft. No storyboard, image generation, recording, editing, or publication authorized.
+- **Research status remains:** 18/27 — RESERVE; two-independent-source gate NOT MET; exact-asset rights/access gate NOT MET.
+- **Exact next action:** Continue developing the narrative only from claims whose source status and safe wording are mapped in the evidence ledger; revise or hold any beat dependent on missing records. Acquire and inspect missing primary documents before script lock.
