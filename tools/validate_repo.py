@@ -96,7 +96,7 @@ check("s13 — visual intelligence batch learning" in scenarios, "Missing S13 vi
 check("s14 — visual intelligence retrieval and qc" in scenarios, "Missing S14 visual intelligence retrieval/QC scenario.")
 check("s15 — handwritten annotation system" in scenarios, "Missing S15 handwritten annotation scenario.")
 check("behavioral scenarios s01–s26" in read("memory/PROJECT_STATE.md").lower(), "Project state has stale behavioral scenario coverage.")
-check("behavioral scenarios s01–s23" in scenarios, "Scenario validation record has stale scenario coverage.")
+check("behavioral scenarios s01–s26" in scenarios, "Scenario validation record has stale scenario coverage.")
 for scenario in [
     "s16 — claude usage allowance interruption",
     "s17 — chatgpt conversation/context limit",
@@ -149,9 +149,9 @@ for scenario in [
     "s20 — repository unavailable during recovery",
 ]:
     check(scenario in scenarios, f"Missing session continuity scenario: {scenario}")
-check("behavioral scenarios s01–s23" in read("memory/PROJECT_STATE.md").lower(),
+check("behavioral scenarios s01–s26" in read("memory/PROJECT_STATE.md").lower(),
       "Project state has stale behavioral scenario coverage.")
-check("behavioral scenarios s01–s23" in scenarios,
+check("behavioral scenarios s01–s26" in scenarios,
       "Scenario validation record has stale behavioral scenario coverage.")
 
 # Prompt templates must expose explicit copy-ready blocks and evidence safeguards.
