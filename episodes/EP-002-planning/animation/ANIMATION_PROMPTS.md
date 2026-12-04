@@ -1,6 +1,6 @@
 # ANIMATION PROMPTS — EP-002
 
-**Status:** NOT STARTED — CASE NOT SELECTED
+**Status:** NOT STARTED — CASE SELECTED, NOT GREENLIT; NO ANIMATION AUTHORIZED
 
 The established animation system remains unchanged.
 
