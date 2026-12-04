@@ -87,3 +87,11 @@ Retrieve the Rosales criminal docket, plea allocution, judgment, forfeiture and 
 - Legal distinctions: settlements are not admissions; civil default judgment is not criminal conviction; judgment/order amounts are not proof of collection.
 - Evidence ledger and episode log updated. Case remains CASE SELECTED — EVALUATION IN PROGRESS; NOT GREENLIT.
 - Next: obtain Doc. 471 damages report, Howard settlement dismissal filing, De Sole settlement notices, Orion Ex. 292, and direct criminal court documents; research any later recovery/payment evidence.
+
+
+## Supplemental checkpoint — 2026-12-04 (Orion testimony and Doc. 471)
+- The De Sole docket page and Doc. 473 adopting order confirm that Doc. 471 is Judge Henry Pitman's July 21, 2016 Report and Recommendation in De Sole v. Knoedler, not a same-number filing from another matter. The district judge says no party objected and adopts the damages recommendation after clear-error review. Doc. 471 itself remains inaccessible/uninspected.
+- The adopting order confirms the recommended $24.9m judgment under 18 U.S.C. §1964(c), plus prejudgment interest on $8.3m at 9% from Dec. 17, 2004. The detailed damages methodology remains unknown until Doc. 471 is obtained.
+- A contemporaneous Art Newspaper account of James Martin's February 2016 testimony reports that he said Carmean faxed a marked-up Orion report requesting deletion of several negative findings and that he refused. This is secondary reporting of testimony; obtain the fax, report versions, and transcript. Do not narrate as an adjudicated finding or assert fraudulent intent.
+- Evidence ledger and episode log updated. Case remains NOT GREENLIT; no script/production authorization.
+- Next: retrieve Doc. 471, January 2009 Carmean fax, October 2008 and later Orion report versions, and Martin/Carmean trial transcripts; then reconcile the record.
