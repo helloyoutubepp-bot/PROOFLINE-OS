@@ -111,3 +111,11 @@
 - Located exact criminal docket entries: Doc. 23 plea transcript; Doc. 26 consent $33.2m forfeiture/money judgment; Doc. 33 final forfeiture order; Doc. 43 criminal judgment; Docs. 59/61 sentencing transcript entries and Doc. 62 separate Jan. 3 transcript; Doc. 67 July 5, 2017 $81m restitution order with victim schedule. Official ECF PDFs were inaccessible through the current retrieval route. Doc. 26 has a third-party mirror copy but is not yet compared with official ECF.
 - Clarified that the civil opinion reports default judgments against Rosales and Jose Carlos Bergantinos Diaz in the civil actions; this must not be confused with criminal dispositions.
 - Updated evidence ledger with precise citations, limitations, and retrieval queue. No case score or greenlight status changed.
+
+
+### Supplemental civil-outcome checkpoint — 2026-12-04
+- Found contemporaneous reporting that John Howard's civil action settled in December 2015, with confidential terms.
+- Found contemporaneous reporting that Ann Freedman settled with the De Soles on February 7, 2016, and Knoedler / 8-31 Holdings shortly afterward; the De Sole trial ended without a jury verdict on the central knowledge allegations, before anticipated testimony from Freedman and Michael Hammer.
+- Retrieved the September 28, 2016 De Sole Doc. 473 court order: after default entries against Rosales and Carlos Bergantinos Diaz, the court adopted the damages recommendation and directed judgment against those two defendants jointly and severally for $24.9m plus prejudgment interest on $8.3m at 9%.
+- Added these distinctions to the evidence ledger. Settlements are not admissions; a civil default judgment is not a criminal conviction; no payment/collection is established.
+- No case score or greenlight status changed.
