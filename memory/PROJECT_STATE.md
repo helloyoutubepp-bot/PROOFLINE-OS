@@ -168,3 +168,11 @@ Repository: `helloyoutubepp-bot/PROOFLINE-OS`, default branch `main`. Repository
 - Updated C005 and C007 in the claim corroboration matrix and evidence ledger. Their status remains **PARTIAL**; original Orion report / fax / full transcripts remain outstanding.
 - Latest script: episodes/EP-002-planning/scripts/SCRIPT_DRAFT_v0.1.md (internal v1.0). The script remains provisional. EP-002 remains **18/27 — RESERVE — NOT GREENLIT**; rights and episode-wide two-independent-source gates remain NOT MET.
 - Authorization remains scriptwriting only. No script lock, storyboard, image generation, recording, editing, production, publication, or merge to main is authorized.
+
+## Scriptwriting completion — v1.1 (2026-12-04)
+- Completed the seven-act narrative as one continuous documentary script in `episodes/EP-002-planning/scripts/SCRIPT_DRAFT_v0.1.md` (internal version v1.1).
+- Replaced the empty Act 6 development hold with a full narration section distinguishing Rosales's guilty plea, the 2014 charging allegations, civil settlements/defaults, the separate forfeiture/money judgment and restitution order, the De Sole civil RICO damages judgment, and Rosales's 2017 sentence.
+- Strengthened the Act 7 ending around what the record establishes and where it stops. The final draft now has a complete beginning, middle, and ending; unresolved originals are presented as bounded limitations rather than open-ended research blockers.
+- Preserved the source attribution and safeguards for C001–C012. No new claims or research sprint were opened; claim statuses and the weighted score are unchanged.
+- This is a complete narrative draft, not a script lock. EP-002 remains **18/27 — RESERVE — NOT GREENLIT**; rights/access and episode-wide two-independent-source gates remain unmet.
+- User authorization remains scriptwriting only. No storyboard, image generation, recording, editing, production, publication, or merge to `main` is authorized.
