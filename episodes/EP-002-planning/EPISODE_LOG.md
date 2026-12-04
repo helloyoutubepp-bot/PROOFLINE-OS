@@ -1,10 +1,21 @@
+
+
+## Current workflow state — visual production deferred (2026-12-04)
+- **Authoritative current stage:** SCRIPTING COMPLETE. EP-002 Script v1.2 remains user-approved, locked, and unchanged.
+- **Storyboard / visual stage:** NOT STARTED. The user has explicitly deferred this stage and wants to restart it from the beginning at a later time.
+- All storyboard versions and visual prompt sets previously created for this production attempt are withdrawn from active use and have been removed from the working tree. Do not restore, continue, generate from, or treat any of those boards/prompts as approved work.
+- Planned generated-visual IDs EP002-G001–G164 and the earlier EP002-O001–O036 placeholder lane are withdrawn; no images were generated or accepted.
+- The pre-existing rights research for candidate third-party assets is retained as research context only. It does not constitute visual planning, asset approval, or rights clearance. Reassess exact assets if/when the visual stage restarts.
+- No image generation, visual production, recording, editing, or publication is currently authorized by this workflow state. The script remains locked; case score/status and all legal, evidence, rights, and publication gates remain unchanged.
+- **Resume instruction:** when the user later asks to begin the visual stage, start fresh at Storyboarding. Reload Channel Bible Sections 10, 10A and 11, the visual style system, Visual Memory, and annotation workflow before creating any beats. Do not reuse the withdrawn storyboard or prompt set as a starting baseline.
+- This reset does not delete Git history. It removes the withdrawn artifacts from the active branch while preserving the record that this earlier attempt was abandoned.
 # Episode Record — EP-002
 
 ## Identity
 - Episode ID: EP-002
 - Working title: Not selected
 - Case / subject: The Knoedler Gallery forgery scandal
-- Status: SCRIPT LOCKED — PRODUCTION DEVELOPMENT ACTIVE (USER-DIRECTED; ORIGINAL-VISUAL-FIRST)
+- Status: SCRIPT LOCKED — VISUAL STAGE DEFERRED (NOT STARTED)
 - Target geography: New York, United States
 - Created: 2026-12-04
 - Last updated: 2026-12-04
