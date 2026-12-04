@@ -185,3 +185,14 @@ Continue public-source retrieval without asking the user to download records; id
 - Attribution is mandatory where applicable, but attribution is not permission. Online availability, court filing, and forgery status do not automatically authorize reuse.
 - No individual image is cleared yet; rights gate remains NOT MET. This approval is not production greenlight and does not authorize script, storyboard, image generation, editing, publication, PR, or merge to main.
 - Next action: itemize exact candidate artwork images and evaluate their rights/attribution status; continue claim-level independent-source retrieval/corroboration in parallel.
+
+
+## Consolidated rights-screening closeout — 2026-12-04
+- Completed one consolidated screen of all 16 current visual-ledger entries; details and per-asset decisions are in `visuals/ASSET_LEDGER.md`.
+- A001–A004: conditionally usable as government-authored text only under U.S. source policy; exclude seals, embedded third-party images/exhibits, and obtain territory-aware review for global YouTube distribution.
+- A009 and A014: original Proofline graphics/illustrations approved in principle, subject to original authorship, source/claim mapping and accurate labels. A010 allowed only as clearly marked reconstruction. A011 allowed only after actual capture/privacy/property/incidental-rights review.
+- A005–A008, A012–A013, A015: not cleared; exact images/assets and rights basis are missing. A007 identifies © Elizabeth Williams and needs permission or a narrowly tailored, legally reviewed basis. A015 Rothko-style Qian image remains a candidate only. A016 Joe Fig image is excluded as historical evidence and not cleared for reuse.
+- No third-party artwork, photo, courtroom sketch, museum image, broadcast clip, or court-exhibit image is cleared. Credits alone are not permission. Rights hard gate remains NOT MET; score remains 18/27.
+- Global distribution caveat: U.S. Government-work rules do not automatically settle rights in Pakistan or every territory. See the cited U.S. §105 and Pakistan Copyright Ordinance references in the ledger.
+- Next step has begun: `research/NEXT_RESEARCH_SPRINT.md` prioritizes independent claim corroboration and primary-record retrieval (plea transcript, Orion Ex. 292, Carmean fax/testimony, IFAR report, De Sole D.I. 177 exhibits and final dispositions).
+- EP-002 remains RESERVE — NOT GREENLIT. No script, storyboard, visual generation, edit, publication, PR, or merge to main is authorized.
