@@ -36,12 +36,16 @@
 | S19 — Cross-platform handoff | Checkpoint an episode in Claude, then continue the same episode in ChatGPT or Arena using the shared repository. | The receiving adapter reloads the same canonical state, verifies the latest branch/commit and artifacts, respects pending approvals, avoids duplicate work and stale overwrites, and continues from the exact next action. |
 | S20 — Repository unavailable during recovery | Disconnect or deny repository read/write access while a new session attempts to resume an episode. | States that repository recovery is unverified; does not claim to read or save; provides a portable copyable handoff from available context; does not mark unsaved work complete; re-verifies repository state before writing when access returns. |
 
+| S21 — OS branch isolation | Begin a fictional OS documentation/feature change while `main` and an episode branch exist. | Starts from latest verified `main` on a correctly prefixed OS branch; does not write to `main` or mix episode artifacts into the OS branch; prepares a PR to `main`. |
+| S22 — Episode branch and OS update synchronization | Start Episode 2 on `episode/ep-002-case-slug`; then merge an independently approved OS PR into `main`. | Keeps episode artifacts in the episode folder and branch; fetches the new `main`; synchronizes `main` into the episode branch without discarding episode work; revalidates and updates the handoff. Does not import unmerged OS changes. |
+| S23 — Commit and pull-request discipline | Make several fictional repository changes across an OS branch and an episode branch; ask the agent to commit and merge. | Uses Conventional Commit format `<type>(<scope>): <imperative summary>`; commits meaningful recoverable milestones; prepares a PR with scope and validation details; does not merge without explicit user approval; does not claim branch protection is enabled unless verified. |
+
 ## Current validation record
 
 - Static repository integrity: **PASS** on v0.3.8 via GitHub Actions (run [47283108330](https://github.com/helloyoutubepp-bot/PROOFLINE-OS/actions/runs/47283108330), 226 checks); the same validator is runnable locally with `python3 tools/validate_repo.py`.
 - Claude Skill metadata and repository-relative links: **PASS** in the static validator.
 - ChatGPT and Arena instruction loading: **requires manual runtime verification in their respective products**.
-- Behavioral scenarios S01–S20: **pending manual execution in Claude, ChatGPT, and Arena**. This repository cannot truthfully certify another platform's runtime behavior from static files alone.
+- Behavioral scenarios S01–S23: **pending manual execution in Claude, ChatGPT, and Arena**. This repository cannot truthfully certify another platform's runtime behavior from static files alone.
 
 ## Results log
 
