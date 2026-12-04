@@ -350,3 +350,15 @@ Sources:
 - Rebuilt `visuals/STORYBOARD.md` v1.0 with 164 exact narration sentences and 164 visual IDs, full layered paper-collage direction, exact text handling, annotation decision per beat, and evidence classifications.
 - Rebuilt `visuals/VISUAL_PROMPTS.md` v1.0 with 164 standalone, model-agnostic prompts. Reconciled the asset ledger to EP002-G001–G164, all PLANNED and not yet generated/accepted.
 - Script v1.2 remains locked; case score, rights status and publication gates are unchanged. Next: validate repository checks, then generate and inspect still images.
+
+
+## Fresh storyboard restart — 2026-12-05
+
+- User directed a clean restart of the visual/storyboarding stage and asked for creative completion. Re-read the locked Script v1.2, Channel Bible visual requirements (Sections 10, 10A, 11 and 12), the visual prompt template, image-intake/Visual Memory rules, Visual Memory, and handwritten-annotation workflow.
+- Confirmed the prior storyboard and prompt files had been removed from the active working tree by the explicit workflow reset. No withdrawn visual IDs or concepts were reused.
+- Created a fresh sentence-level storyboard at `visuals/STORYBOARD.md` with **164 exact narration sentences / 164 unique new IDs** (`EP002-SB-001–EP002-SB-164)); every beat has narrative purpose, hero object/metaphor, composition, stock/palette direction, exact post-production overlay, disclosure, classification, annotation decision, and evidence-integrity locks.
+- Created `visuals/VISUAL_PROMPTS.md` with **164 standalone, ready-to-paste prompts**, each mapped to one new Asset ID (`EP002-ART-001–EP002-ART-164)). Prompts are model-agnostic, 16:9, text-safe, and use original explanatory collage/diagram concepts only.
+- Appended 164 planned assets to `visuals/ASSET_LEDGER.md`. Historical third-party rights-screening records are retained as research context only. No asset has been generated, inspected, accepted, or rights-cleared.
+- Visual Memory remains empty of authorized decoded references; all visual concepts are recorded as NEW. No IMG IDs or learned techniques are invented.
+- Script v1.2 remains locked and unchanged. Case status remains 18/27 — RESERVE — NOT GREENLIT. No publication, recording, editing, or merge to `main` is authorized. This checkpoint completes storyboard/prompt planning only.
+- Next exact action: review the new storyboard and prompts; if accepted, begin still-image generation in small batches and inspect each output against its prompt and asset-ledger QA. Do not animate or publish before the applicable gates pass.
