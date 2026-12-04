@@ -1,8 +1,8 @@
 # EP-002 — Script Draft v1.2
 ## Working title: The Knoedler Gallery Forgery Scandal
 
-**Status:** COMPLETE NARRATIVE DRAFT — FINAL EDITORIAL REVIEW  
-**Stage:** Scriptwriting authorized by user on 2026-12-04  
+**Status:** SCRIPT LOCKED — v1.2  
+**Stage:** Script v1.2 approved and locked by user on 2026-12-04  
 **Case status:** RESERVE — NOT GREENLIT (18/27)  
 **Rights status:** Exact third-party assets not cleared  
 **Narration:** American English · TTS only  
@@ -15,7 +15,7 @@
 
 This is a complete seven-act narrative draft. It is written to stand as a coherent documentary script, rather than a research outline or a list of unresolved tasks. Known evidence limits are handled through precise attribution and restrained wording inside the narration.
 
-It is not a script lock, case greenlight, or production authorization. Research gaps that do not prevent responsible narration are treated as bounded limitations, not reasons to stop writing. If a material new source later changes a fact, the affected passage can be revised without reopening the entire research sprint.
+The user approved this version on 2026-12-04, and it is now the locked narration baseline. A script lock is not a case greenlight or production authorization. Any later factual correction or approved editorial change must be made as a new, versioned revision with the change documented; do not silently alter this locked version. Research gaps that do not prevent responsible narration are treated as bounded limitations, not reasons to stop writing. If a material new source later changes a fact, the affected passage can be revised without reopening the entire research sprint.
 
 The script distinguishes:
 - the 32 paintings described in the Knoedler civil record from the broader 60-plus-work, two-gallery federal prosecution;
