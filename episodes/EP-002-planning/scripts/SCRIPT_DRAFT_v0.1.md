@@ -1,4 +1,4 @@
-# EP-002 — Script Draft v0.7
+# EP-002 — Script Draft v0.8
 ## Working title: The Knoedler Gallery Forgery Scandal
 
 **Status:** PROVISIONAL SCRIPT — DEVELOPMENT DRAFT  
@@ -337,7 +337,8 @@ C009 supports the narrow sentence outcome, but the signed judgment and transcrip
 7. Obtain De Sole D.I. 177 exhibits and Dkt. 236 materials, including the source documents cited in the court opinions.
 8. Verify final dispositions for Qian and both Bergantinos defendants in the 2014 prosecution.
 9. Create a separate claim ID for the De Sole civil damages judgment and map the R&R, adopting order, cited exhibits, default posture, and collection status.
-10. Obtain the original IFAR Green Pollock report (Dkt. 236, Ex. 140), its supporting research file and correspondence; compare its precise scope and conclusion with the court's summary and independent reporting.\n11. Reassess every material narration sentence against the two-independent-source rule. Where it cannot be met, narrow, attribute, label as disputed, or remove it.
+10. Obtain the original IFAR Green Pollock report (Dkt. 236, Ex. 140), its supporting research file and correspondence; compare its precise scope and conclusion with the court's summary and independent reporting.
+11. Reassess every material narration sentence against the two-independent-source rule. Where it cannot be met, narrow, attribute, label as disputed, or remove it.
 
 ## Editorial safeguards
 
@@ -353,8 +354,10 @@ C009 supports the narrow sentence outcome, but the signed judgment and transcrip
 ## Revision log
 
 - **v0.1 — 2026-12-04:** First provisional narrative draft after express scriptwriting authorization.
-- **v0.2 — 2026-12-04:** Strengthened the narrative spine, clarified provenance as the central dramatic question, improved transitions and closing language, separated legal outcomes, and explicitly held unsupported provenance/forensic/civil-damages beats pending original records. No research or rights gate was waived.\n- **v0.3 — 2026-12-04:** Intended checkpoint for the Green Pollock / IFAR beat and claim C010. A later branch audit found the claim and revision note had been committed but the narration section was absent from the script body.
+- **v0.2 — 2026-12-04:** Strengthened the narrative spine, clarified provenance as the central dramatic question, improved transitions and closing language, separated legal outcomes, and explicitly held unsupported provenance/forensic/civil-damages beats pending original records. No research or rights gate was waived.
+- **v0.3 — 2026-12-04:** Intended checkpoint for the Green Pollock / IFAR beat and claim C010. A later branch audit found the claim and revision note had been committed but the narration section was absent from the script body.
 - **v0.4 — 2026-12-04:** Reconciled the script body with the C010 matrix/ledger entry by inserting the missing Green Pollock / IFAR act, adding C010 to the fact-check map, and repairing duplicated/escaped research-gap text. The original IFAR report remains uninspected; no research or rights gate was waived.
 - **v0.5 — 2026-12-04:** Added a separately attributed De Sole civil-default damages beat after reviewing the searchable text of Doc. 471 and the adopting order Doc. 473. Created claim C011 in the corroboration matrix and evidence ledger. Distinguished the $24.9m civil RICO judgment and interest from criminal forfeiture/money judgment and restitution; no collection is claimed. Official Doc. 471 PDF and underlying exhibits remain outstanding.
 - **v0.6 — 2026-12-04:** Tightened the C011 procedural description: Rosales and Jose Carlos Bergantinos Diaz had appeared earlier but defaulted after failing to answer the amended complaint; the district judge adopted the damages recommendation and directed judgment against those two defendants jointly and severally. Removed the obsolete C011 research hold, updated the final recap, and retained the no-collection caveat.
-- **v0.7 — 2026-12-04:** Corrected literal escaped newline artifacts in the revision history so the Markdown renders as intended. No substantive claim or gate status changed.
+- **v0.7 — 2026-12-04:** Attempted Markdown newline cleanup; a follow-up audit found two literal escape sequences remained.
+- **v0.8 — 2026-12-04:** Replaced the remaining literal escaped newline sequences in the research-gap list and revision history with real line breaks. No substantive claim or gate status changed.
