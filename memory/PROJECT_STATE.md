@@ -189,3 +189,12 @@ Repository: `helloyoutubepp-bot/PROOFLINE-OS`, default branch `main`. Repository
 - Script path: `episodes/EP-002-planning/scripts/SCRIPT_DRAFT_v0.1.md`; lock commit: `044140951d5b36f593d2a90c61dd9f8fb2aa9184`.
 - Script lock is not episode greenlight or production authorization. Case remains **18/27 — RESERVE — NOT GREENLIT**; rights/access and episode-wide two-independent-source gates remain NOT MET. No storyboard, image generation, recording, editing, production, publication, or merge to `main` is authorized.
 - Any later correction or revision must be versioned and documented; preserve the locked baseline.
+
+
+## EP-002 current checkpoint — script locked (2026-12-04)
+- Selected case: The Knoedler Gallery forgery scandal; working branch `episode/ep-002-planning`; review PR #9 remains open and unmerged.
+- The seven-act Script Draft v1.2 is user-approved and SCRIPT LOCKED. Preserve the baseline; any correction requires a new documented version.
+- Case status remains **18/27 — RESERVE — NOT GREENLIT**. Rights/access and two-independent-sources-per-key-claim gates remain NOT MET; responsible naming remains conditional.
+- The public-access research sprint is closed. Do not repeat broad research. Any further retrieval must be bounded to the named outstanding primary records in the episode's research closeout and greenlight reassessment.
+- No storyboard, image generation, recording, editing, production, publication, or PR merge is authorized. Script approval is not a case greenlight.
+- PR #9 static-integrity check passed (GitHub Actions run 47336221347); PR remains unmerged. Next gate: documented satisfaction of the remaining rights and independent-source requirements, or retain reserve / select a different case.
