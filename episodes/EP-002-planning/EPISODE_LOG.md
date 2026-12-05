@@ -98,7 +98,7 @@
 - Viewer feedback: Not applicable.
 - Corrections: None.
 - Observations: The plea agreement directly admits the core account/transfer scheme and gives a specific Sept. 8, 2009 transaction. The appellate opinion supplies an important public-service and audit-failure narrative, but it summarizes underlying proceedings rather than replacing audit workpapers.
-- Hypotheses: The most distinctive angle may be the institutional control failures and the precise record trail that exposed the account; this remains a hypothesis until audit and city records are examined.
+- Hypotheses: The evidence-audit format is the approved editorial approach; no exclusive new discovery is claimed. The original Wipfli audit and final recovery ledger remain unavailable.
 - Tests: Invoice-count discrepancy resolved editorially by omitting the count (159 vs. 179 remains a documented conflict); audit fallback is attributed T3 reporting of Wipfli's public presentation; recovery fallback is the City's May 2020 approximate $40m statement; discovery chronology is supported by Swanson's PBS interview plus DOJ; current supervision beyond the clemency warrant remains unknown.
 - Lessons: Keep the earlier 1988–1990 conduct separate from the principal RSCDA scheme; do not treat a settlement as admission, court-ordered turnover as confirmed receipt, or asset-sale snapshots as final recovery.
 - Next action: Draft evidence-linked script outline and TTS-ready script; map each material claim to the evidence ledger, then fact-check before storyboard.
@@ -106,10 +106,10 @@
 
 ## Formal case-selection review (2026-12-05)
 - Review: research/CASE_SELECTION_REVIEW.md.
-- Decision: HOLD / RESERVE — NOT GREENLIT.
+- Decision at initial review: HOLD / RESERVE — superseded by the user's explicit production direction and the greenlight addendum.
 - Proof spine: Strong; the principal admitted scheme is supportable.
 - Novelty: Not established; existing documentary coverage substantially overlaps the obvious narrative. A record-led angle is only a hypothesis pending inspection of underlying municipal and recovery records.
-- Rights/access: HARD GATE FAILED; essential archival and third-party asset rights are not cleared.
+- Rights/access at initial review: HARD GATE FAILED; subsequently resolved for script development by original-only essential asset scope, with per-asset clearance still mandatory.
 - Legal naming: Pass for the convicted principal scheme; do not imply current incarceration or a known current supervised-release outcome.
 - Title: None proposed; future title requires claim-level review.
 - Score: No numeric score entered because the weighted Content Playbook rubric was unavailable; hard gates override score in any case.
@@ -124,4 +124,4 @@
 - Differentiation: source-led evidence audit and financial paper trail; no claim of exclusive new discovery and no imitation of the earlier documentary.
 - Added creator/documentary-scope sources SRC-021–SRC-023 to research/SOURCE_REGISTER.md. Creator comments are contextual/specialist sources, not substitutes for primary evidence.
 - Outstanding factual limits remain: disputed invoice count omitted; final recovery ledger unavailable; current supervised-release status unknown. These are bounded in the plan and must not be invented or concealed.
-- Next action: evidence-linked script outline and TTS-ready script. Publication remains blocked until all eight QA gates pass and the user separately authorizes release.
+- Next action: Draft the full TTS-ready script from scripts/SCRIPT_OUTLINE.md and fact-check every material claim. Publication remains blocked until all eight QA gates pass and the user separately authorizes release.
