@@ -4,7 +4,7 @@
 - Episode ID: EP-002
 - Working title: Not selected
 - Case / subject: Rita Crundwell / City of Dixon, Illinois
-- Status: RESEARCH
+- Status: RESEARCH — research pass complete with documented open gates
 - Target geography: Dixon, Illinois, United States
 - Created: 2026-12-05
 - Last updated: 2026-12-05
@@ -31,25 +31,29 @@
   - DOJ arrest/complaint announcement (2012-04-17): https://www.justice.gov/archive/usao/iln/rockford/2012/pr0417_01.pdf
   - Executive Grant of Clemency group warrant (2024-12-12): https://www.justice.gov/pardon/media/1380216/dl
   - District court turnover order, Doc. 217 (2015-01-21): https://www.govinfo.gov/content/pkg/USCOURTS-ilnd-3_12-cr-50027/pdf/USCOURTS-ilnd-3_12-cr-50027-5.pdf
+  - Federal indictment (2012): https://dig.abclocal.go.com/wls/documents/wls_050112_DixonCrundwellIndictment.pdf
+  - Government motion for forfeiture of substitute assets, Doc. 263 (2015-09-23): https://www.equinechronicle.com/wp-content/uploads/2015/09/Motion.pdf
+  - City of Dixon official financial-statement archive: https://www.dixongov.com/documents/department-government-documents/finance-department-documents/financial-statements/
 - Secondary sources:
   - Journal of Forensic & Investigative Accounting (2015): https://web.nacva.com/JFIA/Issues/JFIA-2015-1_11.pdf
   - Local reporting on Wipfli audit presentation (2014-01-29): https://www.ritacrundwell.com/rita-crundwell-audit-indicates-positive-future-for-dixon/
   - WBEZ interview with forensic-accounting professor Kelly Richmond Pope (2017-11-15): https://www.wbez.org/morning-shift/2017/11/15/documentary-chronicles-how-rita-crundwell-stole-53m-from-dixon-illinois
   - CBS Chicago report on release after clemency (2024-12-21): https://www.cbsnews.com/chicago/news/disgraced-former-dixon-ill-comptroller-rita-crundwell-released-from-custody-after-getting-clemency-from-president-biden/
   - AP/CBS Chicago report on Dixon's $40m settlement (2013-10-16): https://www.cbsnews.com/chicago/news/dixon-oks-40m-settlement-with-auditors-who-missed-massive-embezzlement/
-- Evidence ledger: evidence/EVIDENCE_LEDGER.md (21 claim records; new CL-020 settlement and CL-021 restitution/turnover records added).
+- Evidence ledger: evidence/EVIDENCE_LEDGER.md (23 claim records; CL-022 documents continuing horse-industry asset-collection efforts; CL-023 records the official municipal financial-statement archive as a retrieval lead).
 - Source register: research/SOURCE_REGISTER.md.
 - Investigation timeline: research/INVESTIGATION_TIMELINE.md.
 - Open questions:
   1. Resolve invoice count discrepancy: DOJ sentencing announcement says 159; 2015 specialist article says 179.
   2. Obtain original Wipfli forensic audit report and establish exact scope/findings.
-  3. Obtain criminal complaint, indictment, judgment, sentencing transcript, restitution/forfeiture orders.
+  3. Obtain district-court judgment (Doc. 70), sentencing transcript, complete restitution/forfeiture orders, and later collection/distribution records; the indictment is now located.
   4. Obtain signed civil settlement, payment confirmation, and a reliable recovery accounting; settlement is not an admission.
   5. Verify discovery chronology using contemporaneous city records/testimony.
   6. Independently test public-service impact using municipal budgets, staffing, road and police records.
   7. Keep the 1988–1990 Sister City theft separate from the RSCDA scheme; verify scope before including.
   8. Verify post-clemency supervised-release status and later docket activity.
-- Known disputes / unknowns: Invoice count 159 vs 179 remains unresolved; original Wipfli report not obtained; signed settlement/payment proof and final recovery ledger outstanding; 2015 court order records that full restitution had not yet been made and orders two additional turnover sums; exact discovery chronology requires corroboration. Individual clemency warrant is obtained; current supervised-release status/terms still require later docket verification.
+  9. Retrieve and inspect the actual Illinois FY2012–FY2014 financial statements listed in the city's official archive; do not use the similarly named California report.
+- Known disputes / unknowns: Invoice count 159 vs 179 remains unresolved; original Wipfli report not obtained; signed settlement/payment proof and final recovery ledger outstanding; 2015 court order records that full restitution had not yet been made; a later 2015 government motion documents additional forfeiture collection efforts but not final receipts; actual Illinois city financial statements remain to be retrieved; exact discovery chronology requires corroboration. Individual clemency warrant is obtained; current supervised-release status/terms still require later docket verification.
 
 ## Production links
 - Evidence ledger: evidence/EVIDENCE_LEDGER.md
@@ -70,21 +74,21 @@
 - Latest checkpoint timestamp (include timezone): 2026-12-05 15:52 +05:00
 - Repository revision read before this checkpoint (base commit): f4ef9c384607792e0b2c5cff2792cebb6e49f594
 - Active platform: ChatGPT
-- Current workflow stage: 3–4 — investigative research and evidence-ledger checkpoint
+- Current workflow stage: Research dossier complete for this pass; case-selection gate not passed
 - Handoff file: SESSION_HANDOFF.md
-- Last verified completed action: Added primary 2015 district-court turnover order (SRC-011), contemporaneous settlement reporting (SRC-012), claim records CL-020/CL-021, and updated the chronology.
-- Current in-progress item: Continue targeted primary-record retrieval, especially Wipfli audit, judgment/sentencing record, civil settlement documents, and final restitution accounting.
-- Exact next action: Obtain the original Wipfli forensic audit (or document a formal access barrier), signed civil settlement and payment records, and a final city restitution/recovery accounting. Continue seeking the original judgment and sentencing transcript. Investigate the 159/179 invoice discrepancy against primary exhibits; do not narrate a count until resolved.
+- Last verified completed action: Completed the research-pass dossier with 23 claim records; added the indictment (SRC-013), 2015 substitute-assets motion (SRC-014), official city financial-statement archive lead (SRC-015), and CL-022/CL-023; updated chronology, source register, episode log, and handoff.
+- Current in-progress item: Research pass is complete with bounded gaps; case-selection/greenlight review remains blocked by rights, novelty, current-supervision verification, and unresolved primary-record gaps.
+- Exact next action: Before any script, conduct a formal case-greenlight review against the three hard gates. Do not greenlight on the current record: rights/access remain uncleared; differentiation is unassessed; current supervision terms are unverified. If the case is retained for further research, request the original Wipfli audit and actual Illinois annual statements, obtain Doc. 70/sentencing transcript and final restitution records, and resolve 159/179 only from primary exhibits.
 - Pending user approvals / blockers: User authorized research and repository updates. Case greenlight, script approval, production, and publication remain pending.
 
 ## QA
 - Factual accuracy: NOT STARTED — research in progress.
-- Source integrity: IN PROGRESS — initial sources catalogued; several primary records outstanding.
+- Source integrity: COMPLETE FOR THIS RESEARCH PASS — source relationships and access limits recorded; several primary records remain unavailable.
 - Narrative: NOT STARTED.
 - Visual integrity: NOT STARTED.
 - Audio: NOT STARTED.
 - Packaging: NOT STARTED.
-- Legal / ethical: IN PROGRESS — core conviction resolved; current legal status and rights checks outstanding.
+- Legal / ethical: IN PROGRESS — core conviction resolved; current supervised-release status and rights checks outstanding.
 - Technical: NOT STARTED.
 - Final decision: NOT APPLICABLE — not in publication QA.
 
@@ -97,4 +101,4 @@
 - Hypotheses: The most distinctive angle may be the institutional control failures and the precise record trail that exposed the account; this remains a hypothesis until audit and city records are examined.
 - Tests: Resolve the 159/179 invoice discrepancy; obtain original audit and civil settlement/payment records; establish actual restitution/recovery balance; verify later supervision docket status.
 - Lessons: Keep the earlier 1988–1990 conduct separate from the principal RSCDA scheme; do not treat a settlement as admission, court-ordered turnover as confirmed receipt, or asset-sale snapshots as final recovery.
-- Next action: Continue primary-record retrieval and update evidence ledger before scripting.
+- Next action: Research dossier complete with limitations documented. Do not script; first conduct the case-selection hard-gate review. If retained, pursue the named primary-record requests.
