@@ -1,738 +1,1509 @@
 # EP-002 — Storyboard & Visual Plan
 
 **Episode:** Rita Crundwell / City of Dixon, Illinois  
-**Script baseline:** User-approved fact-checked script, 2026-12-05  
-**Status:** STORYBOARD DRAFT — EDITORIAL REVIEW REQUIRED  
-**Format:** 16:9 long-form documentary; Proofline paper-collage cutout identity  
-**Visual Memory:** Read before design. Intake index is empty; no verified IMG IDs, techniques, recipes, or benchmarks exist. Every original direction below is marked **NEW**. No visual-memory references are fabricated.  
-**Production boundary:** This is a planning document. No image assets, animation, generated footage, audio, or publication package is authorized by this file.
+**Script baseline:** User-approved fact-checked narration, 2026-12-05  
+**Status:** REDESIGNED STORYBOARD DRAFT — EDITORIAL REVIEW REQUIRED  
+**Format:** 16:9 long-form documentary; Proofline editorial paper-collage identity  
+**Coverage rule:** One storyboard beat per narration sentence by default. The Channel Bible sets sentence-level conversion as the default and does not state a maximum word count per beat. Any merge, split, or intentional hold must be justified and preserve complete narration coverage.  
+**Visual Memory:** Read before design. Intake index and all four knowledge libraries are empty; no verified IMG IDs, techniques, recipes, or benchmarks exist. All original directions are marked NEW.  
+**Scope:** Still-image storyboard only. No image prompts, image generation, animation, sound, editing, or publication authorization is included.
 
-## 1. Editorial visual thesis
+## 1. Bible compliance and visual thesis
 
-The episode should feel like an investigation conducted at a desk: the viewer follows public money through a paper system, sees how a hidden account stayed outside the visible ledger, then watches the records become more precise—and more limited—as the story approaches recovery and the legal aftermath.
+The episode's visual thesis is a paper-trail investigation: hidden account → transaction route → repeated method and scale → ordinary discovery → civic consequence → separated recovery/legal categories → bounded legal afterlife → evidence limits. The recurring ledger is a structural motif, not a repeated answer to every sentence. Each sentence receives a visual decision suited to its narrative function: reveal, identify, contextualize, explain, demonstrate, compare, qualify, pause, or conclude.
 
-The recurring hero object is an **original, clearly illustrative city ledger**. It is a visual metaphor, not a purported Dixon record. It begins with a missing line, becomes a map of the money route, separates into distinct legal/recovery columns, and returns at the end with three unresolved entries left open.
+## 2. Global visual direction and safeguards
 
-The visual system must not turn every beat into the same ledger close-up. Use the ledger only as a structural motif. Vary the evidence form according to the narration's job:
-- reveal / contradiction: split ledger, concealed account tab, negative space;
-- mechanism: original flow diagrams and a one-transaction sequence;
-- scale: date rail and one dominant sourced amount;
-- discovery: restrained office illustration and dated event sequence;
-- civic consequence: court-attributed data typography and municipal-scale context;
-- recovery: separated accounting lanes, never a summed-up total;
-- legal afterlife: procedural timeline with confinement and supervised release visibly distinct;
-- conclusion: return to the opening ledger, now annotated with what remains unknown.
+- **Identity:** hand-cut editorial paper collage on varied cream, bleached-newsprint, aged-tan and manila stocks; halftone grayscale only where useful; rough cut edges, selective torn edges, paper layers, typewriter caption strips, print grain, matte finish and soft cutout shadows.
+- **Color:** archival neutral palette; hot red only for critical discovery, contradiction or warning; mustard as restrained secondary emphasis. Vary paper stock beat to beat. Do not force tape, string, pins, stamps or handwriting into every frame.
+- **Composition:** 16:9; one clear hero idea per sentence; deliberate hierarchy, readable source labels, negative space and varied framing. Choose typographic, geographic, diagrammatic, document-led, data-led, spatial, comparative or quiet-pause treatment according to narration.
+- **Evidence:** never alter authentic documents, names, dates, figures, wording, faces, signatures, seals, logos or layouts. Preserve source plates untouched; add editorial overlays non-destructively.
+- **Reconstructions:** label invented documents/scenes ILLUSTRATIVE RECONSTRUCTION or ILLUSTRATION. No fake bank data, check/invoice numbers, vendors, signatures, addresses, seals, official letterhead or purportedly authentic office layouts.
+- **People and rights:** no generated likenesses of real people; no unlicensed film/news footage, stills, horse photography, logos or uncleared audio.
+- **Annotations:** optional and sparse; each mark must direct, identify, compare or clarify a precise target. Graphite/ink is default; red only for meaningful discovery/contradiction. Never imitate source handwriting or obscure evidence.
+- **Financial/legal precision:** keep settlement, restitution, forfeiture, turnover, asset-sale proceeds and the city's dated recovery statement separate. Keep issuer, date, legal category and status adjacent. A filed motion is not a granted order; an order is not proof of receipt. The 2024 commutation is not a pardon; do not imply current incarceration or a known current supervised-release outcome.
+- **Invoice count:** do not display 159 or 179 anywhere. Show the unresolved source conflict without either number.
+- **Visual Memory:** no verified image references or learned technique/recipe IDs exist. No IMG, VT, ST, CR or VQ references are fabricated.
 
-## 2. Global art direction and safeguards
-
-- **Identity:** editorial VOX-style paper-collage cutouts adapted to the story; aged newsprint, archival map fragments, halftone grayscale, rough scissor-cut edges, torn paper, typewriter caption strips, restrained tape, matte print grain and soft cutout shadows.
-- **Palette:** archival cream, bleached newsprint, aged tan, manila, ink black and halftone gray. Hot red is reserved for the hidden-account reveal, key evidence, contradiction, or unresolved warning. Mustard is a secondary accent only.
-- **Paper-stock variation:** rotate cream, bleached newsprint, tan and manila from beat to beat. Do not render the entire episode on one flat tan sheet.
-- **Typography:** short, legible labels. Keep source labels distinct from illustrative captions. No fake official letterhead, seals, signatures, bank logos, account numbers, or fabricated readable records.
-- **Evidence:** actual source documents are not being reproduced in this storyboard. Where a real record is later shown, preserve it untouched and composite overlays non-destructively. Never change names, dates, figures, wording, faces, signatures, seals, or layout.
-- **Reconstructions:** any invoice, ledger, bank-statement stack, office scene, account tab, or transaction slip created for the episode must be marked “ILLUSTRATIVE RECONSTRUCTION” or “ILLUSTRATION” as appropriate. Never make an invented document look like an authentic exhibit.
-- **Maps:** use an independently drawn locator only where geography explains context. No third-party map tiles, copied maps, or city seal.
-- **People:** no generated likeness of Rita Crundwell, Kathe Swanson, Mayor Burke, or any real person. Use role-neutral silhouettes, hands only when needed, or typography.
-- **Annotations:** optional, selective, and information-bearing. Most beats need no handwriting. When used, specify exact target and text; use fine graphite/ink, with red only for a meaningful discovery or contradiction. Keep marks separate from authentic evidence.
-- **Visual memory:** no IMG references exist. Each beat cites **NEW** as original direction; this is not a claim of learned precedent.
-- **Rights:** original-first. Exclude All the Queen's Horses footage/stills/audio, news footage/photos, third-party horse photography, and uncleared music/audio. Track each final asset in ASSET_LEDGER.md.
-- **Animation:** not designed here. Still-image memory rules do not define motion. Any later animation must follow the separate Channel Bible animation standard and preserve the approved still composition/evidence.
-
-## 3. Storyboard beats
-
-Each beat below is a deliberate visual decision. Narration coverage is identified by its opening/closing phrase so every sentence can be mapped without rewriting the approved voiceover. Claim IDs are the sequence-level claim set in the fact-checked script; source IDs refer to the source register. “NEW” means an original composition with no Visual Memory precedent.
+## 3. Sentence-level storyboard
 
 ### Sequence 1 — The account no one was supposed to see
 
-#### SB-001 — A city account that the city cannot see
-- **Narration coverage:** “A city can have a bank account in its own name…” (sentence 1)
-- **Function:** Cold-open contradiction; make the premise instantly legible.
-- **Visual:** One open, original ledger fills the frame. The visible city-account rows are orderly; a narrow extra account tab sits just beyond the ledger's cut edge, partially concealed.
-- **Composition:** 16:9 overhead three-quarter view; ledger anchored lower center; concealed tab enters from upper-right negative space. The eye moves from known rows to the hidden tab.
-- **Material/palette:** Bleached newsprint base, cream ledger sheet, graphite ruling; one restrained red edge on the concealed tab.
-- **Text:** “A city account. Unknown to the city.” Editorial title strip, not source text.
-- **Evidence / claims:** Plea Agreement SRC-002; CL-003, CL-001.
-- **Asset / class:** AS-001 motif; original editorial illustration, not authentic city material.
-- **Annotation:** One fine graphite arrow to the concealed tab; exact note “outside the visible ledger”. Editorial overlay.
-- **Disclosure / constraints:** No authentic account number, bank name, logo, or facsimile statement.
-- **Memory:** NEW.
+#### SB-001 — A city can have a
 
-#### SB-002 — Dixon and the duration
-- **Narration coverage:** “In Dixon, Illinois…” through “…more than twenty years.” (sentence 2)
-- **Function:** Place and duration; widen the cold open from object to civic setting.
-- **Visual:** Independently drawn Illinois locator card with Dixon marked, paired with a long paper date strip running from 1990 to 2012.
-- **Composition:** Map fragment left third; date strip spans right two-thirds. Keep both simple; no fake satellite imagery.
-- **Material/palette:** Aged tan map stock, cream date strip, muted gray map lines; tiny red endpoint marks only.
-- **Text:** “Dixon, Illinois” and “1990–2012” (the date strip is expanded in SB-013 with source qualification).
-- **Evidence / claims:** Plea Agreement SRC-002; CL-001.
-- **Asset / class:** AS-002 locator; AS-005 chronology; original map/data graphic.
-- **Annotation:** None.
-- **Disclosure / constraints:** Independently drawn locator; no copied map tiles or city seal.
-- **Memory:** NEW.
+- **Narration coverage:** Sequence 1, sentence 1: “A city can have a bank account in its own name… and still not know that the account exists.”
+- **Visual concept:** Orderly municipal ledger with an account tab isolated beyond its ruled edge.
+- **Composition / hierarchy:** One dominant focal object or relationship; make this sentence's idea legible at 16:9. Vary framing and paper stock from adjacent beats; use negative space for pauses and qualifications.
+- **On-screen text:** Only the short factual label, date, amount, source attribution or editorial question needed for this sentence. Keep qualifiers adjacent to every figure.
+- **Evidence / claims:** SRC-002; sequence claim references: CL-001, CL-003.
+- **Disclosure / constraints:** Editorial illustration or explanatory graphic, not an authentic source document. Preserve factual wording, figures and source qualifications.
+- **Annotation:** None by default; add one precise mark only if it improves comprehension. No decorative handwriting.
+- **Visual Memory:** NEW.
 
-#### SB-003 — The role was inside the institution
-- **Narration coverage:** “The person who controlled it…” through “Her name was Rita Crundwell.” (sentences 3–4)
-- **Function:** Reveal the position of trust without sensationalizing or implying a new accusation.
-- **Visual:** A neutral comptroller desk silhouette represented by a nameplate reading “CITY COMPTROLLER”; a paper access key aligns with the hidden-account tab. No human likeness.
-- **Composition:** Desk/nameplate in midground; account tab foreground; open negative space above for narration beat.
-- **Material/palette:** Manila paper desk, grayscale halftone office fragments, restrained red on the key connection.
-- **Text:** “City comptroller” and “Rita Crundwell” as plain editorial identification, not a fabricated signature.
-- **Evidence / claims:** Plea Agreement SRC-002; DOJ SRC-001; CL-003.
-- **Asset / class:** AS-010 generic municipal office scene; illustration.
-- **Annotation:** None.
-- **Disclosure / constraints:** No likeness, fabricated photograph, or implied portrait.
-- **Memory:** NEW.
+#### SB-002 — In Dixon, Illinois, that hidden
 
-#### SB-004 — What the plea actually establishes
-- **Narration coverage:** “In her guilty plea…” through “…authorized to withdraw money from it.” (sentences 5–6)
-- **Function:** Anchor the reveal in the defendant's own admitted facts.
-- **Visual:** A clean evidence plate: a paper tab labelled “RSCDA” sits beside three separate editorial labels—“opened 12/18/1990”, “sole control”, “sole withdrawal authority”.
-- **Composition:** Evidence plate centered; labels form a vertical hierarchy; one thin connector links the three labels to the RSCDA tab.
-- **Material/palette:** Cream document stock over darker newsprint; black typewriter labels; hot-red highlight only behind “undisclosed”.
-- **Text:** Use only the three supported facts above; add “Plea Agreement, Nov. 14, 2012” as source strip.
-- **Evidence / claims:** SRC-002, pp. 2 and 5; CL-003, CL-001.
-- **Asset / class:** AS-001; original data/typographic graphic.
-- **Annotation:** One translucent red highlight behind “undisclosed”; do not imitate source handwriting.
-- **Disclosure / constraints:** Editorial reconstruction of facts; not a reproduction of the plea agreement or a bank record.
-- **Memory:** NEW.
+- **Narration coverage:** Sequence 1, sentence 2: “In Dixon, Illinois, that hidden account became the center of a fraud that lasted more than twenty years.”
+- **Visual concept:** Independent Illinois locator beside a 1990–2012 duration strip.
+- **Composition / hierarchy:** One dominant focal object or relationship; make this sentence's idea legible at 16:9. Vary framing and paper stock from adjacent beats; use negative space for pauses and qualifications.
+- **On-screen text:** Only the short factual label, date, amount, source attribution or editorial question needed for this sentence. Keep qualifiers adjacent to every figure.
+- **Evidence / claims:** SRC-002; sequence claim references: CL-001, CL-003.
+- **Disclosure / constraints:** Editorial illustration or explanatory graphic, not an authentic source document. Preserve factual wording, figures and source qualifications.
+- **Annotation:** None by default; add one precise mark only if it improves comprehension. No decorative handwriting.
+- **Visual Memory:** NEW.
 
-#### SB-005 — The central question
-- **Narration coverage:** “The question is not simply…” through “…remained outside the city's view.” (sentences 7–8)
-- **Function:** State the episode's investigative promise and transition into mechanism.
-- **Visual:** The ledger becomes a three-stage paper route: visible city accounts → official-looking paperwork → hidden RSCDA tab beyond the page boundary.
-- **Composition:** Horizontal reading path; the final destination is partly off-frame to create a question, not a false mystery.
-- **Material/palette:** Bleached newsprint with ink-black account labels; small red endpoint on RSCDA.
-- **Text:** “How did the money move?” as editorial question.
-- **Evidence / claims:** SRC-002; CL-001, CL-003, CL-004.
-- **Asset / class:** AS-003; original explanatory diagram.
-- **Annotation:** Fine graphite bracket under “outside the city's view”; exact note “not on the visible account list”.
-- **Disclosure / constraints:** Diagram is explanatory, not a literal bank-system map.
-- **Memory:** NEW.
+#### SB-003 — The person who controlled it
+
+- **Narration coverage:** Sequence 1, sentence 3: “The person who controlled it was not an outside hacker.”
+- **Visual concept:** Outsider silhouette removed; municipal institution remains central.
+- **Composition / hierarchy:** One dominant focal object or relationship; make this sentence's idea legible at 16:9. Vary framing and paper stock from adjacent beats; use negative space for pauses and qualifications.
+- **On-screen text:** Only the short factual label, date, amount, source attribution or editorial question needed for this sentence. Keep qualifiers adjacent to every figure.
+- **Evidence / claims:** SRC-002; sequence claim references: CL-001, CL-003.
+- **Disclosure / constraints:** Editorial illustration or explanatory graphic, not an authentic source document. Preserve factual wording, figures and source qualifications.
+- **Annotation:** None by default; add one precise mark only if it improves comprehension. No decorative handwriting.
+- **Visual Memory:** NEW.
+
+#### SB-004 — She was the city's own
+
+- **Narration coverage:** Sequence 1, sentence 4: “She was the city's own comptroller.”
+- **Visual concept:** Neutral comptroller desk silhouette linked to city ledger.
+- **Composition / hierarchy:** One dominant focal object or relationship; make this sentence's idea legible at 16:9. Vary framing and paper stock from adjacent beats; use negative space for pauses and qualifications.
+- **On-screen text:** Only the short factual label, date, amount, source attribution or editorial question needed for this sentence. Keep qualifiers adjacent to every figure.
+- **Evidence / claims:** SRC-002; sequence claim references: CL-001, CL-003.
+- **Disclosure / constraints:** Editorial illustration or explanatory graphic, not an authentic source document. Preserve factual wording, figures and source qualifications.
+- **Annotation:** None by default; add one precise mark only if it improves comprehension. No decorative handwriting.
+- **Visual Memory:** NEW.
+
+#### SB-005 — Her name was Rita Crundwell
+
+- **Narration coverage:** Sequence 1, sentence 5: “Her name was Rita Crundwell.”
+- **Visual concept:** Quiet typographic name reveal, no portrait.
+- **Composition / hierarchy:** One dominant focal object or relationship; make this sentence's idea legible at 16:9. Vary framing and paper stock from adjacent beats; use negative space for pauses and qualifications.
+- **On-screen text:** Only the short factual label, date, amount, source attribution or editorial question needed for this sentence. Keep qualifiers adjacent to every figure.
+- **Evidence / claims:** SRC-002; sequence claim references: CL-001, CL-003.
+- **Disclosure / constraints:** Editorial illustration or explanatory graphic, not an authentic source document. Preserve factual wording, figures and source qualifications.
+- **Annotation:** None by default; add one precise mark only if it improves comprehension. No decorative handwriting.
+- **Visual Memory:** NEW.
+
+#### SB-006 — In her guilty plea, Crundwell
+
+- **Narration coverage:** Sequence 1, sentence 6: “In her guilty plea, Crundwell admitted that she opened an undisclosed account in the city's name on December 18, 1990.”
+- **Visual concept:** December 18, 1990 date tab inserted into ledger spine.
+- **Composition / hierarchy:** One dominant focal object or relationship; make this sentence's idea legible at 16:9. Vary framing and paper stock from adjacent beats; use negative space for pauses and qualifications.
+- **On-screen text:** Only the short factual label, date, amount, source attribution or editorial question needed for this sentence. Keep qualifiers adjacent to every figure.
+- **Evidence / claims:** SRC-002; sequence claim references: CL-001, CL-003.
+- **Disclosure / constraints:** Editorial illustration or explanatory graphic, not an authentic source document. Preserve factual wording, figures and source qualifications.
+- **Annotation:** None by default; add one precise mark only if it improves comprehension. No decorative handwriting.
+- **Visual Memory:** NEW.
+
+#### SB-007 — The account was known as
+
+- **Narration coverage:** Sequence 1, sentence 7: “The account was known as RSCDA.”
+- **Visual concept:** RSCDA appears on a separate tab outside visible account rows.
+- **Composition / hierarchy:** One dominant focal object or relationship; make this sentence's idea legible at 16:9. Vary framing and paper stock from adjacent beats; use negative space for pauses and qualifications.
+- **On-screen text:** Only the short factual label, date, amount, source attribution or editorial question needed for this sentence. Keep qualifiers adjacent to every figure.
+- **Evidence / claims:** SRC-002; sequence claim references: CL-001, CL-003.
+- **Disclosure / constraints:** Editorial illustration or explanatory graphic, not an authentic source document. Preserve factual wording, figures and source qualifications.
+- **Annotation:** None by default; add one precise mark only if it improves comprehension. No decorative handwriting.
+- **Visual Memory:** NEW.
+
+#### SB-008 — The plea agreement says it
+
+- **Narration coverage:** Sequence 1, sentence 8: “The plea agreement says it was a secret account, solely controlled by Crundwell, and that she was the only person authorized to withdraw money from it.”
+- **Visual concept:** One key aligns with account tab; other access positions remain absent.
+- **Composition / hierarchy:** One dominant focal object or relationship; make this sentence's idea legible at 16:9. Vary framing and paper stock from adjacent beats; use negative space for pauses and qualifications.
+- **On-screen text:** Only the short factual label, date, amount, source attribution or editorial question needed for this sentence. Keep qualifiers adjacent to every figure.
+- **Evidence / claims:** SRC-002; sequence claim references: CL-001, CL-003.
+- **Disclosure / constraints:** Editorial illustration or explanatory graphic, not an authentic source document. Preserve factual wording, figures and source qualifications.
+- **Annotation:** None by default; add one precise mark only if it improves comprehension. No decorative handwriting.
+- **Visual Memory:** NEW.
+
+#### SB-009 — The question is not simply
+
+- **Narration coverage:** Sequence 1, sentence 9: “The question is not simply how much money disappeared.”
+- **Visual concept:** Blank amount field recedes as a question mark redirects attention to mechanism.
+- **Composition / hierarchy:** One dominant focal object or relationship; make this sentence's idea legible at 16:9. Vary framing and paper stock from adjacent beats; use negative space for pauses and qualifications.
+- **On-screen text:** Only the short factual label, date, amount, source attribution or editorial question needed for this sentence. Keep qualifiers adjacent to every figure.
+- **Evidence / claims:** SRC-002; sequence claim references: CL-001, CL-003.
+- **Disclosure / constraints:** Editorial illustration or explanatory graphic, not an authentic source document. Preserve factual wording, figures and source qualifications.
+- **Annotation:** None by default; add one precise mark only if it improves comprehension. No decorative handwriting.
+- **Visual Memory:** NEW.
+
+#### SB-010 — The question is how public
+
+- **Narration coverage:** Sequence 1, sentence 10: “The question is how public money could move through a system of official-looking accounts and paperwork… while the account receiving it remained outside the city's view.”
+- **Visual concept:** Paper route crosses official-looking accounts and ends outside ledger boundary.
+- **Composition / hierarchy:** One dominant focal object or relationship; make this sentence's idea legible at 16:9. Vary framing and paper stock from adjacent beats; use negative space for pauses and qualifications.
+- **On-screen text:** Only the short factual label, date, amount, source attribution or editorial question needed for this sentence. Keep qualifiers adjacent to every figure.
+- **Evidence / claims:** SRC-002; sequence claim references: CL-001, CL-003.
+- **Disclosure / constraints:** Editorial illustration or explanatory graphic, not an authentic source document. Preserve factual wording, figures and source qualifications.
+- **Annotation:** None by default; add one precise mark only if it improves comprehension. No decorative handwriting.
+- **Visual Memory:** NEW.
 
 ### Sequence 2 — How the money moved
 
-#### SB-006 — Not an outside source
-- **Narration coverage:** “The account did not receive money…” (sentence 1)
-- **Function:** Correct a likely viewer assumption before showing the route.
-- **Visual:** A crossed-out generic “outside source” arrow stops at the page edge; a city-account route begins inside the frame.
-- **Composition:** Left-to-right contrast; crossed-out arrow is secondary, city route is dominant.
-- **Material/palette:** Cream stock with gray pencil route; small red correction stroke.
-- **Text:** “Not an outside deposit” / “Route begins inside city accounts”.
-- **Evidence / claims:** SRC-002; CL-004.
-- **Asset / class:** AS-003; original data graphic.
-- **Annotation:** One graphite arrow follows the valid route; no decorative marks.
-- **Disclosure / constraints:** Do not depict a real bank transfer screen.
-- **Memory:** NEW.
+#### SB-011 — The account did not receive
 
-#### SB-007 — The legitimate-account route
-- **Narration coverage:** “The plea agreement describes…” through “…deposited into the undisclosed RSCDA account.” (sentences 2–3)
-- **Function:** Explain the core mechanism in one readable diagram.
-- **Visual:** Three original paper account cards connected by arrows: “Legitimate city accounts” → “Capital Development Fund” → “RSCDA — undisclosed account”.
-- **Composition:** Three cards on a single horizontal axis; RSCDA card slightly outside the main ledger sheet but connected by a thin red route.
-- **Material/palette:** Aged-tan base, cream cards, black labels; red only on the final route.
-- **Text:** Exact account/fund labels only.
-- **Evidence / claims:** SRC-002, pp. 3–7; CL-004, CL-005.
-- **Asset / class:** AS-003; original data graphic.
-- **Annotation:** A single red connector marks the route to RSCDA; no handwritten note.
-- **Disclosure / constraints:** Simplified schematic, not a complete transaction map; no invented account numbers.
-- **Memory:** NEW.
+- **Narration coverage:** Sequence 2, sentence 1: “The account did not receive money from some mysterious outside source.”
+- **Visual concept:** Outside-source arrow stops at page edge; route begins inside city ledger.
+- **Composition / hierarchy:** One dominant focal object or relationship; make this sentence's idea legible at 16:9. Vary framing and paper stock from adjacent beats; use negative space for pauses and qualifications.
+- **On-screen text:** Only the short factual label, date, amount, source attribution or editorial question needed for this sentence. Keep qualifiers adjacent to every figure.
+- **Evidence / claims:** SRC-002; sequence claim references: CL-004, CL-005, CL-007, CL-008, CL-009.
+- **Disclosure / constraints:** Editorial illustration or explanatory graphic, not an authentic source document. Preserve factual wording, figures and source qualifications.
+- **Annotation:** None by default; add one precise mark only if it improves comprehension. No decorative handwriting.
+- **Visual Memory:** NEW.
 
-#### SB-008 — The fictitious invoice as cover
-- **Narration coverage:** “To make those transfers look legitimate…” through “…legitimate public purpose.” (sentences 4–5)
-- **Function:** Show how paperwork supplied an apparent explanation.
-- **Visual:** A generic, clearly labelled “ILLUSTRATIVE RECONSTRUCTION” invoice sheet sits over the Capital Development Fund arrow. A transparent overlay reveals that its stated State of Illinois purpose is fictitious.
-- **Composition:** Invoice dominates foreground; flow diagram remains visible behind it; no dense fake fields.
-- **Material/palette:** Manila invoice paper, black typewriter headings, red stamp-style editorial label “RECONSTRUCTION” (not an official stamp).
-- **Text:** “ILLUSTRATIVE RECONSTRUCTION”; “Purported State of Illinois invoice”; no invented invoice number, vendor, address, signature, or seal.
-- **Evidence / claims:** SRC-002, pp. 3–7; CL-005, CL-007.
-- **Asset / class:** AS-004; reconstruction.
-- **Annotation:** Thin graphite circle around the phrase “stated purpose” on the editorial overlay only.
-- **Disclosure / constraints:** Must never resemble an authentic invoice or imply the state issued it.
-- **Memory:** NEW.
+#### SB-012 — The plea agreement describes a
 
-#### SB-009 — Paperwork and bank information travel separately
-- **Narration coverage:** “The paperwork mattered.” through “…did not reach the people who might have questioned it.” (sentences 6–10)
-- **Function:** Explain the concealment system, not just the transfer.
-- **Visual:** Split composition: left lane shows the illustrative invoice traveling with the transfer; right lane shows a sealed envelope labelled “RSCDA bank statements” diverted away from the ordinary office in-tray.
-- **Composition:** Two vertical lanes with clear separation; the viewer sees both streams simultaneously.
-- **Material/palette:** Bleached newsprint left; darker manila right; red only on the diverted statement envelope.
-- **Text:** “Transfer paperwork” / “Bank statements”; editorial labels.
-- **Evidence / claims:** SRC-002; CL-005, CL-007, CL-008.
-- **Asset / class:** AS-004 / AS-010; illustrative reconstruction.
-- **Annotation:** Fine red arrow shows statement diversion; no invented office employee or exact mailroom layout.
-- **Disclosure / constraints:** No readable fabricated account data; do not imply the exact depicted office is real.
-- **Memory:** NEW.
+- **Narration coverage:** Sequence 2, sentence 2: “The plea agreement describes a route through legitimate city accounts.”
+- **Visual concept:** Plea-agreement citation card introduces the account-route diagram.
+- **Composition / hierarchy:** One dominant focal object or relationship; make this sentence's idea legible at 16:9. Vary framing and paper stock from adjacent beats; use negative space for pauses and qualifications.
+- **On-screen text:** Only the short factual label, date, amount, source attribution or editorial question needed for this sentence. Keep qualifiers adjacent to every figure.
+- **Evidence / claims:** SRC-002; sequence claim references: CL-004, CL-005, CL-007, CL-008, CL-009.
+- **Disclosure / constraints:** Editorial illustration or explanatory graphic, not an authentic source document. Preserve factual wording, figures and source qualifications.
+- **Annotation:** None by default; add one precise mark only if it improves comprehension. No decorative handwriting.
+- **Visual Memory:** NEW.
 
-#### SB-010 — The transaction example is a worked example
-- **Narration coverage:** “One transaction in the plea agreement…” (sentence 11)
-- **Function:** Signal a shift from general mechanism to one documented example.
-- **Visual:** A single date tab “SEPT. 8, 2009” is pulled forward from a stack of blank, unnumbered transaction cards.
-- **Composition:** Date tab centered; background cards recede softly, establishing one selected example among many without implying count.
-- **Material/palette:** Cream card on dark aged-tan paper; mustard date tab.
-- **Text:** “ONE DOCUMENTED EXAMPLE” and “September 8, 2009”.
-- **Evidence / claims:** SRC-002, pp. 6–7; CL-008, CL-009.
-- **Asset / class:** AS-003; original data graphic.
-- **Annotation:** None.
-- **Disclosure / constraints:** Do not imply this was the only or typical transfer.
-- **Memory:** NEW.
+#### SB-013 — Money moved from the city's
 
-#### SB-011 — Source checks enter the Capital Development Fund
-- **Narration coverage:** “On September 8, 2009…” through “…deposited both into the Capital Development Fund.” (sentences 12–13)
-- **Function:** Make the two source amounts auditable and visually distinct.
-- **Visual:** Two separate paper slips—Sales Tax Fund $150,000 and Corporate Fund $200,000—feed into one Capital Development Fund card.
-- **Composition:** Two inputs at top, one fund card below; amount hierarchy equal; no floating numbers.
-- **Material/palette:** Bleached newsprint slips on cream board; ink-black figures; mustard used for the shared destination.
-- **Text:** Exact source-fund names and amounts only.
-- **Evidence / claims:** SRC-002, pp. 6–7; CL-008.
-- **Asset / class:** AS-003; original data graphic.
-- **Annotation:** Thin graphite connectors; no handwritten explanatory note.
-- **Disclosure / constraints:** Label as the September 8 example only.
-- **Memory:** NEW.
+- **Narration coverage:** Sequence 2, sentence 3: “Money moved from the city's legitimate accounts through the Capital Development Fund.”
+- **Visual concept:** City-account slips converge on Capital Development Fund card.
+- **Composition / hierarchy:** One dominant focal object or relationship; make this sentence's idea legible at 16:9. Vary framing and paper stock from adjacent beats; use negative space for pauses and qualifications.
+- **On-screen text:** Only the short factual label, date, amount, source attribution or editorial question needed for this sentence. Keep qualifiers adjacent to every figure.
+- **Evidence / claims:** SRC-002; sequence claim references: CL-004, CL-005, CL-007, CL-008, CL-009.
+- **Disclosure / constraints:** Editorial illustration or explanatory graphic, not an authentic source document. Preserve factual wording, figures and source qualifications.
+- **Annotation:** None by default; add one precise mark only if it improves comprehension. No decorative handwriting.
+- **Visual Memory:** NEW.
 
-#### SB-012 — The $350,000 transfer into RSCDA
-- **Narration coverage:** “Later that day…” through “…completed by the State of Illinois.” (sentences 14–15)
-- **Function:** Show the decisive movement and the false stated purpose.
-- **Visual:** A single $350,000 route leaves the Capital Development Fund card and lands on the RSCDA card; the illustrative invoice sits adjacent as the claimed explanation.
-- **Composition:** Route diagonally across the frame; RSCDA card is the destination focal point; invoice is supporting evidence.
-- **Material/palette:** Aged-tan base; cream account cards; red arrow endpoint; invoice in subdued manila.
-- **Text:** “$350,000”; “Capital Development Fund”; “RSCDA”; “Sewer project — purported purpose”.
-- **Evidence / claims:** SRC-002, pp. 6–7; CL-008, CL-009.
-- **Asset / class:** AS-003 + AS-004; data graphic plus reconstruction.
-- **Annotation:** One fine red arrow ends at RSCDA; keep invoice clearly reconstructed.
-- **Disclosure / constraints:** Do not add an invented check number or state seal.
-- **Memory:** NEW.
+#### SB-014 — From there, checks could be
 
-#### SB-013 — The money reaches the horse account
-- **Narration coverage:** “Later that same day…” through “…Pizzazzy Lady to clear.” (sentences 16–17)
-- **Function:** Explain the private-spending consequence without turning into lifestyle spectacle.
-- **Visual:** $225,000 moves from the RSCDA card to a card labelled “RC Quarter Horses”; a separate small paper check silhouette is marked “Pizzazzy Lady — $225,000 check cleared”.
-- **Composition:** Two-step route, with the horse-account card primary and the check silhouette secondary; no horse photograph.
-- **Material/palette:** Cream transaction cards over a restrained archival-gray base; red only on the final transfer arrow.
-- **Text:** Exact account name and amount; “enabled check to clear” as a small explanatory label.
-- **Evidence / claims:** SRC-002, pp. 6–7; CL-008, CL-009.
-- **Asset / class:** AS-003; original data graphic. Generic horse imagery AS-009 is not required for this beat.
-- **Annotation:** None.
-- **Disclosure / constraints:** No generated depiction of the actual horse, property, check, or bank instrument.
-- **Memory:** NEW.
+- **Narration coverage:** Sequence 2, sentence 4: “From there, checks could be deposited into the undisclosed RSCDA account.”
+- **Visual concept:** Generic check strip moves from fund card to isolated RSCDA tab.
+- **Composition / hierarchy:** One dominant focal object or relationship; make this sentence's idea legible at 16:9. Vary framing and paper stock from adjacent beats; use negative space for pauses and qualifications.
+- **On-screen text:** Only the short factual label, date, amount, source attribution or editorial question needed for this sentence. Keep qualifiers adjacent to every figure.
+- **Evidence / claims:** SRC-002; sequence claim references: CL-004, CL-005, CL-007, CL-008, CL-009.
+- **Disclosure / constraints:** Editorial illustration or explanatory graphic, not an authentic source document. Preserve factual wording, figures and source qualifications.
+- **Annotation:** None by default; add one precise mark only if it improves comprehension. No decorative handwriting.
+- **Visual Memory:** NEW.
 
-#### SB-014 — Limit the example
-- **Narration coverage:** “That is one documented example…” through “…available for private spending.” (sentences 18–19)
-- **Function:** Prevent viewers from mistaking the example for the entire scheme.
-- **Visual:** The September 8 route is framed inside a single outlined evidence card; beyond it, several blank unlabelled cards remain out of focus.
-- **Composition:** Selected transaction card central; blank cards in peripheral space; final route visually legible.
-- **Material/palette:** Light cream center card against darker manila; one red bracket around the documented example.
-- **Text:** “ONE DOCUMENTED EXAMPLE — NOT A COMPLETE MAP”.
-- **Evidence / claims:** SRC-002; CL-004, CL-005, CL-008, CL-009.
-- **Asset / class:** AS-003; original data graphic.
-- **Annotation:** Red bracket labels the boundary of the example.
-- **Disclosure / constraints:** Do not invent other transaction routes.
-- **Memory:** NEW.
+#### SB-015 — To make those transfers look
+
+- **Narration coverage:** Sequence 2, sentence 5: “To make those transfers look legitimate, Crundwell admitted creating fictitious invoices.”
+- **Visual concept:** Blank invoice appears above route, visibly marked illustrative reconstruction.
+- **Composition / hierarchy:** One dominant focal object or relationship; make this sentence's idea legible at 16:9. Vary framing and paper stock from adjacent beats; use negative space for pauses and qualifications.
+- **On-screen text:** Only the short factual label, date, amount, source attribution or editorial question needed for this sentence. Keep qualifiers adjacent to every figure.
+- **Evidence / claims:** SRC-002; sequence claim references: CL-004, CL-005, CL-007, CL-008, CL-009.
+- **Disclosure / constraints:** Mark invented paper props ILLUSTRATIVE RECONSTRUCTION; no authentic-looking records or invented readable data.
+- **Annotation:** None by default; add one precise mark only if it improves comprehension. No decorative handwriting.
+- **Visual Memory:** NEW.
+
+#### SB-016 — The plea agreement says they
+
+- **Narration coverage:** Sequence 2, sentence 6: “The plea agreement says they purported to come from the State of Illinois and were used to make money taken from the Capital Development Fund appear to be going toward a legitimate public purpose.”
+- **Visual concept:** Invoice carries editorial label “Purported State of Illinois”; no official marks.
+- **Composition / hierarchy:** One dominant focal object or relationship; make this sentence's idea legible at 16:9. Vary framing and paper stock from adjacent beats; use negative space for pauses and qualifications.
+- **On-screen text:** Only the short factual label, date, amount, source attribution or editorial question needed for this sentence. Keep qualifiers adjacent to every figure.
+- **Evidence / claims:** SRC-002; sequence claim references: CL-004, CL-005, CL-007, CL-008, CL-009.
+- **Disclosure / constraints:** Mark invented paper props ILLUSTRATIVE RECONSTRUCTION; no authentic-looking records or invented readable data.
+- **Annotation:** None by default; add one precise mark only if it improves comprehension. No decorative handwriting.
+- **Visual Memory:** NEW.
+
+#### SB-017 — The paperwork mattered
+
+- **Narration coverage:** Sequence 2, sentence 7: “The paperwork mattered.”
+- **Visual concept:** Invoice becomes hero object while transfer route remains visible beneath.
+- **Composition / hierarchy:** One dominant focal object or relationship; make this sentence's idea legible at 16:9. Vary framing and paper stock from adjacent beats; use negative space for pauses and qualifications.
+- **On-screen text:** Only the short factual label, date, amount, source attribution or editorial question needed for this sentence. Keep qualifiers adjacent to every figure.
+- **Evidence / claims:** SRC-002; sequence claim references: CL-004, CL-005, CL-007, CL-008, CL-009.
+- **Disclosure / constraints:** Editorial illustration or explanatory graphic, not an authentic source document. Preserve factual wording, figures and source qualifications.
+- **Annotation:** None by default; add one precise mark only if it improves comprehension. No decorative handwriting.
+- **Visual Memory:** NEW.
+
+#### SB-018 — A transfer on its own
+
+- **Narration coverage:** Sequence 2, sentence 8: “A transfer on its own might raise a question.”
+- **Visual concept:** Bare arrow between account cards on otherwise empty page.
+- **Composition / hierarchy:** One dominant focal object or relationship; make this sentence's idea legible at 16:9. Vary framing and paper stock from adjacent beats; use negative space for pauses and qualifications.
+- **On-screen text:** Only the short factual label, date, amount, source attribution or editorial question needed for this sentence. Keep qualifiers adjacent to every figure.
+- **Evidence / claims:** SRC-002; sequence claim references: CL-004, CL-005, CL-007, CL-008, CL-009.
+- **Disclosure / constraints:** Editorial illustration or explanatory graphic, not an authentic source document. Preserve factual wording, figures and source qualifications.
+- **Annotation:** None by default; add one precise mark only if it improves comprehension. No decorative handwriting.
+- **Visual Memory:** NEW.
+
+#### SB-019 — A transfer supported by an
+
+- **Narration coverage:** Sequence 2, sentence 9: “A transfer supported by an invoice that looked official could appear to have an explanation.”
+- **Visual concept:** Same route appears with invoice overlay; split comparison shows the difference.
+- **Composition / hierarchy:** One dominant focal object or relationship; make this sentence's idea legible at 16:9. Vary framing and paper stock from adjacent beats; use negative space for pauses and qualifications.
+- **On-screen text:** Only the short factual label, date, amount, source attribution or editorial question needed for this sentence. Keep qualifiers adjacent to every figure.
+- **Evidence / claims:** SRC-002; sequence claim references: CL-004, CL-005, CL-007, CL-008, CL-009.
+- **Disclosure / constraints:** Editorial illustration or explanatory graphic, not an authentic source document. Preserve factual wording, figures and source qualifications.
+- **Annotation:** None by default; add one precise mark only if it improves comprehension. No decorative handwriting.
+- **Visual Memory:** NEW.
+
+#### SB-020 — Crundwell also admitted that she
+
+- **Narration coverage:** Sequence 2, sentence 10: “Crundwell also admitted that she picked up city mail, including the RSCDA bank statements.”
+- **Visual concept:** Generic municipal in-tray and separate statement envelope establish mail control.
+- **Composition / hierarchy:** One dominant focal object or relationship; make this sentence's idea legible at 16:9. Vary framing and paper stock from adjacent beats; use negative space for pauses and qualifications.
+- **On-screen text:** Only the short factual label, date, amount, source attribution or editorial question needed for this sentence. Keep qualifiers adjacent to every figure.
+- **Evidence / claims:** SRC-002; sequence claim references: CL-004, CL-005, CL-007, CL-008, CL-009.
+- **Disclosure / constraints:** Mark invented paper props ILLUSTRATIVE RECONSTRUCTION; no authentic-looking records or invented readable data.
+- **Annotation:** None by default; add one precise mark only if it improves comprehension. No decorative handwriting.
+- **Visual Memory:** NEW.
+
+#### SB-021 — When she was on vacation,
+
+- **Narration coverage:** Sequence 2, sentence 11: “When she was on vacation, she asked a relative or another city employee to collect the mail and separate her mail, including those statements, from the rest.”
+- **Visual concept:** Calendar marked “away” beside two distinct mail piles.
+- **Composition / hierarchy:** One dominant focal object or relationship; make this sentence's idea legible at 16:9. Vary framing and paper stock from adjacent beats; use negative space for pauses and qualifications.
+- **On-screen text:** Only the short factual label, date, amount, source attribution or editorial question needed for this sentence. Keep qualifiers adjacent to every figure.
+- **Evidence / claims:** SRC-002; sequence claim references: CL-004, CL-005, CL-007, CL-008, CL-009.
+- **Disclosure / constraints:** Mark invented paper props ILLUSTRATIVE RECONSTRUCTION; no authentic-looking records or invented readable data.
+- **Annotation:** None by default; add one precise mark only if it improves comprehension. No decorative handwriting.
+- **Visual Memory:** NEW.
+
+#### SB-022 — The result was a paper
+
+- **Narration coverage:** Sequence 2, sentence 12: “The result was a paper trail that appeared to support the transfers… and a separate stream of bank information that did not reach the people who might have questioned it.”
+- **Visual concept:** Parallel lanes show transfer paperwork and diverted bank statements.
+- **Composition / hierarchy:** One dominant focal object or relationship; make this sentence's idea legible at 16:9. Vary framing and paper stock from adjacent beats; use negative space for pauses and qualifications.
+- **On-screen text:** Only the short factual label, date, amount, source attribution or editorial question needed for this sentence. Keep qualifiers adjacent to every figure.
+- **Evidence / claims:** SRC-002; sequence claim references: CL-004, CL-005, CL-007, CL-008, CL-009.
+- **Disclosure / constraints:** Mark invented paper props ILLUSTRATIVE RECONSTRUCTION; no authentic-looking records or invented readable data.
+- **Annotation:** None by default; add one precise mark only if it improves comprehension. No decorative handwriting.
+- **Visual Memory:** NEW.
+
+#### SB-023 — One transaction in the plea
+
+- **Narration coverage:** Sequence 2, sentence 13: “One transaction in the plea agreement shows how this worked.”
+- **Visual concept:** September 8, 2009 date card pulled from unnumbered stack.
+- **Composition / hierarchy:** One dominant focal object or relationship; make this sentence's idea legible at 16:9. Vary framing and paper stock from adjacent beats; use negative space for pauses and qualifications.
+- **On-screen text:** Only the short factual label, date, amount, source attribution or editorial question needed for this sentence. Keep qualifiers adjacent to every figure.
+- **Evidence / claims:** SRC-002; sequence claim references: CL-004, CL-005, CL-007, CL-008, CL-009.
+- **Disclosure / constraints:** Editorial illustration or explanatory graphic, not an authentic source document. Preserve factual wording, figures and source qualifications.
+- **Annotation:** None by default; add one precise mark only if it improves comprehension. No decorative handwriting.
+- **Visual Memory:** NEW.
+
+#### SB-024 — On September 8, 2009, Crundwell
+
+- **Narration coverage:** Sequence 2, sentence 14: “On September 8, 2009, Crundwell wrote one city check for one hundred and fifty thousand dollars from the Sales Tax Fund and another for two hundred thousand dollars from the Corporate Fund.”
+- **Visual concept:** Two equal slips: Sales Tax Fund $150,000; Corporate Fund $200,000.
+- **Composition / hierarchy:** One dominant focal object or relationship; make this sentence's idea legible at 16:9. Vary framing and paper stock from adjacent beats; use negative space for pauses and qualifications.
+- **On-screen text:** Only the short factual label, date, amount, source attribution or editorial question needed for this sentence. Keep qualifiers adjacent to every figure.
+- **Evidence / claims:** SRC-002; sequence claim references: CL-004, CL-005, CL-007, CL-008, CL-009.
+- **Disclosure / constraints:** Editorial illustration or explanatory graphic, not an authentic source document. Preserve factual wording, figures and source qualifications.
+- **Annotation:** None by default; add one precise mark only if it improves comprehension. No decorative handwriting.
+- **Visual Memory:** NEW.
+
+#### SB-025 — She deposited both into the
+
+- **Narration coverage:** Sequence 2, sentence 15: “She deposited both into the Capital Development Fund.”
+- **Visual concept:** Both source slips converge into Capital Development Fund.
+- **Composition / hierarchy:** One dominant focal object or relationship; make this sentence's idea legible at 16:9. Vary framing and paper stock from adjacent beats; use negative space for pauses and qualifications.
+- **On-screen text:** Only the short factual label, date, amount, source attribution or editorial question needed for this sentence. Keep qualifiers adjacent to every figure.
+- **Evidence / claims:** SRC-002; sequence claim references: CL-004, CL-005, CL-007, CL-008, CL-009.
+- **Disclosure / constraints:** Editorial illustration or explanatory graphic, not an authentic source document. Preserve factual wording, figures and source qualifications.
+- **Annotation:** None by default; add one precise mark only if it improves comprehension. No decorative handwriting.
+- **Visual Memory:** NEW.
+
+#### SB-026 — Later that day, she wrote
+
+- **Narration coverage:** Sequence 2, sentence 16: “Later that day, she wrote a three-hundred-and-fifty-thousand-dollar check from the Capital Development Fund payable to “Treasurer” and deposited it into RSCDA.”
+- **Visual concept:** $350,000 check strip payable to “Treasurer” moves to RSCDA.
+- **Composition / hierarchy:** One dominant focal object or relationship; make this sentence's idea legible at 16:9. Vary framing and paper stock from adjacent beats; use negative space for pauses and qualifications.
+- **On-screen text:** Only the short factual label, date, amount, source attribution or editorial question needed for this sentence. Keep qualifiers adjacent to every figure.
+- **Evidence / claims:** SRC-002; sequence claim references: CL-004, CL-005, CL-007, CL-008, CL-009.
+- **Disclosure / constraints:** Editorial illustration or explanatory graphic, not an authentic source document. Preserve factual wording, figures and source qualifications.
+- **Annotation:** None by default; add one precise mark only if it improves comprehension. No decorative handwriting.
+- **Visual Memory:** NEW.
+
+#### SB-027 — She created a fictitious invoice
+
+- **Narration coverage:** Sequence 2, sentence 17: “She created a fictitious invoice saying the payment was for a sewer project completed by the State of Illinois.”
+- **Visual concept:** Illustrative invoice beside route, labelled purported sewer project.
+- **Composition / hierarchy:** One dominant focal object or relationship; make this sentence's idea legible at 16:9. Vary framing and paper stock from adjacent beats; use negative space for pauses and qualifications.
+- **On-screen text:** Only the short factual label, date, amount, source attribution or editorial question needed for this sentence. Keep qualifiers adjacent to every figure.
+- **Evidence / claims:** SRC-002; sequence claim references: CL-004, CL-005, CL-007, CL-008, CL-009.
+- **Disclosure / constraints:** Mark invented paper props ILLUSTRATIVE RECONSTRUCTION; no authentic-looking records or invented readable data.
+- **Annotation:** None by default; add one precise mark only if it improves comprehension. No decorative handwriting.
+- **Visual Memory:** NEW.
+
+#### SB-028 — Later that same day, she
+
+- **Narration coverage:** Sequence 2, sentence 18: “Later that same day, she moved two hundred and twenty-five thousand dollars from RSCDA into the RC Quarter Horses account.”
+- **Visual concept:** $225,000 arrow moves from RSCDA to RC Quarter Horses.
+- **Composition / hierarchy:** One dominant focal object or relationship; make this sentence's idea legible at 16:9. Vary framing and paper stock from adjacent beats; use negative space for pauses and qualifications.
+- **On-screen text:** Only the short factual label, date, amount, source attribution or editorial question needed for this sentence. Keep qualifiers adjacent to every figure.
+- **Evidence / claims:** SRC-002; sequence claim references: CL-004, CL-005, CL-007, CL-008, CL-009.
+- **Disclosure / constraints:** Editorial illustration or explanatory graphic, not an authentic source document. Preserve factual wording, figures and source qualifications.
+- **Annotation:** None by default; add one precise mark only if it improves comprehension. No decorative handwriting.
+- **Visual Memory:** NEW.
+
+#### SB-029 — The plea agreement says that
+
+- **Narration coverage:** Sequence 2, sentence 19: “The plea agreement says that deposit enabled a previously written two-hundred-and-twenty-five-thousand-dollar check for a horse named Pizzazzy Lady to clear.”
+- **Visual concept:** Neutral check silhouette beside Pizzazzy Lady and $225,000.
+- **Composition / hierarchy:** One dominant focal object or relationship; make this sentence's idea legible at 16:9. Vary framing and paper stock from adjacent beats; use negative space for pauses and qualifications.
+- **On-screen text:** Only the short factual label, date, amount, source attribution or editorial question needed for this sentence. Keep qualifiers adjacent to every figure.
+- **Evidence / claims:** SRC-002; sequence claim references: CL-004, CL-005, CL-007, CL-008, CL-009.
+- **Disclosure / constraints:** Editorial illustration or explanatory graphic, not an authentic source document. Preserve factual wording, figures and source qualifications.
+- **Annotation:** None by default; add one precise mark only if it improves comprehension. No decorative handwriting.
+- **Visual Memory:** NEW.
+
+#### SB-030 — That is one documented example—not
+
+- **Narration coverage:** Sequence 2, sentence 20: “That is one documented example—not a complete map of every transfer.”
+- **Visual concept:** Selected route enclosed; other unlabelled routes remain outside frame.
+- **Composition / hierarchy:** One dominant focal object or relationship; make this sentence's idea legible at 16:9. Vary framing and paper stock from adjacent beats; use negative space for pauses and qualifications.
+- **On-screen text:** Only the short factual label, date, amount, source attribution or editorial question needed for this sentence. Keep qualifiers adjacent to every figure.
+- **Evidence / claims:** SRC-002; sequence claim references: CL-004, CL-005, CL-007, CL-008, CL-009.
+- **Disclosure / constraints:** Editorial illustration or explanatory graphic, not an authentic source document. Preserve factual wording, figures and source qualifications.
+- **Annotation:** None by default; add one precise mark only if it improves comprehension. No decorative handwriting.
+- **Visual Memory:** NEW.
+
+#### SB-031 — But it makes the mechanism
+
+- **Narration coverage:** Sequence 2, sentence 21: “But it makes the mechanism visible: public money entered legitimate city accounts, moved into an account the city did not know about, and then became available for private spending.”
+- **Visual concept:** Three-step route summarizes public accounts, hidden account, private spending.
+- **Composition / hierarchy:** One dominant focal object or relationship; make this sentence's idea legible at 16:9. Vary framing and paper stock from adjacent beats; use negative space for pauses and qualifications.
+- **On-screen text:** Only the short factual label, date, amount, source attribution or editorial question needed for this sentence. Keep qualifiers adjacent to every figure.
+- **Evidence / claims:** SRC-002; sequence claim references: CL-004, CL-005, CL-007, CL-008, CL-009.
+- **Disclosure / constraints:** Editorial illustration or explanatory graphic, not an authentic source document. Preserve factual wording, figures and source qualifications.
+- **Annotation:** None by default; add one precise mark only if it improves comprehension. No decorative handwriting.
+- **Visual Memory:** NEW.
 
 ### Sequence 3 — The scale of the scheme
 
-#### SB-015 — Duration
-- **Narration coverage:** “The admitted scheme began…” (sentence 1)
-- **Function:** Establish the full admitted period.
-- **Visual:** A long paper timeline runs from Dec. 18, 1990 to Apr. 17, 2012, with only those two endpoints emphasized.
-- **Composition:** Timeline spans full width; no intervening milestones unless separately sourced.
-- **Material/palette:** Bleached newsprint strip over aged-tan map paper; red endpoint dots.
-- **Text:** “Dec. 18, 1990” / “Apr. 17, 2012”.
-- **Evidence / claims:** SRC-002; CL-001, CL-002.
-- **Asset / class:** AS-005; original data graphic.
-- **Annotation:** None.
-- **Disclosure / constraints:** Do not imply every day or every transfer is known from this graphic.
-- **Memory:** NEW.
+#### SB-032 — The admitted scheme began on
 
-#### SB-016 — The admitted transferred amount
-- **Narration coverage:** “In the plea agreement…” (sentence 2)
-- **Function:** Give the episode's central figure one clear, traceable presentation.
-- **Visual:** $53,740,394 printed as a single large figure on an original cream evidence card, with a route line ending at RSCDA.
-- **Composition:** Amount centered; small source strip below; no other financial figures competing.
-- **Material/palette:** Cream card over dark newsprint; black numerals; restrained red underline beneath “transferred”.
-- **Text:** “$53,740,394 transferred to RSCDA”; “Plea Agreement, Nov. 14, 2012”.
-- **Evidence / claims:** SRC-002; CL-001, CL-002.
-- **Asset / class:** AS-003; original data graphic.
-- **Annotation:** Thin graphite underline under “transferred”.
-- **Disclosure / constraints:** Do not label as amount finally lost or recovered.
-- **Memory:** NEW.
+- **Narration coverage:** Sequence 3, sentence 1: “The admitted scheme began on December 18, 1990, and continued until April 17, 2012.”
+- **Visual concept:** 1990 and 2012 endpoints on restrained timeline.
+- **Composition / hierarchy:** One dominant focal object or relationship; make this sentence's idea legible at 16:9. Vary framing and paper stock from adjacent beats; use negative space for pauses and qualifications.
+- **On-screen text:** Only the short factual label, date, amount, source attribution or editorial question needed for this sentence. Keep qualifiers adjacent to every figure.
+- **Evidence / claims:** SRC-002; SRC-001; SRC-006; sequence claim references: CL-001, CL-002, CL-005, CL-006.
+- **Disclosure / constraints:** Editorial illustration or explanatory graphic, not an authentic source document. Preserve factual wording, figures and source qualifications.
+- **Annotation:** None by default; add one precise mark only if it improves comprehension. No decorative handwriting.
+- **Visual Memory:** NEW.
 
-#### SB-017 — Restitution is a different measure
-- **Narration coverage:** “The agreement separately set restitution…” (sentence 3)
-- **Function:** Stop viewers conflating proceeds with the restitution calculation.
-- **Visual:** Two stacked but physically separate paper strips: “Proceeds transferred” and “Restitution amount, subject to pre-sentencing credits”.
-- **Composition:** Two-column comparison with no arithmetic connector and no totalizing bracket.
-- **Material/palette:** Manila and bleached stock contrast; ink black labels; mustard separator.
-- **Text:** Exact distinction; avoid repeating the full amount unless needed in the edit.
-- **Evidence / claims:** SRC-002; CL-001, CL-011.
-- **Asset / class:** AS-003; original data graphic.
-- **Annotation:** None.
-- **Disclosure / constraints:** Never imply a final city recovery balance.
-- **Memory:** NEW.
+#### SB-033 — In the plea agreement, the
 
-#### SB-018 — Repetition, not one spectacular transfer
-- **Narration coverage:** “The scheme did not depend…” through “…outside ordinary scrutiny.” (sentences 4–5)
-- **Function:** Visualize routine repetition and control failure.
-- **Visual:** Repeated neutral transaction slips move along the same three-stage route; no individual slip carries an invented amount.
-- **Composition:** Rhythmic diagonal stack, with route labels visible and RSCDA set just outside the visible ledger.
-- **Material/palette:** Alternating cream, bleached newsprint, and tan slips; sparse red route accent.
-- **Text:** “Repeated transfers” / “Paperwork” / “Undisclosed account”.
-- **Evidence / claims:** SRC-002; CL-004, CL-005.
-- **Asset / class:** AS-003; original explanatory illustration.
-- **Annotation:** Fine bracket groups the repeated slips; no count shown.
-- **Disclosure / constraints:** Slips are symbolic, not a reconstruction of the number or exact appearance of transactions.
-- **Memory:** NEW.
+- **Narration coverage:** Sequence 3, sentence 2: “In the plea agreement, the amount transferred into the RSCDA account was listed as fifty-three million, seven hundred forty thousand, three hundred ninety-four dollars.”
+- **Visual concept:** $53,740,394 as one sourced transfer figure.
+- **Composition / hierarchy:** One dominant focal object or relationship; make this sentence's idea legible at 16:9. Vary framing and paper stock from adjacent beats; use negative space for pauses and qualifications.
+- **On-screen text:** Only the short factual label, date, amount, source attribution or editorial question needed for this sentence. Keep qualifiers adjacent to every figure.
+- **Evidence / claims:** SRC-002; SRC-001; SRC-006; sequence claim references: CL-001, CL-002, CL-005, CL-006.
+- **Disclosure / constraints:** Editorial illustration or explanatory graphic, not an authentic source document. Preserve factual wording, figures and source qualifications.
+- **Annotation:** None by default; add one precise mark only if it improves comprehension. No decorative handwriting.
+- **Visual Memory:** NEW.
 
-#### SB-019 — The disputed invoice count
-- **Narration coverage:** “The exact number…” through “…we will not choose a number.” (sentences 6–8)
-- **Function:** Demonstrate source disagreement and responsible restraint.
-- **Visual:** Two source cards are shown face-up but their disputed counts are masked by a single editorial strip reading “COUNT DISPUTED — OMITTED”; do not show the numerals 159 or 179.
-- **Composition:** Equal-weight source cards; center strip is the focal point; no visual winner.
-- **Material/palette:** Two different neutral paper stocks; red reserved for “DISPUTED”; no sensational stamp.
-- **Text:** “COUNT DISPUTED — OMITTED”; “Sources do not reconcile”.
-- **Evidence / claims:** SRC-001, SRC-006; CL-006.
-- **Asset / class:** Original source-integrity graphic.
-- **Annotation:** One translucent red highlight behind “DISPUTED”.
-- **Disclosure / constraints:** Never reveal 159 or 179 on screen, in captions, thumbnail, title, description, tags, or metadata.
-- **Memory:** NEW.
+#### SB-034 — The agreement separately set restitution
 
-#### SB-020 — The method is established
-- **Narration coverage:** “What the plea agreement does establish…” through “…the admitted method.” (sentences 9–10)
-- **Function:** Resolve the sequence on the fact that survives the count dispute.
-- **Visual:** The two disputed source cards slide visually out of the hierarchy; the illustrative invoice and transfer arrow remain, with a clean source strip beneath.
-- **Composition:** Invoice reconstruction on left, route arrow to RSCDA on right; no extra clutter.
-- **Material/palette:** Cream invoice plate, aged-tan background, red only on the route endpoint.
-- **Text:** “Fictitious invoices supported transfers”; “Plea Agreement”.
-- **Evidence / claims:** SRC-002; CL-005, CL-007.
-- **Asset / class:** AS-004 + AS-003; reconstruction and data graphic.
-- **Annotation:** Graphite underline beneath “admitted method”.
-- **Disclosure / constraints:** Reconstruction label stays prominent; no fake state branding.
-- **Memory:** NEW.
+- **Narration coverage:** Sequence 3, sentence 3: “The agreement separately set restitution at that amount, less any credit for funds repaid before sentencing.”
+- **Visual concept:** Separate restitution card carries qualifying-credit note.
+- **Composition / hierarchy:** One dominant focal object or relationship; make this sentence's idea legible at 16:9. Vary framing and paper stock from adjacent beats; use negative space for pauses and qualifications.
+- **On-screen text:** Only the short factual label, date, amount, source attribution or editorial question needed for this sentence. Keep qualifiers adjacent to every figure.
+- **Evidence / claims:** SRC-002; SRC-001; SRC-006; sequence claim references: CL-001, CL-002, CL-005, CL-006.
+- **Disclosure / constraints:** Editorial illustration or explanatory graphic, not an authentic source document. Preserve factual wording, figures and source qualifications.
+- **Annotation:** None by default; add one precise mark only if it improves comprehension. No decorative handwriting.
+- **Visual Memory:** NEW.
+
+#### SB-035 — That is a restitution figure
+
+- **Narration coverage:** Sequence 3, sentence 4: “That is a restitution figure from the criminal case—not a final accounting of everything the city later recovered.”
+- **Visual concept:** Blank recovery ledger visibly separated from restitution card.
+- **Composition / hierarchy:** One dominant focal object or relationship; make this sentence's idea legible at 16:9. Vary framing and paper stock from adjacent beats; use negative space for pauses and qualifications.
+- **On-screen text:** Only the short factual label, date, amount, source attribution or editorial question needed for this sentence. Keep qualifiers adjacent to every figure.
+- **Evidence / claims:** SRC-002; SRC-001; SRC-006; sequence claim references: CL-001, CL-002, CL-005, CL-006.
+- **Disclosure / constraints:** Editorial illustration or explanatory graphic, not an authentic source document. Preserve factual wording, figures and source qualifications.
+- **Annotation:** None by default; add one precise mark only if it improves comprehension. No decorative handwriting.
+- **Visual Memory:** NEW.
+
+#### SB-036 — The scheme did not depend
+
+- **Narration coverage:** Sequence 3, sentence 5: “The scheme did not depend on one spectacular transfer.”
+- **Visual concept:** One large transfer card gives way to repeated small paper slips.
+- **Composition / hierarchy:** One dominant focal object or relationship; make this sentence's idea legible at 16:9. Vary framing and paper stock from adjacent beats; use negative space for pauses and qualifications.
+- **On-screen text:** Only the short factual label, date, amount, source attribution or editorial question needed for this sentence. Keep qualifiers adjacent to every figure.
+- **Evidence / claims:** SRC-002; SRC-001; SRC-006; sequence claim references: CL-001, CL-002, CL-005, CL-006.
+- **Disclosure / constraints:** Editorial illustration or explanatory graphic, not an authentic source document. Preserve factual wording, figures and source qualifications.
+- **Annotation:** None by default; add one precise mark only if it improves comprehension. No decorative handwriting.
+- **Visual Memory:** NEW.
+
+#### SB-037 — It depended on repetition: city
+
+- **Narration coverage:** Sequence 3, sentence 6: “It depended on repetition: city money moving through familiar accounts, paperwork giving the movement a stated purpose, and the undisclosed account remaining outside ordinary scrutiny.”
+- **Visual concept:** Repeated account-purpose-hidden-account sequence shows mechanism without invented count.
+- **Composition / hierarchy:** One dominant focal object or relationship; make this sentence's idea legible at 16:9. Vary framing and paper stock from adjacent beats; use negative space for pauses and qualifications.
+- **On-screen text:** Only the short factual label, date, amount, source attribution or editorial question needed for this sentence. Keep qualifiers adjacent to every figure.
+- **Evidence / claims:** SRC-002; SRC-001; SRC-006; sequence claim references: CL-001, CL-002, CL-005, CL-006.
+- **Disclosure / constraints:** Editorial illustration or explanatory graphic, not an authentic source document. Preserve factual wording, figures and source qualifications.
+- **Annotation:** None by default; add one precise mark only if it improves comprehension. No decorative handwriting.
+- **Visual Memory:** NEW.
+
+#### SB-038 — The exact number of fictitious
+
+- **Narration coverage:** Sequence 3, sentence 7: “The exact number of fictitious invoices is not consistent across the available sources.”
+- **Visual concept:** Two source folders face each other across unresolved gap.
+- **Composition / hierarchy:** One dominant focal object or relationship; make this sentence's idea legible at 16:9. Vary framing and paper stock from adjacent beats; use negative space for pauses and qualifications.
+- **On-screen text:** Only the short factual label, date, amount, source attribution or editorial question needed for this sentence. Keep qualifiers adjacent to every figure.
+- **Evidence / claims:** SRC-002; SRC-001; SRC-006; sequence claim references: CL-001, CL-002, CL-005, CL-006.
+- **Disclosure / constraints:** Editorial illustration or explanatory graphic, not an authentic source document. Preserve factual wording, figures and source qualifications.
+- **Annotation:** None by default; add one precise mark only if it improves comprehension. No decorative handwriting.
+- **Visual Memory:** NEW.
+
+#### SB-039 — The Justice Department's sentencing announcement
+
+- **Narration coverage:** Sequence 3, sentence 8: “The Justice Department's sentencing announcement gives one number.”
+- **Visual concept:** DOJ source strip shows issuer and date only.
+- **Composition / hierarchy:** One dominant focal object or relationship; make this sentence's idea legible at 16:9. Vary framing and paper stock from adjacent beats; use negative space for pauses and qualifications.
+- **On-screen text:** Only the short factual label, date, amount, source attribution or editorial question needed for this sentence. Keep qualifiers adjacent to every figure.
+- **Evidence / claims:** SRC-002; SRC-001; SRC-006; sequence claim references: CL-001, CL-002, CL-005, CL-006.
+- **Disclosure / constraints:** Editorial illustration or explanatory graphic, not an authentic source document. Preserve factual wording, figures and source qualifications.
+- **Annotation:** None by default; add one precise mark only if it improves comprehension. No decorative handwriting.
+- **Visual Memory:** NEW.
+
+#### SB-040 — A later specialist account gives
+
+- **Narration coverage:** Sequence 3, sentence 9: “A later specialist account gives another.”
+- **Visual concept:** Specialist journal strip balances DOJ source; no count displayed.
+- **Composition / hierarchy:** One dominant focal object or relationship; make this sentence's idea legible at 16:9. Vary framing and paper stock from adjacent beats; use negative space for pauses and qualifications.
+- **On-screen text:** Only the short factual label, date, amount, source attribution or editorial question needed for this sentence. Keep qualifiers adjacent to every figure.
+- **Evidence / claims:** SRC-002; SRC-001; SRC-006; sequence claim references: CL-001, CL-002, CL-005, CL-006.
+- **Disclosure / constraints:** Editorial illustration or explanatory graphic, not an authentic source document. Preserve factual wording, figures and source qualifications.
+- **Annotation:** None by default; add one precise mark only if it improves comprehension. No decorative handwriting.
+- **Visual Memory:** NEW.
+
+#### SB-041 — The records reviewed for this
+
+- **Narration coverage:** Sequence 3, sentence 10: “The records reviewed for this episode do not reconcile that difference.”
+- **Visual concept:** Empty space between source strips is bracketed as unresolved.
+- **Composition / hierarchy:** One dominant focal object or relationship; make this sentence's idea legible at 16:9. Vary framing and paper stock from adjacent beats; use negative space for pauses and qualifications.
+- **On-screen text:** Only the short factual label, date, amount, source attribution or editorial question needed for this sentence. Keep qualifiers adjacent to every figure.
+- **Evidence / claims:** SRC-002; SRC-001; SRC-006; sequence claim references: CL-001, CL-002, CL-005, CL-006.
+- **Disclosure / constraints:** Editorial illustration or explanatory graphic, not an authentic source document. Preserve factual wording, figures and source qualifications.
+- **Annotation:** None by default; add one precise mark only if it improves comprehension. No decorative handwriting.
+- **Visual Memory:** NEW.
+
+#### SB-042 — So we will not choose
+
+- **Narration coverage:** Sequence 3, sentence 11: “So we will not choose a number.”
+- **Visual concept:** Source strips fold back; blank center card states no number selected.
+- **Composition / hierarchy:** One dominant focal object or relationship; make this sentence's idea legible at 16:9. Vary framing and paper stock from adjacent beats; use negative space for pauses and qualifications.
+- **On-screen text:** Only the short factual label, date, amount, source attribution or editorial question needed for this sentence. Keep qualifiers adjacent to every figure.
+- **Evidence / claims:** SRC-002; SRC-001; SRC-006; sequence claim references: CL-001, CL-002, CL-005, CL-006.
+- **Disclosure / constraints:** Editorial illustration or explanatory graphic, not an authentic source document. Preserve factual wording, figures and source qualifications.
+- **Annotation:** None by default; add one precise mark only if it improves comprehension. No decorative handwriting.
+- **Visual Memory:** NEW.
+
+#### SB-043 — What the plea agreement does
+
+- **Narration coverage:** Sequence 3, sentence 12: “What the plea agreement does establish is that fictitious invoices were used to support the transfers.”
+- **Visual concept:** Illustrative invoice overlays route card to show admitted method.
+- **Composition / hierarchy:** One dominant focal object or relationship; make this sentence's idea legible at 16:9. Vary framing and paper stock from adjacent beats; use negative space for pauses and qualifications.
+- **On-screen text:** Only the short factual label, date, amount, source attribution or editorial question needed for this sentence. Keep qualifiers adjacent to every figure.
+- **Evidence / claims:** SRC-002; SRC-001; SRC-006; sequence claim references: CL-001, CL-002, CL-005, CL-006.
+- **Disclosure / constraints:** Editorial illustration or explanatory graphic, not an authentic source document. Preserve factual wording, figures and source qualifications.
+- **Annotation:** None by default; add one precise mark only if it improves comprehension. No decorative handwriting.
+- **Visual Memory:** NEW.
+
+#### SB-044 — The important fact is not
+
+- **Narration coverage:** Sequence 3, sentence 13: “The important fact is not a disputed count.”
+- **Visual concept:** Blank count area recedes while supported method remains foreground.
+- **Composition / hierarchy:** One dominant focal object or relationship; make this sentence's idea legible at 16:9. Vary framing and paper stock from adjacent beats; use negative space for pauses and qualifications.
+- **On-screen text:** Only the short factual label, date, amount, source attribution or editorial question needed for this sentence. Keep qualifiers adjacent to every figure.
+- **Evidence / claims:** SRC-002; SRC-001; SRC-006; sequence claim references: CL-001, CL-002, CL-005, CL-006.
+- **Disclosure / constraints:** Editorial illustration or explanatory graphic, not an authentic source document. Preserve factual wording, figures and source qualifications.
+- **Annotation:** None by default; add one precise mark only if it improves comprehension. No decorative handwriting.
+- **Visual Memory:** NEW.
+
+#### SB-045 — It is the admitted method
+
+- **Narration coverage:** Sequence 3, sentence 14: “It is the admitted method.”
+- **Visual concept:** Single invoice tab aligns with RSCDA route; no numerical count.
+- **Composition / hierarchy:** One dominant focal object or relationship; make this sentence's idea legible at 16:9. Vary framing and paper stock from adjacent beats; use negative space for pauses and qualifications.
+- **On-screen text:** Only the short factual label, date, amount, source attribution or editorial question needed for this sentence. Keep qualifiers adjacent to every figure.
+- **Evidence / claims:** SRC-002; SRC-001; SRC-006; sequence claim references: CL-001, CL-002, CL-005, CL-006.
+- **Disclosure / constraints:** Editorial illustration or explanatory graphic, not an authentic source document. Preserve factual wording, figures and source qualifications.
+- **Annotation:** None by default; add one precise mark only if it improves comprehension. No decorative handwriting.
+- **Visual Memory:** NEW.
 
 ### Sequence 4 — The request for every bank statement
 
-#### SB-021 — An ordinary request
-- **Narration coverage:** “The hidden account was eventually exposed…” (sentence 1)
-- **Function:** Pivot from mechanism to discovery with an ordinary administrative action.
-- **Visual:** A neutral stack of bank statement envelopes lands on a municipal office desk; one envelope remains slightly offset.
-- **Composition:** Overhead office-desk still life; statement stack central; offset envelope draws attention without implying its exact original appearance.
-- **Material/palette:** Bleached newsprint desk pad, cream envelopes, gray halftone office textures.
-- **Text:** “October 2011 — all statements requested”.
-- **Evidence / claims:** SRC-016, SRC-004; CL-010, CL-024.
-- **Asset / class:** AS-007 + AS-010; illustration.
-- **Annotation:** None.
-- **Disclosure / constraints:** No fabricated readable account data or authentic-looking statement.
-- **Memory:** NEW.
+#### SB-046 — The hidden account was eventually
 
-#### SB-022 — Swanson asks for all statements
-- **Narration coverage:** “In October 2011…” through “…asked for all of the bank statements.” (sentences 2–3)
-- **Function:** Make the key action understandable and attribute the recollection.
-- **Visual:** A role-neutral pair of hands sorts statement envelopes; one editorial checklist changes from “selected statements” to “ALL statements”.
-- **Composition:** Hands and checklist foreground; no face or identifying office details.
-- **Material/palette:** Cream checklist on manila stock; black typewriter labels; mustard checkmark.
-- **Text:** “ALL BANK STATEMENTS” and “Swanson's later recollection”.
-- **Evidence / claims:** SRC-016; CL-010.
-- **Asset / class:** AS-007; original illustration.
-- **Annotation:** Fine graphite circle around “ALL”; editorial overlay.
-- **Disclosure / constraints:** Do not imply an authentic checklist or reproduce PBS footage.
-- **Memory:** NEW.
+- **Narration coverage:** Sequence 4, sentence 1: “The hidden account was eventually exposed by an ordinary office request.”
+- **Visual concept:** Plain office request slip rests on desk; no forensic equipment.
+- **Composition / hierarchy:** One dominant focal object or relationship; make this sentence's idea legible at 16:9. Vary framing and paper stock from adjacent beats; use negative space for pauses and qualifications.
+- **On-screen text:** Only the short factual label, date, amount, source attribution or editorial question needed for this sentence. Keep qualifiers adjacent to every figure.
+- **Evidence / claims:** SRC-016; SRC-004; sequence claim references: CL-010, CL-024.
+- **Disclosure / constraints:** Attribute Swanson's personal sequence to her later PBS interview; all office/vehicle imagery is illustrative, not documentary footage.
+- **Annotation:** None by default; add one precise mark only if it improves comprehension. No decorative handwriting.
+- **Visual Memory:** NEW.
 
-#### SB-023 — The unfamiliar account
-- **Narration coverage:** “When they arrived…” through “…in care of Rita Crundwell.” (sentences 4–5)
-- **Function:** Discovery beat; make the account label the singular visual reveal.
-- **Visual:** One generic envelope opens to reveal an editorial card “RSCDA — City of Dixon — c/o Rita Crundwell”; the card is clearly not a real statement.
-- **Composition:** Tight crop; card central; all other statement details blank or abstract.
-- **Material/palette:** Pale cream paper, dark halftone shadow, one hot-red tab on “unfamiliar”.
-- **Text:** Exact editorial label only; “ILLUSTRATIVE RECONSTRUCTION” visible at lower edge.
-- **Evidence / claims:** SRC-016; CL-010.
-- **Asset / class:** AS-007; reconstruction/illustration.
-- **Annotation:** One fine red circle around “RSCDA”; no other marks.
-- **Disclosure / constraints:** No authentic bank layout, logo, account number, or invented statement text.
-- **Memory:** NEW.
+#### SB-047 — In October 2011, Crundwell was
 
-#### SB-024 — The statement stays in the car
-- **Narration coverage:** “Swanson recalled that she did not know…” through “…she told him what she had found.” (sentences 6–7)
-- **Function:** Show hesitation and the passage of three days without staging an exact real event.
-- **Visual:** A folded paper envelope rests on a generic car seat; a three-step date strip sits beside it, ending at a plain office doorway silhouette.
-- **Composition:** Envelope foreground; timeline secondary; no person visible.
-- **Material/palette:** Darker aged-tan paper, grayscale upholstery texture, cream date strip.
-- **Text:** “Swanson later recalled”; “Three days later”.
-- **Evidence / claims:** SRC-016; CL-010.
-- **Asset / class:** AS-007; illustrative reconstruction.
-- **Annotation:** Graphite connector links the envelope to the “three days later” marker.
-- **Disclosure / constraints:** Do not claim the car interior or office doorway is an exact depiction of the real location.
-- **Memory:** NEW.
+- **Narration coverage:** Sequence 4, sentence 2: “In October 2011, Crundwell was out of town.”
+- **Visual concept:** October 2011 calendar beside generic unoccupied chair.
+- **Composition / hierarchy:** One dominant focal object or relationship; make this sentence's idea legible at 16:9. Vary framing and paper stock from adjacent beats; use negative space for pauses and qualifications.
+- **On-screen text:** Only the short factual label, date, amount, source attribution or editorial question needed for this sentence. Keep qualifiers adjacent to every figure.
+- **Evidence / claims:** SRC-016; SRC-004; sequence claim references: CL-010, CL-024.
+- **Disclosure / constraints:** Attribute Swanson's personal sequence to her later PBS interview; all office/vehicle imagery is illustrative, not documentary footage.
+- **Annotation:** None by default; add one precise mark only if it improves comprehension. No decorative handwriting.
+- **Visual Memory:** NEW.
 
-#### SB-025 — The mayor and the FBI
-- **Narration coverage:** “In the same interview…” through “…after Crundwell's absence from the office.” (sentences 8–9)
-- **Function:** Close the discovery sequence while separating recollection from the federal summary.
-- **Visual:** Two source strips—“Swanson's recollection” and “Federal account”—converge on a simple arrow labelled “Mayor contacts FBI”; no reenacted conversation.
-- **Composition:** Parallel source strips converge at center; final arrow points forward into the investigation.
-- **Material/palette:** Cream and bleached-newsprint strips; red only at the convergence.
-- **Text:** “Swanson's retrospective account” / “DOJ arrest announcement” / “FBI contacted”.
-- **Evidence / claims:** SRC-016, SRC-004; CL-010, CL-024.
-- **Asset / class:** AS-007; original timeline/data graphic.
-- **Annotation:** None.
-- **Disclosure / constraints:** Attribute the personal sequence; no invented dialogue or depiction of FBI agents.
-- **Memory:** NEW.
+#### SB-048 — Deputy treasurer Kathe Swanson needed
 
-#### SB-026 — The break was the request
-- **Narration coverage:** “The significance is simple…” through “…account that did not belong in the list she knew.” (sentences 10–11)
-- **Function:** Deliver the discovery payoff in one simple visual.
-- **Visual:** A long checklist marked “all statements” reveals one account tab outside the familiar list; the red marker stops at that single tab.
-- **Composition:** Checklist runs left to right; one out-of-list tab sits at far right in clear negative space.
-- **Material/palette:** Bleached newsprint checklist, cream account tab, hot-red discovery accent.
-- **Text:** “The request changed what could be seen”.
-- **Evidence / claims:** SRC-016, SRC-004; CL-010, CL-024.
-- **Asset / class:** AS-007; original illustration.
-- **Annotation:** One fine red arrow to the out-of-list tab.
-- **Disclosure / constraints:** Do not imply that the request alone proves every detail of the fraud.
-- **Memory:** NEW.
+- **Narration coverage:** Sequence 4, sentence 3: “Deputy treasurer Kathe Swanson needed bank statements to prepare her treasurer's report.”
+- **Visual concept:** Bank-statement stack beside Treasurer’s Report folder; statement faces blank.
+- **Composition / hierarchy:** One dominant focal object or relationship; make this sentence's idea legible at 16:9. Vary framing and paper stock from adjacent beats; use negative space for pauses and qualifications.
+- **On-screen text:** Only the short factual label, date, amount, source attribution or editorial question needed for this sentence. Keep qualifiers adjacent to every figure.
+- **Evidence / claims:** SRC-016; SRC-004; sequence claim references: CL-010, CL-024.
+- **Disclosure / constraints:** Attribute Swanson's personal sequence to her later PBS interview; all office/vehicle imagery is illustrative, not documentary footage.
+- **Annotation:** None by default; add one precise mark only if it improves comprehension. No decorative handwriting.
+- **Visual Memory:** NEW.
+
+#### SB-049 — In a later PBS Wisconsin
+
+- **Narration coverage:** Sequence 4, sentence 4: “In a later PBS Wisconsin interview, Swanson recalled that Crundwell had usually told her to request only the statements on a list.”
+- **Visual concept:** Short checklist shows the usual limited request.
+- **Composition / hierarchy:** One dominant focal object or relationship; make this sentence's idea legible at 16:9. Vary framing and paper stock from adjacent beats; use negative space for pauses and qualifications.
+- **On-screen text:** Only the short factual label, date, amount, source attribution or editorial question needed for this sentence. Keep qualifiers adjacent to every figure.
+- **Evidence / claims:** SRC-016; SRC-004; sequence claim references: CL-010, CL-024.
+- **Disclosure / constraints:** Attribute Swanson's personal sequence to her later PBS interview; all office/vehicle imagery is illustrative, not documentary footage.
+- **Annotation:** None by default; add one precise mark only if it improves comprehension. No decorative handwriting.
+- **Visual Memory:** NEW.
+
+#### SB-050 — But that day, Swanson was
+
+- **Narration coverage:** Sequence 4, sentence 5: “But that day, Swanson was under pressure and asked for all of the bank statements.”
+- **Visual concept:** Checklist expands into full-width stack of statement edges.
+- **Composition / hierarchy:** One dominant focal object or relationship; make this sentence's idea legible at 16:9. Vary framing and paper stock from adjacent beats; use negative space for pauses and qualifications.
+- **On-screen text:** Only the short factual label, date, amount, source attribution or editorial question needed for this sentence. Keep qualifiers adjacent to every figure.
+- **Evidence / claims:** SRC-016; SRC-004; sequence claim references: CL-010, CL-024.
+- **Disclosure / constraints:** Attribute Swanson's personal sequence to her later PBS interview; all office/vehicle imagery is illustrative, not documentary footage.
+- **Annotation:** None by default; add one precise mark only if it improves comprehension. No decorative handwriting.
+- **Visual Memory:** NEW.
+
+#### SB-051 — When they arrived, she noticed
+
+- **Narration coverage:** Sequence 4, sentence 6: “When they arrived, she noticed an account she had never heard of.”
+- **Visual concept:** One unfamiliar account tab interrupts uniform statement stack.
+- **Composition / hierarchy:** One dominant focal object or relationship; make this sentence's idea legible at 16:9. Vary framing and paper stock from adjacent beats; use negative space for pauses and qualifications.
+- **On-screen text:** Only the short factual label, date, amount, source attribution or editorial question needed for this sentence. Keep qualifiers adjacent to every figure.
+- **Evidence / claims:** SRC-016; SRC-004; sequence claim references: CL-010, CL-024.
+- **Disclosure / constraints:** Attribute Swanson's personal sequence to her later PBS interview; all office/vehicle imagery is illustrative, not documentary footage.
+- **Annotation:** None by default; add one precise mark only if it improves comprehension. No decorative handwriting.
+- **Visual Memory:** NEW.
+
+#### SB-052 — It was labeled RSCDA, City
+
+- **Narration coverage:** Sequence 4, sentence 7: “It was labeled RSCDA, City of Dixon, in care of Rita Crundwell.”
+- **Visual concept:** Editorial text strip reads RSCDA / City of Dixon / c/o Rita Crundwell.
+- **Composition / hierarchy:** One dominant focal object or relationship; make this sentence's idea legible at 16:9. Vary framing and paper stock from adjacent beats; use negative space for pauses and qualifications.
+- **On-screen text:** Only the short factual label, date, amount, source attribution or editorial question needed for this sentence. Keep qualifiers adjacent to every figure.
+- **Evidence / claims:** SRC-016; SRC-004; sequence claim references: CL-010, CL-024.
+- **Disclosure / constraints:** Attribute Swanson's personal sequence to her later PBS interview; all office/vehicle imagery is illustrative, not documentary footage.
+- **Annotation:** None by default; add one precise mark only if it improves comprehension. No decorative handwriting.
+- **Visual Memory:** NEW.
+
+#### SB-053 — Swanson recalled that she did
+
+- **Narration coverage:** Sequence 4, sentence 8: “Swanson recalled that she did not know whom to tell.”
+- **Visual concept:** Statement rests alone near office doorway and telephone.
+- **Composition / hierarchy:** One dominant focal object or relationship; make this sentence's idea legible at 16:9. Vary framing and paper stock from adjacent beats; use negative space for pauses and qualifications.
+- **On-screen text:** Only the short factual label, date, amount, source attribution or editorial question needed for this sentence. Keep qualifiers adjacent to every figure.
+- **Evidence / claims:** SRC-016; SRC-004; sequence claim references: CL-010, CL-024.
+- **Disclosure / constraints:** Attribute Swanson's personal sequence to her later PBS interview; all office/vehicle imagery is illustrative, not documentary footage.
+- **Annotation:** None by default; add one precise mark only if it improves comprehension. No decorative handwriting.
+- **Visual Memory:** NEW.
+
+#### SB-054 — She said she kept the
+
+- **Narration coverage:** Sequence 4, sentence 9: “She said she kept the statement in her car for a couple of days.”
+- **Visual concept:** Closed glove compartment and paper edge suggest safekeeping; no identifiable vehicle.
+- **Composition / hierarchy:** One dominant focal object or relationship; make this sentence's idea legible at 16:9. Vary framing and paper stock from adjacent beats; use negative space for pauses and qualifications.
+- **On-screen text:** Only the short factual label, date, amount, source attribution or editorial question needed for this sentence. Keep qualifiers adjacent to every figure.
+- **Evidence / claims:** SRC-016; SRC-004; sequence claim references: CL-010, CL-024.
+- **Disclosure / constraints:** Attribute Swanson's personal sequence to her later PBS interview; all office/vehicle imagery is illustrative, not documentary footage.
+- **Annotation:** None by default; add one precise mark only if it improves comprehension. No decorative handwriting.
+- **Visual Memory:** NEW.
+
+#### SB-055 — Three days later, when Mayor
+
+- **Narration coverage:** Sequence 4, sentence 10: “Three days later, when Mayor Jim Burke came into her office, she told him what she had found.”
+- **Visual concept:** Generic office desk shows statement copy being brought to another person.
+- **Composition / hierarchy:** One dominant focal object or relationship; make this sentence's idea legible at 16:9. Vary framing and paper stock from adjacent beats; use negative space for pauses and qualifications.
+- **On-screen text:** Only the short factual label, date, amount, source attribution or editorial question needed for this sentence. Keep qualifiers adjacent to every figure.
+- **Evidence / claims:** SRC-016; SRC-004; sequence claim references: CL-010, CL-024.
+- **Disclosure / constraints:** Attribute Swanson's personal sequence to her later PBS interview; all office/vehicle imagery is illustrative, not documentary footage.
+- **Annotation:** None by default; add one precise mark only if it improves comprehension. No decorative handwriting.
+- **Visual Memory:** NEW.
+
+#### SB-056 — In the same interview, Swanson
+
+- **Narration coverage:** Sequence 4, sentence 11: “In the same interview, Swanson recalled that Burke asked her to get him a copy and said he would contact the FBI.”
+- **Visual concept:** Federal-building silhouette connects to attributed interview source strip.
+- **Composition / hierarchy:** One dominant focal object or relationship; make this sentence's idea legible at 16:9. Vary framing and paper stock from adjacent beats; use negative space for pauses and qualifications.
+- **On-screen text:** Only the short factual label, date, amount, source attribution or editorial question needed for this sentence. Keep qualifiers adjacent to every figure.
+- **Evidence / claims:** SRC-016; SRC-004; sequence claim references: CL-010, CL-024.
+- **Disclosure / constraints:** Attribute Swanson's personal sequence to her later PBS interview; all office/vehicle imagery is illustrative, not documentary footage.
+- **Annotation:** None by default; add one precise mark only if it improves comprehension. No decorative handwriting.
+- **Visual Memory:** NEW.
+
+#### SB-057 — The federal account also describes
+
+- **Narration coverage:** Sequence 4, sentence 12: “The federal account also describes the discovery after Crundwell's absence from the office.”
+- **Visual concept:** Separate DOJ citation strip anchors broader discovery sequence.
+- **Composition / hierarchy:** One dominant focal object or relationship; make this sentence's idea legible at 16:9. Vary framing and paper stock from adjacent beats; use negative space for pauses and qualifications.
+- **On-screen text:** Only the short factual label, date, amount, source attribution or editorial question needed for this sentence. Keep qualifiers adjacent to every figure.
+- **Evidence / claims:** SRC-016; SRC-004; sequence claim references: CL-010, CL-024.
+- **Disclosure / constraints:** Attribute Swanson's personal sequence to her later PBS interview; all office/vehicle imagery is illustrative, not documentary footage.
+- **Annotation:** None by default; add one precise mark only if it improves comprehension. No decorative handwriting.
+- **Visual Memory:** NEW.
+
+#### SB-058 — The significance is simple
+
+- **Narration coverage:** Sequence 4, sentence 13: “The significance is simple.”
+- **Visual concept:** Timeline clears, leaving one ordinary statement request slip.
+- **Composition / hierarchy:** One dominant focal object or relationship; make this sentence's idea legible at 16:9. Vary framing and paper stock from adjacent beats; use negative space for pauses and qualifications.
+- **On-screen text:** Only the short factual label, date, amount, source attribution or editorial question needed for this sentence. Keep qualifiers adjacent to every figure.
+- **Evidence / claims:** SRC-016; SRC-004; sequence claim references: CL-010, CL-024.
+- **Disclosure / constraints:** Attribute Swanson's personal sequence to her later PBS interview; all office/vehicle imagery is illustrative, not documentary footage.
+- **Annotation:** None by default; add one precise mark only if it improves comprehension. No decorative handwriting.
+- **Visual Memory:** NEW.
+
+#### SB-059 — The first break did not
+
+- **Narration coverage:** Sequence 4, sentence 14: “The first break did not come from a complex forensic technique.”
+- **Visual concept:** Magnifying-glass symbol recedes as ordinary bank statements take focus.
+- **Composition / hierarchy:** One dominant focal object or relationship; make this sentence's idea legible at 16:9. Vary framing and paper stock from adjacent beats; use negative space for pauses and qualifications.
+- **On-screen text:** Only the short factual label, date, amount, source attribution or editorial question needed for this sentence. Keep qualifiers adjacent to every figure.
+- **Evidence / claims:** SRC-016; SRC-004; sequence claim references: CL-010, CL-024.
+- **Disclosure / constraints:** Attribute Swanson's personal sequence to her later PBS interview; all office/vehicle imagery is illustrative, not documentary footage.
+- **Annotation:** None by default; add one precise mark only if it improves comprehension. No decorative handwriting.
+- **Visual Memory:** NEW.
+
+#### SB-060 — It came when someone asked
+
+- **Narration coverage:** Sequence 4, sentence 15: “It came when someone asked for every bank statement—and noticed an account that did not belong in the list she knew.”
+- **Visual concept:** Full statement stack fans out; unfamiliar tab remains focal point.
+- **Composition / hierarchy:** One dominant focal object or relationship; make this sentence's idea legible at 16:9. Vary framing and paper stock from adjacent beats; use negative space for pauses and qualifications.
+- **On-screen text:** Only the short factual label, date, amount, source attribution or editorial question needed for this sentence. Keep qualifiers adjacent to every figure.
+- **Evidence / claims:** SRC-016; SRC-004; sequence claim references: CL-010, CL-024.
+- **Disclosure / constraints:** Attribute Swanson's personal sequence to her later PBS interview; all office/vehicle imagery is illustrative, not documentary footage.
+- **Annotation:** None by default; add one precise mark only if it improves comprehension. No decorative handwriting.
+- **Visual Memory:** NEW.
 
 ### Sequence 5 — What the court said the city lost
 
-#### SB-027 — Attribute the civic impact to the court
-- **Narration coverage:** “The money was not just a number…” through “…described the effect the fraud had on Dixon.” (sentences 1–2)
-- **Function:** Shift from mechanism to consequence while establishing the source's role.
-- **Visual:** The $53.7m amount recedes; a judicial-opinion source strip moves into the foreground above a simple Dixon street grid.
-- **Composition:** Court source strip upper third; street grid lower two-thirds; no courthouse stock photo.
-- **Material/palette:** Pale cream paper, muted gray grid, black source strip.
-- **Text:** “Seventh Circuit opinion — sentencing impact”.
-- **Evidence / claims:** SRC-003; CL-016, CL-014.
-- **Asset / class:** AS-006; original data/context graphic.
-- **Annotation:** None.
-- **Disclosure / constraints:** The graphic summarizes the court's account; it is not a new municipal audit.
-- **Memory:** NEW.
+#### SB-061 — The money was not just
 
-#### SB-028 — 28 percent of the budget
-- **Narration coverage:** “The court said that…” (sentence 3)
-- **Function:** Give the court-attributed percentage a clear scale and time qualifier.
-- **Visual:** A 100-part typographic budget strip with 28 parts highlighted; adjacent label says “average during final six years of scheme”.
-- **Composition:** Horizontal bar dominates; percentage large but not detached from qualifier.
-- **Material/palette:** Bleached newsprint, black 100-part grid, red 28-part segment.
-- **Text:** “28%” / “Average during final six years” / “Seventh Circuit opinion”.
-- **Evidence / claims:** SRC-003, pp. 2–3; CL-016.
-- **Asset / class:** AS-006; original data graphic.
-- **Annotation:** Thin graphite underline under “final six years”.
-- **Disclosure / constraints:** Do not imply the percentage applies to every year or is an independent recalculation.
-- **Memory:** NEW.
+- **Narration coverage:** Sequence 5, sentence 1: “The money was not just a number on a court document.”
+- **Visual concept:** Municipal street-grid collage replaces isolated money figure.
+- **Composition / hierarchy:** One dominant focal object or relationship; make this sentence's idea legible at 16:9. Vary framing and paper stock from adjacent beats; use negative space for pauses and qualifications.
+- **On-screen text:** Only the short factual label, date, amount, source attribution or editorial question needed for this sentence. Keep qualifiers adjacent to every figure.
+- **Evidence / claims:** SRC-003; sequence claim references: CL-016, CL-014.
+- **Disclosure / constraints:** Editorial illustration or explanatory graphic, not an authentic source document. Preserve factual wording, figures and source qualifications.
+- **Annotation:** None by default; add one precise mark only if it improves comprehension. No decorative handwriting.
+- **Visual Memory:** NEW.
 
-#### SB-029 — Services and staffing
-- **Narration coverage:** “The opinion described…” through “…cut the rate of road maintenance.” (sentence 4)
-- **Function:** Translate court-described impact into legible public-service consequences.
-- **Visual:** Three restrained paper panels: police equipment silhouette with “valuable equipment unavailable”; Street Department staffing “9 → 6”; a road-maintenance strip with fewer repair marks.
-- **Composition:** Three equal panels; staffing figure gets the clearest hierarchy; avoid emotive faces.
-- **Material/palette:** Aged-tan panels, grayscale icons, mustard secondary emphasis.
-- **Text:** Court-attributed short labels only.
-- **Evidence / claims:** SRC-003, pp. 2–3; CL-014, CL-016.
-- **Asset / class:** AS-006; original data graphic.
-- **Annotation:** Fine graphite connector from “9” to “6”; no extra handwritten notes.
-- **Disclosure / constraints:** Do not suggest every service reduction had only one cause.
-- **Memory:** NEW.
+#### SB-062 — In its opinion affirming Crundwell's
 
-#### SB-030 — Road resurfacing figure
-- **Narration coverage:** “In the decade before…” (sentence 5)
-- **Function:** Make the road figure tangible without fabricating resident testimony.
-- **Visual:** Independently drawn road strip with 65 short resurfaced blocks highlighted among a long, subdued representation of 100+ miles.
-- **Composition:** Road strip across frame; 65-block marker above; label ties it explicitly to the court opinion.
-- **Material/palette:** Bleached map paper, asphalt-gray halftone, red only on the 65-block marker.
-- **Text:** “65 blocks resurfaced” / “More than 100 miles of paved roads”.
-- **Evidence / claims:** SRC-003, pp. 2–3; CL-014.
-- **Asset / class:** AS-006; original data graphic.
-- **Annotation:** One fine bracket identifies the 65-block count.
-- **Disclosure / constraints:** Schematic road representation, not a map or literal road survey.
-- **Memory:** NEW.
+- **Narration coverage:** Sequence 5, sentence 2: “In its opinion affirming Crundwell's sentence, the United States Court of Appeals for the Seventh Circuit described the effect the fraud had on Dixon.”
+- **Visual concept:** Seventh Circuit citation card sits over restrained city-grid texture.
+- **Composition / hierarchy:** One dominant focal object or relationship; make this sentence's idea legible at 16:9. Vary framing and paper stock from adjacent beats; use negative space for pauses and qualifications.
+- **On-screen text:** Only the short factual label, date, amount, source attribution or editorial question needed for this sentence. Keep qualifiers adjacent to every figure.
+- **Evidence / claims:** SRC-003; sequence claim references: CL-016, CL-014.
+- **Disclosure / constraints:** Editorial illustration or explanatory graphic, not an authentic source document. Preserve factual wording, figures and source qualifications.
+- **Annotation:** None by default; add one precise mark only if it improves comprehension. No decorative handwriting.
+- **Visual Memory:** NEW.
 
-#### SB-031 — What the court did and did not establish
-- **Narration coverage:** “The court's account tied…” through “…the court said were harmed…” (sentences 6–8)
-- **Function:** Preserve attribution and close on the civic stakes.
-- **Visual:** Two stacked cards: “Court's sentencing-record account” and “Public money / public services”; the first points to the second without claiming independent audit verification.
-- **Composition:** Source card top, consequence card below; modest visual weight, no melodramatic imagery.
-- **Material/palette:** Cream and aged-tan paper; graphite connectors; red only on “court's account”.
-- **Text:** “Attributed to the Seventh Circuit”; “Public services affected”.
-- **Evidence / claims:** SRC-003; CL-014, CL-016.
-- **Asset / class:** AS-006; original editorial graphic.
-- **Annotation:** None.
-- **Disclosure / constraints:** Do not add invented resident quotes or imply exclusive causation beyond the court's description.
-- **Memory:** NEW.
+#### SB-063 — The court said that, during
+
+- **Narration coverage:** Sequence 5, sentence 3: “The court said that, during the final six years of the scheme, the embezzlement averaged twenty-eight percent of the city's budget.”
+- **Visual concept:** 28-part budget grid highlights 28%, with denominator and period labelled.
+- **Composition / hierarchy:** One dominant focal object or relationship; make this sentence's idea legible at 16:9. Vary framing and paper stock from adjacent beats; use negative space for pauses and qualifications.
+- **On-screen text:** Only the short factual label, date, amount, source attribution or editorial question needed for this sentence. Keep qualifiers adjacent to every figure.
+- **Evidence / claims:** SRC-003; sequence claim references: CL-016, CL-014.
+- **Disclosure / constraints:** Editorial illustration or explanatory graphic, not an authentic source document. Preserve factual wording, figures and source qualifications.
+- **Annotation:** None by default; add one precise mark only if it improves comprehension. No decorative handwriting.
+- **Visual Memory:** NEW.
+
+#### SB-064 — The opinion described what that
+
+- **Narration coverage:** Sequence 5, sentence 4: “The opinion described what that meant in practical terms.”
+- **Visual concept:** Three service-category paper cutouts introduce practical effects.
+- **Composition / hierarchy:** One dominant focal object or relationship; make this sentence's idea legible at 16:9. Vary framing and paper stock from adjacent beats; use negative space for pauses and qualifications.
+- **On-screen text:** Only the short factual label, date, amount, source attribution or editorial question needed for this sentence. Keep qualifiers adjacent to every figure.
+- **Evidence / claims:** SRC-003; sequence claim references: CL-016, CL-014.
+- **Disclosure / constraints:** Editorial illustration or explanatory graphic, not an authentic source document. Preserve factual wording, figures and source qualifications.
+- **Annotation:** None by default; add one precise mark only if it improves comprehension. No decorative handwriting.
+- **Visual Memory:** NEW.
+
+#### SB-065 — Police went without valuable equipment
+
+- **Narration coverage:** Sequence 5, sentence 5: “Police went without valuable equipment.”
+- **Visual concept:** Empty equipment outline beside neutral police-service icon.
+- **Composition / hierarchy:** One dominant focal object or relationship; make this sentence's idea legible at 16:9. Vary framing and paper stock from adjacent beats; use negative space for pauses and qualifications.
+- **On-screen text:** Only the short factual label, date, amount, source attribution or editorial question needed for this sentence. Keep qualifiers adjacent to every figure.
+- **Evidence / claims:** SRC-003; sequence claim references: CL-016, CL-014.
+- **Disclosure / constraints:** Editorial illustration or explanatory graphic, not an authentic source document. Preserve factual wording, figures and source qualifications.
+- **Annotation:** None by default; add one precise mark only if it improves comprehension. No decorative handwriting.
+- **Visual Memory:** NEW.
+
+#### SB-066 — The city reduced its Street
+
+- **Narration coverage:** Sequence 5, sentence 6: “The city reduced its Street Department staff from nine people to six and cut the rate of road maintenance.”
+- **Visual concept:** Nine markers reduce to six beside narrowed road-maintenance strip.
+- **Composition / hierarchy:** One dominant focal object or relationship; make this sentence's idea legible at 16:9. Vary framing and paper stock from adjacent beats; use negative space for pauses and qualifications.
+- **On-screen text:** Only the short factual label, date, amount, source attribution or editorial question needed for this sentence. Keep qualifiers adjacent to every figure.
+- **Evidence / claims:** SRC-003; sequence claim references: CL-016, CL-014.
+- **Disclosure / constraints:** Editorial illustration or explanatory graphic, not an authentic source document. Preserve factual wording, figures and source qualifications.
+- **Annotation:** None by default; add one precise mark only if it improves comprehension. No decorative handwriting.
+- **Visual Memory:** NEW.
+
+#### SB-067 — In the decade before Crundwell's
+
+- **Narration coverage:** Sequence 5, sentence 7: “In the decade before Crundwell's arrest, the city resurfaced only sixty-five blocks of more than one hundred miles of paved roads.”
+- **Visual concept:** Road ribbon labels 65 blocks against 100+ miles of paved roads.
+- **Composition / hierarchy:** One dominant focal object or relationship; make this sentence's idea legible at 16:9. Vary framing and paper stock from adjacent beats; use negative space for pauses and qualifications.
+- **On-screen text:** Only the short factual label, date, amount, source attribution or editorial question needed for this sentence. Keep qualifiers adjacent to every figure.
+- **Evidence / claims:** SRC-003; sequence claim references: CL-016, CL-014.
+- **Disclosure / constraints:** Editorial illustration or explanatory graphic, not an authentic source document. Preserve factual wording, figures and source qualifications.
+- **Annotation:** None by default; add one precise mark only if it improves comprehension. No decorative handwriting.
+- **Visual Memory:** NEW.
+
+#### SB-068 — The court's account tied the
+
+- **Narration coverage:** Sequence 5, sentence 8: “The court's account tied the city's budget shortfalls to Crundwell's theft, not simply to the economic downturn or reduced state payments she had blamed.”
+- **Visual concept:** Economic downturn and reduced state-payment labels contrast with court-attributed finding.
+- **Composition / hierarchy:** One dominant focal object or relationship; make this sentence's idea legible at 16:9. Vary framing and paper stock from adjacent beats; use negative space for pauses and qualifications.
+- **On-screen text:** Only the short factual label, date, amount, source attribution or editorial question needed for this sentence. Keep qualifiers adjacent to every figure.
+- **Evidence / claims:** SRC-003; sequence claim references: CL-016, CL-014.
+- **Disclosure / constraints:** Editorial illustration or explanatory graphic, not an authentic source document. Preserve factual wording, figures and source qualifications.
+- **Annotation:** None by default; add one precise mark only if it improves comprehension. No decorative handwriting.
+- **Visual Memory:** NEW.
+
+#### SB-069 — These are details from the
+
+- **Narration coverage:** Sequence 5, sentence 9: “These are details from the appellate court's account of the sentencing record.”
+- **Visual concept:** Appellate citation card returns beside impact graphics.
+- **Composition / hierarchy:** One dominant focal object or relationship; make this sentence's idea legible at 16:9. Vary framing and paper stock from adjacent beats; use negative space for pauses and qualifications.
+- **On-screen text:** Only the short factual label, date, amount, source attribution or editorial question needed for this sentence. Keep qualifiers adjacent to every figure.
+- **Evidence / claims:** SRC-003; sequence claim references: CL-016, CL-014.
+- **Disclosure / constraints:** Editorial illustration or explanatory graphic, not an authentic source document. Preserve factual wording, figures and source qualifications.
+- **Annotation:** None by default; add one precise mark only if it improves comprehension. No decorative handwriting.
+- **Visual Memory:** NEW.
+
+#### SB-070 — They are not a new
+
+- **Narration coverage:** Sequence 5, sentence 10: “They are not a new independent audit of every city department.”
+- **Visual concept:** Unopened audit folder beside opinion card makes limitation visible.
+- **Composition / hierarchy:** One dominant focal object or relationship; make this sentence's idea legible at 16:9. Vary framing and paper stock from adjacent beats; use negative space for pauses and qualifications.
+- **On-screen text:** Only the short factual label, date, amount, source attribution or editorial question needed for this sentence. Keep qualifiers adjacent to every figure.
+- **Evidence / claims:** SRC-003; sequence claim references: CL-016, CL-014.
+- **Disclosure / constraints:** Editorial illustration or explanatory graphic, not an authentic source document. Preserve factual wording, figures and source qualifications.
+- **Annotation:** None by default; add one precise mark only if it improves comprehension. No decorative handwriting.
+- **Visual Memory:** NEW.
+
+#### SB-071 — But they show why this
+
+- **Narration coverage:** Sequence 5, sentence 11: “But they show why this case was not only about a hidden account.”
+- **Visual concept:** Ledger opens into a city street grid.
+- **Composition / hierarchy:** One dominant focal object or relationship; make this sentence's idea legible at 16:9. Vary framing and paper stock from adjacent beats; use negative space for pauses and qualifications.
+- **On-screen text:** Only the short factual label, date, amount, source attribution or editorial question needed for this sentence. Keep qualifiers adjacent to every figure.
+- **Evidence / claims:** SRC-003; sequence claim references: CL-016, CL-014.
+- **Disclosure / constraints:** Editorial illustration or explanatory graphic, not an authentic source document. Preserve factual wording, figures and source qualifications.
+- **Annotation:** None by default; add one precise mark only if it improves comprehension. No decorative handwriting.
+- **Visual Memory:** NEW.
+
+#### SB-072 — It was about public money
+
+- **Narration coverage:** Sequence 5, sentence 12: “It was about public money entrusted to a city employee—and public services the court said were harmed while that money was diverted.”
+- **Visual concept:** City grid and service symbols surround public-funds line.
+- **Composition / hierarchy:** One dominant focal object or relationship; make this sentence's idea legible at 16:9. Vary framing and paper stock from adjacent beats; use negative space for pauses and qualifications.
+- **On-screen text:** Only the short factual label, date, amount, source attribution or editorial question needed for this sentence. Keep qualifiers adjacent to every figure.
+- **Evidence / claims:** SRC-003; sequence claim references: CL-016, CL-014.
+- **Disclosure / constraints:** Editorial illustration or explanatory graphic, not an authentic source document. Preserve factual wording, figures and source qualifications.
+- **Annotation:** None by default; add one precise mark only if it improves comprehension. No decorative handwriting.
+- **Visual Memory:** NEW.
 
 ### Sequence 6 — The recovery puzzle
 
-#### SB-032 — Recovery is a separate question
-- **Narration coverage:** “After the fraud was exposed…” through “How much could it get back?” (sentences 1–2)
-- **Function:** Introduce the second half's accounting problem.
-- **Visual:** The opening ledger returns, but the page is now divided into blank recovery columns; the central total cell is intentionally empty.
-- **Composition:** Ledger centered; empty total box is focal; multiple empty columns suggest different legal categories.
-- **Material/palette:** Darker manila stock with cream ledger columns; restrained red outline around the empty total cell.
-- **Text:** “How much was recovered?”.
-- **Evidence / claims:** SRC-003, SRC-011, SRC-018; CL-014, CL-015, CL-020, CL-021, CL-025.
-- **Asset / class:** AS-001 / AS-008; original data graphic.
-- **Annotation:** Red circle around the empty total cell; editorial overlay.
-- **Disclosure / constraints:** Do not imply that missing data means zero recovery.
-- **Memory:** NEW.
+#### SB-073 — After the fraud was exposed,
 
-#### SB-033 — The civil settlement is not the final ledger
-- **Narration coverage:** “In 2013…” through “…knowingly participated in Crundwell's fraud.” (sentences 3–4)
-- **Function:** Separate a settlement figure from recovery and liability conclusions.
-- **Visual:** A card labelled “2013 civil settlement — approx. $40m” is placed in its own lane; a separate label below reads “settlement ≠ final recovery ledger”.
-- **Composition:** One prominent settlement card with clear date and source; empty space around it; no additive equation.
-- **Material/palette:** Cream legal-paper card on bleached newsprint; mustard date tab.
-- **Text:** “Approx. $40m civil settlement (2013)” / “Not a final recovery ledger”.
-- **Evidence / claims:** SRC-003, SRC-012; CL-014, CL-015.
-- **Asset / class:** AS-008; original data graphic.
-- **Annotation:** Fine graphite underline beneath “not a final recovery ledger”.
-- **Disclosure / constraints:** Do not imply settlement is an admission of liability or money received in full.
-- **Memory:** NEW.
+- **Narration coverage:** Sequence 6, sentence 1: “After the fraud was exposed, the city faced another question.”
+- **Visual concept:** Open recovery ledger appears with balance column blank.
+- **Composition / hierarchy:** One dominant focal object or relationship; make this sentence's idea legible at 16:9. Vary framing and paper stock from adjacent beats; use negative space for pauses and qualifications.
+- **On-screen text:** Only the short factual label, date, amount, source attribution or editorial question needed for this sentence. Keep qualifiers adjacent to every figure.
+- **Evidence / claims:** SRC-003; SRC-011; SRC-014; SRC-018; sequence claim references: CL-014, CL-015, CL-020, CL-021, CL-022, CL-025.
+- **Disclosure / constraints:** Keep legal categories distinct; amounts remain source- and date-bound. Ordered turnover is not confirmed receipt; the 2020 city figure is approximate and dated.
+- **Annotation:** None by default; add one precise mark only if it improves comprehension. No decorative handwriting.
+- **Visual Memory:** NEW.
 
-#### SB-034 — Restitution and forfeiture are separate
-- **Narration coverage:** “There was also the federal criminal case.” through “…not two names for the same payment.” (sentences 5–6)
-- **Function:** Explain distinct legal obligations before showing amounts.
-- **Visual:** Two separate vertical paper lanes labelled “RESTITUTION” and “FORFEITURE”, with no shared total or connecting plus sign.
-- **Composition:** Symmetrical two-column legal diagram; a visible gap prevents accidental summing.
-- **Material/palette:** Aged-tan legal-paper background; cream columns; black labels; thin mustard divider.
-- **Text:** “Separate legal obligations”.
-- **Evidence / claims:** SRC-011, SRC-002; CL-020, CL-021.
-- **Asset / class:** AS-008; original data graphic.
-- **Annotation:** None.
-- **Disclosure / constraints:** No invented payment status or combined balance.
-- **Memory:** NEW.
+#### SB-074 — How much could it get
 
-#### SB-035 — 2015 turnover order
-- **Narration coverage:** “A January 2015 district-court order…” through “…subject to legally required tax withholding.” (sentences 7–10)
-- **Function:** Show what the judge ordered, with exact amounts and careful wording.
-- **Visual:** Two distinct paper slips enter a court-order frame: “$73,104.50 pension contributions” and “$17,461.36 deferred compensation”; both point to a label “ORDERED FOR TURNOVER”.
-- **Composition:** Two slips side by side; order label beneath; no receipt/checkmark icon.
-- **Material/palette:** Cream order-card stock, darker manila background; red reserved for “ORDERED”, not “PAID”.
-- **Text:** Exact amounts, source label “District Court Doc. 217, Jan. 21, 2015”; qualifier “subject to required tax withholding”.
-- **Evidence / claims:** SRC-011; CL-020, CL-021.
-- **Asset / class:** AS-008; original data graphic.
-- **Annotation:** Thin red underline beneath “ORDERED FOR TURNOVER”.
-- **Disclosure / constraints:** Never label as received, paid, or recovered.
-- **Memory:** NEW.
+- **Narration coverage:** Sequence 6, sentence 2: “How much could it get back?”
+- **Visual concept:** Single question mark sits over blank recovery balance.
+- **Composition / hierarchy:** One dominant focal object or relationship; make this sentence's idea legible at 16:9. Vary framing and paper stock from adjacent beats; use negative space for pauses and qualifications.
+- **On-screen text:** Only the short factual label, date, amount, source attribution or editorial question needed for this sentence. Keep qualifiers adjacent to every figure.
+- **Evidence / claims:** SRC-003; SRC-011; SRC-014; SRC-018; sequence claim references: CL-014, CL-015, CL-020, CL-021, CL-022, CL-025.
+- **Disclosure / constraints:** Keep legal categories distinct; amounts remain source- and date-bound. Ordered turnover is not confirmed receipt; the 2020 city figure is approximate and dated.
+- **Annotation:** None by default; add one precise mark only if it improves comprehension. No decorative handwriting.
+- **Visual Memory:** NEW.
 
-#### SB-036 — What the order cannot tell us
-- **Narration coverage:** “That order tells us…” through “…a final recovery total.” (sentence 11)
-- **Function:** Clarify the boundary between a judicial direction and proof of receipt.
-- **Visual:** The order slip remains visible; a separate receipt-shaped blank outline sits beside it with a question mark made from torn paper, not handwriting on the order.
-- **Composition:** Order left; empty receipt placeholder right; gap between them.
-- **Material/palette:** Bleached newsprint and cream; gray placeholder; no red except a small caution marker.
-- **Text:** “Order ≠ confirmed receipt”.
-- **Evidence / claims:** SRC-011; CL-020, CL-021.
-- **Asset / class:** AS-008; original editorial graphic.
-- **Annotation:** Graphite bracket marks the gap between order and receipt; editorial overlay.
-- **Disclosure / constraints:** Do not fabricate a receipt or imply the funds were not received; status is simply not established by this order alone.
-- **Memory:** NEW.
+#### SB-075 — The answer is harder to
 
-#### SB-037 — The later government motion
-- **Narration coverage:** “Later in 2015…” through “…ultimately collected.” (sentence 12)
-- **Function:** Distinguish a prosecutor's request from a court ruling and collection result.
-- **Visual:** A motion cover sheet labelled “U.S. motion — Sept. 23, 2015” sits in a separate folder; a narrow arrow points to “requested future asset collection”, stopping before a blank “result” box.
-- **Composition:** Folder at left, arrow in center, blank result box at right.
-- **Material/palette:** Manila folder, cream paper, graphite arrow, muted red stop mark at the result boundary.
-- **Text:** “Motion filed” / “Request, not final order” / “Final collection not established here”.
-- **Evidence / claims:** SRC-014; CL-022.
-- **Asset / class:** AS-008; original legal-process graphic.
-- **Annotation:** One red bracket marks “request, not ruling”.
-- **Disclosure / constraints:** Do not imply the court granted the motion or that all future proceeds were received.
-- **Memory:** NEW.
+- **Narration coverage:** Sequence 6, sentence 3: “The answer is harder to summarize than one headline number.”
+- **Visual concept:** Headline-style figure folds behind detailed ledger with separate columns.
+- **Composition / hierarchy:** One dominant focal object or relationship; make this sentence's idea legible at 16:9. Vary framing and paper stock from adjacent beats; use negative space for pauses and qualifications.
+- **On-screen text:** Only the short factual label, date, amount, source attribution or editorial question needed for this sentence. Keep qualifiers adjacent to every figure.
+- **Evidence / claims:** SRC-003; SRC-011; SRC-014; SRC-018; sequence claim references: CL-014, CL-015, CL-020, CL-021, CL-022, CL-025.
+- **Disclosure / constraints:** Keep legal categories distinct; amounts remain source- and date-bound. Ordered turnover is not confirmed receipt; the 2020 city figure is approximate and dated.
+- **Annotation:** None by default; add one precise mark only if it improves comprehension. No decorative handwriting.
+- **Visual Memory:** NEW.
 
-#### SB-038 — The city's dated recovery statement
-- **Narration coverage:** “Then there is the city's own later statement.” through “…of the nearly fifty-four million stolen.” (sentences 13–14)
-- **Function:** Present the city figure with issuer, date, approximation and context attached.
-- **Visual:** An official-source citation strip sits beside a large “approximately $40m” card, with “City of Dixon — May 13, 2020” and “dated snapshot” clearly attached.
-- **Composition:** Figure large but not isolated; date/issuer directly adjacent and equally legible.
-- **Material/palette:** Cream city-statement-inspired editorial card, not an actual city document; restrained red “APPROX.” tag.
-- **Text:** “Approximately $40m recovered” / “City of Dixon statement — May 13, 2020” / “Dated snapshot, not final audited total”.
-- **Evidence / claims:** SRC-018; CL-025.
-- **Asset / class:** AS-008; original data graphic.
-- **Annotation:** Fine graphite underline under “approximately”.
-- **Disclosure / constraints:** Do not reproduce city branding or present the card as the actual statement.
-- **Memory:** NEW.
+#### SB-076 — In 2013, Dixon approved a
 
-#### SB-039 — Do not add unlike figures
-- **Narration coverage:** “That is a dated statement…” through “…would be misleading.” (sentences 15–17)
-- **Function:** Make the accounting caveat visually unavoidable.
-- **Visual:** Five clearly separated lanes—civil settlement, restitution, forfeiture, turnover, city-reported recovery—with different date/issuer tags. A plus sign is visibly absent; a red divider prevents stacking.
-- **Composition:** Five parallel lanes across a wide frame; labels and source dates legible; no single grand total.
-- **Material/palette:** Alternating cream, bleached newsprint, aged tan and manila; red divider as warning; black typography.
-- **Text:** Category names plus dates/issuers; center note “DO NOT ADD”.
-- **Evidence / claims:** SRC-003, SRC-011, SRC-014, SRC-018, SRC-019; CL-014, CL-015, CL-020–022, CL-025.
-- **Asset / class:** AS-008; original data graphic.
-- **Annotation:** One red bracket keeps the lanes separate; exact note “different measures”.
-- **Disclosure / constraints:** Never calculate or imply a combined amount. Every figure must keep its issuer/date and status label.
-- **Memory:** NEW.
+- **Narration coverage:** Sequence 6, sentence 4: “In 2013, Dixon approved a civil settlement reported at approximately forty million dollars involving the bank and auditing firms.”
+- **Visual concept:** Dated 2013 settlement card occupies its own lane, marked approximately $40m.
+- **Composition / hierarchy:** One dominant focal object or relationship; make this sentence's idea legible at 16:9. Vary framing and paper stock from adjacent beats; use negative space for pauses and qualifications.
+- **On-screen text:** Only the short factual label, date, amount, source attribution or editorial question needed for this sentence. Keep qualifiers adjacent to every figure.
+- **Evidence / claims:** SRC-003; SRC-011; SRC-014; SRC-018; sequence claim references: CL-014, CL-015, CL-020, CL-021, CL-022, CL-025.
+- **Disclosure / constraints:** Keep legal categories distinct; amounts remain source- and date-bound. Ordered turnover is not confirmed receipt; the 2020 city figure is approximate and dated.
+- **Annotation:** None by default; add one precise mark only if it improves comprehension. No decorative handwriting.
+- **Visual Memory:** NEW.
 
-#### SB-040 — The narrow, supportable answer
-- **Narration coverage:** “The responsible answer is narrower…” (sentence 18)
-- **Function:** Resolve the recovery question honestly.
-- **Visual:** The May 2020 city card remains; all other lanes recede but remain visible as distinct records. The final recovery total field stays blank.
-- **Composition:** City card in foreground; blank final-total field upper right; no numerical extrapolation.
-- **Material/palette:** Cream foreground card over darker manila; muted red outline around “approximate”.
-- **Text:** “City-reported: approx. $40m by May 2020” / “Final net recovery: not established”.
-- **Evidence / claims:** SRC-018; CL-025.
-- **Asset / class:** AS-008; original data graphic.
-- **Annotation:** None.
-- **Disclosure / constraints:** Preserve “approximately” and date in every reuse.
-- **Memory:** NEW.
+#### SB-077 — The Seventh Circuit also described
+
+- **Narration coverage:** Sequence 6, sentence 5: “The Seventh Circuit also described the settlement in its opinion.”
+- **Visual concept:** Seventh Circuit citation strip sits beside, but distinct from, settlement card.
+- **Composition / hierarchy:** One dominant focal object or relationship; make this sentence's idea legible at 16:9. Vary framing and paper stock from adjacent beats; use negative space for pauses and qualifications.
+- **On-screen text:** Only the short factual label, date, amount, source attribution or editorial question needed for this sentence. Keep qualifiers adjacent to every figure.
+- **Evidence / claims:** SRC-003; SRC-011; SRC-014; SRC-018; sequence claim references: CL-014, CL-015, CL-020, CL-021, CL-022, CL-025.
+- **Disclosure / constraints:** Keep legal categories distinct; amounts remain source- and date-bound. Ordered turnover is not confirmed receipt; the 2020 city figure is approximate and dated.
+- **Annotation:** None by default; add one precise mark only if it improves comprehension. No decorative handwriting.
+- **Visual Memory:** NEW.
+
+#### SB-078 — But a settlement is not
+
+- **Narration coverage:** Sequence 6, sentence 6: “But a settlement is not the same thing as a final recovery ledger.”
+- **Visual concept:** Settlement card sits beside empty receipts ledger, not inside it.
+- **Composition / hierarchy:** One dominant focal object or relationship; make this sentence's idea legible at 16:9. Vary framing and paper stock from adjacent beats; use negative space for pauses and qualifications.
+- **On-screen text:** Only the short factual label, date, amount, source attribution or editorial question needed for this sentence. Keep qualifiers adjacent to every figure.
+- **Evidence / claims:** SRC-003; SRC-011; SRC-014; SRC-018; sequence claim references: CL-014, CL-015, CL-020, CL-021, CL-022, CL-025.
+- **Disclosure / constraints:** Keep legal categories distinct; amounts remain source- and date-bound. Ordered turnover is not confirmed receipt; the 2020 city figure is approximate and dated.
+- **Annotation:** None by default; add one precise mark only if it improves comprehension. No decorative handwriting.
+- **Visual Memory:** NEW.
+
+#### SB-079 — And the fact of a
+
+- **Narration coverage:** Sequence 6, sentence 7: “And the fact of a settlement does not establish that the settling parties knowingly participated in Crundwell's fraud.”
+- **Visual concept:** Neutral settlement card avoids implying knowing participation.
+- **Composition / hierarchy:** One dominant focal object or relationship; make this sentence's idea legible at 16:9. Vary framing and paper stock from adjacent beats; use negative space for pauses and qualifications.
+- **On-screen text:** Only the short factual label, date, amount, source attribution or editorial question needed for this sentence. Keep qualifiers adjacent to every figure.
+- **Evidence / claims:** SRC-003; SRC-011; SRC-014; SRC-018; sequence claim references: CL-014, CL-015, CL-020, CL-021, CL-022, CL-025.
+- **Disclosure / constraints:** Keep legal categories distinct; amounts remain source- and date-bound. Ordered turnover is not confirmed receipt; the 2020 city figure is approximate and dated.
+- **Annotation:** None by default; add one precise mark only if it improves comprehension. No decorative handwriting.
+- **Visual Memory:** NEW.
+
+#### SB-080 — There was also the federal
+
+- **Narration coverage:** Sequence 6, sentence 8: “There was also the federal criminal case.”
+- **Visual concept:** Separate criminal-case folder opens beside civil lane.
+- **Composition / hierarchy:** One dominant focal object or relationship; make this sentence's idea legible at 16:9. Vary framing and paper stock from adjacent beats; use negative space for pauses and qualifications.
+- **On-screen text:** Only the short factual label, date, amount, source attribution or editorial question needed for this sentence. Keep qualifiers adjacent to every figure.
+- **Evidence / claims:** SRC-003; SRC-011; SRC-014; SRC-018; sequence claim references: CL-014, CL-015, CL-020, CL-021, CL-022, CL-025.
+- **Disclosure / constraints:** Keep legal categories distinct; amounts remain source- and date-bound. Ordered turnover is not confirmed receipt; the 2020 city figure is approximate and dated.
+- **Annotation:** None by default; add one precise mark only if it improves comprehension. No decorative handwriting.
+- **Visual Memory:** NEW.
+
+#### SB-081 — Crundwell was ordered to pay
+
+- **Narration coverage:** Sequence 6, sentence 9: “Crundwell was ordered to pay restitution.”
+- **Visual concept:** Restitution card uses obligation arrow, not cash-received symbol.
+- **Composition / hierarchy:** One dominant focal object or relationship; make this sentence's idea legible at 16:9. Vary framing and paper stock from adjacent beats; use negative space for pauses and qualifications.
+- **On-screen text:** Only the short factual label, date, amount, source attribution or editorial question needed for this sentence. Keep qualifiers adjacent to every figure.
+- **Evidence / claims:** SRC-003; SRC-011; SRC-014; SRC-018; sequence claim references: CL-014, CL-015, CL-020, CL-021, CL-022, CL-025.
+- **Disclosure / constraints:** Keep legal categories distinct; amounts remain source- and date-bound. Ordered turnover is not confirmed receipt; the 2020 city figure is approximate and dated.
+- **Annotation:** None by default; add one precise mark only if it improves comprehension. No decorative handwriting.
+- **Visual Memory:** NEW.
+
+#### SB-082 — The government also pursued forfeiture
+
+- **Narration coverage:** Sequence 6, sentence 10: “The government also pursued forfeiture.”
+- **Visual concept:** Separate forfeiture card carries its own pursuit arrow.
+- **Composition / hierarchy:** One dominant focal object or relationship; make this sentence's idea legible at 16:9. Vary framing and paper stock from adjacent beats; use negative space for pauses and qualifications.
+- **On-screen text:** Only the short factual label, date, amount, source attribution or editorial question needed for this sentence. Keep qualifiers adjacent to every figure.
+- **Evidence / claims:** SRC-003; SRC-011; SRC-014; SRC-018; sequence claim references: CL-014, CL-015, CL-020, CL-021, CL-022, CL-025.
+- **Disclosure / constraints:** Keep legal categories distinct; amounts remain source- and date-bound. Ordered turnover is not confirmed receipt; the 2020 city figure is approximate and dated.
+- **Annotation:** None by default; add one precise mark only if it improves comprehension. No decorative handwriting.
+- **Visual Memory:** NEW.
+
+#### SB-083 — Those are separate legal obligations,
+
+- **Narration coverage:** Sequence 6, sentence 11: “Those are separate legal obligations, not two names for the same payment.”
+- **Visual concept:** Restitution and forfeiture occupy separate columns.
+- **Composition / hierarchy:** One dominant focal object or relationship; make this sentence's idea legible at 16:9. Vary framing and paper stock from adjacent beats; use negative space for pauses and qualifications.
+- **On-screen text:** Only the short factual label, date, amount, source attribution or editorial question needed for this sentence. Keep qualifiers adjacent to every figure.
+- **Evidence / claims:** SRC-003; SRC-011; SRC-014; SRC-018; sequence claim references: CL-014, CL-015, CL-020, CL-021, CL-022, CL-025.
+- **Disclosure / constraints:** Keep legal categories distinct; amounts remain source- and date-bound. Ordered turnover is not confirmed receipt; the 2020 city figure is approximate and dated.
+- **Annotation:** None by default; add one precise mark only if it improves comprehension. No decorative handwriting.
+- **Visual Memory:** NEW.
+
+#### SB-084 — A January 2015 district-court order
+
+- **Narration coverage:** Sequence 6, sentence 12: “A January 2015 district-court order addressed additional funds held in pension and deferred-compensation accounts.”
+- **Visual concept:** January 21, 2015 date tab beside pension and deferred-compensation folders.
+- **Composition / hierarchy:** One dominant focal object or relationship; make this sentence's idea legible at 16:9. Vary framing and paper stock from adjacent beats; use negative space for pauses and qualifications.
+- **On-screen text:** Only the short factual label, date, amount, source attribution or editorial question needed for this sentence. Keep qualifiers adjacent to every figure.
+- **Evidence / claims:** SRC-003; SRC-011; SRC-014; SRC-018; sequence claim references: CL-014, CL-015, CL-020, CL-021, CL-022, CL-025.
+- **Disclosure / constraints:** Keep legal categories distinct; amounts remain source- and date-bound. Ordered turnover is not confirmed receipt; the 2020 city figure is approximate and dated.
+- **Annotation:** None by default; add one precise mark only if it improves comprehension. No decorative handwriting.
+- **Visual Memory:** NEW.
+
+#### SB-085 — The judge explained that restitution
+
+- **Narration coverage:** Sequence 6, sentence 13: “The judge explained that restitution and forfeiture were separate matters and cumulative, not alternative punishments.”
+- **Visual concept:** Parallel legal lanes are bracketed as cumulative, not alternative.
+- **Composition / hierarchy:** One dominant focal object or relationship; make this sentence's idea legible at 16:9. Vary framing and paper stock from adjacent beats; use negative space for pauses and qualifications.
+- **On-screen text:** Only the short factual label, date, amount, source attribution or editorial question needed for this sentence. Keep qualifiers adjacent to every figure.
+- **Evidence / claims:** SRC-003; SRC-011; SRC-014; SRC-018; sequence claim references: CL-014, CL-015, CL-020, CL-021, CL-022, CL-025.
+- **Disclosure / constraints:** Keep legal categories distinct; amounts remain source- and date-bound. Ordered turnover is not confirmed receipt; the 2020 city figure is approximate and dated.
+- **Annotation:** None by default; add one precise mark only if it improves comprehension. No decorative handwriting.
+- **Visual Memory:** NEW.
+
+#### SB-086 — The judge also noted that
+
+- **Narration coverage:** Sequence 6, sentence 14: “The judge also noted that Crundwell did not claim full restitution had been made.”
+- **Visual concept:** Empty receipt ledger beside note that full restitution was not claimed.
+- **Composition / hierarchy:** One dominant focal object or relationship; make this sentence's idea legible at 16:9. Vary framing and paper stock from adjacent beats; use negative space for pauses and qualifications.
+- **On-screen text:** Only the short factual label, date, amount, source attribution or editorial question needed for this sentence. Keep qualifiers adjacent to every figure.
+- **Evidence / claims:** SRC-003; SRC-011; SRC-014; SRC-018; sequence claim references: CL-014, CL-015, CL-020, CL-021, CL-022, CL-025.
+- **Disclosure / constraints:** Keep legal categories distinct; amounts remain source- and date-bound. Ordered turnover is not confirmed receipt; the 2020 city figure is approximate and dated.
+- **Annotation:** None by default; add one precise mark only if it improves comprehension. No decorative handwriting.
+- **Visual Memory:** NEW.
+
+#### SB-087 — The court ordered two pools
+
+- **Narration coverage:** Sequence 6, sentence 15: “The court ordered two pools of money turned over: seventy-three thousand, one hundred four dollars and fifty cents in pension contributions, and seventeen thousand, four hundred sixty-one dollars and thirty-six cents in deferred compensation, subject to legally required tax withholding.”
+- **Visual concept:** Separate cards show $73,104.50 pension and $17,461.36 deferred compensation, with withholding noted.
+- **Composition / hierarchy:** One dominant focal object or relationship; make this sentence's idea legible at 16:9. Vary framing and paper stock from adjacent beats; use negative space for pauses and qualifications.
+- **On-screen text:** Only the short factual label, date, amount, source attribution or editorial question needed for this sentence. Keep qualifiers adjacent to every figure.
+- **Evidence / claims:** SRC-003; SRC-011; SRC-014; SRC-018; sequence claim references: CL-014, CL-015, CL-020, CL-021, CL-022, CL-025.
+- **Disclosure / constraints:** Keep legal categories distinct; amounts remain source- and date-bound. Ordered turnover is not confirmed receipt; the 2020 city figure is approximate and dated.
+- **Annotation:** None by default; add one precise mark only if it improves comprehension. No decorative handwriting.
+- **Visual Memory:** NEW.
+
+#### SB-088 — That order tells us what
+
+- **Narration coverage:** Sequence 6, sentence 16: “That order tells us what the court directed.”
+- **Visual concept:** Order card emphasizes “ordered,” never a receipt stamp.
+- **Composition / hierarchy:** One dominant focal object or relationship; make this sentence's idea legible at 16:9. Vary framing and paper stock from adjacent beats; use negative space for pauses and qualifications.
+- **On-screen text:** Only the short factual label, date, amount, source attribution or editorial question needed for this sentence. Keep qualifiers adjacent to every figure.
+- **Evidence / claims:** SRC-003; SRC-011; SRC-014; SRC-018; sequence claim references: CL-014, CL-015, CL-020, CL-021, CL-022, CL-025.
+- **Disclosure / constraints:** Keep legal categories distinct; amounts remain source- and date-bound. Ordered turnover is not confirmed receipt; the 2020 city figure is approximate and dated.
+- **Annotation:** None by default; add one precise mark only if it improves comprehension. No decorative handwriting.
+- **Visual Memory:** NEW.
+
+#### SB-089 — It does not, by itself,
+
+- **Narration coverage:** Sequence 6, sentence 17: “It does not, by itself, prove the date the money was received or provide a final recovery total.”
+- **Visual concept:** Blank calendar gap separates order date from receipt column.
+- **Composition / hierarchy:** One dominant focal object or relationship; make this sentence's idea legible at 16:9. Vary framing and paper stock from adjacent beats; use negative space for pauses and qualifications.
+- **On-screen text:** Only the short factual label, date, amount, source attribution or editorial question needed for this sentence. Keep qualifiers adjacent to every figure.
+- **Evidence / claims:** SRC-003; SRC-011; SRC-014; SRC-018; sequence claim references: CL-014, CL-015, CL-020, CL-021, CL-022, CL-025.
+- **Disclosure / constraints:** Keep legal categories distinct; amounts remain source- and date-bound. Ordered turnover is not confirmed receipt; the 2020 city figure is approximate and dated.
+- **Annotation:** None by default; add one precise mark only if it improves comprehension. No decorative handwriting.
+- **Visual Memory:** NEW.
+
+#### SB-090 — Later in 2015, federal prosecutors
+
+- **Narration coverage:** Sequence 6, sentence 18: “Later in 2015, federal prosecutors filed another motion seeking additional assets connected to horse-industry incentive funds and earnings.”
+- **Visual concept:** September 2015 motion card points toward abstract incentive-fund tokens.
+- **Composition / hierarchy:** One dominant focal object or relationship; make this sentence's idea legible at 16:9. Vary framing and paper stock from adjacent beats; use negative space for pauses and qualifications.
+- **On-screen text:** Only the short factual label, date, amount, source attribution or editorial question needed for this sentence. Keep qualifiers adjacent to every figure.
+- **Evidence / claims:** SRC-003; SRC-011; SRC-014; SRC-018; sequence claim references: CL-014, CL-015, CL-020, CL-021, CL-022, CL-025.
+- **Disclosure / constraints:** Keep legal categories distinct; amounts remain source- and date-bound. Ordered turnover is not confirmed receipt; the 2020 city figure is approximate and dated.
+- **Annotation:** None by default; add one precise mark only if it improves comprehension. No decorative handwriting.
+- **Visual Memory:** NEW.
+
+#### SB-091 — That filing shows what prosecutors
+
+- **Narration coverage:** Sequence 6, sentence 19: “That filing shows what prosecutors asked the court to do.”
+- **Visual concept:** Arrow ends at courthouse outline; no granted-order card follows.
+- **Composition / hierarchy:** One dominant focal object or relationship; make this sentence's idea legible at 16:9. Vary framing and paper stock from adjacent beats; use negative space for pauses and qualifications.
+- **On-screen text:** Only the short factual label, date, amount, source attribution or editorial question needed for this sentence. Keep qualifiers adjacent to every figure.
+- **Evidence / claims:** SRC-003; SRC-011; SRC-014; SRC-018; sequence claim references: CL-014, CL-015, CL-020, CL-021, CL-022, CL-025.
+- **Disclosure / constraints:** Keep legal categories distinct; amounts remain source- and date-bound. Ordered turnover is not confirmed receipt; the 2020 city figure is approximate and dated.
+- **Annotation:** None by default; add one precise mark only if it improves comprehension. No decorative handwriting.
+- **Visual Memory:** NEW.
+
+#### SB-092 — It does not prove that
+
+- **Narration coverage:** Sequence 6, sentence 20: “It does not prove that every requested asset was ultimately collected.”
+- **Visual concept:** Tokens remain beyond dotted boundary labelled outcome not established.
+- **Composition / hierarchy:** One dominant focal object or relationship; make this sentence's idea legible at 16:9. Vary framing and paper stock from adjacent beats; use negative space for pauses and qualifications.
+- **On-screen text:** Only the short factual label, date, amount, source attribution or editorial question needed for this sentence. Keep qualifiers adjacent to every figure.
+- **Evidence / claims:** SRC-003; SRC-011; SRC-014; SRC-018; sequence claim references: CL-014, CL-015, CL-020, CL-021, CL-022, CL-025.
+- **Disclosure / constraints:** Keep legal categories distinct; amounts remain source- and date-bound. Ordered turnover is not confirmed receipt; the 2020 city figure is approximate and dated.
+- **Annotation:** None by default; add one precise mark only if it improves comprehension. No decorative handwriting.
+- **Visual Memory:** NEW.
+
+#### SB-093 — Then there is the city's
+
+- **Narration coverage:** Sequence 6, sentence 21: “Then there is the city's own later statement.”
+- **Visual concept:** City of Dixon source card dated May 13, 2020.
+- **Composition / hierarchy:** One dominant focal object or relationship; make this sentence's idea legible at 16:9. Vary framing and paper stock from adjacent beats; use negative space for pauses and qualifications.
+- **On-screen text:** Only the short factual label, date, amount, source attribution or editorial question needed for this sentence. Keep qualifiers adjacent to every figure.
+- **Evidence / claims:** SRC-003; SRC-011; SRC-014; SRC-018; sequence claim references: CL-014, CL-015, CL-020, CL-021, CL-022, CL-025.
+- **Disclosure / constraints:** Keep legal categories distinct; amounts remain source- and date-bound. Ordered turnover is not confirmed receipt; the 2020 city figure is approximate and dated.
+- **Annotation:** None by default; add one precise mark only if it improves comprehension. No decorative handwriting.
+- **Visual Memory:** NEW.
+
+#### SB-094 — On May 13, 2020, the
+
+- **Narration coverage:** Sequence 6, sentence 22: “On May 13, 2020, the City of Dixon said it had recovered approximately forty million dollars of the nearly fifty-four million stolen.”
+- **Visual concept:** Approximately $40m marker appears on dated timeline, qualifier attached.
+- **Composition / hierarchy:** One dominant focal object or relationship; make this sentence's idea legible at 16:9. Vary framing and paper stock from adjacent beats; use negative space for pauses and qualifications.
+- **On-screen text:** Only the short factual label, date, amount, source attribution or editorial question needed for this sentence. Keep qualifiers adjacent to every figure.
+- **Evidence / claims:** SRC-003; SRC-011; SRC-014; SRC-018; sequence claim references: CL-014, CL-015, CL-020, CL-021, CL-022, CL-025.
+- **Disclosure / constraints:** Keep legal categories distinct; amounts remain source- and date-bound. Ordered turnover is not confirmed receipt; the 2020 city figure is approximate and dated.
+- **Annotation:** None by default; add one precise mark only if it improves comprehension. No decorative handwriting.
+- **Visual Memory:** NEW.
+
+#### SB-095 — That is a dated statement
+
+- **Narration coverage:** Sequence 6, sentence 23: “That is a dated statement by the city.”
+- **Visual concept:** Issuer and date dominate; amount is secondary on city-statement plate.
+- **Composition / hierarchy:** One dominant focal object or relationship; make this sentence's idea legible at 16:9. Vary framing and paper stock from adjacent beats; use negative space for pauses and qualifications.
+- **On-screen text:** Only the short factual label, date, amount, source attribution or editorial question needed for this sentence. Keep qualifiers adjacent to every figure.
+- **Evidence / claims:** SRC-003; SRC-011; SRC-014; SRC-018; sequence claim references: CL-014, CL-015, CL-020, CL-021, CL-022, CL-025.
+- **Disclosure / constraints:** Keep legal categories distinct; amounts remain source- and date-bound. Ordered turnover is not confirmed receipt; the 2020 city figure is approximate and dated.
+- **Annotation:** None by default; add one precise mark only if it improves comprehension. No decorative handwriting.
+- **Visual Memory:** NEW.
+
+#### SB-096 — It is not a final
+
+- **Narration coverage:** Sequence 6, sentence 24: “It is not a final audited accounting of every receipt, expense, settlement payment, forfeiture distribution, or remaining balance.”
+- **Visual concept:** Blank final-balance column beside empty receipt, expense, distribution categories.
+- **Composition / hierarchy:** One dominant focal object or relationship; make this sentence's idea legible at 16:9. Vary framing and paper stock from adjacent beats; use negative space for pauses and qualifications.
+- **On-screen text:** Only the short factual label, date, amount, source attribution or editorial question needed for this sentence. Keep qualifiers adjacent to every figure.
+- **Evidence / claims:** SRC-003; SRC-011; SRC-014; SRC-018; sequence claim references: CL-014, CL-015, CL-020, CL-021, CL-022, CL-025.
+- **Disclosure / constraints:** Keep legal categories distinct; amounts remain source- and date-bound. Ordered turnover is not confirmed receipt; the 2020 city figure is approximate and dated.
+- **Annotation:** None by default; add one precise mark only if it improves comprehension. No decorative handwriting.
+- **Visual Memory:** NEW.
+
+#### SB-097 — So there are several figures
+
+- **Narration coverage:** Sequence 6, sentence 25: “So there are several figures in this story—but they do not all measure the same thing.”
+- **Visual concept:** Six parallel lanes distinguish settlement, restitution, forfeiture, turnover, asset sales, city snapshot.
+- **Composition / hierarchy:** One dominant focal object or relationship; make this sentence's idea legible at 16:9. Vary framing and paper stock from adjacent beats; use negative space for pauses and qualifications.
+- **On-screen text:** Only the short factual label, date, amount, source attribution or editorial question needed for this sentence. Keep qualifiers adjacent to every figure.
+- **Evidence / claims:** SRC-003; SRC-011; SRC-014; SRC-018; sequence claim references: CL-014, CL-015, CL-020, CL-021, CL-022, CL-025.
+- **Disclosure / constraints:** Keep legal categories distinct; amounts remain source- and date-bound. Ordered turnover is not confirmed receipt; the 2020 city figure is approximate and dated.
+- **Annotation:** None by default; add one precise mark only if it improves comprehension. No decorative handwriting.
+- **Visual Memory:** NEW.
+
+#### SB-098 — A civil settlement
+
+- **Narration coverage:** Sequence 6, sentence 26: “A civil settlement.”
+- **Visual concept:** 2013 civil-settlement card isolated without cash-received icon.
+- **Composition / hierarchy:** One dominant focal object or relationship; make this sentence's idea legible at 16:9. Vary framing and paper stock from adjacent beats; use negative space for pauses and qualifications.
+- **On-screen text:** Only the short factual label, date, amount, source attribution or editorial question needed for this sentence. Keep qualifiers adjacent to every figure.
+- **Evidence / claims:** SRC-003; SRC-011; SRC-014; SRC-018; sequence claim references: CL-014, CL-015, CL-020, CL-021, CL-022, CL-025.
+- **Disclosure / constraints:** Keep legal categories distinct; amounts remain source- and date-bound. Ordered turnover is not confirmed receipt; the 2020 city figure is approximate and dated.
+- **Annotation:** None by default; add one precise mark only if it improves comprehension. No decorative handwriting.
+- **Visual Memory:** NEW.
+
+#### SB-099 — A restitution judgment
+
+- **Narration coverage:** Sequence 6, sentence 27: “A restitution judgment.”
+- **Visual concept:** Restitution judgment isolated as legal obligation.
+- **Composition / hierarchy:** One dominant focal object or relationship; make this sentence's idea legible at 16:9. Vary framing and paper stock from adjacent beats; use negative space for pauses and qualifications.
+- **On-screen text:** Only the short factual label, date, amount, source attribution or editorial question needed for this sentence. Keep qualifiers adjacent to every figure.
+- **Evidence / claims:** SRC-003; SRC-011; SRC-014; SRC-018; sequence claim references: CL-014, CL-015, CL-020, CL-021, CL-022, CL-025.
+- **Disclosure / constraints:** Keep legal categories distinct; amounts remain source- and date-bound. Ordered turnover is not confirmed receipt; the 2020 city figure is approximate and dated.
+- **Annotation:** None by default; add one precise mark only if it improves comprehension. No decorative handwriting.
+- **Visual Memory:** NEW.
+
+#### SB-100 — A forfeiture judgment
+
+- **Narration coverage:** Sequence 6, sentence 28: “A forfeiture judgment.”
+- **Visual concept:** Forfeiture judgment isolated in separate court-file column.
+- **Composition / hierarchy:** One dominant focal object or relationship; make this sentence's idea legible at 16:9. Vary framing and paper stock from adjacent beats; use negative space for pauses and qualifications.
+- **On-screen text:** Only the short factual label, date, amount, source attribution or editorial question needed for this sentence. Keep qualifiers adjacent to every figure.
+- **Evidence / claims:** SRC-003; SRC-011; SRC-014; SRC-018; sequence claim references: CL-014, CL-015, CL-020, CL-021, CL-022, CL-025.
+- **Disclosure / constraints:** Keep legal categories distinct; amounts remain source- and date-bound. Ordered turnover is not confirmed receipt; the 2020 city figure is approximate and dated.
+- **Annotation:** None by default; add one precise mark only if it improves comprehension. No decorative handwriting.
+- **Visual Memory:** NEW.
+
+#### SB-101 — Court-ordered turnover
+
+- **Narration coverage:** Sequence 6, sentence 29: “Court-ordered turnover.”
+- **Visual concept:** Court-ordered turnover card keeps “ordered” beside amounts.
+- **Composition / hierarchy:** One dominant focal object or relationship; make this sentence's idea legible at 16:9. Vary framing and paper stock from adjacent beats; use negative space for pauses and qualifications.
+- **On-screen text:** Only the short factual label, date, amount, source attribution or editorial question needed for this sentence. Keep qualifiers adjacent to every figure.
+- **Evidence / claims:** SRC-003; SRC-011; SRC-014; SRC-018; sequence claim references: CL-014, CL-015, CL-020, CL-021, CL-022, CL-025.
+- **Disclosure / constraints:** Keep legal categories distinct; amounts remain source- and date-bound. Ordered turnover is not confirmed receipt; the 2020 city figure is approximate and dated.
+- **Annotation:** None by default; add one precise mark only if it improves comprehension. No decorative handwriting.
+- **Visual Memory:** NEW.
+
+#### SB-102 — Asset-sale proceeds
+
+- **Narration coverage:** Sequence 6, sentence 30: “Asset-sale proceeds.”
+- **Visual concept:** Asset-sale label beside appellate source strip, no inferred total.
+- **Composition / hierarchy:** One dominant focal object or relationship; make this sentence's idea legible at 16:9. Vary framing and paper stock from adjacent beats; use negative space for pauses and qualifications.
+- **On-screen text:** Only the short factual label, date, amount, source attribution or editorial question needed for this sentence. Keep qualifiers adjacent to every figure.
+- **Evidence / claims:** SRC-003; SRC-011; SRC-014; SRC-018; sequence claim references: CL-014, CL-015, CL-020, CL-021, CL-022, CL-025.
+- **Disclosure / constraints:** Keep legal categories distinct; amounts remain source- and date-bound. Ordered turnover is not confirmed receipt; the 2020 city figure is approximate and dated.
+- **Annotation:** None by default; add one precise mark only if it improves comprehension. No decorative handwriting.
+- **Visual Memory:** NEW.
+
+#### SB-103 — And a city statement about
+
+- **Narration coverage:** Sequence 6, sentence 31: “And a city statement about the amount recovered by a particular date.”
+- **Visual concept:** May 2020 city statement appears as separate dated approximate lane.
+- **Composition / hierarchy:** One dominant focal object or relationship; make this sentence's idea legible at 16:9. Vary framing and paper stock from adjacent beats; use negative space for pauses and qualifications.
+- **On-screen text:** Only the short factual label, date, amount, source attribution or editorial question needed for this sentence. Keep qualifiers adjacent to every figure.
+- **Evidence / claims:** SRC-003; SRC-011; SRC-014; SRC-018; sequence claim references: CL-014, CL-015, CL-020, CL-021, CL-022, CL-025.
+- **Disclosure / constraints:** Keep legal categories distinct; amounts remain source- and date-bound. Ordered turnover is not confirmed receipt; the 2020 city figure is approximate and dated.
+- **Annotation:** None by default; add one precise mark only if it improves comprehension. No decorative handwriting.
+- **Visual Memory:** NEW.
+
+#### SB-104 — Add them together carelessly, and
+
+- **Narration coverage:** Sequence 6, sentence 32: “Add them together carelessly, and the result would be misleading.”
+- **Visual concept:** Addition symbol between lanes crossed out; no sum calculated.
+- **Composition / hierarchy:** One dominant focal object or relationship; make this sentence's idea legible at 16:9. Vary framing and paper stock from adjacent beats; use negative space for pauses and qualifications.
+- **On-screen text:** Only the short factual label, date, amount, source attribution or editorial question needed for this sentence. Keep qualifiers adjacent to every figure.
+- **Evidence / claims:** SRC-003; SRC-011; SRC-014; SRC-018; sequence claim references: CL-014, CL-015, CL-020, CL-021, CL-022, CL-025.
+- **Disclosure / constraints:** Keep legal categories distinct; amounts remain source- and date-bound. Ordered turnover is not confirmed receipt; the 2020 city figure is approximate and dated.
+- **Annotation:** None by default; add one precise mark only if it improves comprehension. No decorative handwriting.
+- **Visual Memory:** NEW.
+
+#### SB-105 — The responsible answer is narrower:
+
+- **Narration coverage:** Sequence 6, sentence 33: “The responsible answer is narrower: the city reported recovering about forty million dollars by May 2020.”
+- **Visual concept:** Only dated city statement highlighted; all other categories remain separate.
+- **Composition / hierarchy:** One dominant focal object or relationship; make this sentence's idea legible at 16:9. Vary framing and paper stock from adjacent beats; use negative space for pauses and qualifications.
+- **On-screen text:** Only the short factual label, date, amount, source attribution or editorial question needed for this sentence. Keep qualifiers adjacent to every figure.
+- **Evidence / claims:** SRC-003; SRC-011; SRC-014; SRC-018; sequence claim references: CL-014, CL-015, CL-020, CL-021, CL-022, CL-025.
+- **Disclosure / constraints:** Keep legal categories distinct; amounts remain source- and date-bound. Ordered turnover is not confirmed receipt; the 2020 city figure is approximate and dated.
+- **Annotation:** None by default; add one precise mark only if it improves comprehension. No decorative handwriting.
+- **Visual Memory:** NEW.
+
+#### SB-106 — The final net recovery figure
+
+- **Narration coverage:** Sequence 6, sentence 34: “The final net recovery figure is not established by the records reviewed here.”
+- **Visual concept:** Final balance line remains open: not established.
+- **Composition / hierarchy:** One dominant focal object or relationship; make this sentence's idea legible at 16:9. Vary framing and paper stock from adjacent beats; use negative space for pauses and qualifications.
+- **On-screen text:** Only the short factual label, date, amount, source attribution or editorial question needed for this sentence. Keep qualifiers adjacent to every figure.
+- **Evidence / claims:** SRC-003; SRC-011; SRC-014; SRC-018; sequence claim references: CL-014, CL-015, CL-020, CL-021, CL-022, CL-025.
+- **Disclosure / constraints:** Keep legal categories distinct; amounts remain source- and date-bound. Ordered turnover is not confirmed receipt; the 2020 city figure is approximate and dated.
+- **Annotation:** None by default; add one precise mark only if it improves comprehension. No decorative handwriting.
+- **Visual Memory:** NEW.
 
 ### Sequence 7 — The legal afterlife
 
-#### SB-041 — Guilty plea
-- **Narration coverage:** “Crundwell pleaded guilty…” (sentence 1)
-- **Function:** Establish the legal outcome without sensationalism.
-- **Visual:** A clean legal timeline begins with a paper tab “Guilty plea — Nov. 14, 2012”.
-- **Composition:** Timeline left-to-right; first event card anchored at left; generous negative space ahead.
-- **Material/palette:** Cream legal-paper stock, black typewriter text, muted mustard date tab.
-- **Text:** “Guilty plea — wire fraud — Nov. 14, 2012”.
-- **Evidence / claims:** SRC-002; CL-011.
-- **Asset / class:** AS-005; original timeline.
-- **Annotation:** None.
-- **Disclosure / constraints:** No fake courtroom photo or signature.
-- **Memory:** NEW.
+#### SB-107 — Crundwell pleaded guilty to wire
 
-#### SB-042 — Sentence and restitution order
-- **Narration coverage:** “On February 14, 2013…” (sentence 2)
-- **Function:** Present sentence length and restitution as court outcome, not a recovery figure.
-- **Visual:** Timeline event card “235 months” paired with a separate restitution strip “$53,740,394 ordered”; a clear label identifies the figure as a restitution order.
-- **Composition:** Sentence term dominant; restitution strip directly below, not merged into a money-recovered graphic.
-- **Material/palette:** Aged-tan paper with cream card; black numerals; restrained red date pin.
-- **Text:** “235 months” / “Restitution ordered: $53,740,394” / “Feb. 14, 2013”.
-- **Evidence / claims:** SRC-001; CL-012.
-- **Asset / class:** AS-005 + AS-008; timeline and legal data graphic.
-- **Annotation:** None.
-- **Disclosure / constraints:** Do not imply restitution was paid in full.
-- **Memory:** NEW.
+- **Narration coverage:** Sequence 7, sentence 1: “Crundwell pleaded guilty to wire fraud on November 14, 2012.”
+- **Visual concept:** November 14, 2012 plea card starts legal timeline.
+- **Composition / hierarchy:** One dominant focal object or relationship; make this sentence's idea legible at 16:9. Vary framing and paper stock from adjacent beats; use negative space for pauses and qualifications.
+- **On-screen text:** Only the short factual label, date, amount, source attribution or editorial question needed for this sentence. Keep qualifiers adjacent to every figure.
+- **Evidence / claims:** SRC-002; SRC-001; SRC-003; SRC-010; sequence claim references: CL-011, CL-012, CL-013, CL-018, CL-028.
+- **Disclosure / constraints:** Commutation is not a pardon; show confinement and supervised release as separate tracks and leave later status unresolved.
+- **Annotation:** None by default; add one precise mark only if it improves comprehension. No decorative handwriting.
+- **Visual Memory:** NEW.
 
-#### SB-043 — Appeal affirmed
-- **Narration coverage:** “The Seventh Circuit affirmed…” (sentence 3)
-- **Function:** Mark appellate outcome in the legal sequence.
-- **Visual:** A simple appeal document tab is stamped with editorial typography “AFFIRMED”; no fabricated court seal or authentic order facsimile.
-- **Composition:** Timeline continues; “AFFIRMED” is secondary to the date/source strip.
-- **Material/palette:** Bleached newsprint, dark ink type, mustard date tab.
-- **Text:** “Sentence affirmed — Seventh Circuit — Nov. 15, 2013”.
-- **Evidence / claims:** SRC-003; CL-013.
-- **Asset / class:** AS-005; original legal timeline.
-- **Annotation:** None.
-- **Disclosure / constraints:** Editorial stamp, not a court stamp.
-- **Memory:** NEW.
+#### SB-108 — On February 14, 2013, she
 
-#### SB-044 — The 2024 commutation
-- **Narration coverage:** “More than a decade…” through “…effective December 22.” (sentences 4–5)
-- **Function:** Explain the later legal change precisely.
-- **Visual:** Timeline extends to Dec. 2024; a distinct “CONFINEMENT” strip ends at Dec. 22, 2024 under the clemency warrant.
-- **Composition:** Timeline fills lower third; confinement strip above; no prison imagery.
-- **Material/palette:** Darker manila background, cream timeline, red endpoint on Dec. 22.
-- **Text:** “Confinement commuted to expire Dec. 22, 2024”; “DOJ clemency warrant”.
-- **Evidence / claims:** SRC-010; CL-018, CL-028.
-- **Asset / class:** AS-005; original timeline.
-- **Annotation:** Fine red underline beneath “confinement”.
-- **Disclosure / constraints:** Do not call this a pardon or imply conviction was vacated.
-- **Memory:** NEW.
+- **Narration coverage:** Sequence 7, sentence 2: “On February 14, 2013, she was sentenced to two hundred and thirty-five months in federal prison—nineteen years and seven months—and ordered to pay restitution of fifty-three million, seven hundred forty thousand, three hundred ninety-four dollars.”
+- **Visual concept:** 235-month sentence and restitution appear in separate typographic zones.
+- **Composition / hierarchy:** One dominant focal object or relationship; make this sentence's idea legible at 16:9. Vary framing and paper stock from adjacent beats; use negative space for pauses and qualifications.
+- **On-screen text:** Only the short factual label, date, amount, source attribution or editorial question needed for this sentence. Keep qualifiers adjacent to every figure.
+- **Evidence / claims:** SRC-002; SRC-001; SRC-003; SRC-010; sequence claim references: CL-011, CL-012, CL-013, CL-018, CL-028.
+- **Disclosure / constraints:** Commutation is not a pardon; show confinement and supervised release as separate tracks and leave later status unresolved.
+- **Annotation:** None by default; add one precise mark only if it improves comprehension. No decorative handwriting.
+- **Visual Memory:** NEW.
 
-#### SB-045 — Supervised release remains separate
-- **Narration coverage:** “The warrant did not pardon her…” through “…under supervision today.” (sentences 6–7)
-- **Function:** Distinguish confinement from supervised release and preserve the unknown.
-- **Visual:** Two horizontal legal bands: “Confinement — commuted” and “Supervised release — remained in effect under warrant”; a separate current-status box is marked “UNKNOWN IN RECORDS REVIEWED”.
-- **Composition:** Two bands aligned but not merged; unknown box below with open border.
-- **Material/palette:** Cream and gray legal strips; red only around “unknown”; mustard as secondary.
-- **Text:** “Not a pardon”; “Supervised release remained in effect at commutation”; “Current status: not established”.
-- **Evidence / claims:** SRC-010, SRC-020; CL-018, CL-028.
-- **Asset / class:** AS-005; original legal timeline/diagram.
-- **Annotation:** One fine graphite bracket separates confinement from supervised release.
-- **Disclosure / constraints:** Do not imply current incarceration, completion, discharge, violation, or ongoing supervision.
-- **Memory:** NEW.
+#### SB-109 — The Seventh Circuit affirmed the
 
-#### SB-046 — The boundary of the legal record
-- **Narration coverage:** “So the accurate account is limited…” through “…requires a later court or supervision record.” (sentences 8–9)
-- **Function:** Close with a precise statement of what the warrant establishes.
-- **Visual:** The Dec. 22, 2024 warrant date remains visible; beyond it, the timeline fades into an unfilled paper margin labelled “later record not reviewed”.
-- **Composition:** Confirmed event left; open margin right; no speculative future endpoint.
-- **Material/palette:** Bleached newsprint, graphite timeline, muted red stop marker at the evidence boundary.
-- **Text:** “What the warrant establishes” / “What later records must establish”.
-- **Evidence / claims:** SRC-010, SRC-020; CL-018, CL-028.
-- **Asset / class:** AS-005; original legal timeline.
-- **Annotation:** Fine graphite bracket at the evidence boundary.
-- **Disclosure / constraints:** Do not infer beyond the available records.
-- **Memory:** NEW.
+- **Narration coverage:** Sequence 7, sentence 3: “The Seventh Circuit affirmed the sentence later that year.”
+- **Visual concept:** Seventh Circuit card advances timeline with “affirmed.”
+- **Composition / hierarchy:** One dominant focal object or relationship; make this sentence's idea legible at 16:9. Vary framing and paper stock from adjacent beats; use negative space for pauses and qualifications.
+- **On-screen text:** Only the short factual label, date, amount, source attribution or editorial question needed for this sentence. Keep qualifiers adjacent to every figure.
+- **Evidence / claims:** SRC-002; SRC-001; SRC-003; SRC-010; sequence claim references: CL-011, CL-012, CL-013, CL-018, CL-028.
+- **Disclosure / constraints:** Commutation is not a pardon; show confinement and supervised release as separate tracks and leave later status unresolved.
+- **Annotation:** None by default; add one precise mark only if it improves comprehension. No decorative handwriting.
+- **Visual Memory:** NEW.
+
+#### SB-110 — More than a decade after
+
+- **Narration coverage:** Sequence 7, sentence 4: “More than a decade after the sentence, the legal record changed again.”
+- **Visual concept:** Paper timeline folds forward to 2024.
+- **Composition / hierarchy:** One dominant focal object or relationship; make this sentence's idea legible at 16:9. Vary framing and paper stock from adjacent beats; use negative space for pauses and qualifications.
+- **On-screen text:** Only the short factual label, date, amount, source attribution or editorial question needed for this sentence. Keep qualifiers adjacent to every figure.
+- **Evidence / claims:** SRC-002; SRC-001; SRC-003; SRC-010; sequence claim references: CL-011, CL-012, CL-013, CL-018, CL-028.
+- **Disclosure / constraints:** Commutation is not a pardon; show confinement and supervised release as separate tracks and leave later status unresolved.
+- **Annotation:** None by default; add one precise mark only if it improves comprehension. No decorative handwriting.
+- **Visual Memory:** NEW.
+
+#### SB-111 — In December 2024, President Joe
+
+- **Narration coverage:** Sequence 7, sentence 5: “In December 2024, President Joe Biden issued a commutation that reduced the confinement portion of Crundwell's sentence, effective December 22.”
+- **Visual concept:** 2024 warrant card beside confinement line ending December 22, 2024.
+- **Composition / hierarchy:** One dominant focal object or relationship; make this sentence's idea legible at 16:9. Vary framing and paper stock from adjacent beats; use negative space for pauses and qualifications.
+- **On-screen text:** Only the short factual label, date, amount, source attribution or editorial question needed for this sentence. Keep qualifiers adjacent to every figure.
+- **Evidence / claims:** SRC-002; SRC-001; SRC-003; SRC-010; sequence claim references: CL-011, CL-012, CL-013, CL-018, CL-028.
+- **Disclosure / constraints:** Commutation is not a pardon; show confinement and supervised release as separate tracks and leave later status unresolved.
+- **Annotation:** None by default; add one precise mark only if it improves comprehension. No decorative handwriting.
+- **Visual Memory:** NEW.
+
+#### SB-112 — The warrant did not pardon
+
+- **Narration coverage:** Sequence 7, sentence 6: “The warrant did not pardon her or vacate the conviction.”
+- **Visual concept:** “Not a pardon” correction sits outside untouched warrant reference card.
+- **Composition / hierarchy:** One dominant focal object or relationship; make this sentence's idea legible at 16:9. Vary framing and paper stock from adjacent beats; use negative space for pauses and qualifications.
+- **On-screen text:** Only the short factual label, date, amount, source attribution or editorial question needed for this sentence. Keep qualifiers adjacent to every figure.
+- **Evidence / claims:** SRC-002; SRC-001; SRC-003; SRC-010; sequence claim references: CL-011, CL-012, CL-013, CL-018, CL-028.
+- **Disclosure / constraints:** Commutation is not a pardon; show confinement and supervised release as separate tracks and leave later status unresolved.
+- **Annotation:** None by default; add one precise mark only if it improves comprehension. No decorative handwriting.
+- **Visual Memory:** NEW.
+
+#### SB-113 — It stated that the term
+
+- **Narration coverage:** Sequence 7, sentence 7: “It stated that the term of supervised release and the other components of the sentence remained in effect.”
+- **Visual concept:** Second timeline track continues beyond confinement endpoint.
+- **Composition / hierarchy:** One dominant focal object or relationship; make this sentence's idea legible at 16:9. Vary framing and paper stock from adjacent beats; use negative space for pauses and qualifications.
+- **On-screen text:** Only the short factual label, date, amount, source attribution or editorial question needed for this sentence. Keep qualifiers adjacent to every figure.
+- **Evidence / claims:** SRC-002; SRC-001; SRC-003; SRC-010; sequence claim references: CL-011, CL-012, CL-013, CL-018, CL-028.
+- **Disclosure / constraints:** Commutation is not a pardon; show confinement and supervised release as separate tracks and leave later status unresolved.
+- **Annotation:** None by default; add one precise mark only if it improves comprehension. No decorative handwriting.
+- **Visual Memory:** NEW.
+
+#### SB-114 — The records reviewed for this
+
+- **Narration coverage:** Sequence 7, sentence 8: “The records reviewed for this episode do not establish whether she later completed supervised release, was discharged early, or remains under supervision today.”
+- **Visual concept:** Future timeline remains blank; no later outcome selected.
+- **Composition / hierarchy:** One dominant focal object or relationship; make this sentence's idea legible at 16:9. Vary framing and paper stock from adjacent beats; use negative space for pauses and qualifications.
+- **On-screen text:** Only the short factual label, date, amount, source attribution or editorial question needed for this sentence. Keep qualifiers adjacent to every figure.
+- **Evidence / claims:** SRC-002; SRC-001; SRC-003; SRC-010; sequence claim references: CL-011, CL-012, CL-013, CL-018, CL-028.
+- **Disclosure / constraints:** Commutation is not a pardon; show confinement and supervised release as separate tracks and leave later status unresolved.
+- **Annotation:** None by default; add one precise mark only if it improves comprehension. No decorative handwriting.
+- **Visual Memory:** NEW.
+
+#### SB-115 — So the accurate account is
+
+- **Narration coverage:** Sequence 7, sentence 9: “So the accurate account is limited: her confinement sentence was commuted to expire on December 22, 2024.”
+- **Visual concept:** Confinement track ends exactly on December 22, 2024.
+- **Composition / hierarchy:** One dominant focal object or relationship; make this sentence's idea legible at 16:9. Vary framing and paper stock from adjacent beats; use negative space for pauses and qualifications.
+- **On-screen text:** Only the short factual label, date, amount, source attribution or editorial question needed for this sentence. Keep qualifiers adjacent to every figure.
+- **Evidence / claims:** SRC-002; SRC-001; SRC-003; SRC-010; sequence claim references: CL-011, CL-012, CL-013, CL-018, CL-028.
+- **Disclosure / constraints:** Commutation is not a pardon; show confinement and supervised release as separate tracks and leave later status unresolved.
+- **Annotation:** None by default; add one precise mark only if it improves comprehension. No decorative handwriting.
+- **Visual Memory:** NEW.
+
+#### SB-116 — The warrant left supervised release
+
+- **Narration coverage:** Sequence 7, sentence 10: “The warrant left supervised release intact at that time.”
+- **Visual concept:** Separate bracket identifies supervised release as intact at commutation.
+- **Composition / hierarchy:** One dominant focal object or relationship; make this sentence's idea legible at 16:9. Vary framing and paper stock from adjacent beats; use negative space for pauses and qualifications.
+- **On-screen text:** Only the short factual label, date, amount, source attribution or editorial question needed for this sentence. Keep qualifiers adjacent to every figure.
+- **Evidence / claims:** SRC-002; SRC-001; SRC-003; SRC-010; sequence claim references: CL-011, CL-012, CL-013, CL-018, CL-028.
+- **Disclosure / constraints:** Commutation is not a pardon; show confinement and supervised release as separate tracks and leave later status unresolved.
+- **Annotation:** None by default; add one precise mark only if it improves comprehension. No decorative handwriting.
+- **Visual Memory:** NEW.
+
+#### SB-117 — Anything beyond that requires a
+
+- **Narration coverage:** Sequence 7, sentence 11: “Anything beyond that requires a later court or supervision record.”
+- **Visual concept:** Empty docket tab sits beyond known timeline.
+- **Composition / hierarchy:** One dominant focal object or relationship; make this sentence's idea legible at 16:9. Vary framing and paper stock from adjacent beats; use negative space for pauses and qualifications.
+- **On-screen text:** Only the short factual label, date, amount, source attribution or editorial question needed for this sentence. Keep qualifiers adjacent to every figure.
+- **Evidence / claims:** SRC-002; SRC-001; SRC-003; SRC-010; sequence claim references: CL-011, CL-012, CL-013, CL-018, CL-028.
+- **Disclosure / constraints:** Commutation is not a pardon; show confinement and supervised release as separate tracks and leave later status unresolved.
+- **Annotation:** None by default; add one precise mark only if it improves comprehension. No decorative handwriting.
+- **Visual Memory:** NEW.
 
 ### Sequence 8 — What the paper trail can prove
 
-#### SB-047 — The established core
-- **Narration coverage:** “The records tell us a great deal.” through “…the appeal.” (sentences 1–3)
-- **Function:** Recap established facts without replaying every graphic.
-- **Visual:** Three evidence cards align: “hidden account and admitted transfers”, “$53,740,394 transferred”, “guilty plea / sentence / appeal affirmed”.
-- **Composition:** Three cards in a calm horizontal sequence; ledger sits beneath as the unifying surface.
-- **Material/palette:** Cream and bleached paper; black typography; no red unless highlighting the hidden account label.
-- **Text:** Exact summary labels and source strips.
-- **Evidence / claims:** SRC-002, SRC-001, SRC-003; CL-001–005, CL-011–013.
-- **Asset / class:** AS-001, AS-003, AS-005; original editorial/data graphic.
-- **Annotation:** None.
-- **Disclosure / constraints:** Recap only claims already supported in the script.
-- **Memory:** NEW.
+#### SB-118 — The records tell us a
 
-#### SB-048 — The human discovery and civic impact
-- **Narration coverage:** “A former deputy treasurer later described…” through “…the city said it had recovered approximately forty million dollars.” (sentences 4–5)
-- **Function:** Summarize the two attributed aftermath strands without turning them into new claims.
-- **Visual:** Two small source cards sit above the ledger: “Swanson's retrospective account” and “City of Dixon — May 2020 statement”; the court impact card remains as a third, clearly attributed source.
-- **Composition:** Three equal source cards; no card is visually presented as more authoritative than its actual role.
-- **Material/palette:** Mixed cream, manila, and bleached stock; red only on “approximate”.
-- **Text:** “Swanson recalled”; “Seventh Circuit described”; “City reported”.
-- **Evidence / claims:** SRC-016, SRC-003, SRC-018; CL-010, CL-014, CL-016, CL-025.
-- **Asset / class:** AS-006, AS-007, AS-008; original source-attribution graphic.
-- **Annotation:** None.
-- **Disclosure / constraints:** Preserve attribution and the approximate/date qualifier.
-- **Memory:** NEW.
+- **Narration coverage:** Sequence 8, sentence 1: “The records tell us a great deal.”
+- **Visual concept:** Verified source cards arranged in calm evidence grid.
+- **Composition / hierarchy:** One dominant focal object or relationship; make this sentence's idea legible at 16:9. Vary framing and paper stock from adjacent beats; use negative space for pauses and qualifications.
+- **On-screen text:** Only the short factual label, date, amount, source attribution or editorial question needed for this sentence. Keep qualifiers adjacent to every figure.
+- **Evidence / claims:** SRC-002; SRC-003; SRC-016; SRC-018; sequence claim references: CL-001–005, CL-010–016, CL-018, CL-020–028.
+- **Disclosure / constraints:** Editorial illustration or explanatory graphic, not an authentic source document. Preserve factual wording, figures and source qualifications.
+- **Annotation:** None by default; add one precise mark only if it improves comprehension. No decorative handwriting.
+- **Visual Memory:** NEW.
 
-#### SB-049 — Three unresolved lines
-- **Narration coverage:** “But the records also have limits.” through “…not established by the clemency warrant or the docket index…” (sentences 6–9)
-- **Function:** Make the three explicit unknowns legible and equal in status.
-- **Visual:** Return to the opening ledger. Three open rows remain unfilled: “Invoice count — disputed”; “Final audited recovery — not established”; “Current supervision status — unknown”.
-- **Composition:** Overhead ledger; three rows aligned; equal weight; no dramatic red circles around every row.
-- **Material/palette:** Aged-tan ledger with cream inserts; graphite ruling; restrained red only beside “disputed”.
-- **Text:** Exact three labels; source note “Records reviewed for this episode”.
-- **Evidence / claims:** SRC-001, SRC-006, SRC-018, SRC-010, SRC-020; CL-006, CL-025, CL-028.
-- **Asset / class:** AS-001, AS-008; original editorial graphic.
-- **Annotation:** One fine graphite bracket groups the three unresolved rows; red highlight only behind “disputed”.
-- **Disclosure / constraints:** Do not present unknown as zero, disproven, or a negative finding.
-- **Memory:** NEW.
+#### SB-119 — They establish that Crundwell admitted
 
-#### SB-050 — The standard of proof
-- **Narration coverage:** “Those gaps do not erase…” through “…a claim we should not make.” (sentences 10–11)
-- **Function:** State Proofline's editorial method visually.
-- **Visual:** A source strip is aligned beneath one established claim and one open question; a thin divider separates “shown by the record” from “not established”.
-- **Composition:** Two balanced columns; divider central; no scales-of-justice cliché.
-- **Material/palette:** Bleached newsprint and cream; ink-black type; hot red only on the evidence boundary.
-- **Text:** “Established by the record” / “Not established by the records reviewed”.
-- **Evidence / claims:** Entire evidence set; CL-001–028 as cited in sequence close.
-- **Asset / class:** Original editorial graphic.
-- **Annotation:** One fine graphite line traces the divider; no handwritten slogans.
-- **Disclosure / constraints:** Do not convert the editorial principle into a new factual claim about the case.
-- **Memory:** NEW.
+- **Narration coverage:** Sequence 8, sentence 2: “They establish that Crundwell admitted opening a hidden city-named account, moving public money into it, and using fictitious invoices to support the transfers.”
+- **Visual concept:** Three cards show hidden account, public-money route, fictitious invoices.
+- **Composition / hierarchy:** One dominant focal object or relationship; make this sentence's idea legible at 16:9. Vary framing and paper stock from adjacent beats; use negative space for pauses and qualifications.
+- **On-screen text:** Only the short factual label, date, amount, source attribution or editorial question needed for this sentence. Keep qualifiers adjacent to every figure.
+- **Evidence / claims:** SRC-002; SRC-003; SRC-016; SRC-018; sequence claim references: CL-001–005, CL-010–016, CL-018, CL-020–028.
+- **Disclosure / constraints:** Editorial illustration or explanatory graphic, not an authentic source document. Preserve factual wording, figures and source qualifications.
+- **Annotation:** None by default; add one precise mark only if it improves comprehension. No decorative handwriting.
+- **Visual Memory:** NEW.
 
-#### SB-051 — The paper trail is the test
-- **Narration coverage:** “In a case built around paperwork…” through “…It is the test of the story.” (sentences 12–13)
-- **Function:** Final visual payoff; close the motif without pretending every gap is solved.
-- **Visual:** The opening ledger closes slowly in the still composition (no animation instruction here). The three unresolved tabs remain visible at the edge. A small Proofline wordmark sits on a separate end-card strip.
-- **Composition:** Ledger centered and mostly closed; unresolved tabs remain visible; wordmark isolated in clean negative space.
-- **Material/palette:** Light cream top sheet over aged-tan layers; black type; one restrained red tab for “disputed”.
-- **Text:** “The paper trail is the test.” Proofline wordmark.
-- **Evidence / claims:** Selected sources listed in the video description; closing synthesis of CL-001–005, CL-010–016, CL-018, CL-020–028.
-- **Asset / class:** AS-001; original editorial illustration and end card.
-- **Annotation:** None.
-- **Disclosure / constraints:** No invented document, no claim that all records have been recovered, no third-party brand assets.
-- **Memory:** NEW.
+#### SB-120 — They establish the amount identified
 
-## 4. Coverage and production checks
+- **Narration coverage:** Sequence 8, sentence 3: “They establish the amount identified in the plea agreement, the guilty plea, the sentence, and the appeal.”
+- **Visual concept:** Transfer figure, plea, sentence, appeal appear as distinct panels.
+- **Composition / hierarchy:** One dominant focal object or relationship; make this sentence's idea legible at 16:9. Vary framing and paper stock from adjacent beats; use negative space for pauses and qualifications.
+- **On-screen text:** Only the short factual label, date, amount, source attribution or editorial question needed for this sentence. Keep qualifiers adjacent to every figure.
+- **Evidence / claims:** SRC-002; SRC-003; SRC-016; SRC-018; sequence claim references: CL-001–005, CL-010–016, CL-018, CL-020–028.
+- **Disclosure / constraints:** Editorial illustration or explanatory graphic, not an authentic source document. Preserve factual wording, figures and source qualifications.
+- **Annotation:** None by default; add one precise mark only if it improves comprehension. No decorative handwriting.
+- **Visual Memory:** NEW.
 
-- **Narration mapping:** SB-001–SB-051 map to the approved narration in sequence order. Before prompt production, perform a sentence-by-sentence reconciliation against the script file and record any merged sentence spans or omissions explicitly.
-- **Claim traceability:** Every factual beat cites the sequence claim set and relevant source IDs. The exact sentence-to-claim mapping remains governed by the evidence ledger; do not invent new claims while producing visuals.
-- **Financial integrity:** Never combine settlement, restitution, forfeiture, turnover, asset-sale proceeds, or the City’s dated approximate recovery statement into a single total. Keep source, date, and legal/accounting status adjacent to each figure.
-- **Legal integrity:** Never call the 2024 commutation a pardon. Never imply current incarceration or a known current supervised-release outcome.
-- **Discovery integrity:** Attribute Swanson's retrospective recollection. Do not depict a precise office/car scene as documentary fact.
-- **Invoice integrity:** Do not show the disputed counts 159 or 179 in any visual, caption, packaging, or metadata.
-- **Authenticity:** Any created invoice, statement, account slip, ledger, office, envelope, or legal-paper design is an illustration/reconstruction, not authentic evidence. Use the disclosure on the image itself where a viewer could mistake it for a record.
-- **Annotation QA:** Every annotation has a beat-specific target and editorial purpose; no marks are decorative. Protect all source text and factual details.
-- **Visual Memory QA:** No IMG IDs or learned recipes are available. All beats are original NEW directions; no candidate is promoted to USER-APPROVED.
-- **Rights QA:** No third-party film, news, still, map tile, photograph, logo, soundtrack, or audio is approved for reuse. Each final asset needs its own ledger entry and rights basis.
-- **Still/animation boundary:** This document describes still compositions only. Animation, reveal order, camera movement, timing, and sound must be designed separately under the Channel Bible after stills are approved.
-- **Prompt handoff:** Every SB/Visual ID must receive one standalone, independently pasteable prompt in `visuals/VISUAL_PROMPTS.md` before image generation or external production handoff.
-- **Status:** Storyboard draft for review; not final visual approval, asset clearance, or publication authorization.
+#### SB-121 — A former deputy treasurer later
+
+- **Narration coverage:** Sequence 8, sentence 4: “A former deputy treasurer later described how an ordinary request for bank statements led her to an account she did not recognize—and how she brought it to the mayor.”
+- **Visual concept:** Statement stack and mayor-notification sequence beside PBS attribution strip.
+- **Composition / hierarchy:** One dominant focal object or relationship; make this sentence's idea legible at 16:9. Vary framing and paper stock from adjacent beats; use negative space for pauses and qualifications.
+- **On-screen text:** Only the short factual label, date, amount, source attribution or editorial question needed for this sentence. Keep qualifiers adjacent to every figure.
+- **Evidence / claims:** SRC-002; SRC-003; SRC-016; SRC-018; sequence claim references: CL-001–005, CL-010–016, CL-018, CL-020–028.
+- **Disclosure / constraints:** Editorial illustration or explanatory graphic, not an authentic source document. Preserve factual wording, figures and source qualifications.
+- **Annotation:** None by default; add one precise mark only if it improves comprehension. No decorative handwriting.
+- **Visual Memory:** NEW.
+
+#### SB-122 — The appellate court described the
+
+- **Narration coverage:** Sequence 8, sentence 5: “The appellate court described the consequences for public services.”
+- **Visual concept:** Street grid and service markers return with appellate citation.
+- **Composition / hierarchy:** One dominant focal object or relationship; make this sentence's idea legible at 16:9. Vary framing and paper stock from adjacent beats; use negative space for pauses and qualifications.
+- **On-screen text:** Only the short factual label, date, amount, source attribution or editorial question needed for this sentence. Keep qualifiers adjacent to every figure.
+- **Evidence / claims:** SRC-002; SRC-003; SRC-016; SRC-018; sequence claim references: CL-001–005, CL-010–016, CL-018, CL-020–028.
+- **Disclosure / constraints:** Editorial illustration or explanatory graphic, not an authentic source document. Preserve factual wording, figures and source qualifications.
+- **Annotation:** None by default; add one precise mark only if it improves comprehension. No decorative handwriting.
+- **Visual Memory:** NEW.
+
+#### SB-123 — And years later, the city
+
+- **Narration coverage:** Sequence 8, sentence 6: “And years later, the city said it had recovered approximately forty million dollars.”
+- **Visual concept:** May 2020 city source card returns with approximate qualifier.
+- **Composition / hierarchy:** One dominant focal object or relationship; make this sentence's idea legible at 16:9. Vary framing and paper stock from adjacent beats; use negative space for pauses and qualifications.
+- **On-screen text:** Only the short factual label, date, amount, source attribution or editorial question needed for this sentence. Keep qualifiers adjacent to every figure.
+- **Evidence / claims:** SRC-002; SRC-003; SRC-016; SRC-018; sequence claim references: CL-001–005, CL-010–016, CL-018, CL-020–028.
+- **Disclosure / constraints:** Editorial illustration or explanatory graphic, not an authentic source document. Preserve factual wording, figures and source qualifications.
+- **Annotation:** None by default; add one precise mark only if it improves comprehension. No decorative handwriting.
+- **Visual Memory:** NEW.
+
+#### SB-124 — But the records also have
+
+- **Narration coverage:** Sequence 8, sentence 7: “But the records also have limits.”
+- **Visual concept:** Three equal blank tabs introduce unresolved areas.
+- **Composition / hierarchy:** One dominant focal object or relationship; make this sentence's idea legible at 16:9. Vary framing and paper stock from adjacent beats; use negative space for pauses and qualifications.
+- **On-screen text:** Only the short factual label, date, amount, source attribution or editorial question needed for this sentence. Keep qualifiers adjacent to every figure.
+- **Evidence / claims:** SRC-002; SRC-003; SRC-016; SRC-018; sequence claim references: CL-001–005, CL-010–016, CL-018, CL-020–028.
+- **Disclosure / constraints:** Editorial illustration or explanatory graphic, not an authentic source document. Preserve factual wording, figures and source qualifications.
+- **Annotation:** None by default; add one precise mark only if it improves comprehension. No decorative handwriting.
+- **Visual Memory:** NEW.
+
+#### SB-125 — The exact invoice count remains
+
+- **Narration coverage:** Sequence 8, sentence 8: “The exact invoice count remains disputed.”
+- **Visual concept:** Blank count card between source strips; no numeric values appear.
+- **Composition / hierarchy:** One dominant focal object or relationship; make this sentence's idea legible at 16:9. Vary framing and paper stock from adjacent beats; use negative space for pauses and qualifications.
+- **On-screen text:** Only the short factual label, date, amount, source attribution or editorial question needed for this sentence. Keep qualifiers adjacent to every figure.
+- **Evidence / claims:** SRC-002; SRC-003; SRC-016; SRC-018; sequence claim references: CL-001–005, CL-010–016, CL-018, CL-020–028.
+- **Disclosure / constraints:** Editorial illustration or explanatory graphic, not an authentic source document. Preserve factual wording, figures and source qualifications.
+- **Annotation:** None by default; add one precise mark only if it improves comprehension. No decorative handwriting.
+- **Visual Memory:** NEW.
+
+#### SB-126 — The final audited recovery total
+
+- **Narration coverage:** Sequence 8, sentence 9: “The final audited recovery total is not established by the material reviewed here.”
+- **Visual concept:** Blank final-balance cell remains separate from city snapshot.
+- **Composition / hierarchy:** One dominant focal object or relationship; make this sentence's idea legible at 16:9. Vary framing and paper stock from adjacent beats; use negative space for pauses and qualifications.
+- **On-screen text:** Only the short factual label, date, amount, source attribution or editorial question needed for this sentence. Keep qualifiers adjacent to every figure.
+- **Evidence / claims:** SRC-002; SRC-003; SRC-016; SRC-018; sequence claim references: CL-001–005, CL-010–016, CL-018, CL-020–028.
+- **Disclosure / constraints:** Editorial illustration or explanatory graphic, not an authentic source document. Preserve factual wording, figures and source qualifications.
+- **Annotation:** None by default; add one precise mark only if it improves comprehension. No decorative handwriting.
+- **Visual Memory:** NEW.
+
+#### SB-127 — And the current status of
+
+- **Narration coverage:** Sequence 8, sentence 10: “And the current status of supervised release is not established by the clemency warrant or the docket index examined for this episode.”
+- **Visual concept:** Supervised-release line extends into unlabelled future.
+- **Composition / hierarchy:** One dominant focal object or relationship; make this sentence's idea legible at 16:9. Vary framing and paper stock from adjacent beats; use negative space for pauses and qualifications.
+- **On-screen text:** Only the short factual label, date, amount, source attribution or editorial question needed for this sentence. Keep qualifiers adjacent to every figure.
+- **Evidence / claims:** SRC-002; SRC-003; SRC-016; SRC-018; sequence claim references: CL-001–005, CL-010–016, CL-018, CL-020–028.
+- **Disclosure / constraints:** Editorial illustration or explanatory graphic, not an authentic source document. Preserve factual wording, figures and source qualifications.
+- **Annotation:** None by default; add one precise mark only if it improves comprehension. No decorative handwriting.
+- **Visual Memory:** NEW.
+
+#### SB-128 — Those gaps do not erase
+
+- **Narration coverage:** Sequence 8, sentence 11: “Those gaps do not erase what is known.”
+- **Visual concept:** Unknown tabs sit beside, not over, verified source grid.
+- **Composition / hierarchy:** One dominant focal object or relationship; make this sentence's idea legible at 16:9. Vary framing and paper stock from adjacent beats; use negative space for pauses and qualifications.
+- **On-screen text:** Only the short factual label, date, amount, source attribution or editorial question needed for this sentence. Keep qualifiers adjacent to every figure.
+- **Evidence / claims:** SRC-002; SRC-003; SRC-016; SRC-018; sequence claim references: CL-001–005, CL-010–016, CL-018, CL-020–028.
+- **Disclosure / constraints:** Editorial illustration or explanatory graphic, not an authentic source document. Preserve factual wording, figures and source qualifications.
+- **Annotation:** None by default; add one precise mark only if it improves comprehension. No decorative handwriting.
+- **Visual Memory:** NEW.
+
+#### SB-129 — They define the boundary between
+
+- **Narration coverage:** Sequence 8, sentence 12: “They define the boundary between a fact we can show… and a claim we should not make.”
+- **Visual concept:** Fine divider separates sourced facts from unsupported claims.
+- **Composition / hierarchy:** One dominant focal object or relationship; make this sentence's idea legible at 16:9. Vary framing and paper stock from adjacent beats; use negative space for pauses and qualifications.
+- **On-screen text:** Only the short factual label, date, amount, source attribution or editorial question needed for this sentence. Keep qualifiers adjacent to every figure.
+- **Evidence / claims:** SRC-002; SRC-003; SRC-016; SRC-018; sequence claim references: CL-001–005, CL-010–016, CL-018, CL-020–028.
+- **Disclosure / constraints:** Editorial illustration or explanatory graphic, not an authentic source document. Preserve factual wording, figures and source qualifications.
+- **Annotation:** None by default; add one precise mark only if it improves comprehension. No decorative handwriting.
+- **Visual Memory:** NEW.
+
+#### SB-130 — In a case built around
+
+- **Narration coverage:** Sequence 8, sentence 13: “In a case built around paperwork, the paper trail is more than a way to tell the story.”
+- **Visual concept:** Ledger lines connect source classes, not fabricated records.
+- **Composition / hierarchy:** One dominant focal object or relationship; make this sentence's idea legible at 16:9. Vary framing and paper stock from adjacent beats; use negative space for pauses and qualifications.
+- **On-screen text:** Only the short factual label, date, amount, source attribution or editorial question needed for this sentence. Keep qualifiers adjacent to every figure.
+- **Evidence / claims:** SRC-002; SRC-003; SRC-016; SRC-018; sequence claim references: CL-001–005, CL-010–016, CL-018, CL-020–028.
+- **Disclosure / constraints:** Editorial illustration or explanatory graphic, not an authentic source document. Preserve factual wording, figures and source qualifications.
+- **Annotation:** None by default; add one precise mark only if it improves comprehension. No decorative handwriting.
+- **Visual Memory:** NEW.
+
+#### SB-131 — It is the test of
+
+- **Narration coverage:** Sequence 8, sentence 14: “It is the test of the story.”
+- **Visual concept:** Opening ledger returns; hidden tab visible and three unresolved tabs remain open.
+- **Composition / hierarchy:** One dominant focal object or relationship; make this sentence's idea legible at 16:9. Vary framing and paper stock from adjacent beats; use negative space for pauses and qualifications.
+- **On-screen text:** Only the short factual label, date, amount, source attribution or editorial question needed for this sentence. Keep qualifiers adjacent to every figure.
+- **Evidence / claims:** SRC-002; SRC-003; SRC-016; SRC-018; sequence claim references: CL-001–005, CL-010–016, CL-018, CL-020–028.
+- **Disclosure / constraints:** Editorial illustration or explanatory graphic, not an authentic source document. Preserve factual wording, figures and source qualifications.
+- **Annotation:** None by default; add one precise mark only if it improves comprehension. No decorative handwriting.
+- **Visual Memory:** NEW.
+
+## 4. Coverage audit
+
+| Sequence | Narration sentences | Visual beats | Coverage |
+|---|---:|---:|---:|
+| 1 — The account no one was supposed to see | 10 | 10 | 1:1 |
+| 2 — How the money moved | 21 | 21 | 1:1 |
+| 3 — The scale of the scheme | 14 | 14 | 1:1 |
+| 4 — The request for every bank statement | 15 | 15 | 1:1 |
+| 5 — What the court said the city lost | 12 | 12 | 1:1 |
+| 6 — The recovery puzzle | 34 | 34 | 1:1 |
+| 7 — The legal afterlife | 11 | 11 | 1:1 |
+| 8 — What the paper trail can prove | 14 | 14 | 1:1 |
+| **Total** | **131** | **131** | **Complete sentence-level coverage** |
+
+- **Word-count rule:** the Channel Bible does not state a maximum number of words per beat. Its default is one illustration per sentence. A long sentence is not automatically split; split only when it contains distinct visual actions or information that cannot be clearly expressed in one composition.
+- **Merge rule:** no narration sentences are merged in this redesign. If an edit later holds one image across adjacent sentences, preserve each sentence's Visual ID and record the hold separately.
+- **Split rule:** no sentence is split in this redesign. If later justified, create linked sub-beats and keep the original sentence fully mapped.
+- **Script integrity:** every beat quotes its exact narration sentence; the approved narration is not rewritten here.
+- **QA priorities:** every figure carries source/date/status; $53,740,394 transferred is not a recovery total; the May 2020 approximately $40m statement is a dated city snapshot; settlement/restitution/forfeiture/turnover/asset sales are never added together; no invoice count is displayed; no current supervision status is invented.
+
+## 5. Review status
+
+This redesigned storyboard is a draft for user review, not an approved storyboard. Script approval does not automatically approve the storyboard. Complete the sentence-by-sentence editorial review against the approved narration and evidence ledger before preparing standalone VISUAL_PROMPTS.md. No image generation or animation is authorized by this storyboard.
