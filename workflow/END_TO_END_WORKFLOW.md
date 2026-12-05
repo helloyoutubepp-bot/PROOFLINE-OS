@@ -44,7 +44,7 @@ Evaluate:
 - Verifiable aftermath.
 - Solo production feasibility.
 
-Use the Content Playbook's weighted case score when available. Its stated decision bands are: 21+ greenlight, 17–20 reserve, below 17 reject. Hard gates override score: rights/access for key assets has a defensible plan; resolution supports responsible naming; no unsupported title claim. There is no fixed source-count hard gate. Assess evidence sufficiency claim by claim under core/RESEARCH_STANDARDS.md; single-source claims may be accepted with tier, attribution, and limitations disclosed.
+Use the Content Playbook's weighted case score when available. Its stated decision bands are: 21+ greenlight, 17–20 reserve, below 17 reject. Hard gates override score: rights cleared for key assets; resolution supports responsible naming; no unsupported title claim. There is no fixed source-count hard gate. Assess evidence sufficiency claim by claim under core/RESEARCH_STANDARDS.md; single-source claims may be accepted with tier, attribution, and limitations disclosed.
 - Save: greenlight decision and rationale to `episodes/<EP>/EPISODE_LOG.md`; create `episodes/EP-<NNN>-<short-slug>/` from `episodes/_TEMPLATE/` at greenlight.
 
 ## 3. Investigative research
