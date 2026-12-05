@@ -4,1643 +4,1666 @@
 **Case:** Rita Crundwell / City of Dixon, Illinois  
 **Status:** STORYBOARD DRAFT — AWAITING USER VISUAL REVIEW  
 **Script baseline:** `scripts/EPISODE_SCRIPT.md` — fact-checked and editorially approved 2026-12-05  
-**Storyboard basis:** `bible/CHANNEL_BIBLE.md`, `workflow/END_TO_END_WORKFLOW.md`, `workflow/HANDWRITTEN_ANNOTATIONS.md`, `memory/visual/VISUAL_MEMORY.md`, and the user's supplied `Made by AI Playbook (1).docx` (Prompt 2 visual ideation principles).  
 **Canvas:** 16:9 landscape  
-**Coverage:** 135 sentence-level visual beats across all 8 script sequences. Each narration sentence receives its own visual beat; no sentences are silently merged or omitted.  
-**Visual Memory:** Empty intake index; all directions are original and marked NEW. No IMG IDs or learned techniques are invented.  
+**Coverage:** 131 narration sentences across eight sequences; one visual beat per sentence, SB-001–SB-131.  
+**Visual Memory:** Empty intake index; all original directions marked NEW.  
 
-> This document is the storyboard only. It is not an image-prompt pack. No standalone image prompts, animation prompts, generated images, or production assets are included here. Create the prompt pack only after the user approves this storyboard. The user may then generate and assess the visuals; storyboard status remains DRAFT until the user explicitly says to lock it.
+> This is the storyboard, not the image-prompt pack. The separate prompt stage begins only when the user asks for it. The user will generate and inspect the visuals from those prompts. Keep storyboard status at DRAFT until the user explicitly requests LOCKED after reviewing the visuals.
 
----
+## 1. Episode-wide art direction
 
-## 1. Episode-wide visual direction
+The episode is an evidence-led paper-trail investigation. Its visual spine begins with a municipal ledger containing an account outside the visible register; follows money through city funds, paperwork, statements, and one documented transaction; widens to public-service consequences; separates the legal and financial recovery records; and returns to the ledger with unresolved fields left blank.
 
-### Visual thesis
-The episode is an evidence-led reconstruction of a municipal paper trail. The visual journey begins with a ledger containing an account outside the visible register; follows the route through city funds, invoices, statements, and one documented transaction; widens into civic consequences; separates the different legal and financial recovery records; and finally returns to the ledger with unresolved fields left honestly blank.
+- Premium editorial paper-collage cutouts and illustrations, using the Made by AI Playbook as a brainstorming reference: one dominant idea, rapid comprehension, purposeful layers, strong hierarchy, negative space, restrained geometric forms, and meaningful editorial typography. The Channel Bible remains the authority.
+- Compose every frame deliberately: dominant subject, exact placement/scale, supporting clue, reading path, background/middle/foreground planes, overlap, and negative space. No random stock visual beside a sentence.
+- Vary archival paper stocks beat to beat: bleached newsprint, warm cream, pale ledger stock, aged tan, and manila. Keep flat matte 2D print character, halftone where useful, torn/scissor-cut edges, paper fibers, subtle misregistration, restrained tape/clips, and soft paper shadows.
+- Avoid glossy 3D, photorealistic cinematic lighting, depth of field, generic mystery props, clutter, and decorative elements without narrative purpose.
+- Editorial titles are optional and selective. Only the chosen frames below receive on-image titles; other frame headings are internal storyboard labels, not text to render.
 
-### Art direction
-- Premium editorial paper-collage cutouts and illustrations, adapted from the Channel Bible and brainstormed with the Made by AI Playbook's principles: one dominant idea, fast comprehension, strong hierarchy, purposeful negative space, layered paper construction, restrained geometric forms, selective editorial typography, and no decorative clutter.
-- Each frame is composed as an artist-directed still, not a stock illustration beside narration. Specify the hero subject, its position and scale, the supporting clue, the reading path, background/middle/foreground layers, overlap, and negative space.
-- Vary paper stocks beat to beat within the archival family: bleached newsprint, warm cream, pale ledger stock, aged tan, and manila. Do not repeat one identical background treatment across the sequence.
-- Flat 2D matte print treatment: halftone cutouts where appropriate, torn/scissor-cut edges, paper fibers, subtle misregistration, typewriter strips, restrained tape/clips, and soft paper shadows. No glossy 3D, photorealistic cinematic lighting, depth of field, or generic mystery props.
-- Keep one unmistakable focal point and a small number of purposeful supporting elements. The frame should communicate its central idea rapidly, even without narration.
-- Editorial titles are selective. Use them only where they add an interpretation, clarify a turn, or give a complex idea a concise name. Do not force a headline onto every frame or merely repeat the narration.
+### Handwritten annotation rules — user-directed
+- Annotations are optional and must perform a clear job: direct attention, identify, compare, connect, qualify, or clarify.
+- **Red is reserved for very fine hand-drawn circles, extremely thin connecting lines, and fine hand-drawn arrows** where a supported detail or relationship needs emphasis. No red paper strips, cards, labels, broad shapes, or backgrounds.
+- Graphite/black/brown ink is the neutral default for handwritten notes, underlines, and labels. Mustard is restrained secondary emphasis only.
+- Handwriting must look physically drawn with pen/pencil/marker: natural pressure variation, slight irregularity, subtle wobble. No sterile digital UI, vector-perfect lines, or typed text pretending to be handwriting.
+- Lines and arrows remain hairline-thin; no chunky arrows, paper-cutout arrow devices, or decorative red string. Notes are short, legible, and editorial—not authentic source handwriting or an imitation of anyone's hand.
+- Every annotation is a separate editorial overlay. Preserve authentic source plates untouched; composite marks non-destructively when fidelity requires it. Never obscure text or imply an unsupported relationship.
 
-### Handwritten annotation system — user-directed
-- Annotations are optional and selective. Every mark must direct attention, identify, compare, connect, qualify, or clarify a specific beat.
-- **Red is tightly reserved** for fine hand-drawn circles, very thin connecting lines, and fine hand-drawn arrows when a supported relationship or critical detail genuinely needs emphasis. Red must not become a paper-strip, label, card, large shape, or background color. No broad red blocks.
-- Graphite, black/brown ink, or restrained pencil is the neutral default for handwritten notes, underlines, margin labels, and neutral connectors. Mustard is secondary emphasis only when useful.
-- Handwriting must look physically made with pen, pencil, or marker: natural pressure variation, slight irregularity, subtle wobble, and real material character. Never sterile digital UI, vector-perfect lines, or typed text pretending to be handwriting.
-- Connecting lines and arrows remain extremely thin. No chunky arrows, paper-cutout arrows, thick diagram connectors, or decorative red string. Prefer a hairline hand-drawn mark.
-- Every annotation in the storyboard specifies its exact target and wording. It is an editorial overlay, never authentic source handwriting. Never imitate a real person's handwriting.
-- Preserve source plates untouched. If a future prompt cannot preserve authentic evidence, create the surrounding collage and annotation as a separate overlay for compositing in post.
+### Evidence, legal, and rights safeguards
+- Do not fabricate bank statements, checks, invoices, court pages, signatures, seals, logos, account numbers, bank branding, or readable facsimiles of source documents.
+- Original diagrams and editorial labels may show verified facts. The invoice is a reconstruction and must be clearly disclosed as **ILLUSTRATIVE RECONSTRUCTION**.
+- No third-party film footage, PBS footage, news images, copied maps, or unlicensed photographs. Use the original-first asset plan in `visuals/ASSET_LEDGER.md`; every eventual asset still needs per-item rights, disclosure, and evidence QA.
+- Human figures are generic adult editorial cutouts, non-identifiable, and never presented as real likenesses or exact reenactments.
+- Never show 159 or 179 as an invoice count; the discrepancy remains unresolved and omitted.
+- Keep $53,740,394 transferred proceeds distinct from restitution-credit wording and later recovery figures. Keep the 2013 civil settlement separate from the May 2020 city-reported recovery. Do not add settlement, restitution, forfeiture, turnover, asset-sale proceeds, and city-reported recovery into one total.
+- Turnover figures mean **ordered for turnover**, not confirmed received. The 2024 commutation is not a pardon. Do not imply current incarceration or a known current supervised-release status.
+- Public-service impacts are attributed to the Seventh Circuit's account, not presented as a new independent audit.
 
-### Evidence and legal integrity
-- Do not create fake bank statements, checks, invoices, court pages, signatures, seals, logos, account numbers, bank branding, or readable source-document facsimiles.
-- Original diagrams and editorial labels may show only verified facts and must be clearly understood as original graphics. The invoice is a reconstruction and must carry the exact disclosure **“ILLUSTRATIVE RECONSTRUCTION.”**
-- Use source plates only when the actual asset and its rights/provenance are confirmed in the asset ledger. No third-party film footage, PBS footage, news images, copied maps, or unlicensed photographs.
-- No real-person likenesses are required. Any human figure is a generic adult editorial cutout, non-identifiable and not a claim about a documented pose or scene.
-- Keep the disputed invoice count out of narration graphics and visual text. Never show 159 or 179.
-- Keep the $53,740,394 transferred amount distinct from the restitution-credit wording and from later recovery figures. Keep the 2013 civil settlement distinct from the City's May 2020 reported recovery. Do not sum settlement, restitution, forfeiture, turnover, asset-sale proceeds, and city-reported recovery.
-- Turnover amounts are **ordered for turnover**, not confirmed received. The 2024 commutation is not a pardon; do not imply current incarceration or a known current supervised-release status.
-- Public-service impact figures must be attributed to the Seventh Circuit's account, not presented as a new independent audit.
+### Asset families and Visual Memory
+- AS-001 opening ledger; AS-002 Dixon locator; AS-003 fund/transaction diagram; AS-004 invoice reconstruction; AS-005 timeline; AS-006 civic impact graphic; AS-007 discovery sequence; AS-008 recovery categories; AS-009 generic quarter-horse illustration; AS-010 generic municipal office/ledger scenes.
+- Asset IDs are planned asset-family references only—not proof that an asset exists, is generated, licensed, or cleared.
+- Visual Memory contains no verified image records or approved recipes. Every original beat is marked NEW; no IMG IDs are invented.
 
-### Asset and Visual Memory conventions
-- Asset IDs refer to the planned original-first families in `visuals/ASSET_LEDGER.md`: AS-001 opening ledger; AS-002 Dixon locator; AS-003 fund/transaction diagram; AS-004 invoice reconstruction; AS-005 timeline; AS-006 civic impact graphic; AS-007 discovery sequence; AS-008 recovery categories; AS-009 generic quarter-horse illustration; AS-010 generic municipal office/ledger scenes.
-- These are planned asset-family references, not proof that an asset has been generated, cleared, or approved. Every eventual asset still needs its own ledger entry, rights check, disclosure, and evidence QA.
-- Every beat uses **NEW** for Visual Memory. The canonical Visual Memory has no decoded images or approved reusable recipes at this checkpoint.
-
----
-
-## 2. Storyboard beats
+## 2. Sentence-level storyboard
 
 ### Sequence 1 — The account no one was supposed to see
 
-#### SB-001 — THE HIDDEN LINE
+#### SB-001 — A city can have a bank account in its own name… and still not know that 
 
-**Exact narration:** “and still not know that the account exists.”
+**Exact narration:** “A city can have a bank account in its own name… and still not know that the account exists.”  
+**Visual idea and composition:** Overhead ledger, open across the frame; ordinary city account rows are orderly, but one row is physically concealed under a lifted cream-paper leaf. The visible register and the city's lack of awareness are held in one clear contradiction.  
+**On-image editorial title:** THE HIDDEN LINE  
+**Handwritten annotation:** NONE — no annotation improves this frame.  
+**Asset family:** AS-001 / AS-002  
+**Classification / disclosure:** GENERATED ILLUSTRATION / ORIGINAL DATA GRAPHIC; source records appear only as verified, separately supplied source plates. Source labels are editorial captions, not simulated document text.  
+**Source / claim traceability:** Plea Agreement, United States v. Crundwell, Nov. 14, 2012, pp. 2 and 5. Claim IDs: CL-003, CL-001. Check exact claim-source rows in `evidence/EVIDENCE_LEDGER.md` and pinpoint references in `research/SOURCE_REGISTER.md`.  
+**Visual Memory:** NEW — no stored IMG reference exists.  
+**Safeguards:** 16:9 landscape; flat matte paper collage; one dominant idea; purpose-led supporting elements; archival paper-stock variation; no fabricated evidence, source text, dates, amounts, seals, logos, signatures, or real-person likenesses. Red only as specified above; no red paper strips or blocks. No digital-looking annotation.
 
-**Editorial purpose:** A municipal ledger is open across the frame. The visual must clarify this sentence's specific narrative function, not merely decorate it.
+#### SB-002 — In Dixon, Illinois, that hidden account became the center of a fraud tha
 
-**Composition / art direction:** A municipal ledger is open across the frame. All visible account rows are orderly; one lower row is partly tucked beneath a lifted paper flap, suggesting an account in the city's own name that the city does not see.
+**Exact narration:** “In Dixon, Illinois, that hidden account became the center of a fraud that lasted more than twenty years.”  
+**Visual idea and composition:** An independently drawn Illinois locator and a small Dixon municipal-building cutout sit against a long paper timeline. The town is modest in scale; the timeline carries the twenty-year span.  
+**On-image editorial title:** NONE  
+**Handwritten annotation:** NONE — no annotation improves this frame.  
+**Asset family:** AS-001 / AS-002  
+**Classification / disclosure:** GENERATED ILLUSTRATION / ORIGINAL DATA GRAPHIC; source records appear only as verified, separately supplied source plates. Source labels are editorial captions, not simulated document text.  
+**Source / claim traceability:** Plea Agreement, United States v. Crundwell, Nov. 14, 2012, pp. 2 and 5. Claim IDs: CL-003, CL-001. Check exact claim-source rows in `evidence/EVIDENCE_LEDGER.md` and pinpoint references in `research/SOURCE_REGISTER.md`.  
+**Visual Memory:** NEW — no stored IMG reference exists.  
+**Safeguards:** 16:9 landscape; flat matte paper collage; one dominant idea; purpose-led supporting elements; archival paper-stock variation; no fabricated evidence, source text, dates, amounts, seals, logos, signatures, or real-person likenesses. Red only as specified above; no red paper strips or blocks. No digital-looking annotation.
 
-**Editorial title (on-image):** THE HIDDEN LINE
-**Handwritten annotation:** NONE  
-**On-screen text / source treatment:** Use only the exact verified wording specified in the composition. Source labels are editorial captions, not simulated document text. Keep all essential text legible at 16:9 playback size.  
-**Asset family:** AS-001  
-**Classification / disclosure:** GENERATED ILLUSTRATION / ORIGINAL DATA GRAPHIC. Identify any reconstruction explicitly; do not pass generated artwork off as authentic evidence.  
-**Source / claim traceability:** Sequence 1 source basis: Plea Agreement, United States v. Crundwell, Nov. 14, 2012, pp. 2 and 5 (SRC-001/SRC-002 per episode source register). Claim IDs: CL-003, CL-001. Consult the exact claim-source rows in `evidence/EVIDENCE_LEDGER.md` before building the final graphic.  
-**Visual Memory:** NEW — original direction; no stored IMG reference exists.  
-**Frame safeguards:** 16:9 landscape; flat matte paper-collage; one dominant idea; purposeful negative space; restrained archive palette; no invented evidence, document fields, dates, names, amounts, signatures, seals, logos, or real-person likenesses. Red only as specified in the annotation system; any red mark must be hairline-thin and hand-drawn. No red paper strips or blocks.
+#### SB-003 — The person who controlled it was not an outside hacker.
 
-#### SB-002 — OUT OF VIEW
-
-**Exact narration:** “In Dixon, Illinois, that hidden account became the center of a fraud that lasted more than twenty years.”
-
-**Editorial purpose:** Hold the same ledger but shift to a tighter overhead crop. The visual must clarify this sentence's specific narrative function, not merely decorate it.
-
-**Composition / art direction:** Hold the same ledger but shift to a tighter overhead crop. The concealed row is now visible at the page edge while the main account register remains dominant; the contradiction is spatial, not a fake document reveal.
-
-**Editorial title (on-image):** NONE
-**Handwritten annotation:** Graphite margin note: “Not in the visible register.”  
-**On-screen text / source treatment:** Use only the exact verified wording specified in the composition. Source labels are editorial captions, not simulated document text. Keep all essential text legible at 16:9 playback size.  
-**Asset family:** AS-001  
-**Classification / disclosure:** GENERATED ILLUSTRATION / ORIGINAL DATA GRAPHIC. Identify any reconstruction explicitly; do not pass generated artwork off as authentic evidence.  
-**Source / claim traceability:** Sequence 1 source basis: Plea Agreement, United States v. Crundwell, Nov. 14, 2012, pp. 2 and 5 (SRC-001/SRC-002 per episode source register). Claim IDs: CL-003, CL-001. Consult the exact claim-source rows in `evidence/EVIDENCE_LEDGER.md` before building the final graphic.  
-**Visual Memory:** NEW — original direction; no stored IMG reference exists.  
-**Frame safeguards:** 16:9 landscape; flat matte paper-collage; one dominant idea; purposeful negative space; restrained archive palette; no invented evidence, document fields, dates, names, amounts, signatures, seals, logos, or real-person likenesses. Red only as specified in the annotation system; any red mark must be hairline-thin and hand-drawn. No red paper strips or blocks.
-
-#### SB-003 — DIXON / ILLINOIS
-
-**Exact narration:** “She was the city's own comptroller.”
-
-**Editorial purpose:** An independently drawn Illinois locator map sits behind a cutout of Dixon's modest municipal building. The visual must clarify this sentence's specific narrative function, not merely decorate it.
-
-**Composition / art direction:** An independently drawn Illinois locator map sits behind a cutout of Dixon's modest municipal building. A long narrow timeline recedes behind both, giving the local institution a twenty-year horizon.
-
-**Editorial title (on-image):** NONE
-**Handwritten annotation:** Tiny graphite location label: “Dixon, Illinois.” No red route line.  
-**On-screen text / source treatment:** Use only the exact verified wording specified in the composition. Source labels are editorial captions, not simulated document text. Keep all essential text legible at 16:9 playback size.  
-**Asset family:** AS-002  
-**Classification / disclosure:** GENERATED ILLUSTRATION / ORIGINAL DATA GRAPHIC. Identify any reconstruction explicitly; do not pass generated artwork off as authentic evidence.  
-**Source / claim traceability:** Sequence 1 source basis: Plea Agreement, United States v. Crundwell, Nov. 14, 2012, pp. 2 and 5 (SRC-001/SRC-002 per episode source register). Claim IDs: CL-003, CL-001. Consult the exact claim-source rows in `evidence/EVIDENCE_LEDGER.md` before building the final graphic.  
-**Visual Memory:** NEW — original direction; no stored IMG reference exists.  
-**Frame safeguards:** 16:9 landscape; flat matte paper-collage; one dominant idea; purposeful negative space; restrained archive palette; no invented evidence, document fields, dates, names, amounts, signatures, seals, logos, or real-person likenesses. Red only as specified in the annotation system; any red mark must be hairline-thin and hand-drawn. No red paper strips or blocks.
-
-#### SB-004 — NOT AN OUTSIDER
-
-**Exact narration:** “Her name was Rita Crundwell.”
-
-**Editorial purpose:** A municipal office doorway and comptroller's desk occupy the center. The visual must clarify this sentence's specific narrative function, not merely decorate it.
-
-**Composition / art direction:** A municipal office doorway and comptroller's desk occupy the center. A generic outside-intruder silhouette is reduced to a small discarded cutout beyond the doorway, visually de-emphasized; the interior office is the real subject. Avoid hacker iconography.
-
-**Editorial title (on-image):** NOT AN OUTSIDER
-**Handwritten annotation:** NONE  
-**On-screen text / source treatment:** Use only the exact verified wording specified in the composition. Source labels are editorial captions, not simulated document text. Keep all essential text legible at 16:9 playback size.  
+**Exact narration:** “The person who controlled it was not an outside hacker.”  
+**Visual idea and composition:** Compose the municipal office interior as the main scene. A tiny anonymous outsider silhouette remains outside the doorway and visually recedes; the central desk is clearly inside the institution.  
+**On-image editorial title:** NOT AN OUTSIDER  
+**Handwritten annotation:** NONE — no annotation improves this frame.  
 **Asset family:** AS-010  
-**Classification / disclosure:** GENERATED ILLUSTRATION / ORIGINAL DATA GRAPHIC. Identify any reconstruction explicitly; do not pass generated artwork off as authentic evidence.  
-**Source / claim traceability:** Sequence 1 source basis: Plea Agreement, United States v. Crundwell, Nov. 14, 2012, pp. 2 and 5 (SRC-001/SRC-002 per episode source register). Claim IDs: CL-003, CL-001. Consult the exact claim-source rows in `evidence/EVIDENCE_LEDGER.md` before building the final graphic.  
-**Visual Memory:** NEW — original direction; no stored IMG reference exists.  
-**Frame safeguards:** 16:9 landscape; flat matte paper-collage; one dominant idea; purposeful negative space; restrained archive palette; no invented evidence, document fields, dates, names, amounts, signatures, seals, logos, or real-person likenesses. Red only as specified in the annotation system; any red mark must be hairline-thin and hand-drawn. No red paper strips or blocks.
+**Classification / disclosure:** GENERATED ILLUSTRATION / ORIGINAL DATA GRAPHIC; source records appear only as verified, separately supplied source plates. Source labels are editorial captions, not simulated document text.  
+**Source / claim traceability:** Plea Agreement, United States v. Crundwell, Nov. 14, 2012, pp. 2 and 5. Claim IDs: CL-003, CL-001. Check exact claim-source rows in `evidence/EVIDENCE_LEDGER.md` and pinpoint references in `research/SOURCE_REGISTER.md`.  
+**Visual Memory:** NEW — no stored IMG reference exists.  
+**Safeguards:** 16:9 landscape; flat matte paper collage; one dominant idea; purpose-led supporting elements; archival paper-stock variation; no fabricated evidence, source text, dates, amounts, seals, logos, signatures, or real-person likenesses. Red only as specified above; no red paper strips or blocks. No digital-looking annotation.
 
-#### SB-005 — THE OFFICE WITH ACCESS
+#### SB-004 — She was the city's own comptroller.
 
-**Exact narration:** “The plea agreement says it was a secret account, solely controlled by Crundwell, and that she was the only person authorized to withdraw money from it.”
-
-**Editorial purpose:** A carefully designed adult female office-worker cutout, shown from behind/three-quarter profile with face unidentifiable, sits at a substantial comptroller desk. The visual must clarify this sentence's specific narrative function, not merely decorate it.
-
-**Composition / art direction:** A carefully designed adult female office-worker cutout, shown from behind/three-quarter profile with face unidentifiable, sits at a substantial comptroller desk. A paper nameplate identifies the office, not a real portrait.
-
-**Editorial title (on-image):** NONE
-**Handwritten annotation:** Fine graphite label: “City comptroller.”  
-**On-screen text / source treatment:** Use only the exact verified wording specified in the composition. Source labels are editorial captions, not simulated document text. Keep all essential text legible at 16:9 playback size.  
+**Exact narration:** “She was the city's own comptroller.”  
+**Visual idea and composition:** An adult generic office-worker cutout, viewed from behind, sits at a substantial comptroller desk. The desk nameplate and official folders establish institutional access; no portrait likeness.  
+**On-image editorial title:** NONE  
+**Handwritten annotation:** NONE — no annotation improves this frame.  
 **Asset family:** AS-010  
-**Classification / disclosure:** GENERATED ILLUSTRATION / ORIGINAL DATA GRAPHIC. Identify any reconstruction explicitly; do not pass generated artwork off as authentic evidence.  
-**Source / claim traceability:** Sequence 1 source basis: Plea Agreement, United States v. Crundwell, Nov. 14, 2012, pp. 2 and 5 (SRC-001/SRC-002 per episode source register). Claim IDs: CL-003, CL-001. Consult the exact claim-source rows in `evidence/EVIDENCE_LEDGER.md` before building the final graphic.  
-**Visual Memory:** NEW — original direction; no stored IMG reference exists.  
-**Frame safeguards:** 16:9 landscape; flat matte paper-collage; one dominant idea; purposeful negative space; restrained archive palette; no invented evidence, document fields, dates, names, amounts, signatures, seals, logos, or real-person likenesses. Red only as specified in the annotation system; any red mark must be hairline-thin and hand-drawn. No red paper strips or blocks.
+**Classification / disclosure:** GENERATED ILLUSTRATION / ORIGINAL DATA GRAPHIC; source records appear only as verified, separately supplied source plates. Source labels are editorial captions, not simulated document text.  
+**Source / claim traceability:** Plea Agreement, United States v. Crundwell, Nov. 14, 2012, pp. 2 and 5. Claim IDs: CL-003, CL-001. Check exact claim-source rows in `evidence/EVIDENCE_LEDGER.md` and pinpoint references in `research/SOURCE_REGISTER.md`.  
+**Visual Memory:** NEW — no stored IMG reference exists.  
+**Safeguards:** 16:9 landscape; flat matte paper collage; one dominant idea; purpose-led supporting elements; archival paper-stock variation; no fabricated evidence, source text, dates, amounts, seals, logos, signatures, or real-person likenesses. Red only as specified above; no red paper strips or blocks. No digital-looking annotation.
 
-#### SB-006 — RITA CRUNDWELL
+#### SB-005 — Her name was Rita Crundwell.
 
-**Exact narration:** “The question is not simply how much money disappeared.”
-
-**Editorial purpose:** A quiet name-reveal: “RITA CRUNDWELL” on a large cream typewriter strip, with a small neutral female figure cutout behind the strip. The visual must clarify this sentence's specific narrative function, not merely decorate it.
-
-**Composition / art direction:** A quiet name-reveal: “RITA CRUNDWELL” on a large cream typewriter strip, with a small neutral female figure cutout behind the strip. No likeness, portrait, or villain styling.
-
-**Editorial title (on-image):** NONE
-**Handwritten annotation:** NONE  
-**On-screen text / source treatment:** Use only the exact verified wording specified in the composition. Source labels are editorial captions, not simulated document text. Keep all essential text legible at 16:9 playback size.  
+**Exact narration:** “Her name was Rita Crundwell.”  
+**Visual idea and composition:** Quiet identity reveal: the name RITA CRUNDWELL on a large cream typewriter strip, with a small non-identifiable female figure as secondary scale. No villain pose or portrait.  
+**On-image editorial title:** NONE  
+**Handwritten annotation:** NONE — no annotation improves this frame.  
 **Asset family:** AS-010  
-**Classification / disclosure:** GENERATED ILLUSTRATION / ORIGINAL DATA GRAPHIC. Identify any reconstruction explicitly; do not pass generated artwork off as authentic evidence.  
-**Source / claim traceability:** Sequence 1 source basis: Plea Agreement, United States v. Crundwell, Nov. 14, 2012, pp. 2 and 5 (SRC-001/SRC-002 per episode source register). Claim IDs: CL-003, CL-001. Consult the exact claim-source rows in `evidence/EVIDENCE_LEDGER.md` before building the final graphic.  
-**Visual Memory:** NEW — original direction; no stored IMG reference exists.  
-**Frame safeguards:** 16:9 landscape; flat matte paper-collage; one dominant idea; purposeful negative space; restrained archive palette; no invented evidence, document fields, dates, names, amounts, signatures, seals, logos, or real-person likenesses. Red only as specified in the annotation system; any red mark must be hairline-thin and hand-drawn. No red paper strips or blocks.
+**Classification / disclosure:** GENERATED ILLUSTRATION / ORIGINAL DATA GRAPHIC; source records appear only as verified, separately supplied source plates. Source labels are editorial captions, not simulated document text.  
+**Source / claim traceability:** Plea Agreement, United States v. Crundwell, Nov. 14, 2012, pp. 2 and 5. Claim IDs: CL-003, CL-001. Check exact claim-source rows in `evidence/EVIDENCE_LEDGER.md` and pinpoint references in `research/SOURCE_REGISTER.md`.  
+**Visual Memory:** NEW — no stored IMG reference exists.  
+**Safeguards:** 16:9 landscape; flat matte paper collage; one dominant idea; purpose-led supporting elements; archival paper-stock variation; no fabricated evidence, source text, dates, amounts, seals, logos, signatures, or real-person likenesses. Red only as specified above; no red paper strips or blocks. No digital-looking annotation.
 
-#### SB-007 — DECEMBER 18, 1990
+#### SB-006 — In her guilty plea, Crundwell admitted that she opened an undisclosed ac
 
-**Exact narration:** “while the account receiving it remained outside the city's view.”
-
-**Editorial purpose:** A dated plea-agreement reference card sits beside an original city-account schematic. The visual must clarify this sentence's specific narrative function, not merely decorate it.
-
-**Composition / art direction:** A dated plea-agreement reference card sits beside an original city-account schematic. The date is the dominant typographic element; a new account tab is inserted into the city-name column.
-
-**Editorial title (on-image):** NONE
-**Handwritten annotation:** Fine red hand-drawn circle around the date only; thin graphite pointer to the new account tab. Editorial overlay, not source handwriting.  
-**On-screen text / source treatment:** Use only the exact verified wording specified in the composition. Source labels are editorial captions, not simulated document text. Keep all essential text legible at 16:9 playback size.  
+**Exact narration:** “In her guilty plea, Crundwell admitted that she opened an undisclosed account in the city's name on December 18, 1990.”  
+**Visual idea and composition:** A plea-agreement source plate anchors the lower left; a dated account-opening card marked DECEMBER 18, 1990 is inserted into an original city-account schematic. Do not reproduce a fake bank form.  
+**On-image editorial title:** NONE  
+**Handwritten annotation:** Fine red hand-drawn circle around the date or account/control detail; add one hairline graphite pointer only if needed. Editorial overlay.  
 **Asset family:** AS-010  
-**Classification / disclosure:** MIXED — original schematic plus legal-source reference plate. Identify any reconstruction explicitly; do not pass generated artwork off as authentic evidence.  
-**Source / claim traceability:** Sequence 1 source basis: Plea Agreement, United States v. Crundwell, Nov. 14, 2012, pp. 2 and 5 (SRC-001/SRC-002 per episode source register). Claim IDs: CL-003, CL-001. Consult the exact claim-source rows in `evidence/EVIDENCE_LEDGER.md` before building the final graphic.  
-**Visual Memory:** NEW — original direction; no stored IMG reference exists.  
-**Frame safeguards:** 16:9 landscape; flat matte paper-collage; one dominant idea; purposeful negative space; restrained archive palette; no invented evidence, document fields, dates, names, amounts, signatures, seals, logos, or real-person likenesses. Red only as specified in the annotation system; any red mark must be hairline-thin and hand-drawn. No red paper strips or blocks.
+**Classification / disclosure:** GENERATED ILLUSTRATION / ORIGINAL DATA GRAPHIC; source records appear only as verified, separately supplied source plates. Source labels are editorial captions, not simulated document text.  
+**Source / claim traceability:** Plea Agreement, United States v. Crundwell, Nov. 14, 2012, pp. 2 and 5. Claim IDs: CL-003, CL-001. Check exact claim-source rows in `evidence/EVIDENCE_LEDGER.md` and pinpoint references in `research/SOURCE_REGISTER.md`.  
+**Visual Memory:** NEW — no stored IMG reference exists.  
+**Safeguards:** 16:9 landscape; flat matte paper collage; one dominant idea; purpose-led supporting elements; archival paper-stock variation; no fabricated evidence, source text, dates, amounts, seals, logos, signatures, or real-person likenesses. Red only as specified above; no red paper strips or blocks. No digital-looking annotation.
+
+#### SB-007 — The account was known as RSCDA.
+
+**Exact narration:** “The account was known as RSCDA.”  
+**Visual idea and composition:** A narrow manila tab marked RSCDA is pulled forward from a row of municipal account tabs. It is the only high-contrast object; the acronym is editorial text, not a bank artifact.  
+**On-image editorial title:** NONE  
+**Handwritten annotation:** NONE — no annotation improves this frame.  
+**Asset family:** AS-010  
+**Classification / disclosure:** GENERATED ILLUSTRATION / ORIGINAL DATA GRAPHIC; source records appear only as verified, separately supplied source plates. Source labels are editorial captions, not simulated document text.  
+**Source / claim traceability:** Plea Agreement, United States v. Crundwell, Nov. 14, 2012, pp. 2 and 5. Claim IDs: CL-003, CL-001. Check exact claim-source rows in `evidence/EVIDENCE_LEDGER.md` and pinpoint references in `research/SOURCE_REGISTER.md`.  
+**Visual Memory:** NEW — no stored IMG reference exists.  
+**Safeguards:** 16:9 landscape; flat matte paper collage; one dominant idea; purpose-led supporting elements; archival paper-stock variation; no fabricated evidence, source text, dates, amounts, seals, logos, signatures, or real-person likenesses. Red only as specified above; no red paper strips or blocks. No digital-looking annotation.
+
+#### SB-008 — The plea agreement says it was a secret account, solely controlled by Cr
+
+**Exact narration:** “The plea agreement says it was a secret account, solely controlled by Crundwell, and that she was the only person authorized to withdraw money from it.”  
+**Visual idea and composition:** One account card is enclosed by a single access boundary; one withdrawal path leads to a single authorization point. Surrounding access paths remain absent rather than crossed out.  
+**On-image editorial title:** SOLE CONTROL  
+**Handwritten annotation:** Fine red hand-drawn circle around the date or account/control detail; add one hairline graphite pointer only if needed. Editorial overlay.  
+**Asset family:** AS-010  
+**Classification / disclosure:** GENERATED ILLUSTRATION / ORIGINAL DATA GRAPHIC; source records appear only as verified, separately supplied source plates. Source labels are editorial captions, not simulated document text.  
+**Source / claim traceability:** Plea Agreement, United States v. Crundwell, Nov. 14, 2012, pp. 2 and 5. Claim IDs: CL-003, CL-001. Check exact claim-source rows in `evidence/EVIDENCE_LEDGER.md` and pinpoint references in `research/SOURCE_REGISTER.md`.  
+**Visual Memory:** NEW — no stored IMG reference exists.  
+**Safeguards:** 16:9 landscape; flat matte paper collage; one dominant idea; purpose-led supporting elements; archival paper-stock variation; no fabricated evidence, source text, dates, amounts, seals, logos, signatures, or real-person likenesses. Red only as specified above; no red paper strips or blocks. No digital-looking annotation.
+
+#### SB-009 — The question is not simply how much money disappeared.
+
+**Exact narration:** “The question is not simply how much money disappeared.”  
+**Visual idea and composition:** An empty balance column fills the frame, while a large amount-shaped blank remains unfilled. The image poses a mechanism question; avoid cash piles and spectacle.  
+**On-image editorial title:** NONE  
+**Handwritten annotation:** Fine red hand-drawn circle around the date or account/control detail; add one hairline graphite pointer only if needed. Editorial overlay.  
+**Asset family:** AS-001 / AS-003  
+**Classification / disclosure:** GENERATED ILLUSTRATION / ORIGINAL DATA GRAPHIC; source records appear only as verified, separately supplied source plates. Source labels are editorial captions, not simulated document text.  
+**Source / claim traceability:** Plea Agreement, United States v. Crundwell, Nov. 14, 2012, pp. 2 and 5. Claim IDs: CL-003, CL-001. Check exact claim-source rows in `evidence/EVIDENCE_LEDGER.md` and pinpoint references in `research/SOURCE_REGISTER.md`.  
+**Visual Memory:** NEW — no stored IMG reference exists.  
+**Safeguards:** 16:9 landscape; flat matte paper collage; one dominant idea; purpose-led supporting elements; archival paper-stock variation; no fabricated evidence, source text, dates, amounts, seals, logos, signatures, or real-person likenesses. Red only as specified above; no red paper strips or blocks. No digital-looking annotation.
+
+#### SB-010 — The question is how public money could move through a system of official
+
+**Exact narration:** “The question is how public money could move through a system of official-looking accounts and paperwork… while the account receiving it remained outside the city's view.”  
+**Visual idea and composition:** Three oversized paper cards—legitimate city accounts, Capital Development Fund, and invoice paperwork—form an orderly route across a pale ledger grid. A broad ledger leaf partly screens the receiving-account tab, which remains outside the city's visible register.  
+**On-image editorial title:** THE ROUTE  
+**Handwritten annotation:** NONE — no annotation improves this frame.  
+**Asset family:** AS-001 / AS-003  
+**Classification / disclosure:** GENERATED ILLUSTRATION / ORIGINAL DATA GRAPHIC; source records appear only as verified, separately supplied source plates. Source labels are editorial captions, not simulated document text.  
+**Source / claim traceability:** Plea Agreement, United States v. Crundwell, Nov. 14, 2012, pp. 2 and 5. Claim IDs: CL-003, CL-001. Check exact claim-source rows in `evidence/EVIDENCE_LEDGER.md` and pinpoint references in `research/SOURCE_REGISTER.md`.  
+**Visual Memory:** NEW — no stored IMG reference exists.  
+**Safeguards:** 16:9 landscape; flat matte paper collage; one dominant idea; purpose-led supporting elements; archival paper-stock variation; no fabricated evidence, source text, dates, amounts, seals, logos, signatures, or real-person likenesses. Red only as specified above; no red paper strips or blocks. No digital-looking annotation.
 
 ### Sequence 2 — How the money moved
 
-#### SB-008 — NO OUTSIDE SOURCE
+#### SB-011 — The account did not receive money from some mysterious outside source.
 
-**Exact narration:** “The account did not receive money from some mysterious outside source.”
-
-**Editorial purpose:** The frame begins inside a municipal ledger: the first visible paper layer is a city fund card, not an outside figure or anonymous cash source. The visual must clarify this sentence's specific narrative function, not merely decorate it.
-
-**Composition / art direction:** The frame begins inside a municipal ledger: the first visible paper layer is a city fund card, not an outside figure or anonymous cash source. A blank outer margin keeps the origin firmly institutional.
-
-**Editorial title (on-image):** NONE
-**Handwritten annotation:** NONE  
-**On-screen text / source treatment:** Use only the exact verified wording specified in the composition. Source labels are editorial captions, not simulated document text. Keep all essential text legible at 16:9 playback size.  
+**Exact narration:** “The account did not receive money from some mysterious outside source.”  
+**Visual idea and composition:** Start inside a municipal ledger, with the first paper layer clearly a city fund card. No outside figure, cash source, or mysterious external hand enters the composition.  
+**On-image editorial title:** NONE  
+**Handwritten annotation:** NONE — no annotation improves this frame.  
 **Asset family:** AS-003  
-**Classification / disclosure:** GENERATED ILLUSTRATION / ORIGINAL DATA GRAPHIC. Identify any reconstruction explicitly; do not pass generated artwork off as authentic evidence.  
-**Source / claim traceability:** Sequence 2 source basis: Plea Agreement, Nov. 14, 2012, pp. 3–7 (SRC-002). Claim IDs: CL-004, CL-005, CL-007, CL-008, CL-009. Consult the exact claim-source rows in `evidence/EVIDENCE_LEDGER.md` before building the final graphic.  
-**Visual Memory:** NEW — original direction; no stored IMG reference exists.  
-**Frame safeguards:** 16:9 landscape; flat matte paper-collage; one dominant idea; purposeful negative space; restrained archive palette; no invented evidence, document fields, dates, names, amounts, signatures, seals, logos, or real-person likenesses. Red only as specified in the annotation system; any red mark must be hairline-thin and hand-drawn. No red paper strips or blocks.
+**Classification / disclosure:** GENERATED ILLUSTRATION / ORIGINAL DATA GRAPHIC; source records appear only as verified, separately supplied source plates. Source labels are editorial captions, not simulated document text.  
+**Source / claim traceability:** Plea Agreement, Nov. 14, 2012, pp. 3–7. Claim IDs: CL-004, CL-005, CL-007, CL-008, CL-009. Check exact claim-source rows in `evidence/EVIDENCE_LEDGER.md` and pinpoint references in `research/SOURCE_REGISTER.md`.  
+**Visual Memory:** NEW — no stored IMG reference exists.  
+**Safeguards:** 16:9 landscape; flat matte paper collage; one dominant idea; purpose-led supporting elements; archival paper-stock variation; no fabricated evidence, source text, dates, amounts, seals, logos, signatures, or real-person likenesses. Red only as specified above; no red paper strips or blocks. No digital-looking annotation.
 
-#### SB-009 — THE DOCUMENTED ROUTE
+#### SB-012 — The plea agreement describes a route through legitimate city accounts.
 
-**Exact narration:** “The plea agreement describes a route through legitimate city accounts.”
-
-**Editorial purpose:** A clean overhead route map made from three paper cards and one thin graphite line. The visual must clarify this sentence's specific narrative function, not merely decorate it.
-
-**Composition / art direction:** A clean overhead route map made from three paper cards and one thin graphite line. The plea-agreement source strip anchors the lower edge; the route is an original diagram, not a reproduced bank record.
-
-**Editorial title (on-image):** SOLE CONTROL
-**Handwritten annotation:** Graphite note: “Route described in plea agreement.”  
-**On-screen text / source treatment:** Use only the exact verified wording specified in the composition. Source labels are editorial captions, not simulated document text. Keep all essential text legible at 16:9 playback size.  
+**Exact narration:** “The plea agreement describes a route through legitimate city accounts.”  
+**Visual idea and composition:** A plea-agreement source strip lies beside a clean three-stage route diagram, with generous negative space around the route so it reads as a documented explanation.  
+**On-image editorial title:** NONE  
+**Handwritten annotation:** NONE — no annotation improves this frame.  
 **Asset family:** AS-003  
-**Classification / disclosure:** GENERATED ILLUSTRATION / ORIGINAL DATA GRAPHIC. Identify any reconstruction explicitly; do not pass generated artwork off as authentic evidence.  
-**Source / claim traceability:** Sequence 2 source basis: Plea Agreement, Nov. 14, 2012, pp. 3–7 (SRC-002). Claim IDs: CL-004, CL-005, CL-007, CL-008, CL-009. Consult the exact claim-source rows in `evidence/EVIDENCE_LEDGER.md` before building the final graphic.  
-**Visual Memory:** NEW — original direction; no stored IMG reference exists.  
-**Frame safeguards:** 16:9 landscape; flat matte paper-collage; one dominant idea; purposeful negative space; restrained archive palette; no invented evidence, document fields, dates, names, amounts, signatures, seals, logos, or real-person likenesses. Red only as specified in the annotation system; any red mark must be hairline-thin and hand-drawn. No red paper strips or blocks.
+**Classification / disclosure:** GENERATED ILLUSTRATION / ORIGINAL DATA GRAPHIC; source records appear only as verified, separately supplied source plates. Source labels are editorial captions, not simulated document text.  
+**Source / claim traceability:** Plea Agreement, Nov. 14, 2012, pp. 3–7. Claim IDs: CL-004, CL-005, CL-007, CL-008, CL-009. Check exact claim-source rows in `evidence/EVIDENCE_LEDGER.md` and pinpoint references in `research/SOURCE_REGISTER.md`.  
+**Visual Memory:** NEW — no stored IMG reference exists.  
+**Safeguards:** 16:9 landscape; flat matte paper collage; one dominant idea; purpose-led supporting elements; archival paper-stock variation; no fabricated evidence, source text, dates, amounts, seals, logos, signatures, or real-person likenesses. Red only as specified above; no red paper strips or blocks. No digital-looking annotation.
 
-#### SB-010 — LEGITIMATE CITY ACCOUNTS
+#### SB-013 — Money moved from the city's legitimate accounts through the Capital Deve
 
-**Exact narration:** “From there, checks could be deposited into the undisclosed RSCDA account.”
-
-**Editorial purpose:** Two municipal fund cards sit at left, aligned like ordinary entries in a city ledger. The visual must clarify this sentence's specific narrative function, not merely decorate it.
-
-**Composition / art direction:** Two municipal fund cards sit at left, aligned like ordinary entries in a city ledger. Their paper edges feed into a larger central Capital Development Fund card.
-
-**Editorial title (on-image):** NONE
-**Handwritten annotation:** NONE  
-**On-screen text / source treatment:** Use only the exact verified wording specified in the composition. Source labels are editorial captions, not simulated document text. Keep all essential text legible at 16:9 playback size.  
+**Exact narration:** “Money moved from the city's legitimate accounts through the Capital Development Fund.”  
+**Visual idea and composition:** Two ordinary municipal fund cards sit on the left and feed into a larger Capital Development Fund card at center. Their sizes and positions establish the first stage.  
+**On-image editorial title:** NONE  
+**Handwritten annotation:** NONE — no annotation improves this frame.  
 **Asset family:** AS-003  
-**Classification / disclosure:** GENERATED ILLUSTRATION / ORIGINAL DATA GRAPHIC. Identify any reconstruction explicitly; do not pass generated artwork off as authentic evidence.  
-**Source / claim traceability:** Sequence 2 source basis: Plea Agreement, Nov. 14, 2012, pp. 3–7 (SRC-002). Claim IDs: CL-004, CL-005, CL-007, CL-008, CL-009. Consult the exact claim-source rows in `evidence/EVIDENCE_LEDGER.md` before building the final graphic.  
-**Visual Memory:** NEW — original direction; no stored IMG reference exists.  
-**Frame safeguards:** 16:9 landscape; flat matte paper-collage; one dominant idea; purposeful negative space; restrained archive palette; no invented evidence, document fields, dates, names, amounts, signatures, seals, logos, or real-person likenesses. Red only as specified in the annotation system; any red mark must be hairline-thin and hand-drawn. No red paper strips or blocks.
+**Classification / disclosure:** GENERATED ILLUSTRATION / ORIGINAL DATA GRAPHIC; source records appear only as verified, separately supplied source plates. Source labels are editorial captions, not simulated document text.  
+**Source / claim traceability:** Plea Agreement, Nov. 14, 2012, pp. 3–7. Claim IDs: CL-004, CL-005, CL-007, CL-008, CL-009. Check exact claim-source rows in `evidence/EVIDENCE_LEDGER.md` and pinpoint references in `research/SOURCE_REGISTER.md`.  
+**Visual Memory:** NEW — no stored IMG reference exists.  
+**Safeguards:** 16:9 landscape; flat matte paper collage; one dominant idea; purpose-led supporting elements; archival paper-stock variation; no fabricated evidence, source text, dates, amounts, seals, logos, signatures, or real-person likenesses. Red only as specified above; no red paper strips or blocks. No digital-looking annotation.
 
-#### SB-011 — CHECKS INTO RSCDA
+#### SB-014 — From there, checks could be deposited into the undisclosed RSCDA account
 
-**Exact narration:** “The plea agreement says they purported to come from the State of Illinois and were used to make money taken from the Capital Development Fund appear to be going toward a legitimate public purpose.”
-
-**Editorial purpose:** The central fund card is now linked to a separated RSCDA card at far right. The visual must clarify this sentence's specific narrative function, not merely decorate it.
-
-**Composition / art direction:** The central fund card is now linked to a separated RSCDA card at far right. A single check-shaped paper silhouette bridges the gap; it has no invented check number, signature, or bank logo.
-
-**Editorial title (on-image):** THE ROUTE
-**Handwritten annotation:** Very thin red connecting line between fund and RSCDA; red circle around the RSCDA destination label.  
-**On-screen text / source treatment:** Use only the exact verified wording specified in the composition. Source labels are editorial captions, not simulated document text. Keep all essential text legible at 16:9 playback size.  
+**Exact narration:** “From there, checks could be deposited into the undisclosed RSCDA account.”  
+**Visual idea and composition:** The Capital Development Fund card now connects to a separated RSCDA card at far right. A check-shaped paper silhouette bridges the gap without fabricated check details.  
+**On-image editorial title:** PAPER COVER  
+**Handwritten annotation:** Use one precise red circle on the exact verified account/amount and, only where necessary, one extremely thin red hand-drawn connector. No thick arrow or red paper.  
 **Asset family:** AS-003  
-**Classification / disclosure:** GENERATED ILLUSTRATION / ORIGINAL DATA GRAPHIC. Identify any reconstruction explicitly; do not pass generated artwork off as authentic evidence.  
-**Source / claim traceability:** Sequence 2 source basis: Plea Agreement, Nov. 14, 2012, pp. 3–7 (SRC-002). Claim IDs: CL-004, CL-005, CL-007, CL-008, CL-009. Consult the exact claim-source rows in `evidence/EVIDENCE_LEDGER.md` before building the final graphic.  
-**Visual Memory:** NEW — original direction; no stored IMG reference exists.  
-**Frame safeguards:** 16:9 landscape; flat matte paper-collage; one dominant idea; purposeful negative space; restrained archive palette; no invented evidence, document fields, dates, names, amounts, signatures, seals, logos, or real-person likenesses. Red only as specified in the annotation system; any red mark must be hairline-thin and hand-drawn. No red paper strips or blocks.
+**Classification / disclosure:** GENERATED ILLUSTRATION / ORIGINAL DATA GRAPHIC; source records appear only as verified, separately supplied source plates. Source labels are editorial captions, not simulated document text.  
+**Source / claim traceability:** Plea Agreement, Nov. 14, 2012, pp. 3–7. Claim IDs: CL-004, CL-005, CL-007, CL-008, CL-009. Check exact claim-source rows in `evidence/EVIDENCE_LEDGER.md` and pinpoint references in `research/SOURCE_REGISTER.md`.  
+**Visual Memory:** NEW — no stored IMG reference exists.  
+**Safeguards:** 16:9 landscape; flat matte paper collage; one dominant idea; purpose-led supporting elements; archival paper-stock variation; no fabricated evidence, source text, dates, amounts, seals, logos, signatures, or real-person likenesses. Red only as specified above; no red paper strips or blocks. No digital-looking annotation.
 
-#### SB-012 — INVOICES AS COVER
+#### SB-015 — To make those transfers look legitimate, Crundwell admitted creating fic
 
-**Exact narration:** “The paperwork mattered.”
+**Exact narration:** “To make those transfers look legitimate, Crundwell admitted creating fictitious invoices.”  
+**Visual idea and composition:** Invoice-shaped reconstruction sheets overlap the transfer route, showing paperwork as the mechanism's supporting layer. The sheets are visibly illustrative, not authentic.  
+**On-image editorial title:** NONE  
+**Handwritten annotation:** NONE — no annotation improves this frame.  
+**Asset family:** AS-004 / AS-003  
+**Classification / disclosure:** GENERATED ILLUSTRATION / ORIGINAL DATA GRAPHIC; source records appear only as verified, separately supplied source plates. Source labels are editorial captions, not simulated document text.  
+**Source / claim traceability:** Plea Agreement, Nov. 14, 2012, pp. 3–7. Claim IDs: CL-004, CL-005, CL-007, CL-008, CL-009. Check exact claim-source rows in `evidence/EVIDENCE_LEDGER.md` and pinpoint references in `research/SOURCE_REGISTER.md`.  
+**Visual Memory:** NEW — no stored IMG reference exists.  
+**Safeguards:** 16:9 landscape; flat matte paper collage; one dominant idea; purpose-led supporting elements; archival paper-stock variation; no fabricated evidence, source text, dates, amounts, seals, logos, signatures, or real-person likenesses. Red only as specified above; no red paper strips or blocks. No digital-looking annotation.
 
-**Editorial purpose:** A stack of invoice-shaped reconstruction sheets sits in front of the transfer route, partially covering it. The visual must clarify this sentence's specific narrative function, not merely decorate it.
+#### SB-016 — The plea agreement says they purported to come from the State of Illinoi
 
-**Composition / art direction:** A stack of invoice-shaped reconstruction sheets sits in front of the transfer route, partially covering it. Their repeated alignment creates the idea of paperwork used to support transfers.
+**Exact narration:** “The plea agreement says they purported to come from the State of Illinois and were used to make money taken from the Capital Development Fund appear to be going toward a legitimate public purpose.”  
+**Visual idea and composition:** A reconstructed invoice is angled toward a neutral State of Illinois text label; no seal, crest, official typography, vendor name, or false government branding.  
+**On-image editorial title:** NONE  
+**Handwritten annotation:** NONE — no annotation improves this frame.  
+**Asset family:** AS-004 / AS-003  
+**Classification / disclosure:** RECONSTRUCTION / GENERATED ILLUSTRATION — invoice must carry ILLUSTRATIVE RECONSTRUCTION. Source labels are editorial captions, not simulated document text.  
+**Source / claim traceability:** Plea Agreement, Nov. 14, 2012, pp. 3–7. Claim IDs: CL-004, CL-005, CL-007, CL-008, CL-009. Check exact claim-source rows in `evidence/EVIDENCE_LEDGER.md` and pinpoint references in `research/SOURCE_REGISTER.md`.  
+**Visual Memory:** NEW — no stored IMG reference exists.  
+**Safeguards:** 16:9 landscape; flat matte paper collage; one dominant idea; purpose-led supporting elements; archival paper-stock variation; no fabricated evidence, source text, dates, amounts, seals, logos, signatures, or real-person likenesses. Red only as specified above; no red paper strips or blocks. No digital-looking annotation.
 
-**Editorial title (on-image):** NONE
-**Handwritten annotation:** Editorial title: “PAPER COVER.” Small disclosure strip: “ILLUSTRATIVE RECONSTRUCTION.”  
-**On-screen text / source treatment:** Use only the exact verified wording specified in the composition. Source labels are editorial captions, not simulated document text. Keep all essential text legible at 16:9 playback size.  
-**Asset family:** AS-004  
-**Classification / disclosure:** MIXED — original diagram plus clearly disclosed invoice reconstruction where applicable. Identify any reconstruction explicitly; do not pass generated artwork off as authentic evidence.  
-**Source / claim traceability:** Sequence 2 source basis: Plea Agreement, Nov. 14, 2012, pp. 3–7 (SRC-002). Claim IDs: CL-004, CL-005, CL-007, CL-008, CL-009. Consult the exact claim-source rows in `evidence/EVIDENCE_LEDGER.md` before building the final graphic.  
-**Visual Memory:** NEW — original direction; no stored IMG reference exists.  
-**Frame safeguards:** 16:9 landscape; flat matte paper-collage; one dominant idea; purposeful negative space; restrained archive palette; no invented evidence, document fields, dates, names, amounts, signatures, seals, logos, or real-person likenesses. Red only as specified in the annotation system; any red mark must be hairline-thin and hand-drawn. No red paper strips or blocks.
+#### SB-017 — The paperwork mattered.
 
-#### SB-013 — A STATE-CLAIMED ORIGIN
+**Exact narration:** “The paperwork mattered.”  
+**Visual idea and composition:** Close crop on an invoice edge laid over a ledger transfer line. The overlap itself is the message: paperwork accompanied the movement.  
+**On-image editorial title:** NONE  
+**Handwritten annotation:** NONE — no annotation improves this frame.  
+**Asset family:** AS-004 / AS-003  
+**Classification / disclosure:** GENERATED ILLUSTRATION / ORIGINAL DATA GRAPHIC; source records appear only as verified, separately supplied source plates. Source labels are editorial captions, not simulated document text.  
+**Source / claim traceability:** Plea Agreement, Nov. 14, 2012, pp. 3–7. Claim IDs: CL-004, CL-005, CL-007, CL-008, CL-009. Check exact claim-source rows in `evidence/EVIDENCE_LEDGER.md` and pinpoint references in `research/SOURCE_REGISTER.md`.  
+**Visual Memory:** NEW — no stored IMG reference exists.  
+**Safeguards:** 16:9 landscape; flat matte paper collage; one dominant idea; purpose-led supporting elements; archival paper-stock variation; no fabricated evidence, source text, dates, amounts, seals, logos, signatures, or real-person likenesses. Red only as specified above; no red paper strips or blocks. No digital-looking annotation.
 
-**Exact narration:** “A transfer supported by an invoice that looked official could appear to have an explanation.”
+#### SB-018 — A transfer on its own might raise a question.
 
-**Editorial purpose:** One reconstructed invoice is shown as a paper plate with a generic heading area reading “State of Illinois” only as an attributed claim, never with a seal or official design. The visual must clarify this sentence's specific narrative function, not merely decorate it.
+**Exact narration:** “A transfer on its own might raise a question.”  
+**Visual idea and composition:** A single plain transfer card sits alone in a wide cream field, with its memo area blank and a quiet question-space beside it.  
+**On-image editorial title:** NONE  
+**Handwritten annotation:** NONE — no annotation improves this frame.  
+**Asset family:** AS-004 / AS-003  
+**Classification / disclosure:** GENERATED ILLUSTRATION / ORIGINAL DATA GRAPHIC; source records appear only as verified, separately supplied source plates. Source labels are editorial captions, not simulated document text.  
+**Source / claim traceability:** Plea Agreement, Nov. 14, 2012, pp. 3–7. Claim IDs: CL-004, CL-005, CL-007, CL-008, CL-009. Check exact claim-source rows in `evidence/EVIDENCE_LEDGER.md` and pinpoint references in `research/SOURCE_REGISTER.md`.  
+**Visual Memory:** NEW — no stored IMG reference exists.  
+**Safeguards:** 16:9 landscape; flat matte paper collage; one dominant idea; purpose-led supporting elements; archival paper-stock variation; no fabricated evidence, source text, dates, amounts, seals, logos, signatures, or real-person likenesses. Red only as specified above; no red paper strips or blocks. No digital-looking annotation.
 
-**Composition / art direction:** One reconstructed invoice is shown as a paper plate with a generic heading area reading “State of Illinois” only as an attributed claim, never with a seal or official design. Behind it, the Capital Development Fund card remains visible.
+#### SB-019 — A transfer supported by an invoice that looked official could appear to 
 
-**Editorial title (on-image):** NONE
-**Handwritten annotation:** Graphite handwritten label: “Purported source.” No red marks implying authenticity.  
-**On-screen text / source treatment:** Use only the exact verified wording specified in the composition. Source labels are editorial captions, not simulated document text. Keep all essential text legible at 16:9 playback size.  
-**Asset family:** AS-004  
-**Classification / disclosure:** MIXED — original diagram plus clearly disclosed invoice reconstruction where applicable. Identify any reconstruction explicitly; do not pass generated artwork off as authentic evidence.  
-**Source / claim traceability:** Sequence 2 source basis: Plea Agreement, Nov. 14, 2012, pp. 3–7 (SRC-002). Claim IDs: CL-004, CL-005, CL-007, CL-008, CL-009. Consult the exact claim-source rows in `evidence/EVIDENCE_LEDGER.md` before building the final graphic.  
-**Visual Memory:** NEW — original direction; no stored IMG reference exists.  
-**Frame safeguards:** 16:9 landscape; flat matte paper-collage; one dominant idea; purposeful negative space; restrained archive palette; no invented evidence, document fields, dates, names, amounts, signatures, seals, logos, or real-person likenesses. Red only as specified in the annotation system; any red mark must be hairline-thin and hand-drawn. No red paper strips or blocks.
+**Exact narration:** “A transfer supported by an invoice that looked official could appear to have an explanation.”  
+**Visual idea and composition:** The same transfer card is now partly covered by an illustrative invoice. The paper appears to offer an explanation, while a disclosure tab keeps the reconstruction status clear.  
+**On-image editorial title:** NONE  
+**Handwritten annotation:** Use one precise red circle on the exact verified account/amount and, only where necessary, one extremely thin red hand-drawn connector. No thick arrow or red paper.  
+**Asset family:** AS-004 / AS-003  
+**Classification / disclosure:** RECONSTRUCTION / GENERATED ILLUSTRATION — invoice must carry ILLUSTRATIVE RECONSTRUCTION. Source labels are editorial captions, not simulated document text.  
+**Source / claim traceability:** Plea Agreement, Nov. 14, 2012, pp. 3–7. Claim IDs: CL-004, CL-005, CL-007, CL-008, CL-009. Check exact claim-source rows in `evidence/EVIDENCE_LEDGER.md` and pinpoint references in `research/SOURCE_REGISTER.md`.  
+**Visual Memory:** NEW — no stored IMG reference exists.  
+**Safeguards:** 16:9 landscape; flat matte paper collage; one dominant idea; purpose-led supporting elements; archival paper-stock variation; no fabricated evidence, source text, dates, amounts, seals, logos, signatures, or real-person likenesses. Red only as specified above; no red paper strips or blocks. No digital-looking annotation.
 
-#### SB-014 — THE PAPERWORK MATTERED
+#### SB-020 — Crundwell also admitted that she picked up city mail, including the RSCD
 
-**Exact narration:** “When she was on vacation, she asked a relative or another city employee to collect the mail and separate her mail, including those statements, from the rest.”
+**Exact narration:** “Crundwell also admitted that she picked up city mail, including the RSCDA bank statements.”  
+**Visual idea and composition:** A municipal mail tray seen from above contains ordinary envelopes and one statement-sized envelope set slightly apart. No logos or fabricated readable bank data.  
+**On-image editorial title:** NONE  
+**Handwritten annotation:** NONE — no annotation improves this frame.  
+**Asset family:** AS-010 / AS-003  
+**Classification / disclosure:** GENERATED ILLUSTRATION / ORIGINAL DATA GRAPHIC; source records appear only as verified, separately supplied source plates. Source labels are editorial captions, not simulated document text.  
+**Source / claim traceability:** Plea Agreement, Nov. 14, 2012, pp. 3–7. Claim IDs: CL-004, CL-005, CL-007, CL-008, CL-009. Check exact claim-source rows in `evidence/EVIDENCE_LEDGER.md` and pinpoint references in `research/SOURCE_REGISTER.md`.  
+**Visual Memory:** NEW — no stored IMG reference exists.  
+**Safeguards:** 16:9 landscape; flat matte paper collage; one dominant idea; purpose-led supporting elements; archival paper-stock variation; no fabricated evidence, source text, dates, amounts, seals, logos, signatures, or real-person likenesses. Red only as specified above; no red paper strips or blocks. No digital-looking annotation.
 
-**Editorial purpose:** Close crop on the edge of an invoice laid over a ledger. The visual must clarify this sentence's specific narrative function, not merely decorate it.
+#### SB-021 — When she was on vacation, she asked a relative or another city employee 
 
-**Composition / art direction:** Close crop on the edge of an invoice laid over a ledger. The invoice's paper corner physically overlaps the transfer entry, making the document's explanatory role legible without readable fabricated fields.
+**Exact narration:** “When she was on vacation, she asked a relative or another city employee to collect the mail and separate her mail, including those statements, from the rest.”  
+**Visual idea and composition:** Two mail compartments sit side by side. A generic adult hand separates one unmarked envelope into a second compartment; this is conceptual illustration, not a reenacted event.  
+**On-image editorial title:** ONE DOCUMENTED EXAMPLE  
+**Handwritten annotation:** NONE — no annotation improves this frame.  
+**Asset family:** AS-010 / AS-003  
+**Classification / disclosure:** GENERATED ILLUSTRATION / ORIGINAL DATA GRAPHIC; source records appear only as verified, separately supplied source plates. Source labels are editorial captions, not simulated document text.  
+**Source / claim traceability:** Plea Agreement, Nov. 14, 2012, pp. 3–7. Claim IDs: CL-004, CL-005, CL-007, CL-008, CL-009. Check exact claim-source rows in `evidence/EVIDENCE_LEDGER.md` and pinpoint references in `research/SOURCE_REGISTER.md`.  
+**Visual Memory:** NEW — no stored IMG reference exists.  
+**Safeguards:** 16:9 landscape; flat matte paper collage; one dominant idea; purpose-led supporting elements; archival paper-stock variation; no fabricated evidence, source text, dates, amounts, seals, logos, signatures, or real-person likenesses. Red only as specified above; no red paper strips or blocks. No digital-looking annotation.
 
-**Editorial title (on-image):** NONE
-**Handwritten annotation:** NONE  
-**On-screen text / source treatment:** Use only the exact verified wording specified in the composition. Source labels are editorial captions, not simulated document text. Keep all essential text legible at 16:9 playback size.  
-**Asset family:** AS-010  
-**Classification / disclosure:** GENERATED ILLUSTRATION / ORIGINAL DATA GRAPHIC. Identify any reconstruction explicitly; do not pass generated artwork off as authentic evidence.  
-**Source / claim traceability:** Sequence 2 source basis: Plea Agreement, Nov. 14, 2012, pp. 3–7 (SRC-002). Claim IDs: CL-004, CL-005, CL-007, CL-008, CL-009. Consult the exact claim-source rows in `evidence/EVIDENCE_LEDGER.md` before building the final graphic.  
-**Visual Memory:** NEW — original direction; no stored IMG reference exists.  
-**Frame safeguards:** 16:9 landscape; flat matte paper-collage; one dominant idea; purposeful negative space; restrained archive palette; no invented evidence, document fields, dates, names, amounts, signatures, seals, logos, or real-person likenesses. Red only as specified in the annotation system; any red mark must be hairline-thin and hand-drawn. No red paper strips or blocks.
+#### SB-022 — The result was a paper trail that appeared to support the transfers… and
 
-#### SB-015 — A TRANSFER ALONE
+**Exact narration:** “The result was a paper trail that appeared to support the transfers… and a separate stream of bank information that did not reach the people who might have questioned it.”  
+**Visual idea and composition:** Invoice slips and transfer cards form one tidy visible stream across the upper half, while a separate statement stack sits below a narrow paper divider, isolated from the city-facing ledger above.  
+**On-image editorial title:** 1990 TO 2012  
+**Handwritten annotation:** NONE — no annotation improves this frame.  
+**Asset family:** AS-010 / AS-003  
+**Classification / disclosure:** GENERATED ILLUSTRATION / ORIGINAL DATA GRAPHIC; source records appear only as verified, separately supplied source plates. Source labels are editorial captions, not simulated document text.  
+**Source / claim traceability:** Plea Agreement, Nov. 14, 2012, pp. 3–7. Claim IDs: CL-004, CL-005, CL-007, CL-008, CL-009. Check exact claim-source rows in `evidence/EVIDENCE_LEDGER.md` and pinpoint references in `research/SOURCE_REGISTER.md`.  
+**Visual Memory:** NEW — no stored IMG reference exists.  
+**Safeguards:** 16:9 landscape; flat matte paper collage; one dominant idea; purpose-led supporting elements; archival paper-stock variation; no fabricated evidence, source text, dates, amounts, seals, logos, signatures, or real-person likenesses. Red only as specified above; no red paper strips or blocks. No digital-looking annotation.
 
-**Exact narration:** “and a separate stream of bank information that did not reach the people who might have questioned it.”
+#### SB-023 — One transaction in the plea agreement shows how this worked.
 
-**Editorial purpose:** One plain transfer card floats in generous negative space above an open ledger. The visual must clarify this sentence's specific narrative function, not merely decorate it.
+**Exact narration:** “One transaction in the plea agreement shows how this worked.”  
+**Visual idea and composition:** An open plea-agreement page sits beside a route diagram that is just beginning to unfold. A small date tab identifies the one documented example.  
+**On-image editorial title:** $53,740,394  
+**Handwritten annotation:** Use one precise red circle on the exact verified account/amount and, only where necessary, one extremely thin red hand-drawn connector. No thick arrow or red paper.  
+**Asset family:** AS-010 / AS-003  
+**Classification / disclosure:** GENERATED ILLUSTRATION / ORIGINAL DATA GRAPHIC; source records appear only as verified, separately supplied source plates. Source labels are editorial captions, not simulated document text.  
+**Source / claim traceability:** Plea Agreement, Nov. 14, 2012, pp. 3–7. Claim IDs: CL-004, CL-005, CL-007, CL-008, CL-009. Check exact claim-source rows in `evidence/EVIDENCE_LEDGER.md` and pinpoint references in `research/SOURCE_REGISTER.md`.  
+**Visual Memory:** NEW — no stored IMG reference exists.  
+**Safeguards:** 16:9 landscape; flat matte paper collage; one dominant idea; purpose-led supporting elements; archival paper-stock variation; no fabricated evidence, source text, dates, amounts, seals, logos, signatures, or real-person likenesses. Red only as specified above; no red paper strips or blocks. No digital-looking annotation.
 
-**Composition / art direction:** One plain transfer card floats in generous negative space above an open ledger. Its memo area is blank; the composition leaves a question-shaped gap beside it.
+#### SB-024 — On September 8, 2009, Crundwell wrote one city check for one hundred and
 
-**Editorial title (on-image):** PAPER COVER
-**Handwritten annotation:** Graphite note: “What was the stated purpose?”  
-**On-screen text / source treatment:** Use only the exact verified wording specified in the composition. Source labels are editorial captions, not simulated document text. Keep all essential text legible at 16:9 playback size.  
-**Asset family:** AS-010  
-**Classification / disclosure:** GENERATED ILLUSTRATION / ORIGINAL DATA GRAPHIC. Identify any reconstruction explicitly; do not pass generated artwork off as authentic evidence.  
-**Source / claim traceability:** Sequence 2 source basis: Plea Agreement, Nov. 14, 2012, pp. 3–7 (SRC-002). Claim IDs: CL-004, CL-005, CL-007, CL-008, CL-009. Consult the exact claim-source rows in `evidence/EVIDENCE_LEDGER.md` before building the final graphic.  
-**Visual Memory:** NEW — original direction; no stored IMG reference exists.  
-**Frame safeguards:** 16:9 landscape; flat matte paper-collage; one dominant idea; purposeful negative space; restrained archive palette; no invented evidence, document fields, dates, names, amounts, signatures, seals, logos, or real-person likenesses. Red only as specified in the annotation system; any red mark must be hairline-thin and hand-drawn. No red paper strips or blocks.
-
-#### SB-016 — AN EXPLANATION ON PAPER
-
-**Exact narration:** “One transaction in the plea agreement shows how this worked.”
-
-**Editorial purpose:** The same transaction card now sits beneath a generic reconstructed invoice. The visual must clarify this sentence's specific narrative function, not merely decorate it.
-
-**Composition / art direction:** The same transaction card now sits beneath a generic reconstructed invoice. The invoice supplies a visual explanation layer; a narrow gap still shows that this is a claimed purpose, not proof of a real project.
-
-**Editorial title (on-image):** NONE
-**Handwritten annotation:** Fine red circle around the word “purpose” on an editorial label only; invoice remains disclosed reconstruction.  
-**On-screen text / source treatment:** Use only the exact verified wording specified in the composition. Source labels are editorial captions, not simulated document text. Keep all essential text legible at 16:9 playback size.  
-**Asset family:** AS-010  
-**Classification / disclosure:** MIXED — original diagram plus clearly disclosed invoice reconstruction where applicable. Identify any reconstruction explicitly; do not pass generated artwork off as authentic evidence.  
-**Source / claim traceability:** Sequence 2 source basis: Plea Agreement, Nov. 14, 2012, pp. 3–7 (SRC-002). Claim IDs: CL-004, CL-005, CL-007, CL-008, CL-009. Consult the exact claim-source rows in `evidence/EVIDENCE_LEDGER.md` before building the final graphic.  
-**Visual Memory:** NEW — original direction; no stored IMG reference exists.  
-**Frame safeguards:** 16:9 landscape; flat matte paper-collage; one dominant idea; purposeful negative space; restrained archive palette; no invented evidence, document fields, dates, names, amounts, signatures, seals, logos, or real-person likenesses. Red only as specified in the annotation system; any red mark must be hairline-thin and hand-drawn. No red paper strips or blocks.
-
-#### SB-017 — CITY MAIL
-
-**Exact narration:** “She deposited both into the Capital Development Fund.”
-
-**Editorial purpose:** A municipal mail tray viewed from above. The visual must clarify this sentence's specific narrative function, not merely decorate it.
-
-**Composition / art direction:** A municipal mail tray viewed from above. Ordinary envelopes fill the tray; one statement-sized envelope is separated by its position, not by a fabricated logo or readable account data.
-
-**Editorial title (on-image):** NONE
-**Handwritten annotation:** Graphite label: “RSCDA statements.”  
-**On-screen text / source treatment:** Use only the exact verified wording specified in the composition. Source labels are editorial captions, not simulated document text. Keep all essential text legible at 16:9 playback size.  
-**Asset family:** AS-010  
-**Classification / disclosure:** GENERATED ILLUSTRATION / ORIGINAL DATA GRAPHIC. Identify any reconstruction explicitly; do not pass generated artwork off as authentic evidence.  
-**Source / claim traceability:** Sequence 2 source basis: Plea Agreement, Nov. 14, 2012, pp. 3–7 (SRC-002). Claim IDs: CL-004, CL-005, CL-007, CL-008, CL-009. Consult the exact claim-source rows in `evidence/EVIDENCE_LEDGER.md` before building the final graphic.  
-**Visual Memory:** NEW — original direction; no stored IMG reference exists.  
-**Frame safeguards:** 16:9 landscape; flat matte paper-collage; one dominant idea; purposeful negative space; restrained archive palette; no invented evidence, document fields, dates, names, amounts, signatures, seals, logos, or real-person likenesses. Red only as specified in the annotation system; any red mark must be hairline-thin and hand-drawn. No red paper strips or blocks.
-
-#### SB-018 — MAIL SEPARATED
-
-**Exact narration:** “She created a fictitious invoice saying the payment was for a sewer project completed by the State of Illinois.”
-
-**Editorial purpose:** Two paper trays sit side by side: “GENERAL CITY MAIL” and “SEPARATE MAIL. The visual must clarify this sentence's specific narrative function, not merely decorate it.
-
-**Composition / art direction:** Two paper trays sit side by side: “GENERAL CITY MAIL” and “SEPARATE MAIL.” An anonymous hand is shown moving an unmarked envelope between them as a conceptual illustration, not a reenactment of a specific moment.
-
-**Editorial title (on-image):** NONE
-**Handwritten annotation:** Graphite note: “As admitted in the plea.” Keep labels editorial.  
-**On-screen text / source treatment:** Use only the exact verified wording specified in the composition. Source labels are editorial captions, not simulated document text. Keep all essential text legible at 16:9 playback size.  
-**Asset family:** AS-010  
-**Classification / disclosure:** GENERATED ILLUSTRATION / ORIGINAL DATA GRAPHIC. Identify any reconstruction explicitly; do not pass generated artwork off as authentic evidence.  
-**Source / claim traceability:** Sequence 2 source basis: Plea Agreement, Nov. 14, 2012, pp. 3–7 (SRC-002). Claim IDs: CL-004, CL-005, CL-007, CL-008, CL-009. Consult the exact claim-source rows in `evidence/EVIDENCE_LEDGER.md` before building the final graphic.  
-**Visual Memory:** NEW — original direction; no stored IMG reference exists.  
-**Frame safeguards:** 16:9 landscape; flat matte paper-collage; one dominant idea; purposeful negative space; restrained archive palette; no invented evidence, document fields, dates, names, amounts, signatures, seals, logos, or real-person likenesses. Red only as specified in the annotation system; any red mark must be hairline-thin and hand-drawn. No red paper strips or blocks.
-
-#### SB-019 — THE SUPPORTING PAPER TRAIL
-
-**Exact narration:** “Later that same day, she moved two hundred and twenty-five thousand dollars from RSCDA into the RC Quarter Horses account.”
-
-**Editorial purpose:** Invoice reconstructions and transfer cards form one orderly stream across the upper half of the frame. The visual must clarify this sentence's specific narrative function, not merely decorate it.
-
-**Composition / art direction:** Invoice reconstructions and transfer cards form one orderly stream across the upper half of the frame. Their alignment creates the appearance of administrative completeness.
-
-**Editorial title (on-image):** NONE
-**Handwritten annotation:** Editorial title: “THE VISIBLE TRAIL.”  
-**On-screen text / source treatment:** Use only the exact verified wording specified in the composition. Source labels are editorial captions, not simulated document text. Keep all essential text legible at 16:9 playback size.  
-**Asset family:** AS-010  
-**Classification / disclosure:** GENERATED ILLUSTRATION / ORIGINAL DATA GRAPHIC. Identify any reconstruction explicitly; do not pass generated artwork off as authentic evidence.  
-**Source / claim traceability:** Sequence 2 source basis: Plea Agreement, Nov. 14, 2012, pp. 3–7 (SRC-002). Claim IDs: CL-004, CL-005, CL-007, CL-008, CL-009. Consult the exact claim-source rows in `evidence/EVIDENCE_LEDGER.md` before building the final graphic.  
-**Visual Memory:** NEW — original direction; no stored IMG reference exists.  
-**Frame safeguards:** 16:9 landscape; flat matte paper-collage; one dominant idea; purposeful negative space; restrained archive palette; no invented evidence, document fields, dates, names, amounts, signatures, seals, logos, or real-person likenesses. Red only as specified in the annotation system; any red mark must be hairline-thin and hand-drawn. No red paper strips or blocks.
-
-#### SB-020 — THE MISSING BANK INFORMATION
-
-**Exact narration:** “The plea agreement says that deposit enabled a previously written two-hundred-and-twenty-five-thousand-dollar check for a horse named Pizzazzy Lady to clear.”
-
-**Editorial purpose:** A separate statement stack sits below a horizontal paper divider, physically isolated from the people-facing city ledger above. The visual must clarify this sentence's specific narrative function, not merely decorate it.
-
-**Composition / art direction:** A separate statement stack sits below a horizontal paper divider, physically isolated from the people-facing city ledger above. The people/oversight side is represented by empty desks, not caricatured officials.
-
-**Editorial title (on-image):** NONE
-**Handwritten annotation:** Fine red circle around the isolated statement stack; thin graphite connector to the empty oversight desk. Do not imply a specific person received or ignored a particular statement.  
-**On-screen text / source treatment:** Use only the exact verified wording specified in the composition. Source labels are editorial captions, not simulated document text. Keep all essential text legible at 16:9 playback size.  
-**Asset family:** AS-010  
-**Classification / disclosure:** GENERATED ILLUSTRATION / ORIGINAL DATA GRAPHIC. Identify any reconstruction explicitly; do not pass generated artwork off as authentic evidence.  
-**Source / claim traceability:** Sequence 2 source basis: Plea Agreement, Nov. 14, 2012, pp. 3–7 (SRC-002). Claim IDs: CL-004, CL-005, CL-007, CL-008, CL-009. Consult the exact claim-source rows in `evidence/EVIDENCE_LEDGER.md` before building the final graphic.  
-**Visual Memory:** NEW — original direction; no stored IMG reference exists.  
-**Frame safeguards:** 16:9 landscape; flat matte paper-collage; one dominant idea; purposeful negative space; restrained archive palette; no invented evidence, document fields, dates, names, amounts, signatures, seals, logos, or real-person likenesses. Red only as specified in the annotation system; any red mark must be hairline-thin and hand-drawn. No red paper strips or blocks.
-
-#### SB-021 — ONE EXAMPLE, NOT THE WHOLE MAP
-
-**Exact narration:** “That is one documented example—not a complete map of every transfer.”
-
-**Editorial purpose:** An open plea-agreement page is shown as a source plate on the left, with one transaction route beginning to unfold on the right. The visual must clarify this sentence's specific narrative function, not merely decorate it.
-
-**Composition / art direction:** An open plea-agreement page is shown as a source plate on the left, with one transaction route beginning to unfold on the right. Only the Sept. 8, 2009 example is highlighted.
-
-**Editorial title (on-image):** NONE
-**Handwritten annotation:** Small source label: “Plea Agreement, pp. 3–7.”  
-**On-screen text / source treatment:** Use only the exact verified wording specified in the composition. Source labels are editorial captions, not simulated document text. Keep all essential text legible at 16:9 playback size.  
-**Asset family:** AS-003  
-**Classification / disclosure:** GENERATED ILLUSTRATION / ORIGINAL DATA GRAPHIC. Identify any reconstruction explicitly; do not pass generated artwork off as authentic evidence.  
-**Source / claim traceability:** Sequence 2 source basis: Plea Agreement, Nov. 14, 2012, pp. 3–7 (SRC-002). Claim IDs: CL-004, CL-005, CL-007, CL-008, CL-009. Consult the exact claim-source rows in `evidence/EVIDENCE_LEDGER.md` before building the final graphic.  
-**Visual Memory:** NEW — original direction; no stored IMG reference exists.  
-**Frame safeguards:** 16:9 landscape; flat matte paper-collage; one dominant idea; purposeful negative space; restrained archive palette; no invented evidence, document fields, dates, names, amounts, signatures, seals, logos, or real-person likenesses. Red only as specified in the annotation system; any red mark must be hairline-thin and hand-drawn. No red paper strips or blocks.
-
-#### SB-022 — TWO SOURCE CHECKS
-
-**Exact narration:** “But it makes the mechanism visible: public money entered legitimate city accounts, moved into an account the city did not know about, and then became available for private spending.”
-
-**Editorial purpose:** Two separate transaction cards sit side by side: “SALES TAX FUND — $150,000” and “CORPORATE FUND — $200,000. The visual must clarify this sentence's specific narrative function, not merely decorate it.
-
-**Composition / art direction:** Two separate transaction cards sit side by side: “SALES TAX FUND — $150,000” and “CORPORATE FUND — $200,000.” A date tab at top reads “SEPTEMBER 8, 2009.” Keep the amounts large and unambiguous.
-
-**Editorial title (on-image):** ONE DOCUMENTED EXAMPLE
-**Handwritten annotation:** Fine red circles around the two amounts; handwritten graphite labels identify the source funds.  
-**On-screen text / source treatment:** Use only the exact verified wording specified in the composition. Source labels are editorial captions, not simulated document text. Keep all essential text legible at 16:9 playback size.  
+**Exact narration:** “On September 8, 2009, Crundwell wrote one city check for one hundred and fifty thousand dollars from the Sales Tax Fund and another for two hundred thousand dollars from the Corporate Fund.”  
+**Visual idea and composition:** Two transaction cards sit side by side: SALES TAX FUND — $150,000 and CORPORATE FUND — $200,000. A date tab reads SEPTEMBER 8, 2009.  
+**On-image editorial title:** NONE  
+**Handwritten annotation:** NONE — no annotation improves this frame.  
 **Asset family:** AS-003 / AS-004  
-**Classification / disclosure:** GENERATED ILLUSTRATION / ORIGINAL DATA GRAPHIC. Identify any reconstruction explicitly; do not pass generated artwork off as authentic evidence.  
-**Source / claim traceability:** Sequence 2 source basis: Plea Agreement, Nov. 14, 2012, pp. 3–7 (SRC-002). Claim IDs: CL-004, CL-005, CL-007, CL-008, CL-009. Consult the exact claim-source rows in `evidence/EVIDENCE_LEDGER.md` before building the final graphic.  
-**Visual Memory:** NEW — original direction; no stored IMG reference exists.  
-**Frame safeguards:** 16:9 landscape; flat matte paper-collage; one dominant idea; purposeful negative space; restrained archive palette; no invented evidence, document fields, dates, names, amounts, signatures, seals, logos, or real-person likenesses. Red only as specified in the annotation system; any red mark must be hairline-thin and hand-drawn. No red paper strips or blocks.
+**Classification / disclosure:** GENERATED ILLUSTRATION / ORIGINAL DATA GRAPHIC; source records appear only as verified, separately supplied source plates. Source labels are editorial captions, not simulated document text.  
+**Source / claim traceability:** Plea Agreement, Nov. 14, 2012, pp. 3–7. Claim IDs: CL-004, CL-005, CL-007, CL-008, CL-009. Check exact claim-source rows in `evidence/EVIDENCE_LEDGER.md` and pinpoint references in `research/SOURCE_REGISTER.md`.  
+**Visual Memory:** NEW — no stored IMG reference exists.  
+**Safeguards:** 16:9 landscape; flat matte paper collage; one dominant idea; purpose-led supporting elements; archival paper-stock variation; no fabricated evidence, source text, dates, amounts, seals, logos, signatures, or real-person likenesses. Red only as specified above; no red paper strips or blocks. No digital-looking annotation.
+
+#### SB-025 — She deposited both into the Capital Development Fund.
+
+**Exact narration:** “She deposited both into the Capital Development Fund.”  
+**Visual idea and composition:** The two source cards converge into one Capital Development Fund card. The geometry is a precise two-to-one convergence, not a generic money-flow infographic.  
+**On-image editorial title:** NONE  
+**Handwritten annotation:** Use one precise red circle on the exact verified account/amount and, only where necessary, one extremely thin red hand-drawn connector. No thick arrow or red paper.  
+**Asset family:** AS-003 / AS-004  
+**Classification / disclosure:** ORIGINAL DATA DIAGRAM with generic check/horse illustrations; not authentic financial records. Source labels are editorial captions, not simulated document text.  
+**Source / claim traceability:** Plea Agreement, Nov. 14, 2012, pp. 3–7. Claim IDs: CL-004, CL-005, CL-007, CL-008, CL-009. Check exact claim-source rows in `evidence/EVIDENCE_LEDGER.md` and pinpoint references in `research/SOURCE_REGISTER.md`.  
+**Visual Memory:** NEW — no stored IMG reference exists.  
+**Safeguards:** 16:9 landscape; flat matte paper collage; one dominant idea; purpose-led supporting elements; archival paper-stock variation; no fabricated evidence, source text, dates, amounts, seals, logos, signatures, or real-person likenesses. Red only as specified above; no red paper strips or blocks. No digital-looking annotation.
+
+#### SB-026 — Later that day, she wrote a three-hundred-and-fifty-thousand-dollar chec
+
+**Exact narration:** “Later that day, she wrote a three-hundred-and-fifty-thousand-dollar check from the Capital Development Fund payable to “Treasurer” and deposited it into RSCDA.”  
+**Visual idea and composition:** One large check-shaped silhouette carries only the verified editorial facts $350,000 and PAYABLE TO: TREASURER; it moves from the fund card toward RSCDA.  
+**On-image editorial title:** NONE  
+**Handwritten annotation:** NONE — no annotation improves this frame.  
+**Asset family:** AS-003 / AS-004  
+**Classification / disclosure:** ORIGINAL DATA DIAGRAM with generic check/horse illustrations; not authentic financial records. Source labels are editorial captions, not simulated document text.  
+**Source / claim traceability:** Plea Agreement, Nov. 14, 2012, pp. 3–7. Claim IDs: CL-004, CL-005, CL-007, CL-008, CL-009. Check exact claim-source rows in `evidence/EVIDENCE_LEDGER.md` and pinpoint references in `research/SOURCE_REGISTER.md`.  
+**Visual Memory:** NEW — no stored IMG reference exists.  
+**Safeguards:** 16:9 landscape; flat matte paper collage; one dominant idea; purpose-led supporting elements; archival paper-stock variation; no fabricated evidence, source text, dates, amounts, seals, logos, signatures, or real-person likenesses. Red only as specified above; no red paper strips or blocks. No digital-looking annotation.
+
+#### SB-027 — She created a fictitious invoice saying the payment was for a sewer proj
+
+**Exact narration:** “She created a fictitious invoice saying the payment was for a sewer project completed by the State of Illinois.”  
+**Visual idea and composition:** A generic sewer-line cutout sits behind a disclosed illustrative invoice. The invoice is not a facsimile and contains no fabricated vendor, seal, signature, or invoice number.  
+**On-image editorial title:** NONE  
+**Handwritten annotation:** Use one precise red circle on the exact verified account/amount and, only where necessary, one extremely thin red hand-drawn connector. No thick arrow or red paper.  
+**Asset family:** AS-003 / AS-004  
+**Classification / disclosure:** RECONSTRUCTION / GENERATED ILLUSTRATION — invoice must carry ILLUSTRATIVE RECONSTRUCTION. Source labels are editorial captions, not simulated document text.  
+**Source / claim traceability:** Plea Agreement, Nov. 14, 2012, pp. 3–7. Claim IDs: CL-004, CL-005, CL-007, CL-008, CL-009. Check exact claim-source rows in `evidence/EVIDENCE_LEDGER.md` and pinpoint references in `research/SOURCE_REGISTER.md`.  
+**Visual Memory:** NEW — no stored IMG reference exists.  
+**Safeguards:** 16:9 landscape; flat matte paper collage; one dominant idea; purpose-led supporting elements; archival paper-stock variation; no fabricated evidence, source text, dates, amounts, seals, logos, signatures, or real-person likenesses. Red only as specified above; no red paper strips or blocks. No digital-looking annotation.
+
+#### SB-028 — Later that same day, she moved two hundred and twenty-five thousand doll
+
+**Exact narration:** “Later that same day, she moved two hundred and twenty-five thousand dollars from RSCDA into the RC Quarter Horses account.”  
+**Visual idea and composition:** A separate route panel isolates RSCDA on the left and RC QUARTER HORSES on the right, with a $225,000 transfer card centered between them.  
+**On-image editorial title:** NONE  
+**Handwritten annotation:** NONE — no annotation improves this frame.  
+**Asset family:** AS-003 / AS-009  
+**Classification / disclosure:** ORIGINAL DATA DIAGRAM with generic check/horse illustrations; not authentic financial records. Source labels are editorial captions, not simulated document text.  
+**Source / claim traceability:** Plea Agreement, Nov. 14, 2012, pp. 3–7. Claim IDs: CL-004, CL-005, CL-007, CL-008, CL-009. Check exact claim-source rows in `evidence/EVIDENCE_LEDGER.md` and pinpoint references in `research/SOURCE_REGISTER.md`.  
+**Visual Memory:** NEW — no stored IMG reference exists.  
+**Safeguards:** 16:9 landscape; flat matte paper collage; one dominant idea; purpose-led supporting elements; archival paper-stock variation; no fabricated evidence, source text, dates, amounts, seals, logos, signatures, or real-person likenesses. Red only as specified above; no red paper strips or blocks. No digital-looking annotation.
+
+#### SB-029 — The plea agreement says that deposit enabled a previously written two-hu
+
+**Exact narration:** “The plea agreement says that deposit enabled a previously written two-hundred-and-twenty-five-thousand-dollar check for a horse named Pizzazzy Lady to clear.”  
+**Visual idea and composition:** A generic quarter-horse cutout sits behind a simplified check card labeled PIZZAZZY LADY. The check is primary; the horse is a restrained contextual illustration.  
+**On-image editorial title:** THE METHOD  
+**Handwritten annotation:** Use one precise red circle on the exact verified account/amount and, only where necessary, one extremely thin red hand-drawn connector. No thick arrow or red paper.  
+**Asset family:** AS-003 / AS-009  
+**Classification / disclosure:** ORIGINAL DATA DIAGRAM with generic check/horse illustrations; not authentic financial records. Source labels are editorial captions, not simulated document text.  
+**Source / claim traceability:** Plea Agreement, Nov. 14, 2012, pp. 3–7. Claim IDs: CL-004, CL-005, CL-007, CL-008, CL-009. Check exact claim-source rows in `evidence/EVIDENCE_LEDGER.md` and pinpoint references in `research/SOURCE_REGISTER.md`.  
+**Visual Memory:** NEW — no stored IMG reference exists.  
+**Safeguards:** 16:9 landscape; flat matte paper collage; one dominant idea; purpose-led supporting elements; archival paper-stock variation; no fabricated evidence, source text, dates, amounts, seals, logos, signatures, or real-person likenesses. Red only as specified above; no red paper strips or blocks. No digital-looking annotation.
+
+#### SB-030 — That is one documented example—not a complete map of every transfer.
+
+**Exact narration:** “That is one documented example—not a complete map of every transfer.”  
+**Visual idea and composition:** The documented Sept. 8 route is framed as one evidence example; pale unfinished route fragments sit outside the frame to signal that it is not a complete map.  
+**On-image editorial title:** NONE  
+**Handwritten annotation:** NONE — no annotation improves this frame.  
+**Asset family:** AS-003 / AS-009  
+**Classification / disclosure:** GENERATED ILLUSTRATION / ORIGINAL DATA GRAPHIC; source records appear only as verified, separately supplied source plates. Source labels are editorial captions, not simulated document text.  
+**Source / claim traceability:** Plea Agreement, Nov. 14, 2012, pp. 3–7. Claim IDs: CL-004, CL-005, CL-007, CL-008, CL-009. Check exact claim-source rows in `evidence/EVIDENCE_LEDGER.md` and pinpoint references in `research/SOURCE_REGISTER.md`.  
+**Visual Memory:** NEW — no stored IMG reference exists.  
+**Safeguards:** 16:9 landscape; flat matte paper collage; one dominant idea; purpose-led supporting elements; archival paper-stock variation; no fabricated evidence, source text, dates, amounts, seals, logos, signatures, or real-person likenesses. Red only as specified above; no red paper strips or blocks. No digital-looking annotation.
+
+#### SB-031 — But it makes the mechanism visible: public money entered legitimate city
+
+**Exact narration:** “But it makes the mechanism visible: public money entered legitimate city accounts, moved into an account the city did not know about, and then became available for private spending.”  
+**Visual idea and composition:** Full left-to-right route: city funds → Capital Development Fund → RSCDA → RC Quarter Horses. Only verified nodes and amounts from this example appear.  
+**On-image editorial title:** NONE  
+**Handwritten annotation:** NONE — no annotation improves this frame.  
+**Asset family:** AS-003 / AS-009  
+**Classification / disclosure:** GENERATED ILLUSTRATION / ORIGINAL DATA GRAPHIC; source records appear only as verified, separately supplied source plates. Source labels are editorial captions, not simulated document text.  
+**Source / claim traceability:** Plea Agreement, Nov. 14, 2012, pp. 3–7. Claim IDs: CL-004, CL-005, CL-007, CL-008, CL-009. Check exact claim-source rows in `evidence/EVIDENCE_LEDGER.md` and pinpoint references in `research/SOURCE_REGISTER.md`.  
+**Visual Memory:** NEW — no stored IMG reference exists.  
+**Safeguards:** 16:9 landscape; flat matte paper collage; one dominant idea; purpose-led supporting elements; archival paper-stock variation; no fabricated evidence, source text, dates, amounts, seals, logos, signatures, or real-person likenesses. Red only as specified above; no red paper strips or blocks. No digital-looking annotation.
 
 ### Sequence 3 — The scale of the scheme
 
-#### SB-023 — 1990 TO 2012
+#### SB-032 — The admitted scheme began on December 18, 1990, and continued until Apri
 
-**Exact narration:** “The admitted scheme began on December 18, 1990, and continued until April 17, 2012.”
-
-**Editorial purpose:** A long horizontal paper timeline spans the frame. The visual must clarify this sentence's specific narrative function, not merely decorate it.
-
-**Composition / art direction:** A long horizontal paper timeline spans the frame. December 18, 1990 and April 17, 2012 anchor opposite ends; year marks remain sparse and evenly spaced.
-
-**Editorial title (on-image):** NONE
-**Handwritten annotation:** Fine red circles around the two endpoint dates only.  
-**On-screen text / source treatment:** Use only the exact verified wording specified in the composition. Source labels are editorial captions, not simulated document text. Keep all essential text legible at 16:9 playback size.  
+**Exact narration:** “The admitted scheme began on December 18, 1990, and continued until April 17, 2012.”  
+**Visual idea and composition:** A long horizontal timeline spans the canvas, anchored by DECEMBER 18, 1990 and APRIL 17, 2012. Year markers are sparse; the time span is the subject.  
+**On-image editorial title:** NONE  
+**Handwritten annotation:** Use a fine red hand-drawn circle only around the verified date/amount or the “NOT RECONCILED” editorial marker; otherwise graphite note.  
 **Asset family:** AS-005  
-**Classification / disclosure:** GENERATED ILLUSTRATION / ORIGINAL DATA GRAPHIC. Identify any reconstruction explicitly; do not pass generated artwork off as authentic evidence.  
-**Source / claim traceability:** Sequence 3 source basis: Plea Agreement, Nov. 14, 2012, pp. 2, 6–7, 13–16; DOJ sentencing announcement, Feb. 14, 2013 (SRC-002/SRC-003). Claim IDs: CL-001, CL-002, CL-005, CL-006, CL-011, CL-012. Consult the exact claim-source rows in `evidence/EVIDENCE_LEDGER.md` before building the final graphic.  
-**Visual Memory:** NEW — original direction; no stored IMG reference exists.  
-**Frame safeguards:** 16:9 landscape; flat matte paper-collage; one dominant idea; purposeful negative space; restrained archive palette; no invented evidence, document fields, dates, names, amounts, signatures, seals, logos, or real-person likenesses. Red only as specified in the annotation system; any red mark must be hairline-thin and hand-drawn. No red paper strips or blocks.
+**Classification / disclosure:** GENERATED ILLUSTRATION / ORIGINAL DATA GRAPHIC; source records appear only as verified, separately supplied source plates. Source labels are editorial captions, not simulated document text.  
+**Source / claim traceability:** Plea Agreement, Nov. 14, 2012, pp. 2, 6–7, 13–16; DOJ sentencing announcement, Feb. 14, 2013. Claim IDs: CL-001, CL-002, CL-005, CL-006, CL-011, CL-012. Check exact claim-source rows in `evidence/EVIDENCE_LEDGER.md` and pinpoint references in `research/SOURCE_REGISTER.md`.  
+**Visual Memory:** NEW — no stored IMG reference exists.  
+**Safeguards:** 16:9 landscape; flat matte paper collage; one dominant idea; purpose-led supporting elements; archival paper-stock variation; no fabricated evidence, source text, dates, amounts, seals, logos, signatures, or real-person likenesses. Red only as specified above; no red paper strips or blocks. No digital-looking annotation.
 
-#### SB-024 — $53,740,394
+#### SB-033 — In the plea agreement, the amount transferred into the RSCDA account was
 
-**Exact narration:** “In the plea agreement, the amount transferred into the RSCDA account was listed as fifty-three million, seven hundred forty thousand, three hundred ninety-four dollars.”
+**Exact narration:** “In the plea agreement, the amount transferred into the RSCDA account was listed as fifty-three million, seven hundred forty thousand, three hundred ninety-four dollars.”  
+**Visual idea and composition:** The exact figure $53,740,394 dominates a warm cream field, with a small RSCDA destination tab beneath it clarifying what the amount measures.  
+**On-image editorial title:** NONE  
+**Handwritten annotation:** Use a fine red hand-drawn circle only around the verified date/amount or the “NOT RECONCILED” editorial marker; otherwise graphite note.  
+**Asset family:** AS-005  
+**Classification / disclosure:** GENERATED ILLUSTRATION / ORIGINAL DATA GRAPHIC; source records appear only as verified, separately supplied source plates. Source labels are editorial captions, not simulated document text.  
+**Source / claim traceability:** Plea Agreement, Nov. 14, 2012, pp. 2, 6–7, 13–16; DOJ sentencing announcement, Feb. 14, 2013. Claim IDs: CL-001, CL-002, CL-005, CL-006, CL-011, CL-012. Check exact claim-source rows in `evidence/EVIDENCE_LEDGER.md` and pinpoint references in `research/SOURCE_REGISTER.md`.  
+**Visual Memory:** NEW — no stored IMG reference exists.  
+**Safeguards:** 16:9 landscape; flat matte paper collage; one dominant idea; purpose-led supporting elements; archival paper-stock variation; no fabricated evidence, source text, dates, amounts, seals, logos, signatures, or real-person likenesses. Red only as specified above; no red paper strips or blocks. No digital-looking annotation.
 
-**Editorial purpose:** The exact amount is set as the dominant typographic object on a warm cream paper field. The visual must clarify this sentence's specific narrative function, not merely decorate it.
+#### SB-034 — The agreement separately set restitution at that amount, less any credit
 
-**Composition / art direction:** The exact amount is set as the dominant typographic object on a warm cream paper field. Beneath it, a small RSCDA destination card makes clear what the amount refers to.
-
-**Editorial title (on-image):** NONE
-**Handwritten annotation:** Fine red hand-drawn circle around the full figure; source note: “Plea Agreement — transferred into RSCDA.”  
-**On-screen text / source treatment:** Use only the exact verified wording specified in the composition. Source labels are editorial captions, not simulated document text. Keep all essential text legible at 16:9 playback size.  
+**Exact narration:** “The agreement separately set restitution at that amount, less any credit for funds repaid before sentencing.”  
+**Visual idea and composition:** Two parallel legal-financial strips distinguish transferred proceeds from restitution after credits for pre-sentencing repayments. They remain separate and never merge.  
+**On-image editorial title:** NONE  
+**Handwritten annotation:** NONE — no annotation improves this frame.  
 **Asset family:** AS-005 / AS-008  
-**Classification / disclosure:** GENERATED ILLUSTRATION / ORIGINAL DATA GRAPHIC. Identify any reconstruction explicitly; do not pass generated artwork off as authentic evidence.  
-**Source / claim traceability:** Sequence 3 source basis: Plea Agreement, Nov. 14, 2012, pp. 2, 6–7, 13–16; DOJ sentencing announcement, Feb. 14, 2013 (SRC-002/SRC-003). Claim IDs: CL-001, CL-002, CL-005, CL-006, CL-011, CL-012. Consult the exact claim-source rows in `evidence/EVIDENCE_LEDGER.md` before building the final graphic.  
-**Visual Memory:** NEW — original direction; no stored IMG reference exists.  
-**Frame safeguards:** 16:9 landscape; flat matte paper-collage; one dominant idea; purposeful negative space; restrained archive palette; no invented evidence, document fields, dates, names, amounts, signatures, seals, logos, or real-person likenesses. Red only as specified in the annotation system; any red mark must be hairline-thin and hand-drawn. No red paper strips or blocks.
+**Classification / disclosure:** GENERATED ILLUSTRATION / ORIGINAL DATA GRAPHIC; source records appear only as verified, separately supplied source plates. Source labels are editorial captions, not simulated document text.  
+**Source / claim traceability:** Plea Agreement, Nov. 14, 2012, pp. 2, 6–7, 13–16; DOJ sentencing announcement, Feb. 14, 2013. Claim IDs: CL-001, CL-002, CL-005, CL-006, CL-011, CL-012. Check exact claim-source rows in `evidence/EVIDENCE_LEDGER.md` and pinpoint references in `research/SOURCE_REGISTER.md`.  
+**Visual Memory:** NEW — no stored IMG reference exists.  
+**Safeguards:** 16:9 landscape; flat matte paper collage; one dominant idea; purpose-led supporting elements; archival paper-stock variation; no fabricated evidence, source text, dates, amounts, seals, logos, signatures, or real-person likenesses. Red only as specified above; no red paper strips or blocks. No digital-looking annotation.
 
-#### SB-025 — RESTITUTION, SEPARATELY
+#### SB-035 — That is a restitution figure from the criminal case—not a final accounti
 
-**Exact narration:** “That is a restitution figure from the criminal case—not a final accounting of everything the city later recovered.”
-
-**Editorial purpose:** Two parallel document strips: one says “TRANSFERRED INTO RSCDA — $53,740,394”; the other says “RESTITUTION — subject to credits for pre-sentencing repayments. The visual must clarify this sentence's specific narrative function, not merely decorate it.
-
-**Composition / art direction:** Two parallel document strips: one says “TRANSFERRED INTO RSCDA — $53,740,394”; the other says “RESTITUTION — subject to credits for pre-sentencing repayments.” Keep them parallel, not merged.
-
-**Editorial title (on-image):** 1990 TO 2012
-**Handwritten annotation:** Graphite bracket separates the two records; no red line joining them.  
-**On-screen text / source treatment:** Use only the exact verified wording specified in the composition. Source labels are editorial captions, not simulated document text. Keep all essential text legible at 16:9 playback size.  
+**Exact narration:** “That is a restitution figure from the criminal case—not a final accounting of everything the city later recovered.”  
+**Visual idea and composition:** The restitution strip sits in front; a later-period recovery ledger remains blank behind it. The empty ledger prevents the restitution figure being mistaken for final recovery.  
+**On-image editorial title:** NONE  
+**Handwritten annotation:** NONE — no annotation improves this frame.  
 **Asset family:** AS-005 / AS-008  
-**Classification / disclosure:** GENERATED ILLUSTRATION / ORIGINAL DATA GRAPHIC. Identify any reconstruction explicitly; do not pass generated artwork off as authentic evidence.  
-**Source / claim traceability:** Sequence 3 source basis: Plea Agreement, Nov. 14, 2012, pp. 2, 6–7, 13–16; DOJ sentencing announcement, Feb. 14, 2013 (SRC-002/SRC-003). Claim IDs: CL-001, CL-002, CL-005, CL-006, CL-011, CL-012. Consult the exact claim-source rows in `evidence/EVIDENCE_LEDGER.md` before building the final graphic.  
-**Visual Memory:** NEW — original direction; no stored IMG reference exists.  
-**Frame safeguards:** 16:9 landscape; flat matte paper-collage; one dominant idea; purposeful negative space; restrained archive palette; no invented evidence, document fields, dates, names, amounts, signatures, seals, logos, or real-person likenesses. Red only as specified in the annotation system; any red mark must be hairline-thin and hand-drawn. No red paper strips or blocks.
+**Classification / disclosure:** GENERATED ILLUSTRATION / ORIGINAL DATA GRAPHIC; source records appear only as verified, separately supplied source plates. Source labels are editorial captions, not simulated document text.  
+**Source / claim traceability:** Plea Agreement, Nov. 14, 2012, pp. 2, 6–7, 13–16; DOJ sentencing announcement, Feb. 14, 2013. Claim IDs: CL-001, CL-002, CL-005, CL-006, CL-011, CL-012. Check exact claim-source rows in `evidence/EVIDENCE_LEDGER.md` and pinpoint references in `research/SOURCE_REGISTER.md`.  
+**Visual Memory:** NEW — no stored IMG reference exists.  
+**Safeguards:** 16:9 landscape; flat matte paper collage; one dominant idea; purpose-led supporting elements; archival paper-stock variation; no fabricated evidence, source text, dates, amounts, seals, logos, signatures, or real-person likenesses. Red only as specified above; no red paper strips or blocks. No digital-looking annotation.
 
-#### SB-026 — NOT A RECOVERY TOTAL
+#### SB-036 — The scheme did not depend on one spectacular transfer.
 
-**Exact narration:** “The scheme did not depend on one spectacular transfer.”
+**Exact narration:** “The scheme did not depend on one spectacular transfer.”  
+**Visual idea and composition:** A single oversized check silhouette is pushed to the edge and de-emphasized; repeated small transaction slips occupy the center instead.  
+**On-image editorial title:** ALL OF THEM  
+**Handwritten annotation:** NONE — no annotation improves this frame.  
+**Asset family:** AS-003 / AS-004  
+**Classification / disclosure:** GENERATED ILLUSTRATION / ORIGINAL DATA GRAPHIC; source records appear only as verified, separately supplied source plates. Source labels are editorial captions, not simulated document text.  
+**Source / claim traceability:** Plea Agreement, Nov. 14, 2012, pp. 2, 6–7, 13–16; DOJ sentencing announcement, Feb. 14, 2013. Claim IDs: CL-001, CL-002, CL-005, CL-006, CL-011, CL-012. Check exact claim-source rows in `evidence/EVIDENCE_LEDGER.md` and pinpoint references in `research/SOURCE_REGISTER.md`.  
+**Visual Memory:** NEW — no stored IMG reference exists.  
+**Safeguards:** 16:9 landscape; flat matte paper collage; one dominant idea; purpose-led supporting elements; archival paper-stock variation; no fabricated evidence, source text, dates, amounts, seals, logos, signatures, or real-person likenesses. Red only as specified above; no red paper strips or blocks. No digital-looking annotation.
 
-**Editorial purpose:** The restitution strip sits in foreground while a later-dated empty recovery ledger remains behind it, visibly unfilled. The visual must clarify this sentence's specific narrative function, not merely decorate it.
+#### SB-037 — It depended on repetition: city money moving through familiar accounts, 
 
-**Composition / art direction:** The restitution strip sits in foreground while a later-dated empty recovery ledger remains behind it, visibly unfilled. This prevents the amount being mistaken for a final city recovery figure.
+**Exact narration:** “It depended on repetition: city money moving through familiar accounts, paperwork giving the movement a stated purpose, and the undisclosed account remaining outside ordinary scrutiny.”  
+**Visual idea and composition:** Repeated account cards form a measured rhythm across the page. Each moves through familiar city accounts and toward one recurring concealed destination.  
+**On-image editorial title:** NONE  
+**Handwritten annotation:** NONE — no annotation improves this frame.  
+**Asset family:** AS-003 / AS-004  
+**Classification / disclosure:** GENERATED ILLUSTRATION / ORIGINAL DATA GRAPHIC; source records appear only as verified, separately supplied source plates. Source labels are editorial captions, not simulated document text.  
+**Source / claim traceability:** Plea Agreement, Nov. 14, 2012, pp. 2, 6–7, 13–16; DOJ sentencing announcement, Feb. 14, 2013. Claim IDs: CL-001, CL-002, CL-005, CL-006, CL-011, CL-012. Check exact claim-source rows in `evidence/EVIDENCE_LEDGER.md` and pinpoint references in `research/SOURCE_REGISTER.md`.  
+**Visual Memory:** NEW — no stored IMG reference exists.  
+**Safeguards:** 16:9 landscape; flat matte paper collage; one dominant idea; purpose-led supporting elements; archival paper-stock variation; no fabricated evidence, source text, dates, amounts, seals, logos, signatures, or real-person likenesses. Red only as specified above; no red paper strips or blocks. No digital-looking annotation.
 
-**Editorial title (on-image):** $53,740,394
-**Handwritten annotation:** Handwritten graphite note: “Not the final recovery accounting.”  
-**On-screen text / source treatment:** Use only the exact verified wording specified in the composition. Source labels are editorial captions, not simulated document text. Keep all essential text legible at 16:9 playback size.  
-**Asset family:** AS-005 / AS-008  
-**Classification / disclosure:** GENERATED ILLUSTRATION / ORIGINAL DATA GRAPHIC. Identify any reconstruction explicitly; do not pass generated artwork off as authentic evidence.  
-**Source / claim traceability:** Sequence 3 source basis: Plea Agreement, Nov. 14, 2012, pp. 2, 6–7, 13–16; DOJ sentencing announcement, Feb. 14, 2013 (SRC-002/SRC-003). Claim IDs: CL-001, CL-002, CL-005, CL-006, CL-011, CL-012. Consult the exact claim-source rows in `evidence/EVIDENCE_LEDGER.md` before building the final graphic.  
-**Visual Memory:** NEW — original direction; no stored IMG reference exists.  
-**Frame safeguards:** 16:9 landscape; flat matte paper-collage; one dominant idea; purposeful negative space; restrained archive palette; no invented evidence, document fields, dates, names, amounts, signatures, seals, logos, or real-person likenesses. Red only as specified in the annotation system; any red mark must be hairline-thin and hand-drawn. No red paper strips or blocks.
+#### SB-038 — The exact number of fictitious invoices is not consistent across the ava
 
-#### SB-027 — NOT ONE SPECTACULAR CHECK
+**Exact narration:** “The exact number of fictitious invoices is not consistent across the available sources.”  
+**Visual idea and composition:** Two source cards face each other with a visible gap. Their source identities are shown, but no disputed invoice count is rendered; a central tab says COUNT DISPUTED.  
+**On-image editorial title:** NONE  
+**Handwritten annotation:** NONE — no annotation improves this frame.  
+**Asset family:** AS-003 / AS-004  
+**Classification / disclosure:** GENERATED ILLUSTRATION / ORIGINAL DATA GRAPHIC; source records appear only as verified, separately supplied source plates. Source labels are editorial captions, not simulated document text.  
+**Source / claim traceability:** Plea Agreement, Nov. 14, 2012, pp. 2, 6–7, 13–16; DOJ sentencing announcement, Feb. 14, 2013. Claim IDs: CL-001, CL-002, CL-005, CL-006, CL-011, CL-012. Check exact claim-source rows in `evidence/EVIDENCE_LEDGER.md` and pinpoint references in `research/SOURCE_REGISTER.md`.  
+**Visual Memory:** NEW — no stored IMG reference exists.  
+**Safeguards:** 16:9 landscape; flat matte paper collage; one dominant idea; purpose-led supporting elements; archival paper-stock variation; no fabricated evidence, source text, dates, amounts, seals, logos, signatures, or real-person likenesses. Red only as specified above; no red paper strips or blocks. No digital-looking annotation.
 
-**Exact narration:** “It depended on repetition: city money moving through familiar accounts, paperwork giving the movement a stated purpose, and the undisclosed account remaining outside ordinary scrutiny.”
+#### SB-039 — The Justice Department's sentencing announcement gives one number.
 
-**Editorial purpose:** A single oversized check silhouette is pushed to the far edge and de-emphasized. The visual must clarify this sentence's specific narrative function, not merely decorate it.
+**Exact narration:** “The Justice Department's sentencing announcement gives one number.”  
+**Visual idea and composition:** A DOJ sentencing-announcement source card appears alone, with its source label and date. Do not render the disputed number.  
+**On-image editorial title:** NONE  
+**Handwritten annotation:** NONE — no annotation improves this frame.  
+**Asset family:** AS-003 / AS-004  
+**Classification / disclosure:** GENERATED ILLUSTRATION / ORIGINAL DATA GRAPHIC; source records appear only as verified, separately supplied source plates. Source labels are editorial captions, not simulated document text.  
+**Source / claim traceability:** Plea Agreement, Nov. 14, 2012, pp. 2, 6–7, 13–16; DOJ sentencing announcement, Feb. 14, 2013. Claim IDs: CL-001, CL-002, CL-005, CL-006, CL-011, CL-012. Check exact claim-source rows in `evidence/EVIDENCE_LEDGER.md` and pinpoint references in `research/SOURCE_REGISTER.md`.  
+**Visual Memory:** NEW — no stored IMG reference exists.  
+**Safeguards:** 16:9 landscape; flat matte paper collage; one dominant idea; purpose-led supporting elements; archival paper-stock variation; no fabricated evidence, source text, dates, amounts, seals, logos, signatures, or real-person likenesses. Red only as specified above; no red paper strips or blocks. No digital-looking annotation.
 
-**Composition / art direction:** A single oversized check silhouette is pushed to the far edge and de-emphasized. The main frame remains an ordinary sequence of repeated small transfer cards, previewing the actual method.
+#### SB-040 — A later specialist account gives another.
 
-**Editorial title (on-image):** NONE
-**Handwritten annotation:** Editorial title: “NOT ONE TRANSFER.”  
-**On-screen text / source treatment:** Use only the exact verified wording specified in the composition. Source labels are editorial captions, not simulated document text. Keep all essential text legible at 16:9 playback size.  
-**Asset family:** AS-003  
-**Classification / disclosure:** GENERATED ILLUSTRATION / ORIGINAL DATA GRAPHIC. Identify any reconstruction explicitly; do not pass generated artwork off as authentic evidence.  
-**Source / claim traceability:** Sequence 3 source basis: Plea Agreement, Nov. 14, 2012, pp. 2, 6–7, 13–16; DOJ sentencing announcement, Feb. 14, 2013 (SRC-002/SRC-003). Claim IDs: CL-001, CL-002, CL-005, CL-006, CL-011, CL-012. Consult the exact claim-source rows in `evidence/EVIDENCE_LEDGER.md` before building the final graphic.  
-**Visual Memory:** NEW — original direction; no stored IMG reference exists.  
-**Frame safeguards:** 16:9 landscape; flat matte paper-collage; one dominant idea; purposeful negative space; restrained archive palette; no invented evidence, document fields, dates, names, amounts, signatures, seals, logos, or real-person likenesses. Red only as specified in the annotation system; any red mark must be hairline-thin and hand-drawn. No red paper strips or blocks.
+**Exact narration:** “A later specialist account gives another.”  
+**Visual idea and composition:** A separate specialist-publication card occupies the opposite side, using a different paper stock to signal a separate source path. Do not render the disputed number.  
+**On-image editorial title:** NONE  
+**Handwritten annotation:** NONE — no annotation improves this frame.  
+**Asset family:** AS-003 / AS-004  
+**Classification / disclosure:** GENERATED ILLUSTRATION / ORIGINAL DATA GRAPHIC; source records appear only as verified, separately supplied source plates. Source labels are editorial captions, not simulated document text.  
+**Source / claim traceability:** Plea Agreement, Nov. 14, 2012, pp. 2, 6–7, 13–16; DOJ sentencing announcement, Feb. 14, 2013. Claim IDs: CL-001, CL-002, CL-005, CL-006, CL-011, CL-012. Check exact claim-source rows in `evidence/EVIDENCE_LEDGER.md` and pinpoint references in `research/SOURCE_REGISTER.md`.  
+**Visual Memory:** NEW — no stored IMG reference exists.  
+**Safeguards:** 16:9 landscape; flat matte paper collage; one dominant idea; purpose-led supporting elements; archival paper-stock variation; no fabricated evidence, source text, dates, amounts, seals, logos, signatures, or real-person likenesses. Red only as specified above; no red paper strips or blocks. No digital-looking annotation.
 
-#### SB-028 — REPETITION AS METHOD
+#### SB-041 — The records reviewed for this episode do not reconcile that difference.
 
-**Exact narration:** “A later specialist account gives another.”
+**Exact narration:** “The records reviewed for this episode do not reconcile that difference.”  
+**Visual idea and composition:** The two source cards remain apart, divided by a vertical strip reading NOT RECONCILED. The gap is the central visual element.  
+**On-image editorial title:** ONE UNFAMILIAR ACCOUNT  
+**Handwritten annotation:** Use a fine red hand-drawn circle only around the verified date/amount or the “NOT RECONCILED” editorial marker; otherwise graphite note.  
+**Asset family:** AS-003 / AS-004  
+**Classification / disclosure:** GENERATED ILLUSTRATION / ORIGINAL DATA GRAPHIC; source records appear only as verified, separately supplied source plates. Source labels are editorial captions, not simulated document text.  
+**Source / claim traceability:** Plea Agreement, Nov. 14, 2012, pp. 2, 6–7, 13–16; DOJ sentencing announcement, Feb. 14, 2013. Claim IDs: CL-001, CL-002, CL-005, CL-006, CL-011, CL-012. Check exact claim-source rows in `evidence/EVIDENCE_LEDGER.md` and pinpoint references in `research/SOURCE_REGISTER.md`.  
+**Visual Memory:** NEW — no stored IMG reference exists.  
+**Safeguards:** 16:9 landscape; flat matte paper collage; one dominant idea; purpose-led supporting elements; archival paper-stock variation; no fabricated evidence, source text, dates, amounts, seals, logos, signatures, or real-person likenesses. Red only as specified above; no red paper strips or blocks. No digital-looking annotation.
 
-**Editorial purpose:** A carefully aligned series of small account cards repeats across the canvas, each feeding into the same concealed RSCDA tab. The visual must clarify this sentence's specific narrative function, not merely decorate it.
+#### SB-042 — So we will not choose a number.
 
-**Composition / art direction:** A carefully aligned series of small account cards repeats across the canvas, each feeding into the same concealed RSCDA tab. Invoice slips sit as recurring middle layers; no dollar values are invented.
+**Exact narration:** “So we will not choose a number.”  
+**Visual idea and composition:** An empty count cell remains in an invoice register. A pencil rests beside the blank, making the omission a deliberate editorial decision.  
+**On-image editorial title:** NONE  
+**Handwritten annotation:** Use a fine red hand-drawn circle only around the verified date/amount or the “NOT RECONCILED” editorial marker; otherwise graphite note.  
+**Asset family:** AS-003 / AS-004  
+**Classification / disclosure:** GENERATED ILLUSTRATION / ORIGINAL DATA GRAPHIC; source records appear only as verified, separately supplied source plates. Source labels are editorial captions, not simulated document text.  
+**Source / claim traceability:** Plea Agreement, Nov. 14, 2012, pp. 2, 6–7, 13–16; DOJ sentencing announcement, Feb. 14, 2013. Claim IDs: CL-001, CL-002, CL-005, CL-006, CL-011, CL-012. Check exact claim-source rows in `evidence/EVIDENCE_LEDGER.md` and pinpoint references in `research/SOURCE_REGISTER.md`.  
+**Visual Memory:** NEW — no stored IMG reference exists.  
+**Safeguards:** 16:9 landscape; flat matte paper collage; one dominant idea; purpose-led supporting elements; archival paper-stock variation; no fabricated evidence, source text, dates, amounts, seals, logos, signatures, or real-person likenesses. Red only as specified above; no red paper strips or blocks. No digital-looking annotation.
 
-**Editorial title (on-image):** NONE
-**Handwritten annotation:** Thin graphite rhythm line; one restrained red circle around the repeated destination.  
-**On-screen text / source treatment:** Use only the exact verified wording specified in the composition. Source labels are editorial captions, not simulated document text. Keep all essential text legible at 16:9 playback size.  
-**Asset family:** AS-003  
-**Classification / disclosure:** GENERATED ILLUSTRATION / ORIGINAL DATA GRAPHIC. Identify any reconstruction explicitly; do not pass generated artwork off as authentic evidence.  
-**Source / claim traceability:** Sequence 3 source basis: Plea Agreement, Nov. 14, 2012, pp. 2, 6–7, 13–16; DOJ sentencing announcement, Feb. 14, 2013 (SRC-002/SRC-003). Claim IDs: CL-001, CL-002, CL-005, CL-006, CL-011, CL-012. Consult the exact claim-source rows in `evidence/EVIDENCE_LEDGER.md` before building the final graphic.  
-**Visual Memory:** NEW — original direction; no stored IMG reference exists.  
-**Frame safeguards:** 16:9 landscape; flat matte paper-collage; one dominant idea; purposeful negative space; restrained archive palette; no invented evidence, document fields, dates, names, amounts, signatures, seals, logos, or real-person likenesses. Red only as specified in the annotation system; any red mark must be hairline-thin and hand-drawn. No red paper strips or blocks.
+#### SB-043 — What the plea agreement does establish is that fictitious invoices were 
 
-#### SB-029 — THE COUNT DOES NOT MATCH
+**Exact narration:** “What the plea agreement does establish is that fictitious invoices were used to support the transfers.”  
+**Visual idea and composition:** The plea-agreement source plate sits beside a clearly illustrative invoice reconstruction; the connection is the admitted use of fictitious invoices, not a fabricated source exhibit.  
+**On-image editorial title:** NONE  
+**Handwritten annotation:** NONE — no annotation improves this frame.  
+**Asset family:** AS-003 / AS-004  
+**Classification / disclosure:** GENERATED ILLUSTRATION / ORIGINAL DATA GRAPHIC; source records appear only as verified, separately supplied source plates. Source labels are editorial captions, not simulated document text.  
+**Source / claim traceability:** Plea Agreement, Nov. 14, 2012, pp. 2, 6–7, 13–16; DOJ sentencing announcement, Feb. 14, 2013. Claim IDs: CL-001, CL-002, CL-005, CL-006, CL-011, CL-012. Check exact claim-source rows in `evidence/EVIDENCE_LEDGER.md` and pinpoint references in `research/SOURCE_REGISTER.md`.  
+**Visual Memory:** NEW — no stored IMG reference exists.  
+**Safeguards:** 16:9 landscape; flat matte paper collage; one dominant idea; purpose-led supporting elements; archival paper-stock variation; no fabricated evidence, source text, dates, amounts, seals, logos, signatures, or real-person likenesses. Red only as specified above; no red paper strips or blocks. No digital-looking annotation.
 
-**Exact narration:** “The records reviewed for this episode do not reconcile that difference.”
+#### SB-044 — The important fact is not a disputed count.
 
-**Editorial purpose:** Two source cards face each other with a visible gap between them. The visual must clarify this sentence's specific narrative function, not merely decorate it.
+**Exact narration:** “The important fact is not a disputed count.”  
+**Visual idea and composition:** The blank invoice-count cell recedes while the repeated invoice-and-transfer method fills the center. The composition redirects attention from quantity to method.  
+**On-image editorial title:** NONE  
+**Handwritten annotation:** NONE — no annotation improves this frame.  
+**Asset family:** AS-003 / AS-004  
+**Classification / disclosure:** GENERATED ILLUSTRATION / ORIGINAL DATA GRAPHIC; source records appear only as verified, separately supplied source plates. Source labels are editorial captions, not simulated document text.  
+**Source / claim traceability:** Plea Agreement, Nov. 14, 2012, pp. 2, 6–7, 13–16; DOJ sentencing announcement, Feb. 14, 2013. Claim IDs: CL-001, CL-002, CL-005, CL-006, CL-011, CL-012. Check exact claim-source rows in `evidence/EVIDENCE_LEDGER.md` and pinpoint references in `research/SOURCE_REGISTER.md`.  
+**Visual Memory:** NEW — no stored IMG reference exists.  
+**Safeguards:** 16:9 landscape; flat matte paper collage; one dominant idea; purpose-led supporting elements; archival paper-stock variation; no fabricated evidence, source text, dates, amounts, seals, logos, signatures, or real-person likenesses. Red only as specified above; no red paper strips or blocks. No digital-looking annotation.
 
-**Composition / art direction:** Two source cards face each other with a visible gap between them. They are labeled only by source identity, not by the disputed invoice numbers; a central strip reads “COUNT DISPUTED.”
+#### SB-045 — It is the admitted method.
 
-**Editorial title (on-image):** NONE
-**Handwritten annotation:** Graphite note: “Sources conflict.” No red connector between the sources.  
-**On-screen text / source treatment:** Use only the exact verified wording specified in the composition. Source labels are editorial captions, not simulated document text. Keep all essential text legible at 16:9 playback size.  
-**Asset family:** AS-004  
-**Classification / disclosure:** GENERATED ILLUSTRATION / ORIGINAL DATA GRAPHIC. Identify any reconstruction explicitly; do not pass generated artwork off as authentic evidence.  
-**Source / claim traceability:** Sequence 3 source basis: Plea Agreement, Nov. 14, 2012, pp. 2, 6–7, 13–16; DOJ sentencing announcement, Feb. 14, 2013 (SRC-002/SRC-003). Claim IDs: CL-001, CL-002, CL-005, CL-006, CL-011, CL-012. Consult the exact claim-source rows in `evidence/EVIDENCE_LEDGER.md` before building the final graphic.  
-**Visual Memory:** NEW — original direction; no stored IMG reference exists.  
-**Frame safeguards:** 16:9 landscape; flat matte paper-collage; one dominant idea; purposeful negative space; restrained archive palette; no invented evidence, document fields, dates, names, amounts, signatures, seals, logos, or real-person likenesses. Red only as specified in the annotation system; any red mark must be hairline-thin and hand-drawn. No red paper strips or blocks.
-
-#### SB-030 — JUSTICE DEPARTMENT SOURCE
-
-**Exact narration:** “So we will not choose a number.”
-
-**Editorial purpose:** A small official-source document silhouette is placed on the left, with a source label “DOJ sentencing announcement. The visual must clarify this sentence's specific narrative function, not merely decorate it.
-
-**Composition / art direction:** A small official-source document silhouette is placed on the left, with a source label “DOJ sentencing announcement.” No number is rendered. The card is clearly a source reference, not a document facsimile.
-
-**Editorial title (on-image):** NONE
-**Handwritten annotation:** NONE  
-**On-screen text / source treatment:** Use only the exact verified wording specified in the composition. Source labels are editorial captions, not simulated document text. Keep all essential text legible at 16:9 playback size.  
-**Asset family:** AS-004  
-**Classification / disclosure:** GENERATED ILLUSTRATION / ORIGINAL DATA GRAPHIC. Identify any reconstruction explicitly; do not pass generated artwork off as authentic evidence.  
-**Source / claim traceability:** Sequence 3 source basis: Plea Agreement, Nov. 14, 2012, pp. 2, 6–7, 13–16; DOJ sentencing announcement, Feb. 14, 2013 (SRC-002/SRC-003). Claim IDs: CL-001, CL-002, CL-005, CL-006, CL-011, CL-012. Consult the exact claim-source rows in `evidence/EVIDENCE_LEDGER.md` before building the final graphic.  
-**Visual Memory:** NEW — original direction; no stored IMG reference exists.  
-**Frame safeguards:** 16:9 landscape; flat matte paper-collage; one dominant idea; purposeful negative space; restrained archive palette; no invented evidence, document fields, dates, names, amounts, signatures, seals, logos, or real-person likenesses. Red only as specified in the annotation system; any red mark must be hairline-thin and hand-drawn. No red paper strips or blocks.
-
-#### SB-031 — SPECIALIST SOURCE
-
-**Exact narration:** “What the plea agreement does establish is that fictitious invoices were used to support the transfers.”
-
-**Editorial purpose:** A separate specialist-publication card sits on the right with its own source label. The visual must clarify this sentence's specific narrative function, not merely decorate it.
-
-**Composition / art direction:** A separate specialist-publication card sits on the right with its own source label. Its paper stock differs from the DOJ card to show a separate source path.
-
-**Editorial title (on-image):** NONE
-**Handwritten annotation:** NONE  
-**On-screen text / source treatment:** Use only the exact verified wording specified in the composition. Source labels are editorial captions, not simulated document text. Keep all essential text legible at 16:9 playback size.  
-**Asset family:** AS-004  
-**Classification / disclosure:** GENERATED ILLUSTRATION / ORIGINAL DATA GRAPHIC. Identify any reconstruction explicitly; do not pass generated artwork off as authentic evidence.  
-**Source / claim traceability:** Sequence 3 source basis: Plea Agreement, Nov. 14, 2012, pp. 2, 6–7, 13–16; DOJ sentencing announcement, Feb. 14, 2013 (SRC-002/SRC-003). Claim IDs: CL-001, CL-002, CL-005, CL-006, CL-011, CL-012. Consult the exact claim-source rows in `evidence/EVIDENCE_LEDGER.md` before building the final graphic.  
-**Visual Memory:** NEW — original direction; no stored IMG reference exists.  
-**Frame safeguards:** 16:9 landscape; flat matte paper-collage; one dominant idea; purposeful negative space; restrained archive palette; no invented evidence, document fields, dates, names, amounts, signatures, seals, logos, or real-person likenesses. Red only as specified in the annotation system; any red mark must be hairline-thin and hand-drawn. No red paper strips or blocks.
-
-#### SB-032 — NOT RECONCILED
-
-**Exact narration:** “It is the admitted method.”
-
-**Editorial purpose:** The two source cards remain separated by a clean vertical strip of empty cream paper. The visual must clarify this sentence's specific narrative function, not merely decorate it.
-
-**Composition / art direction:** The two source cards remain separated by a clean vertical strip of empty cream paper. The strip carries “NOT RECONCILED,” emphasizing an unresolved difference without displaying either count.
-
-**Editorial title (on-image):** THE METHOD
-**Handwritten annotation:** Editorial title: “UNRESOLVED.” Graphite underline beneath “not reconciled.”  
-**On-screen text / source treatment:** Use only the exact verified wording specified in the composition. Source labels are editorial captions, not simulated document text. Keep all essential text legible at 16:9 playback size.  
-**Asset family:** AS-004  
-**Classification / disclosure:** GENERATED ILLUSTRATION / ORIGINAL DATA GRAPHIC. Identify any reconstruction explicitly; do not pass generated artwork off as authentic evidence.  
-**Source / claim traceability:** Sequence 3 source basis: Plea Agreement, Nov. 14, 2012, pp. 2, 6–7, 13–16; DOJ sentencing announcement, Feb. 14, 2013 (SRC-002/SRC-003). Claim IDs: CL-001, CL-002, CL-005, CL-006, CL-011, CL-012. Consult the exact claim-source rows in `evidence/EVIDENCE_LEDGER.md` before building the final graphic.  
-**Visual Memory:** NEW — original direction; no stored IMG reference exists.  
-**Frame safeguards:** 16:9 landscape; flat matte paper-collage; one dominant idea; purposeful negative space; restrained archive palette; no invented evidence, document fields, dates, names, amounts, signatures, seals, logos, or real-person likenesses. Red only as specified in the annotation system; any red mark must be hairline-thin and hand-drawn. No red paper strips or blocks.
+**Exact narration:** “It is the admitted method.”  
+**Visual idea and composition:** Three layers—Capital Development Fund card, illustrative invoice, RSCDA tab—form a compact, readable mechanism diagram. The admitted method is the final focal point.  
+**On-image editorial title:** NONE  
+**Handwritten annotation:** NONE — no annotation improves this frame.  
+**Asset family:** AS-003 / AS-004  
+**Classification / disclosure:** GENERATED ILLUSTRATION / ORIGINAL DATA GRAPHIC; source records appear only as verified, separately supplied source plates. Source labels are editorial captions, not simulated document text.  
+**Source / claim traceability:** Plea Agreement, Nov. 14, 2012, pp. 2, 6–7, 13–16; DOJ sentencing announcement, Feb. 14, 2013. Claim IDs: CL-001, CL-002, CL-005, CL-006, CL-011, CL-012. Check exact claim-source rows in `evidence/EVIDENCE_LEDGER.md` and pinpoint references in `research/SOURCE_REGISTER.md`.  
+**Visual Memory:** NEW — no stored IMG reference exists.  
+**Safeguards:** 16:9 landscape; flat matte paper collage; one dominant idea; purpose-led supporting elements; archival paper-stock variation; no fabricated evidence, source text, dates, amounts, seals, logos, signatures, or real-person likenesses. Red only as specified above; no red paper strips or blocks. No digital-looking annotation.
 
 ### Sequence 4 — The request for every bank statement
 
-#### SB-033 — AN ORDINARY REQUEST
+#### SB-046 — The hidden account was eventually exposed by an ordinary office request.
 
-**Exact narration:** “The hidden account was eventually exposed by an ordinary office request.”
-
-**Editorial purpose:** A municipal desk with a routine report folder and a neat stack of bank-statement envelopes. The visual must clarify this sentence's specific narrative function, not merely decorate it.
-
-**Composition / art direction:** A municipal desk with a routine report folder and a neat stack of bank-statement envelopes. The scene is quiet and administrative; the stack, not a person, is the focal point.
-
-**Editorial title (on-image):** NONE
-**Handwritten annotation:** Editorial title: “ALL OF THEM.”  
-**On-screen text / source treatment:** Use only the exact verified wording specified in the composition. Source labels are editorial captions, not simulated document text. Keep all essential text legible at 16:9 playback size.  
+**Exact narration:** “The hidden account was eventually exposed by an ordinary office request.”  
+**Visual idea and composition:** A routine municipal desk is the opening image: report folder, ordinary statement envelopes, a calendar corner. Nothing looks like a crime scene.  
+**On-image editorial title:** NONE  
+**Handwritten annotation:** NONE — no annotation improves this frame.  
 **Asset family:** AS-007 / AS-010  
-**Classification / disclosure:** GENERATED ILLUSTRATION / ORIGINAL DATA GRAPHIC; source references are editorial labels. Identify any reconstruction explicitly; do not pass generated artwork off as authentic evidence.  
-**Source / claim traceability:** Sequence 4 source basis: Kathe Swanson interview, PBS Wisconsin, July 16, 2021; DOJ arrest announcement, Apr. 17, 2012 (SRC-016/SRC-004). Claim IDs: CL-010, CL-024. Consult the exact claim-source rows in `evidence/EVIDENCE_LEDGER.md` before building the final graphic.  
-**Visual Memory:** NEW — original direction; no stored IMG reference exists.  
-**Frame safeguards:** 16:9 landscape; flat matte paper-collage; one dominant idea; purposeful negative space; restrained archive palette; no invented evidence, document fields, dates, names, amounts, signatures, seals, logos, or real-person likenesses. Red only as specified in the annotation system; any red mark must be hairline-thin and hand-drawn. No red paper strips or blocks.
+**Classification / disclosure:** GENERATED ILLUSTRATION / ORIGINAL DATA GRAPHIC; source records appear only as verified, separately supplied source plates. Source labels are editorial captions, not simulated document text.  
+**Source / claim traceability:** Kathe Swanson interview, PBS Wisconsin, July 16, 2021; DOJ arrest announcement, Apr. 17, 2012. Claim IDs: CL-010, CL-024. Check exact claim-source rows in `evidence/EVIDENCE_LEDGER.md` and pinpoint references in `research/SOURCE_REGISTER.md`.  
+**Visual Memory:** NEW — no stored IMG reference exists.  
+**Safeguards:** 16:9 landscape; flat matte paper collage; one dominant idea; purpose-led supporting elements; archival paper-stock variation; no fabricated evidence, source text, dates, amounts, seals, logos, signatures, or real-person likenesses. Red only as specified above; no red paper strips or blocks. No digital-looking annotation.
 
-#### SB-034 — OCTOBER 2011 — ABSENCE
+#### SB-047 — In October 2011, Crundwell was out of town.
 
-**Exact narration:** “Deputy treasurer Kathe Swanson needed bank statements to prepare her treasurer's report.”
-
-**Editorial purpose:** A desk calendar fragment marked “OCTOBER 2011” sits beside an empty comptroller chair. The visual must clarify this sentence's specific narrative function, not merely decorate it.
-
-**Composition / art direction:** A desk calendar fragment marked “OCTOBER 2011” sits beside an empty comptroller chair. The empty chair is a factual visual shorthand for Crundwell being out of town, not a reenactment.
-
-**Editorial title (on-image):** NONE
-**Handwritten annotation:** Graphite date label; no red accent.  
-**On-screen text / source treatment:** Use only the exact verified wording specified in the composition. Source labels are editorial captions, not simulated document text. Keep all essential text legible at 16:9 playback size.  
+**Exact narration:** “In October 2011, Crundwell was out of town.”  
+**Visual idea and composition:** An empty comptroller chair sits beside an October 2011 calendar fragment. The vacant chair communicates absence without staging a specific moment.  
+**On-image editorial title:** NONE  
+**Handwritten annotation:** NONE — no annotation improves this frame.  
 **Asset family:** AS-007 / AS-010  
-**Classification / disclosure:** GENERATED ILLUSTRATION / ORIGINAL DATA GRAPHIC; source references are editorial labels. Identify any reconstruction explicitly; do not pass generated artwork off as authentic evidence.  
-**Source / claim traceability:** Sequence 4 source basis: Kathe Swanson interview, PBS Wisconsin, July 16, 2021; DOJ arrest announcement, Apr. 17, 2012 (SRC-016/SRC-004). Claim IDs: CL-010, CL-024. Consult the exact claim-source rows in `evidence/EVIDENCE_LEDGER.md` before building the final graphic.  
-**Visual Memory:** NEW — original direction; no stored IMG reference exists.  
-**Frame safeguards:** 16:9 landscape; flat matte paper-collage; one dominant idea; purposeful negative space; restrained archive palette; no invented evidence, document fields, dates, names, amounts, signatures, seals, logos, or real-person likenesses. Red only as specified in the annotation system; any red mark must be hairline-thin and hand-drawn. No red paper strips or blocks.
+**Classification / disclosure:** GENERATED ILLUSTRATION / ORIGINAL DATA GRAPHIC; source records appear only as verified, separately supplied source plates. Source labels are editorial captions, not simulated document text.  
+**Source / claim traceability:** Kathe Swanson interview, PBS Wisconsin, July 16, 2021; DOJ arrest announcement, Apr. 17, 2012. Claim IDs: CL-010, CL-024. Check exact claim-source rows in `evidence/EVIDENCE_LEDGER.md` and pinpoint references in `research/SOURCE_REGISTER.md`.  
+**Visual Memory:** NEW — no stored IMG reference exists.  
+**Safeguards:** 16:9 landscape; flat matte paper collage; one dominant idea; purpose-led supporting elements; archival paper-stock variation; no fabricated evidence, source text, dates, amounts, seals, logos, signatures, or real-person likenesses. Red only as specified above; no red paper strips or blocks. No digital-looking annotation.
 
-#### SB-035 — THE TREASURER'S REPORT
+#### SB-048 — Deputy treasurer Kathe Swanson needed bank statements to prepare her tre
 
-**Exact narration:** “But that day, Swanson was under pressure and asked for all of the bank statements.”
-
-**Editorial purpose:** A deputy-treasurer work surface: report folder open, calculator-like blank prop, and a short list of requested statements. The visual must clarify this sentence's specific narrative function, not merely decorate it.
-
-**Composition / art direction:** A deputy-treasurer work surface: report folder open, calculator-like blank prop, and a short list of requested statements. A generic adult staff cutout is seen from behind, no likeness.
-
-**Editorial title (on-image):** NONE
-**Handwritten annotation:** Graphite handwritten label: “Preparing the report.”  
-**On-screen text / source treatment:** Use only the exact verified wording specified in the composition. Source labels are editorial captions, not simulated document text. Keep all essential text legible at 16:9 playback size.  
+**Exact narration:** “Deputy treasurer Kathe Swanson needed bank statements to prepare her treasurer's report.”  
+**Visual idea and composition:** A deputy-treasurer work surface shows a report folder open and a stack of bank statements ready for review. Generic adult staff figure seen from behind.  
+**On-image editorial title:** NONE  
+**Handwritten annotation:** NONE — no annotation improves this frame.  
 **Asset family:** AS-007 / AS-010  
-**Classification / disclosure:** GENERATED ILLUSTRATION / ORIGINAL DATA GRAPHIC; source references are editorial labels. Identify any reconstruction explicitly; do not pass generated artwork off as authentic evidence.  
-**Source / claim traceability:** Sequence 4 source basis: Kathe Swanson interview, PBS Wisconsin, July 16, 2021; DOJ arrest announcement, Apr. 17, 2012 (SRC-016/SRC-004). Claim IDs: CL-010, CL-024. Consult the exact claim-source rows in `evidence/EVIDENCE_LEDGER.md` before building the final graphic.  
-**Visual Memory:** NEW — original direction; no stored IMG reference exists.  
-**Frame safeguards:** 16:9 landscape; flat matte paper-collage; one dominant idea; purposeful negative space; restrained archive palette; no invented evidence, document fields, dates, names, amounts, signatures, seals, logos, or real-person likenesses. Red only as specified in the annotation system; any red mark must be hairline-thin and hand-drawn. No red paper strips or blocks.
+**Classification / disclosure:** GENERATED ILLUSTRATION / ORIGINAL DATA GRAPHIC; source records appear only as verified, separately supplied source plates. Source labels are editorial captions, not simulated document text.  
+**Source / claim traceability:** Kathe Swanson interview, PBS Wisconsin, July 16, 2021; DOJ arrest announcement, Apr. 17, 2012. Claim IDs: CL-010, CL-024. Check exact claim-source rows in `evidence/EVIDENCE_LEDGER.md` and pinpoint references in `research/SOURCE_REGISTER.md`.  
+**Visual Memory:** NEW — no stored IMG reference exists.  
+**Safeguards:** 16:9 landscape; flat matte paper collage; one dominant idea; purpose-led supporting elements; archival paper-stock variation; no fabricated evidence, source text, dates, amounts, seals, logos, signatures, or real-person likenesses. Red only as specified above; no red paper strips or blocks. No digital-looking annotation.
 
-#### SB-036 — THE USUAL LIST
+#### SB-049 — In a later PBS Wisconsin interview, Swanson recalled that Crundwell had 
 
-**Exact narration:** “When they arrived, she noticed an account she had never heard of.”
-
-**Editorial purpose:** A narrow paper list with several blank rows sits on top of a bank-statement stack. The visual must clarify this sentence's specific narrative function, not merely decorate it.
-
-**Composition / art direction:** A narrow paper list with several blank rows sits on top of a bank-statement stack. The list is shown as a conceptual prop, not an authentic source document or fabricated account list.
-
-**Editorial title (on-image):** NONE
-**Handwritten annotation:** Graphite note: “Usually limited to listed statements.”  
-**On-screen text / source treatment:** Use only the exact verified wording specified in the composition. Source labels are editorial captions, not simulated document text. Keep all essential text legible at 16:9 playback size.  
+**Exact narration:** “In a later PBS Wisconsin interview, Swanson recalled that Crundwell had usually told her to request only the statements on a list.”  
+**Visual idea and composition:** A short paper list sits atop a much larger statement stack. The list is visually narrow and limited, representing the usual request boundary.  
+**On-image editorial title:** NONE  
+**Handwritten annotation:** NONE — no annotation improves this frame.  
 **Asset family:** AS-007 / AS-010  
-**Classification / disclosure:** GENERATED ILLUSTRATION / ORIGINAL DATA GRAPHIC; source references are editorial labels. Identify any reconstruction explicitly; do not pass generated artwork off as authentic evidence.  
-**Source / claim traceability:** Sequence 4 source basis: Kathe Swanson interview, PBS Wisconsin, July 16, 2021; DOJ arrest announcement, Apr. 17, 2012 (SRC-016/SRC-004). Claim IDs: CL-010, CL-024. Consult the exact claim-source rows in `evidence/EVIDENCE_LEDGER.md` before building the final graphic.  
-**Visual Memory:** NEW — original direction; no stored IMG reference exists.  
-**Frame safeguards:** 16:9 landscape; flat matte paper-collage; one dominant idea; purposeful negative space; restrained archive palette; no invented evidence, document fields, dates, names, amounts, signatures, seals, logos, or real-person likenesses. Red only as specified in the annotation system; any red mark must be hairline-thin and hand-drawn. No red paper strips or blocks.
+**Classification / disclosure:** GENERATED ILLUSTRATION / ORIGINAL DATA GRAPHIC; source records appear only as verified, separately supplied source plates. Source labels are editorial captions, not simulated document text.  
+**Source / claim traceability:** Kathe Swanson interview, PBS Wisconsin, July 16, 2021; DOJ arrest announcement, Apr. 17, 2012. Claim IDs: CL-010, CL-024. Check exact claim-source rows in `evidence/EVIDENCE_LEDGER.md` and pinpoint references in `research/SOURCE_REGISTER.md`.  
+**Visual Memory:** NEW — no stored IMG reference exists.  
+**Safeguards:** 16:9 landscape; flat matte paper collage; one dominant idea; purpose-led supporting elements; archival paper-stock variation; no fabricated evidence, source text, dates, amounts, seals, logos, signatures, or real-person likenesses. Red only as specified above; no red paper strips or blocks. No digital-looking annotation.
 
-#### SB-037 — ASK FOR EVERY STATEMENT
+#### SB-050 — But that day, Swanson was under pressure and asked for all of the bank s
 
-**Exact narration:** “It was labeled RSCDA, City of Dixon, in care of Rita Crundwell.”
-
-**Editorial purpose:** A hand pulls the full statement stack toward the center of the desk; the list is moved aside. The visual must clarify this sentence's specific narrative function, not merely decorate it.
-
-**Composition / art direction:** A hand pulls the full statement stack toward the center of the desk; the list is moved aside. The action is the turning point: a routine boundary is widened.
-
-**Editorial title (on-image):** NONE
-**Handwritten annotation:** Fine red hand-drawn circle around the entire stack, not any invented statement details.  
-**On-screen text / source treatment:** Use only the exact verified wording specified in the composition. Source labels are editorial captions, not simulated document text. Keep all essential text legible at 16:9 playback size.  
+**Exact narration:** “But that day, Swanson was under pressure and asked for all of the bank statements.”  
+**Visual idea and composition:** A hand pulls the entire stack toward the center while the small list is pushed aside. The change in scale makes “all statements” the turning point.  
+**On-image editorial title:** THE SMALL BREAK  
+**Handwritten annotation:** One fine red hand-drawn circle around the unfamiliar RSCDA tab or “ALL STATEMENTS” turning point. Handwritten graphite note only if needed.  
 **Asset family:** AS-007 / AS-010  
-**Classification / disclosure:** GENERATED ILLUSTRATION / ORIGINAL DATA GRAPHIC; source references are editorial labels. Identify any reconstruction explicitly; do not pass generated artwork off as authentic evidence.  
-**Source / claim traceability:** Sequence 4 source basis: Kathe Swanson interview, PBS Wisconsin, July 16, 2021; DOJ arrest announcement, Apr. 17, 2012 (SRC-016/SRC-004). Claim IDs: CL-010, CL-024. Consult the exact claim-source rows in `evidence/EVIDENCE_LEDGER.md` before building the final graphic.  
-**Visual Memory:** NEW — original direction; no stored IMG reference exists.  
-**Frame safeguards:** 16:9 landscape; flat matte paper-collage; one dominant idea; purposeful negative space; restrained archive palette; no invented evidence, document fields, dates, names, amounts, signatures, seals, logos, or real-person likenesses. Red only as specified in the annotation system; any red mark must be hairline-thin and hand-drawn. No red paper strips or blocks.
+**Classification / disclosure:** GENERATED ILLUSTRATION / ORIGINAL DATA GRAPHIC; source records appear only as verified, separately supplied source plates. Source labels are editorial captions, not simulated document text.  
+**Source / claim traceability:** Kathe Swanson interview, PBS Wisconsin, July 16, 2021; DOJ arrest announcement, Apr. 17, 2012. Claim IDs: CL-010, CL-024. Check exact claim-source rows in `evidence/EVIDENCE_LEDGER.md` and pinpoint references in `research/SOURCE_REGISTER.md`.  
+**Visual Memory:** NEW — no stored IMG reference exists.  
+**Safeguards:** 16:9 landscape; flat matte paper collage; one dominant idea; purpose-led supporting elements; archival paper-stock variation; no fabricated evidence, source text, dates, amounts, seals, logos, signatures, or real-person likenesses. Red only as specified above; no red paper strips or blocks. No digital-looking annotation.
 
-#### SB-038 — AN UNFAMILIAR ACCOUNT
+#### SB-051 — When they arrived, she noticed an account she had never heard of.
 
-**Exact narration:** “Three days later, when Mayor Jim Burke came into her office, she told him what she had found.”
-
-**Editorial purpose:** A fan of neutral statement sheets spreads across the desk. The visual must clarify this sentence's specific narrative function, not merely decorate it.
-
-**Composition / art direction:** A fan of neutral statement sheets spreads across the desk. One plain tab sits at a different angle and stock tone, visually interrupting the pattern.
-
-**Editorial title (on-image):** ALL OF THEM
-**Handwritten annotation:** Editorial title: “ONE UNFAMILIAR ACCOUNT.” A thin red circle around the tab.  
-**On-screen text / source treatment:** Use only the exact verified wording specified in the composition. Source labels are editorial captions, not simulated document text. Keep all essential text legible at 16:9 playback size.  
+**Exact narration:** “When they arrived, she noticed an account she had never heard of.”  
+**Visual idea and composition:** A fan of neutral statement sheets spreads across the desk; one plain tab sits at a different angle and paper tone, interrupting the pattern.  
+**On-image editorial title:** NONE  
+**Handwritten annotation:** One fine red hand-drawn circle around the unfamiliar RSCDA tab or “ALL STATEMENTS” turning point. Handwritten graphite note only if needed.  
 **Asset family:** AS-007 / AS-010  
-**Classification / disclosure:** GENERATED ILLUSTRATION / ORIGINAL DATA GRAPHIC; source references are editorial labels. Identify any reconstruction explicitly; do not pass generated artwork off as authentic evidence.  
-**Source / claim traceability:** Sequence 4 source basis: Kathe Swanson interview, PBS Wisconsin, July 16, 2021; DOJ arrest announcement, Apr. 17, 2012 (SRC-016/SRC-004). Claim IDs: CL-010, CL-024. Consult the exact claim-source rows in `evidence/EVIDENCE_LEDGER.md` before building the final graphic.  
-**Visual Memory:** NEW — original direction; no stored IMG reference exists.  
-**Frame safeguards:** 16:9 landscape; flat matte paper-collage; one dominant idea; purposeful negative space; restrained archive palette; no invented evidence, document fields, dates, names, amounts, signatures, seals, logos, or real-person likenesses. Red only as specified in the annotation system; any red mark must be hairline-thin and hand-drawn. No red paper strips or blocks.
+**Classification / disclosure:** GENERATED ILLUSTRATION / ORIGINAL DATA GRAPHIC; source records appear only as verified, separately supplied source plates. Source labels are editorial captions, not simulated document text.  
+**Source / claim traceability:** Kathe Swanson interview, PBS Wisconsin, July 16, 2021; DOJ arrest announcement, Apr. 17, 2012. Claim IDs: CL-010, CL-024. Check exact claim-source rows in `evidence/EVIDENCE_LEDGER.md` and pinpoint references in `research/SOURCE_REGISTER.md`.  
+**Visual Memory:** NEW — no stored IMG reference exists.  
+**Safeguards:** 16:9 landscape; flat matte paper collage; one dominant idea; purpose-led supporting elements; archival paper-stock variation; no fabricated evidence, source text, dates, amounts, seals, logos, signatures, or real-person likenesses. Red only as specified above; no red paper strips or blocks. No digital-looking annotation.
 
-#### SB-039 — RSCDA — CITY OF DIXON
+#### SB-052 — It was labeled RSCDA, City of Dixon, in care of Rita Crundwell.
 
-**Exact narration:** “The federal account also describes the discovery after Crundwell's absence from the office.”
-
-**Editorial purpose:** A clean editorial label sits beside—not printed onto—a generic statement silhouette: “RSCDA / CITY OF DIXON / IN CARE OF RITA CRUNDWELL. The visual must clarify this sentence's specific narrative function, not merely decorate it.
-
-**Composition / art direction:** A clean editorial label sits beside—not printed onto—a generic statement silhouette: “RSCDA / CITY OF DIXON / IN CARE OF RITA CRUNDWELL.” The label is clearly a graphic transcription of the interview account, not a bank-statement facsimile.
-
-**Editorial title (on-image):** NONE
-**Handwritten annotation:** Fine red circle around “RSCDA”; small caption: “Editorial label based on Swanson's recollection.”  
-**On-screen text / source treatment:** Use only the exact verified wording specified in the composition. Source labels are editorial captions, not simulated document text. Keep all essential text legible at 16:9 playback size.  
+**Exact narration:** “It was labeled RSCDA, City of Dixon, in care of Rita Crundwell.”  
+**Visual idea and composition:** A clean editorial label reads RSCDA / CITY OF DIXON / IN CARE OF RITA CRUNDWELL beside—not printed onto—a generic statement silhouette.  
+**On-image editorial title:** NONE  
+**Handwritten annotation:** One fine red hand-drawn circle around the unfamiliar RSCDA tab or “ALL STATEMENTS” turning point. Handwritten graphite note only if needed.  
 **Asset family:** AS-007 / AS-010  
-**Classification / disclosure:** GENERATED ILLUSTRATION / ORIGINAL DATA GRAPHIC; source references are editorial labels. Identify any reconstruction explicitly; do not pass generated artwork off as authentic evidence.  
-**Source / claim traceability:** Sequence 4 source basis: Kathe Swanson interview, PBS Wisconsin, July 16, 2021; DOJ arrest announcement, Apr. 17, 2012 (SRC-016/SRC-004). Claim IDs: CL-010, CL-024. Consult the exact claim-source rows in `evidence/EVIDENCE_LEDGER.md` before building the final graphic.  
-**Visual Memory:** NEW — original direction; no stored IMG reference exists.  
-**Frame safeguards:** 16:9 landscape; flat matte paper-collage; one dominant idea; purposeful negative space; restrained archive palette; no invented evidence, document fields, dates, names, amounts, signatures, seals, logos, or real-person likenesses. Red only as specified in the annotation system; any red mark must be hairline-thin and hand-drawn. No red paper strips or blocks.
+**Classification / disclosure:** GENERATED ILLUSTRATION / ORIGINAL DATA GRAPHIC; source records appear only as verified, separately supplied source plates. Source labels are editorial captions, not simulated document text.  
+**Source / claim traceability:** Kathe Swanson interview, PBS Wisconsin, July 16, 2021; DOJ arrest announcement, Apr. 17, 2012. Claim IDs: CL-010, CL-024. Check exact claim-source rows in `evidence/EVIDENCE_LEDGER.md` and pinpoint references in `research/SOURCE_REGISTER.md`.  
+**Visual Memory:** NEW — no stored IMG reference exists.  
+**Safeguards:** 16:9 landscape; flat matte paper collage; one dominant idea; purpose-led supporting elements; archival paper-stock variation; no fabricated evidence, source text, dates, amounts, seals, logos, signatures, or real-person likenesses. Red only as specified above; no red paper strips or blocks. No digital-looking annotation.
 
-#### SB-040 — WHO DO I TELL?
+#### SB-053 — Swanson recalled that she did not know whom to tell.
 
-**Exact narration:** “The significance is simple.”
-
-**Editorial purpose:** A single adult staff silhouette, seen from behind, stands between the desk and two empty office doorways. The visual must clarify this sentence's specific narrative function, not merely decorate it.
-
-**Composition / art direction:** A single adult staff silhouette, seen from behind, stands between the desk and two empty office doorways. The statement rests in her hand. The composition communicates uncertainty without inventing facial emotion or exact room details.
-
-**Editorial title (on-image):** NONE
-**Handwritten annotation:** Handwritten graphite note: “Who should know?” Clearly editorial, not a quote.  
-**On-screen text / source treatment:** Use only the exact verified wording specified in the composition. Source labels are editorial captions, not simulated document text. Keep all essential text legible at 16:9 playback size.  
+**Exact narration:** “Swanson recalled that she did not know whom to tell.”  
+**Visual idea and composition:** A generic adult staff silhouette stands between the desk and two empty office doorways, holding one folded paper. The uncertainty is shown through negative space, not facial acting.  
+**On-image editorial title:** NONE  
+**Handwritten annotation:** NONE — no annotation improves this frame.  
 **Asset family:** AS-007 / AS-010  
-**Classification / disclosure:** GENERATED ILLUSTRATION / ORIGINAL DATA GRAPHIC; source references are editorial labels. Identify any reconstruction explicitly; do not pass generated artwork off as authentic evidence.  
-**Source / claim traceability:** Sequence 4 source basis: Kathe Swanson interview, PBS Wisconsin, July 16, 2021; DOJ arrest announcement, Apr. 17, 2012 (SRC-016/SRC-004). Claim IDs: CL-010, CL-024. Consult the exact claim-source rows in `evidence/EVIDENCE_LEDGER.md` before building the final graphic.  
-**Visual Memory:** NEW — original direction; no stored IMG reference exists.  
-**Frame safeguards:** 16:9 landscape; flat matte paper-collage; one dominant idea; purposeful negative space; restrained archive palette; no invented evidence, document fields, dates, names, amounts, signatures, seals, logos, or real-person likenesses. Red only as specified in the annotation system; any red mark must be hairline-thin and hand-drawn. No red paper strips or blocks.
+**Classification / disclosure:** GENERATED ILLUSTRATION / ORIGINAL DATA GRAPHIC; source records appear only as verified, separately supplied source plates. Source labels are editorial captions, not simulated document text.  
+**Source / claim traceability:** Kathe Swanson interview, PBS Wisconsin, July 16, 2021; DOJ arrest announcement, Apr. 17, 2012. Claim IDs: CL-010, CL-024. Check exact claim-source rows in `evidence/EVIDENCE_LEDGER.md` and pinpoint references in `research/SOURCE_REGISTER.md`.  
+**Visual Memory:** NEW — no stored IMG reference exists.  
+**Safeguards:** 16:9 landscape; flat matte paper collage; one dominant idea; purpose-led supporting elements; archival paper-stock variation; no fabricated evidence, source text, dates, amounts, seals, logos, signatures, or real-person likenesses. Red only as specified above; no red paper strips or blocks. No digital-looking annotation.
 
-#### SB-041 — THE CAR
+#### SB-054 — She said she kept the statement in her car for a couple of days.
 
-**Exact narration:** “It came when someone asked for every bank statement—and noticed an account that did not belong in the list she knew.”
-
-**Editorial purpose:** A simplified cut-paper car interior viewed from above; one folded blank statement envelope rests on the passenger seat. The visual must clarify this sentence's specific narrative function, not merely decorate it.
-
-**Composition / art direction:** A simplified cut-paper car interior viewed from above; one folded blank statement envelope rests on the passenger seat. No visible account data, make/model, or license plate.
-
-**Editorial title (on-image):** NONE
-**Handwritten annotation:** Graphite note: “Swanson later recalled keeping it in her car.”  
-**On-screen text / source treatment:** Use only the exact verified wording specified in the composition. Source labels are editorial captions, not simulated document text. Keep all essential text legible at 16:9 playback size.  
+**Exact narration:** “She said she kept the statement in her car for a couple of days.”  
+**Visual idea and composition:** A simplified paper-cut car interior is viewed from above; a single folded blank statement envelope rests on the passenger seat. No make, model, or license plate.  
+**On-image editorial title:** NONE  
+**Handwritten annotation:** NONE — no annotation improves this frame.  
 **Asset family:** AS-007 / AS-010  
-**Classification / disclosure:** GENERATED ILLUSTRATION / ORIGINAL DATA GRAPHIC; source references are editorial labels. Identify any reconstruction explicitly; do not pass generated artwork off as authentic evidence.  
-**Source / claim traceability:** Sequence 4 source basis: Kathe Swanson interview, PBS Wisconsin, July 16, 2021; DOJ arrest announcement, Apr. 17, 2012 (SRC-016/SRC-004). Claim IDs: CL-010, CL-024. Consult the exact claim-source rows in `evidence/EVIDENCE_LEDGER.md` before building the final graphic.  
-**Visual Memory:** NEW — original direction; no stored IMG reference exists.  
-**Frame safeguards:** 16:9 landscape; flat matte paper-collage; one dominant idea; purposeful negative space; restrained archive palette; no invented evidence, document fields, dates, names, amounts, signatures, seals, logos, or real-person likenesses. Red only as specified in the annotation system; any red mark must be hairline-thin and hand-drawn. No red paper strips or blocks.
+**Classification / disclosure:** GENERATED ILLUSTRATION / ORIGINAL DATA GRAPHIC; source records appear only as verified, separately supplied source plates. Source labels are editorial captions, not simulated document text.  
+**Source / claim traceability:** Kathe Swanson interview, PBS Wisconsin, July 16, 2021; DOJ arrest announcement, Apr. 17, 2012. Claim IDs: CL-010, CL-024. Check exact claim-source rows in `evidence/EVIDENCE_LEDGER.md` and pinpoint references in `research/SOURCE_REGISTER.md`.  
+**Visual Memory:** NEW — no stored IMG reference exists.  
+**Safeguards:** 16:9 landscape; flat matte paper collage; one dominant idea; purpose-led supporting elements; archival paper-stock variation; no fabricated evidence, source text, dates, amounts, seals, logos, signatures, or real-person likenesses. Red only as specified above; no red paper strips or blocks. No digital-looking annotation.
+
+#### SB-055 — Three days later, when Mayor Jim Burke came into her office, she told hi
+
+**Exact narration:** “Three days later, when Mayor Jim Burke came into her office, she told him what she had found.”  
+**Visual idea and composition:** A three-day calendar strip leads toward a municipal office doorway. Two anonymous adult paper figures meet across a desk; one holds a copy sheet.  
+**On-image editorial title:** 28 PERCENT  
+**Handwritten annotation:** One fine red hand-drawn circle around the unfamiliar RSCDA tab or “ALL STATEMENTS” turning point. Handwritten graphite note only if needed.  
+**Asset family:** AS-007 / AS-010  
+**Classification / disclosure:** GENERATED ILLUSTRATION / ORIGINAL DATA GRAPHIC; source records appear only as verified, separately supplied source plates. Source labels are editorial captions, not simulated document text.  
+**Source / claim traceability:** Kathe Swanson interview, PBS Wisconsin, July 16, 2021; DOJ arrest announcement, Apr. 17, 2012. Claim IDs: CL-010, CL-024. Check exact claim-source rows in `evidence/EVIDENCE_LEDGER.md` and pinpoint references in `research/SOURCE_REGISTER.md`.  
+**Visual Memory:** NEW — no stored IMG reference exists.  
+**Safeguards:** 16:9 landscape; flat matte paper collage; one dominant idea; purpose-led supporting elements; archival paper-stock variation; no fabricated evidence, source text, dates, amounts, seals, logos, signatures, or real-person likenesses. Red only as specified above; no red paper strips or blocks. No digital-looking annotation.
+
+#### SB-056 — In the same interview, Swanson recalled that Burke asked her to get him 
+
+**Exact narration:** “In the same interview, Swanson recalled that Burke asked her to get him a copy and said he would contact the FBI.”  
+**Visual idea and composition:** A copy sheet crosses the desk toward a second figure labeled MAYOR JIM BURKE. A small FBI reference tab sits behind, signaling the reported next step without depicting an FBI visit.  
+**On-image editorial title:** NONE  
+**Handwritten annotation:** NONE — no annotation improves this frame.  
+**Asset family:** AS-007 / AS-010  
+**Classification / disclosure:** GENERATED ILLUSTRATION / ORIGINAL DATA GRAPHIC; source records appear only as verified, separately supplied source plates. Source labels are editorial captions, not simulated document text.  
+**Source / claim traceability:** Kathe Swanson interview, PBS Wisconsin, July 16, 2021; DOJ arrest announcement, Apr. 17, 2012. Claim IDs: CL-010, CL-024. Check exact claim-source rows in `evidence/EVIDENCE_LEDGER.md` and pinpoint references in `research/SOURCE_REGISTER.md`.  
+**Visual Memory:** NEW — no stored IMG reference exists.  
+**Safeguards:** 16:9 landscape; flat matte paper collage; one dominant idea; purpose-led supporting elements; archival paper-stock variation; no fabricated evidence, source text, dates, amounts, seals, logos, signatures, or real-person likenesses. Red only as specified above; no red paper strips or blocks. No digital-looking annotation.
+
+#### SB-057 — The federal account also describes the discovery after Crundwell's absen
+
+**Exact narration:** “The federal account also describes the discovery after Crundwell's absence from the office.”  
+**Visual idea and composition:** Two distinct source plates—SWANSON INTERVIEW and DOJ ACCOUNT—sit side by side above a shared October 2011 timeline marker.  
+**On-image editorial title:** NONE  
+**Handwritten annotation:** NONE — no annotation improves this frame.  
+**Asset family:** AS-007 / AS-010  
+**Classification / disclosure:** GENERATED ILLUSTRATION / ORIGINAL DATA GRAPHIC; source records appear only as verified, separately supplied source plates. Source labels are editorial captions, not simulated document text.  
+**Source / claim traceability:** Kathe Swanson interview, PBS Wisconsin, July 16, 2021; DOJ arrest announcement, Apr. 17, 2012. Claim IDs: CL-010, CL-024. Check exact claim-source rows in `evidence/EVIDENCE_LEDGER.md` and pinpoint references in `research/SOURCE_REGISTER.md`.  
+**Visual Memory:** NEW — no stored IMG reference exists.  
+**Safeguards:** 16:9 landscape; flat matte paper collage; one dominant idea; purpose-led supporting elements; archival paper-stock variation; no fabricated evidence, source text, dates, amounts, seals, logos, signatures, or real-person likenesses. Red only as specified above; no red paper strips or blocks. No digital-looking annotation.
+
+#### SB-058 — The significance is simple.
+
+**Exact narration:** “The significance is simple.”  
+**Visual idea and composition:** A single unfamiliar statement tab is centered in a wide cream field; office furniture and other papers recede to the edges.  
+**On-image editorial title:** NONE  
+**Handwritten annotation:** NONE — no annotation improves this frame.  
+**Asset family:** AS-007 / AS-010  
+**Classification / disclosure:** GENERATED ILLUSTRATION / ORIGINAL DATA GRAPHIC; source records appear only as verified, separately supplied source plates. Source labels are editorial captions, not simulated document text.  
+**Source / claim traceability:** Kathe Swanson interview, PBS Wisconsin, July 16, 2021; DOJ arrest announcement, Apr. 17, 2012. Claim IDs: CL-010, CL-024. Check exact claim-source rows in `evidence/EVIDENCE_LEDGER.md` and pinpoint references in `research/SOURCE_REGISTER.md`.  
+**Visual Memory:** NEW — no stored IMG reference exists.  
+**Safeguards:** 16:9 landscape; flat matte paper collage; one dominant idea; purpose-led supporting elements; archival paper-stock variation; no fabricated evidence, source text, dates, amounts, seals, logos, signatures, or real-person likenesses. Red only as specified above; no red paper strips or blocks. No digital-looking annotation.
+
+#### SB-059 — The first break did not come from a complex forensic technique.
+
+**Exact narration:** “The first break did not come from a complex forensic technique.”  
+**Visual idea and composition:** A routine request sheet fills the foreground; complex technical-looking folders are pushed far into the background and kept indistinct. No lab equipment is invented.  
+**On-image editorial title:** NONE  
+**Handwritten annotation:** NONE — no annotation improves this frame.  
+**Asset family:** AS-007 / AS-010  
+**Classification / disclosure:** GENERATED ILLUSTRATION / ORIGINAL DATA GRAPHIC; source records appear only as verified, separately supplied source plates. Source labels are editorial captions, not simulated document text.  
+**Source / claim traceability:** Kathe Swanson interview, PBS Wisconsin, July 16, 2021; DOJ arrest announcement, Apr. 17, 2012. Claim IDs: CL-010, CL-024. Check exact claim-source rows in `evidence/EVIDENCE_LEDGER.md` and pinpoint references in `research/SOURCE_REGISTER.md`.  
+**Visual Memory:** NEW — no stored IMG reference exists.  
+**Safeguards:** 16:9 landscape; flat matte paper collage; one dominant idea; purpose-led supporting elements; archival paper-stock variation; no fabricated evidence, source text, dates, amounts, seals, logos, signatures, or real-person likenesses. Red only as specified above; no red paper strips or blocks. No digital-looking annotation.
+
+#### SB-060 — It came when someone asked for every bank statement—and noticed an accou
+
+**Exact narration:** “It came when someone asked for every bank statement—and noticed an account that did not belong in the list she knew.”  
+**Visual idea and composition:** Return to the full fan of statements. The unfamiliar RSCDA tab is isolated beside the known request list, making the discovery instantly legible.  
+**On-image editorial title:** NONE  
+**Handwritten annotation:** One fine red hand-drawn circle around the unfamiliar RSCDA tab or “ALL STATEMENTS” turning point. Handwritten graphite note only if needed.  
+**Asset family:** AS-007 / AS-010  
+**Classification / disclosure:** GENERATED ILLUSTRATION / ORIGINAL DATA GRAPHIC; source records appear only as verified, separately supplied source plates. Source labels are editorial captions, not simulated document text.  
+**Source / claim traceability:** Kathe Swanson interview, PBS Wisconsin, July 16, 2021; DOJ arrest announcement, Apr. 17, 2012. Claim IDs: CL-010, CL-024. Check exact claim-source rows in `evidence/EVIDENCE_LEDGER.md` and pinpoint references in `research/SOURCE_REGISTER.md`.  
+**Visual Memory:** NEW — no stored IMG reference exists.  
+**Safeguards:** 16:9 landscape; flat matte paper collage; one dominant idea; purpose-led supporting elements; archival paper-stock variation; no fabricated evidence, source text, dates, amounts, seals, logos, signatures, or real-person likenesses. Red only as specified above; no red paper strips or blocks. No digital-looking annotation.
 
 ### Sequence 5 — What the court said the city lost
 
-#### SB-042 — MORE THAN A NUMBER
+#### SB-061 — The money was not just a number on a court document.
 
-**Exact narration:** “The money was not just a number on a court document.”
-
-**Editorial purpose:** A court-opinion page is present as a small source plate in the background. The visual must clarify this sentence's specific narrative function, not merely decorate it.
-
-**Composition / art direction:** A court-opinion page is present as a small source plate in the background. In the foreground, a municipal street grid and a quiet civic-building cutout give the public impact physical scale.
-
-**Editorial title (on-image):** NONE
-**Handwritten annotation:** Editorial title: “THE CITY'S LOSS.”  
-**On-screen text / source treatment:** Use only the exact verified wording specified in the composition. Source labels are editorial captions, not simulated document text. Keep all essential text legible at 16:9 playback size.  
+**Exact narration:** “The money was not just a number on a court document.”  
+**Visual idea and composition:** A court-opinion page is a small source plate behind a large municipal street grid. The city itself—not a floating dollar amount—is the foreground subject.  
+**On-image editorial title:** NONE  
+**Handwritten annotation:** NONE — no annotation improves this frame.  
 **Asset family:** AS-006  
-**Classification / disclosure:** GENERATED ILLUSTRATION / ORIGINAL DATA GRAPHIC; source references are editorial labels. Identify any reconstruction explicitly; do not pass generated artwork off as authentic evidence.  
-**Source / claim traceability:** Sequence 5 source basis: United States v. Crundwell, Seventh Circuit, No. 13-1407, Nov. 15, 2013, pp. 2–3 (SRC-003). Claim IDs: CL-016, CL-014. Consult the exact claim-source rows in `evidence/EVIDENCE_LEDGER.md` before building the final graphic.  
-**Visual Memory:** NEW — original direction; no stored IMG reference exists.  
-**Frame safeguards:** 16:9 landscape; flat matte paper-collage; one dominant idea; purposeful negative space; restrained archive palette; no invented evidence, document fields, dates, names, amounts, signatures, seals, logos, or real-person likenesses. Red only as specified in the annotation system; any red mark must be hairline-thin and hand-drawn. No red paper strips or blocks.
+**Classification / disclosure:** GENERATED ILLUSTRATION / ORIGINAL DATA GRAPHIC; source records appear only as verified, separately supplied source plates. Source labels are editorial captions, not simulated document text.  
+**Source / claim traceability:** United States v. Crundwell, Seventh Circuit, No. 13-1407, Nov. 15, 2013, pp. 2–3. Claim IDs: CL-016, CL-014. Check exact claim-source rows in `evidence/EVIDENCE_LEDGER.md` and pinpoint references in `research/SOURCE_REGISTER.md`.  
+**Visual Memory:** NEW — no stored IMG reference exists.  
+**Safeguards:** 16:9 landscape; flat matte paper collage; one dominant idea; purpose-led supporting elements; archival paper-stock variation; no fabricated evidence, source text, dates, amounts, seals, logos, signatures, or real-person likenesses. Red only as specified above; no red paper strips or blocks. No digital-looking annotation.
 
-#### SB-043 — THE APPELLATE RECORD
+#### SB-062 — In its opinion affirming Crundwell's sentence, the United States Court o
 
-**Exact narration:** “In its opinion affirming Crundwell's sentence, the United States Court of Appeals for the Seventh Circuit described the effect the fraud had on Dixon.”
-
-**Editorial purpose:** A tall, carefully cut judicial-opinion paper plate occupies the left third. The visual must clarify this sentence's specific narrative function, not merely decorate it.
-
-**Composition / art direction:** A tall, carefully cut judicial-opinion paper plate occupies the left third. On the right, the city is represented by a municipal building, road grid, and small public-service cutouts. No courthouse seal or invented document text.
-
-**Editorial title (on-image):** ONE UNFAMILIAR ACCOUNT
-**Handwritten annotation:** Small source strip: “Seventh Circuit opinion, Nov. 15, 2013.”  
-**On-screen text / source treatment:** Use only the exact verified wording specified in the composition. Source labels are editorial captions, not simulated document text. Keep all essential text legible at 16:9 playback size.  
+**Exact narration:** “In its opinion affirming Crundwell's sentence, the United States Court of Appeals for the Seventh Circuit described the effect the fraud had on Dixon.”  
+**Visual idea and composition:** A tall Seventh Circuit opinion plate occupies the left third; Dixon's municipal building, street grid, and small public-service cutouts occupy the right.  
+**On-image editorial title:** PUBLIC CONSEQUENCES  
+**Handwritten annotation:** NONE — no annotation improves this frame.  
 **Asset family:** AS-006  
-**Classification / disclosure:** GENERATED ILLUSTRATION / ORIGINAL DATA GRAPHIC; source references are editorial labels. Identify any reconstruction explicitly; do not pass generated artwork off as authentic evidence.  
-**Source / claim traceability:** Sequence 5 source basis: United States v. Crundwell, Seventh Circuit, No. 13-1407, Nov. 15, 2013, pp. 2–3 (SRC-003). Claim IDs: CL-016, CL-014. Consult the exact claim-source rows in `evidence/EVIDENCE_LEDGER.md` before building the final graphic.  
-**Visual Memory:** NEW — original direction; no stored IMG reference exists.  
-**Frame safeguards:** 16:9 landscape; flat matte paper-collage; one dominant idea; purposeful negative space; restrained archive palette; no invented evidence, document fields, dates, names, amounts, signatures, seals, logos, or real-person likenesses. Red only as specified in the annotation system; any red mark must be hairline-thin and hand-drawn. No red paper strips or blocks.
+**Classification / disclosure:** GENERATED ILLUSTRATION / ORIGINAL DATA GRAPHIC; source records appear only as verified, separately supplied source plates. Source labels are editorial captions, not simulated document text.  
+**Source / claim traceability:** United States v. Crundwell, Seventh Circuit, No. 13-1407, Nov. 15, 2013, pp. 2–3. Claim IDs: CL-016, CL-014. Check exact claim-source rows in `evidence/EVIDENCE_LEDGER.md` and pinpoint references in `research/SOURCE_REGISTER.md`.  
+**Visual Memory:** NEW — no stored IMG reference exists.  
+**Safeguards:** 16:9 landscape; flat matte paper collage; one dominant idea; purpose-led supporting elements; archival paper-stock variation; no fabricated evidence, source text, dates, amounts, seals, logos, signatures, or real-person likenesses. Red only as specified above; no red paper strips or blocks. No digital-looking annotation.
 
-#### SB-044 — 28 PERCENT
+#### SB-063 — The court said that, during the final six years of the scheme, the embez
 
-**Exact narration:** “The court said that, during the final six years of the scheme, the embezzlement averaged twenty-eight percent of the city's budget.”
-
-**Editorial purpose:** A clean circular budget graphic dominates the frame, with one 28% wedge cut from mustard paper and the remainder in pale newsprint. The visual must clarify this sentence's specific narrative function, not merely decorate it.
-
-**Composition / art direction:** A clean circular budget graphic dominates the frame, with one 28% wedge cut from mustard paper and the remainder in pale newsprint. A clear source caption ties it to the final six years.
-
-**Editorial title (on-image):** NONE
-**Handwritten annotation:** Fine red circle around “28%”; no red wedge.  
-**On-screen text / source treatment:** Use only the exact verified wording specified in the composition. Source labels are editorial captions, not simulated document text. Keep all essential text legible at 16:9 playback size.  
+**Exact narration:** “The court said that, during the final six years of the scheme, the embezzlement averaged twenty-eight percent of the city's budget.”  
+**Visual idea and composition:** A clean budget circle shows one 28% segment in muted mustard, with the rest in pale newsprint. The label attributes it to the court's description of the final six years.  
+**On-image editorial title:** WHAT CAME BACK?  
+**Handwritten annotation:** Fine red circle around the verified 28%, 9 → 6, or 65-block figure; add a small graphite source note. Never draw a red causal arrow.  
 **Asset family:** AS-006  
-**Classification / disclosure:** GENERATED ILLUSTRATION / ORIGINAL DATA GRAPHIC; source references are editorial labels. Identify any reconstruction explicitly; do not pass generated artwork off as authentic evidence.  
-**Source / claim traceability:** Sequence 5 source basis: United States v. Crundwell, Seventh Circuit, No. 13-1407, Nov. 15, 2013, pp. 2–3 (SRC-003). Claim IDs: CL-016, CL-014. Consult the exact claim-source rows in `evidence/EVIDENCE_LEDGER.md` before building the final graphic.  
-**Visual Memory:** NEW — original direction; no stored IMG reference exists.  
-**Frame safeguards:** 16:9 landscape; flat matte paper-collage; one dominant idea; purposeful negative space; restrained archive palette; no invented evidence, document fields, dates, names, amounts, signatures, seals, logos, or real-person likenesses. Red only as specified in the annotation system; any red mark must be hairline-thin and hand-drawn. No red paper strips or blocks.
+**Classification / disclosure:** GENERATED ILLUSTRATION / ORIGINAL DATA GRAPHIC; source records appear only as verified, separately supplied source plates. Source labels are editorial captions, not simulated document text.  
+**Source / claim traceability:** United States v. Crundwell, Seventh Circuit, No. 13-1407, Nov. 15, 2013, pp. 2–3. Claim IDs: CL-016, CL-014. Check exact claim-source rows in `evidence/EVIDENCE_LEDGER.md` and pinpoint references in `research/SOURCE_REGISTER.md`.  
+**Visual Memory:** NEW — no stored IMG reference exists.  
+**Safeguards:** 16:9 landscape; flat matte paper collage; one dominant idea; purpose-led supporting elements; archival paper-stock variation; no fabricated evidence, source text, dates, amounts, seals, logos, signatures, or real-person likenesses. Red only as specified above; no red paper strips or blocks. No digital-looking annotation.
 
-#### SB-045 — WHAT THAT MEANT
+#### SB-064 — The opinion described what that meant in practical terms.
 
-**Exact narration:** “The city reduced its Street Department staff from nine people to six and cut the rate of road maintenance.”
-
-**Editorial purpose:** The budget circle shifts into a narrow strip across the top. The visual must clarify this sentence's specific narrative function, not merely decorate it.
-
-**Composition / art direction:** The budget circle shifts into a narrow strip across the top. Below it, three paper windows open onto police equipment, street staff, and road maintenance—each a distinct public-service consequence.
-
-**Editorial title (on-image):** NONE
-**Handwritten annotation:** Graphite bracket: “Court's description.”  
-**On-screen text / source treatment:** Use only the exact verified wording specified in the composition. Source labels are editorial captions, not simulated document text. Keep all essential text legible at 16:9 playback size.  
+**Exact narration:** “The opinion described what that meant in practical terms.”  
+**Visual idea and composition:** The budget circle shifts into a narrow header; below it, three separate paper windows preview police equipment, street staff, and road maintenance.  
+**On-image editorial title:** NONE  
+**Handwritten annotation:** NONE — no annotation improves this frame.  
 **Asset family:** AS-006  
-**Classification / disclosure:** GENERATED ILLUSTRATION / ORIGINAL DATA GRAPHIC; source references are editorial labels. Identify any reconstruction explicitly; do not pass generated artwork off as authentic evidence.  
-**Source / claim traceability:** Sequence 5 source basis: United States v. Crundwell, Seventh Circuit, No. 13-1407, Nov. 15, 2013, pp. 2–3 (SRC-003). Claim IDs: CL-016, CL-014. Consult the exact claim-source rows in `evidence/EVIDENCE_LEDGER.md` before building the final graphic.  
-**Visual Memory:** NEW — original direction; no stored IMG reference exists.  
-**Frame safeguards:** 16:9 landscape; flat matte paper-collage; one dominant idea; purposeful negative space; restrained archive palette; no invented evidence, document fields, dates, names, amounts, signatures, seals, logos, or real-person likenesses. Red only as specified in the annotation system; any red mark must be hairline-thin and hand-drawn. No red paper strips or blocks.
+**Classification / disclosure:** GENERATED ILLUSTRATION / ORIGINAL DATA GRAPHIC; source records appear only as verified, separately supplied source plates. Source labels are editorial captions, not simulated document text.  
+**Source / claim traceability:** United States v. Crundwell, Seventh Circuit, No. 13-1407, Nov. 15, 2013, pp. 2–3. Claim IDs: CL-016, CL-014. Check exact claim-source rows in `evidence/EVIDENCE_LEDGER.md` and pinpoint references in `research/SOURCE_REGISTER.md`.  
+**Visual Memory:** NEW — no stored IMG reference exists.  
+**Safeguards:** 16:9 landscape; flat matte paper collage; one dominant idea; purpose-led supporting elements; archival paper-stock variation; no fabricated evidence, source text, dates, amounts, seals, logos, signatures, or real-person likenesses. Red only as specified above; no red paper strips or blocks. No digital-looking annotation.
 
-#### SB-046 — POLICE EQUIPMENT
+#### SB-065 — Police went without valuable equipment.
 
-**Exact narration:** “In the decade before Crundwell's arrest, the city resurfaced only sixty-five blocks of more than one hundred miles of paved roads.”
-
-**Editorial purpose:** A municipal equipment shelf is shown with several empty spaces and a small police-department label. The visual must clarify this sentence's specific narrative function, not merely decorate it.
-
-**Composition / art direction:** A municipal equipment shelf is shown with several empty spaces and a small police-department label. No weapons, badges, real insignia, or staged officer portrait.
-
-**Editorial title (on-image):** NONE
-**Handwritten annotation:** Graphite note: “Court described equipment shortages.”  
-**On-screen text / source treatment:** Use only the exact verified wording specified in the composition. Source labels are editorial captions, not simulated document text. Keep all essential text legible at 16:9 playback size.  
+**Exact narration:** “Police went without valuable equipment.”  
+**Visual idea and composition:** A municipal equipment shelf has several empty spaces and a small police-department label. No weapons, badges, real insignia, or officer portrait.  
+**On-image editorial title:** NONE  
+**Handwritten annotation:** NONE — no annotation improves this frame.  
 **Asset family:** AS-006  
-**Classification / disclosure:** GENERATED ILLUSTRATION / ORIGINAL DATA GRAPHIC; source references are editorial labels. Identify any reconstruction explicitly; do not pass generated artwork off as authentic evidence.  
-**Source / claim traceability:** Sequence 5 source basis: United States v. Crundwell, Seventh Circuit, No. 13-1407, Nov. 15, 2013, pp. 2–3 (SRC-003). Claim IDs: CL-016, CL-014. Consult the exact claim-source rows in `evidence/EVIDENCE_LEDGER.md` before building the final graphic.  
-**Visual Memory:** NEW — original direction; no stored IMG reference exists.  
-**Frame safeguards:** 16:9 landscape; flat matte paper-collage; one dominant idea; purposeful negative space; restrained archive palette; no invented evidence, document fields, dates, names, amounts, signatures, seals, logos, or real-person likenesses. Red only as specified in the annotation system; any red mark must be hairline-thin and hand-drawn. No red paper strips or blocks.
+**Classification / disclosure:** GENERATED ILLUSTRATION / ORIGINAL DATA GRAPHIC; source records appear only as verified, separately supplied source plates. Source labels are editorial captions, not simulated document text.  
+**Source / claim traceability:** United States v. Crundwell, Seventh Circuit, No. 13-1407, Nov. 15, 2013, pp. 2–3. Claim IDs: CL-016, CL-014. Check exact claim-source rows in `evidence/EVIDENCE_LEDGER.md` and pinpoint references in `research/SOURCE_REGISTER.md`.  
+**Visual Memory:** NEW — no stored IMG reference exists.  
+**Safeguards:** 16:9 landscape; flat matte paper collage; one dominant idea; purpose-led supporting elements; archival paper-stock variation; no fabricated evidence, source text, dates, amounts, seals, logos, signatures, or real-person likenesses. Red only as specified above; no red paper strips or blocks. No digital-looking annotation.
 
-#### SB-047 — NINE TO SIX
+#### SB-066 — The city reduced its Street Department staff from nine people to six and
 
-**Exact narration:** “The court's account tied the city's budget shortfalls to Crundwell's theft, not simply to the economic downturn or reduced state payments she had blamed.”
-
-**Editorial purpose:** Nine small worker cutouts are arranged in a clear row; three are gently separated to the side, leaving six in the main line. The visual must clarify this sentence's specific narrative function, not merely decorate it.
-
-**Composition / art direction:** Nine small worker cutouts are arranged in a clear row; three are gently separated to the side, leaving six in the main line. A Street Department work truck is a simple generic silhouette, not a real fleet depiction.
-
-**Editorial title (on-image):** NONE
-**Handwritten annotation:** Fine red circle around “9 → 6”; handwritten graphite label: “Street Department.”  
-**On-screen text / source treatment:** Use only the exact verified wording specified in the composition. Source labels are editorial captions, not simulated document text. Keep all essential text legible at 16:9 playback size.  
+**Exact narration:** “The city reduced its Street Department staff from nine people to six and cut the rate of road maintenance.”  
+**Visual idea and composition:** Nine small worker cutouts form one row; three are separated, leaving six in the main line. A generic Street Department truck anchors the lower edge.  
+**On-image editorial title:** NONE  
+**Handwritten annotation:** Fine red circle around the verified 28%, 9 → 6, or 65-block figure; add a small graphite source note. Never draw a red causal arrow.  
 **Asset family:** AS-006  
-**Classification / disclosure:** GENERATED ILLUSTRATION / ORIGINAL DATA GRAPHIC; source references are editorial labels. Identify any reconstruction explicitly; do not pass generated artwork off as authentic evidence.  
-**Source / claim traceability:** Sequence 5 source basis: United States v. Crundwell, Seventh Circuit, No. 13-1407, Nov. 15, 2013, pp. 2–3 (SRC-003). Claim IDs: CL-016, CL-014. Consult the exact claim-source rows in `evidence/EVIDENCE_LEDGER.md` before building the final graphic.  
-**Visual Memory:** NEW — original direction; no stored IMG reference exists.  
-**Frame safeguards:** 16:9 landscape; flat matte paper-collage; one dominant idea; purposeful negative space; restrained archive palette; no invented evidence, document fields, dates, names, amounts, signatures, seals, logos, or real-person likenesses. Red only as specified in the annotation system; any red mark must be hairline-thin and hand-drawn. No red paper strips or blocks.
+**Classification / disclosure:** GENERATED ILLUSTRATION / ORIGINAL DATA GRAPHIC; source records appear only as verified, separately supplied source plates. Source labels are editorial captions, not simulated document text.  
+**Source / claim traceability:** United States v. Crundwell, Seventh Circuit, No. 13-1407, Nov. 15, 2013, pp. 2–3. Claim IDs: CL-016, CL-014. Check exact claim-source rows in `evidence/EVIDENCE_LEDGER.md` and pinpoint references in `research/SOURCE_REGISTER.md`.  
+**Visual Memory:** NEW — no stored IMG reference exists.  
+**Safeguards:** 16:9 landscape; flat matte paper collage; one dominant idea; purpose-led supporting elements; archival paper-stock variation; no fabricated evidence, source text, dates, amounts, seals, logos, signatures, or real-person likenesses. Red only as specified above; no red paper strips or blocks. No digital-looking annotation.
 
-#### SB-048 — 65 BLOCKS / 100+ MILES
+#### SB-067 — In the decade before Crundwell's arrest, the city resurfaced only sixty-
 
-**Exact narration:** “They are not a new independent audit of every city department.”
-
-**Editorial purpose:** A simplified street-grid map shows a small group of 65 highlighted blocks within a much larger pale road network. The visual must clarify this sentence's specific narrative function, not merely decorate it.
-
-**Composition / art direction:** A simplified street-grid map shows a small group of 65 highlighted blocks within a much larger pale road network. The phrase “100+ MILES OF PAVED ROADS” sits beside the grid; avoid implying a precise city map.
-
-**Editorial title (on-image):** NONE
-**Handwritten annotation:** Red circle around “65 BLOCKS” only; graphite note: “Court's account, decade before arrest.”  
-**On-screen text / source treatment:** Use only the exact verified wording specified in the composition. Source labels are editorial captions, not simulated document text. Keep all essential text legible at 16:9 playback size.  
+**Exact narration:** “In the decade before Crundwell's arrest, the city resurfaced only sixty-five blocks of more than one hundred miles of paved roads.”  
+**Visual idea and composition:** A simplified street grid shows a small group of 65 blocks within a much larger pale road network. “100+ MILES OF PAVED ROADS” sits beside it; not a precise city map.  
+**On-image editorial title:** NONE  
+**Handwritten annotation:** Fine red circle around the verified 28%, 9 → 6, or 65-block figure; add a small graphite source note. Never draw a red causal arrow.  
 **Asset family:** AS-006  
-**Classification / disclosure:** GENERATED ILLUSTRATION / ORIGINAL DATA GRAPHIC; source references are editorial labels. Identify any reconstruction explicitly; do not pass generated artwork off as authentic evidence.  
-**Source / claim traceability:** Sequence 5 source basis: United States v. Crundwell, Seventh Circuit, No. 13-1407, Nov. 15, 2013, pp. 2–3 (SRC-003). Claim IDs: CL-016, CL-014. Consult the exact claim-source rows in `evidence/EVIDENCE_LEDGER.md` before building the final graphic.  
-**Visual Memory:** NEW — original direction; no stored IMG reference exists.  
-**Frame safeguards:** 16:9 landscape; flat matte paper-collage; one dominant idea; purposeful negative space; restrained archive palette; no invented evidence, document fields, dates, names, amounts, signatures, seals, logos, or real-person likenesses. Red only as specified in the annotation system; any red mark must be hairline-thin and hand-drawn. No red paper strips or blocks.
+**Classification / disclosure:** GENERATED ILLUSTRATION / ORIGINAL DATA GRAPHIC; source records appear only as verified, separately supplied source plates. Source labels are editorial captions, not simulated document text.  
+**Source / claim traceability:** United States v. Crundwell, Seventh Circuit, No. 13-1407, Nov. 15, 2013, pp. 2–3. Claim IDs: CL-016, CL-014. Check exact claim-source rows in `evidence/EVIDENCE_LEDGER.md` and pinpoint references in `research/SOURCE_REGISTER.md`.  
+**Visual Memory:** NEW — no stored IMG reference exists.  
+**Safeguards:** 16:9 landscape; flat matte paper collage; one dominant idea; purpose-led supporting elements; archival paper-stock variation; no fabricated evidence, source text, dates, amounts, seals, logos, signatures, or real-person likenesses. Red only as specified above; no red paper strips or blocks. No digital-looking annotation.
 
-#### SB-049 — CAUSE AND CONTEXT
+#### SB-068 — The court's account tied the city's budget shortfalls to Crundwell's the
 
-**Exact narration:** “But they show why this case was not only about a hidden account.”
-
-**Editorial purpose:** Two source-context cards—“THEFT” and “ECONOMIC CONDITIONS / STATE PAYMENTS”—sit on opposite sides of a court-opinion strip. The visual must clarify this sentence's specific narrative function, not merely decorate it.
-
-**Composition / art direction:** Two source-context cards—“THEFT” and “ECONOMIC CONDITIONS / STATE PAYMENTS”—sit on opposite sides of a court-opinion strip. The court's stated attribution is placed centrally; do not imply independent audit certainty beyond the opinion.
-
-**Editorial title (on-image):** NONE
-**Handwritten annotation:** Graphite bracket identifies the court's reasoning; no red causal arrow.  
-**On-screen text / source treatment:** Use only the exact verified wording specified in the composition. Source labels are editorial captions, not simulated document text. Keep all essential text legible at 16:9 playback size.  
+**Exact narration:** “The court's account tied the city's budget shortfalls to Crundwell's theft, not simply to the economic downturn or reduced state payments she had blamed.”  
+**Visual idea and composition:** Two contextual cards—THEFT and ECONOMIC CONDITIONS / STATE PAYMENTS—sit on opposite sides of the appellate opinion. The court's stated attribution is central; no unsupported causal arrow.  
+**On-image editorial title:** NONE  
+**Handwritten annotation:** NONE — no annotation improves this frame.  
 **Asset family:** AS-006  
-**Classification / disclosure:** GENERATED ILLUSTRATION / ORIGINAL DATA GRAPHIC; source references are editorial labels. Identify any reconstruction explicitly; do not pass generated artwork off as authentic evidence.  
-**Source / claim traceability:** Sequence 5 source basis: United States v. Crundwell, Seventh Circuit, No. 13-1407, Nov. 15, 2013, pp. 2–3 (SRC-003). Claim IDs: CL-016, CL-014. Consult the exact claim-source rows in `evidence/EVIDENCE_LEDGER.md` before building the final graphic.  
-**Visual Memory:** NEW — original direction; no stored IMG reference exists.  
-**Frame safeguards:** 16:9 landscape; flat matte paper-collage; one dominant idea; purposeful negative space; restrained archive palette; no invented evidence, document fields, dates, names, amounts, signatures, seals, logos, or real-person likenesses. Red only as specified in the annotation system; any red mark must be hairline-thin and hand-drawn. No red paper strips or blocks.
+**Classification / disclosure:** GENERATED ILLUSTRATION / ORIGINAL DATA GRAPHIC; source records appear only as verified, separately supplied source plates. Source labels are editorial captions, not simulated document text.  
+**Source / claim traceability:** United States v. Crundwell, Seventh Circuit, No. 13-1407, Nov. 15, 2013, pp. 2–3. Claim IDs: CL-016, CL-014. Check exact claim-source rows in `evidence/EVIDENCE_LEDGER.md` and pinpoint references in `research/SOURCE_REGISTER.md`.  
+**Visual Memory:** NEW — no stored IMG reference exists.  
+**Safeguards:** 16:9 landscape; flat matte paper collage; one dominant idea; purpose-led supporting elements; archival paper-stock variation; no fabricated evidence, source text, dates, amounts, seals, logos, signatures, or real-person likenesses. Red only as specified above; no red paper strips or blocks. No digital-looking annotation.
 
-#### SB-050 — A SENTENCING-RECORD ACCOUNT
+#### SB-069 — These are details from the appellate court's account of the sentencing r
 
-**Exact narration:** “It was about public money entrusted to a city employee—and public services the court said were harmed while that money was diverted.”
-
-**Editorial purpose:** The appellate opinion is shown as a source plate with a small tab “SENTENCING RECORD. The visual must clarify this sentence's specific narrative function, not merely decorate it.
-
-**Composition / art direction:** The appellate opinion is shown as a source plate with a small tab “SENTENCING RECORD.” The public-service graphics sit behind it, visually establishing the source of the claims.
-
-**Editorial title (on-image):** NONE
-**Handwritten annotation:** Source label: “Appellate court's account.”  
-**On-screen text / source treatment:** Use only the exact verified wording specified in the composition. Source labels are editorial captions, not simulated document text. Keep all essential text legible at 16:9 playback size.  
+**Exact narration:** “These are details from the appellate court's account of the sentencing record.”  
+**Visual idea and composition:** The appellate opinion is shown as a source plate with a small SENTENCING RECORD tab; the civic-service graphics sit behind it.  
+**On-image editorial title:** NONE  
+**Handwritten annotation:** NONE — no annotation improves this frame.  
 **Asset family:** AS-006  
-**Classification / disclosure:** GENERATED ILLUSTRATION / ORIGINAL DATA GRAPHIC; source references are editorial labels. Identify any reconstruction explicitly; do not pass generated artwork off as authentic evidence.  
-**Source / claim traceability:** Sequence 5 source basis: United States v. Crundwell, Seventh Circuit, No. 13-1407, Nov. 15, 2013, pp. 2–3 (SRC-003). Claim IDs: CL-016, CL-014. Consult the exact claim-source rows in `evidence/EVIDENCE_LEDGER.md` before building the final graphic.  
-**Visual Memory:** NEW — original direction; no stored IMG reference exists.  
-**Frame safeguards:** 16:9 landscape; flat matte paper-collage; one dominant idea; purposeful negative space; restrained archive palette; no invented evidence, document fields, dates, names, amounts, signatures, seals, logos, or real-person likenesses. Red only as specified in the annotation system; any red mark must be hairline-thin and hand-drawn. No red paper strips or blocks.
+**Classification / disclosure:** GENERATED ILLUSTRATION / ORIGINAL DATA GRAPHIC; source records appear only as verified, separately supplied source plates. Source labels are editorial captions, not simulated document text.  
+**Source / claim traceability:** United States v. Crundwell, Seventh Circuit, No. 13-1407, Nov. 15, 2013, pp. 2–3. Claim IDs: CL-016, CL-014. Check exact claim-source rows in `evidence/EVIDENCE_LEDGER.md` and pinpoint references in `research/SOURCE_REGISTER.md`.  
+**Visual Memory:** NEW — no stored IMG reference exists.  
+**Safeguards:** 16:9 landscape; flat matte paper collage; one dominant idea; purpose-led supporting elements; archival paper-stock variation; no fabricated evidence, source text, dates, amounts, seals, logos, signatures, or real-person likenesses. Red only as specified above; no red paper strips or blocks. No digital-looking annotation.
+
+#### SB-070 — They are not a new independent audit of every city department.
+
+**Exact narration:** “They are not a new independent audit of every city department.”  
+**Visual idea and composition:** A blank audit ledger sits beside the appellate opinion. The ledger remains visibly empty, distinguishing the court's account from a new independent audit.  
+**On-image editorial title:** NONE  
+**Handwritten annotation:** NONE — no annotation improves this frame.  
+**Asset family:** AS-006  
+**Classification / disclosure:** GENERATED ILLUSTRATION / ORIGINAL DATA GRAPHIC; source records appear only as verified, separately supplied source plates. Source labels are editorial captions, not simulated document text.  
+**Source / claim traceability:** United States v. Crundwell, Seventh Circuit, No. 13-1407, Nov. 15, 2013, pp. 2–3. Claim IDs: CL-016, CL-014. Check exact claim-source rows in `evidence/EVIDENCE_LEDGER.md` and pinpoint references in `research/SOURCE_REGISTER.md`.  
+**Visual Memory:** NEW — no stored IMG reference exists.  
+**Safeguards:** 16:9 landscape; flat matte paper collage; one dominant idea; purpose-led supporting elements; archival paper-stock variation; no fabricated evidence, source text, dates, amounts, seals, logos, signatures, or real-person likenesses. Red only as specified above; no red paper strips or blocks. No digital-looking annotation.
+
+#### SB-071 — But they show why this case was not only about a hidden account.
+
+**Exact narration:** “But they show why this case was not only about a hidden account.”  
+**Visual idea and composition:** The hidden-account card recedes into the background; a road grid and municipal-service cutouts now dominate the frame.  
+**On-image editorial title:** NONE  
+**Handwritten annotation:** NONE — no annotation improves this frame.  
+**Asset family:** AS-006  
+**Classification / disclosure:** GENERATED ILLUSTRATION / ORIGINAL DATA GRAPHIC; source records appear only as verified, separately supplied source plates. Source labels are editorial captions, not simulated document text.  
+**Source / claim traceability:** United States v. Crundwell, Seventh Circuit, No. 13-1407, Nov. 15, 2013, pp. 2–3. Claim IDs: CL-016, CL-014. Check exact claim-source rows in `evidence/EVIDENCE_LEDGER.md` and pinpoint references in `research/SOURCE_REGISTER.md`.  
+**Visual Memory:** NEW — no stored IMG reference exists.  
+**Safeguards:** 16:9 landscape; flat matte paper collage; one dominant idea; purpose-led supporting elements; archival paper-stock variation; no fabricated evidence, source text, dates, amounts, seals, logos, signatures, or real-person likenesses. Red only as specified above; no red paper strips or blocks. No digital-looking annotation.
+
+#### SB-072 — It was about public money entrusted to a city employee—and public servic
+
+**Exact narration:** “It was about public money entrusted to a city employee—and public services the court said were harmed while that money was diverted.”  
+**Visual idea and composition:** A municipal ledger and civic street grid share the composition. A fine neutral connector links public-fund records to the public-service layer without claiming every cut was solely caused by the fraud.  
+**On-image editorial title:** NONE  
+**Handwritten annotation:** NONE — no annotation improves this frame.  
+**Asset family:** AS-006  
+**Classification / disclosure:** GENERATED ILLUSTRATION / ORIGINAL DATA GRAPHIC; source records appear only as verified, separately supplied source plates. Source labels are editorial captions, not simulated document text.  
+**Source / claim traceability:** United States v. Crundwell, Seventh Circuit, No. 13-1407, Nov. 15, 2013, pp. 2–3. Claim IDs: CL-016, CL-014. Check exact claim-source rows in `evidence/EVIDENCE_LEDGER.md` and pinpoint references in `research/SOURCE_REGISTER.md`.  
+**Visual Memory:** NEW — no stored IMG reference exists.  
+**Safeguards:** 16:9 landscape; flat matte paper collage; one dominant idea; purpose-led supporting elements; archival paper-stock variation; no fabricated evidence, source text, dates, amounts, seals, logos, signatures, or real-person likenesses. Red only as specified above; no red paper strips or blocks. No digital-looking annotation.
 
 ### Sequence 6 — The recovery puzzle
 
-#### SB-051 — THE NEXT QUESTION
+#### SB-073 — After the fraud was exposed, the city faced another question.
 
-**Exact narration:** “After the fraud was exposed, the city faced another question.”
-
-**Editorial purpose:** An open case file has the hidden-account diagram on one page and an empty recovery ledger on the facing page. The visual must clarify this sentence's specific narrative function, not merely decorate it.
-
-**Composition / art direction:** An open case file has the hidden-account diagram on one page and an empty recovery ledger on the facing page. The visual question moves from diversion to what returned.
-
-**Editorial title (on-image):** NONE
-**Handwritten annotation:** Editorial title: “WHAT CAME BACK?”  
-**On-screen text / source treatment:** Use only the exact verified wording specified in the composition. Source labels are editorial captions, not simulated document text. Keep all essential text legible at 16:9 playback size.  
+**Exact narration:** “After the fraud was exposed, the city faced another question.”  
+**Visual idea and composition:** An open case file shows the hidden-account diagram on one page and an empty recovery ledger on the facing page. The question shifts from diversion to return.  
+**On-image editorial title:** NONE  
+**Handwritten annotation:** NONE — no annotation improves this frame.  
 **Asset family:** AS-008  
-**Classification / disclosure:** GENERATED ILLUSTRATION / ORIGINAL DATA GRAPHIC; source references are editorial labels. Identify any reconstruction explicitly; do not pass generated artwork off as authentic evidence.  
-**Source / claim traceability:** Sequence 6 source basis: Seventh Circuit opinion, Nov. 15, 2013, p. 3; District Court Doc. 217, Jan. 21, 2015; U.S. motion Doc. 263, Sept. 23, 2015; City of Dixon statement, May 13, 2020 (SRC-003/SRC-011/SRC-014/SRC-018). Claim IDs: CL-014, CL-015, CL-020, CL-021, CL-022, CL-025. Consult the exact claim-source rows in `evidence/EVIDENCE_LEDGER.md` before building the final graphic.  
-**Visual Memory:** NEW — original direction; no stored IMG reference exists.  
-**Frame safeguards:** 16:9 landscape; flat matte paper-collage; one dominant idea; purposeful negative space; restrained archive palette; no invented evidence, document fields, dates, names, amounts, signatures, seals, logos, or real-person likenesses. Red only as specified in the annotation system; any red mark must be hairline-thin and hand-drawn. No red paper strips or blocks.
+**Classification / disclosure:** GENERATED ILLUSTRATION / ORIGINAL DATA GRAPHIC; source records appear only as verified, separately supplied source plates. Source labels are editorial captions, not simulated document text.  
+**Source / claim traceability:** Seventh Circuit opinion, Nov. 15, 2013, p. 3; District Court Doc. 217, Jan. 21, 2015; U.S. motion Doc. 263, Sept. 23, 2015; City of Dixon statement, May 13, 2020. Claim IDs: CL-014, CL-015, CL-020, CL-021, CL-022, CL-025. Check exact claim-source rows in `evidence/EVIDENCE_LEDGER.md` and pinpoint references in `research/SOURCE_REGISTER.md`.  
+**Visual Memory:** NEW — no stored IMG reference exists.  
+**Safeguards:** 16:9 landscape; flat matte paper collage; one dominant idea; purpose-led supporting elements; archival paper-stock variation; no fabricated evidence, source text, dates, amounts, seals, logos, signatures, or real-person likenesses. Red only as specified above; no red paper strips or blocks. No digital-looking annotation.
 
-#### SB-052 — HOW MUCH?
+#### SB-074 — How much could it get back?
 
-**Exact narration:** “How much could it get back?”
-
-**Editorial purpose:** A large empty balance column occupies the center. The visual must clarify this sentence's specific narrative function, not merely decorate it.
-
-**Composition / art direction:** A large empty balance column occupies the center. On one side sits a small city-hall cutout; on the other, an unfinished recovery ledger. Leave the answer blank for the next frames.
-
-**Editorial title (on-image):** THE SMALL BREAK
-**Handwritten annotation:** Handwritten graphite question: “How much returned?”  
-**On-screen text / source treatment:** Use only the exact verified wording specified in the composition. Source labels are editorial captions, not simulated document text. Keep all essential text legible at 16:9 playback size.  
+**Exact narration:** “How much could it get back?”  
+**Visual idea and composition:** A large empty balance column occupies the center, with a city-hall cutout on one side and an unfinished recovery ledger on the other.  
+**On-image editorial title:** NONE  
+**Handwritten annotation:** NONE — no annotation improves this frame.  
 **Asset family:** AS-008  
-**Classification / disclosure:** GENERATED ILLUSTRATION / ORIGINAL DATA GRAPHIC; source references are editorial labels. Identify any reconstruction explicitly; do not pass generated artwork off as authentic evidence.  
-**Source / claim traceability:** Sequence 6 source basis: Seventh Circuit opinion, Nov. 15, 2013, p. 3; District Court Doc. 217, Jan. 21, 2015; U.S. motion Doc. 263, Sept. 23, 2015; City of Dixon statement, May 13, 2020 (SRC-003/SRC-011/SRC-014/SRC-018). Claim IDs: CL-014, CL-015, CL-020, CL-021, CL-022, CL-025. Consult the exact claim-source rows in `evidence/EVIDENCE_LEDGER.md` before building the final graphic.  
-**Visual Memory:** NEW — original direction; no stored IMG reference exists.  
-**Frame safeguards:** 16:9 landscape; flat matte paper-collage; one dominant idea; purposeful negative space; restrained archive palette; no invented evidence, document fields, dates, names, amounts, signatures, seals, logos, or real-person likenesses. Red only as specified in the annotation system; any red mark must be hairline-thin and hand-drawn. No red paper strips or blocks.
+**Classification / disclosure:** GENERATED ILLUSTRATION / ORIGINAL DATA GRAPHIC; source records appear only as verified, separately supplied source plates. Source labels are editorial captions, not simulated document text.  
+**Source / claim traceability:** Seventh Circuit opinion, Nov. 15, 2013, p. 3; District Court Doc. 217, Jan. 21, 2015; U.S. motion Doc. 263, Sept. 23, 2015; City of Dixon statement, May 13, 2020. Claim IDs: CL-014, CL-015, CL-020, CL-021, CL-022, CL-025. Check exact claim-source rows in `evidence/EVIDENCE_LEDGER.md` and pinpoint references in `research/SOURCE_REGISTER.md`.  
+**Visual Memory:** NEW — no stored IMG reference exists.  
+**Safeguards:** 16:9 landscape; flat matte paper collage; one dominant idea; purpose-led supporting elements; archival paper-stock variation; no fabricated evidence, source text, dates, amounts, seals, logos, signatures, or real-person likenesses. Red only as specified above; no red paper strips or blocks. No digital-looking annotation.
 
-#### SB-053 — NOT ONE HEADLINE NUMBER
+#### SB-075 — The answer is harder to summarize than one headline number.
 
-**Exact narration:** “The answer is harder to summarize than one headline number.”
-
-**Editorial purpose:** Several paper slips of different sizes and dates are scattered in an orderly, not chaotic, arrangement. The visual must clarify this sentence's specific narrative function, not merely decorate it.
-
-**Composition / art direction:** Several paper slips of different sizes and dates are scattered in an orderly, not chaotic, arrangement. They have no amounts yet; the challenge is classification.
-
-**Editorial title (on-image):** NONE
-**Handwritten annotation:** NONE  
-**On-screen text / source treatment:** Use only the exact verified wording specified in the composition. Source labels are editorial captions, not simulated document text. Keep all essential text legible at 16:9 playback size.  
+**Exact narration:** “The answer is harder to summarize than one headline number.”  
+**Visual idea and composition:** Several dated record slips of different shapes sit in an orderly fan. No figures are shown yet; the challenge is classification, not arithmetic.  
+**On-image editorial title:** DIFFERENT MEASURES  
+**Handwritten annotation:** NONE — no annotation improves this frame.  
 **Asset family:** AS-008  
-**Classification / disclosure:** GENERATED ILLUSTRATION / ORIGINAL DATA GRAPHIC; source references are editorial labels. Identify any reconstruction explicitly; do not pass generated artwork off as authentic evidence.  
-**Source / claim traceability:** Sequence 6 source basis: Seventh Circuit opinion, Nov. 15, 2013, p. 3; District Court Doc. 217, Jan. 21, 2015; U.S. motion Doc. 263, Sept. 23, 2015; City of Dixon statement, May 13, 2020 (SRC-003/SRC-011/SRC-014/SRC-018). Claim IDs: CL-014, CL-015, CL-020, CL-021, CL-022, CL-025. Consult the exact claim-source rows in `evidence/EVIDENCE_LEDGER.md` before building the final graphic.  
-**Visual Memory:** NEW — original direction; no stored IMG reference exists.  
-**Frame safeguards:** 16:9 landscape; flat matte paper-collage; one dominant idea; purposeful negative space; restrained archive palette; no invented evidence, document fields, dates, names, amounts, signatures, seals, logos, or real-person likenesses. Red only as specified in the annotation system; any red mark must be hairline-thin and hand-drawn. No red paper strips or blocks.
+**Classification / disclosure:** GENERATED ILLUSTRATION / ORIGINAL DATA GRAPHIC; source records appear only as verified, separately supplied source plates. Source labels are editorial captions, not simulated document text.  
+**Source / claim traceability:** Seventh Circuit opinion, Nov. 15, 2013, p. 3; District Court Doc. 217, Jan. 21, 2015; U.S. motion Doc. 263, Sept. 23, 2015; City of Dixon statement, May 13, 2020. Claim IDs: CL-014, CL-015, CL-020, CL-021, CL-022, CL-025. Check exact claim-source rows in `evidence/EVIDENCE_LEDGER.md` and pinpoint references in `research/SOURCE_REGISTER.md`.  
+**Visual Memory:** NEW — no stored IMG reference exists.  
+**Safeguards:** 16:9 landscape; flat matte paper collage; one dominant idea; purpose-led supporting elements; archival paper-stock variation; no fabricated evidence, source text, dates, amounts, seals, logos, signatures, or real-person likenesses. Red only as specified above; no red paper strips or blocks. No digital-looking annotation.
 
-#### SB-054 — THE 2013 CIVIL SETTLEMENT
+#### SB-076 — In 2013, Dixon approved a civil settlement reported at approximately for
 
-**Exact narration:** “The Seventh Circuit also described the settlement in its opinion.”
-
-**Editorial purpose:** A settlement-document silhouette sits between two generic institutional building cutouts, representing the bank and auditing firms. The visual must clarify this sentence's specific narrative function, not merely decorate it.
-
-**Composition / art direction:** A settlement-document silhouette sits between two generic institutional building cutouts, representing the bank and auditing firms. The amount “APPROX. $40 MILLION” is shown with the date and reported status.
-
-**Editorial title (on-image):** NONE
-**Handwritten annotation:** Fine red circle around “approx. $40 million”; source strip attributes the report. No admission language.  
-**On-screen text / source treatment:** Use only the exact verified wording specified in the composition. Source labels are editorial captions, not simulated document text. Keep all essential text legible at 16:9 playback size.  
+**Exact narration:** “In 2013, Dixon approved a civil settlement reported at approximately forty million dollars involving the bank and auditing firms.”  
+**Visual idea and composition:** A settlement-document silhouette sits between generic bank and auditing-firm building cutouts. “APPROX. $40 MILLION” is paired with 2013 and a reported-status label.  
+**On-image editorial title:** NONE  
+**Handwritten annotation:** A fine red circle around the exact dated figure or ordered amount; graphite source/date note. Do not connect different recovery categories.  
 **Asset family:** AS-008  
-**Classification / disclosure:** GENERATED ILLUSTRATION / ORIGINAL DATA GRAPHIC; source references are editorial labels. Identify any reconstruction explicitly; do not pass generated artwork off as authentic evidence.  
-**Source / claim traceability:** Sequence 6 source basis: Seventh Circuit opinion, Nov. 15, 2013, p. 3; District Court Doc. 217, Jan. 21, 2015; U.S. motion Doc. 263, Sept. 23, 2015; City of Dixon statement, May 13, 2020 (SRC-003/SRC-011/SRC-014/SRC-018). Claim IDs: CL-014, CL-015, CL-020, CL-021, CL-022, CL-025. Consult the exact claim-source rows in `evidence/EVIDENCE_LEDGER.md` before building the final graphic.  
-**Visual Memory:** NEW — original direction; no stored IMG reference exists.  
-**Frame safeguards:** 16:9 landscape; flat matte paper-collage; one dominant idea; purposeful negative space; restrained archive palette; no invented evidence, document fields, dates, names, amounts, signatures, seals, logos, or real-person likenesses. Red only as specified in the annotation system; any red mark must be hairline-thin and hand-drawn. No red paper strips or blocks.
+**Classification / disclosure:** GENERATED ILLUSTRATION / ORIGINAL DATA GRAPHIC; source records appear only as verified, separately supplied source plates. Source labels are editorial captions, not simulated document text.  
+**Source / claim traceability:** Seventh Circuit opinion, Nov. 15, 2013, p. 3; District Court Doc. 217, Jan. 21, 2015; U.S. motion Doc. 263, Sept. 23, 2015; City of Dixon statement, May 13, 2020. Claim IDs: CL-014, CL-015, CL-020, CL-021, CL-022, CL-025. Check exact claim-source rows in `evidence/EVIDENCE_LEDGER.md` and pinpoint references in `research/SOURCE_REGISTER.md`.  
+**Visual Memory:** NEW — no stored IMG reference exists.  
+**Safeguards:** 16:9 landscape; flat matte paper collage; one dominant idea; purpose-led supporting elements; archival paper-stock variation; no fabricated evidence, source text, dates, amounts, seals, logos, signatures, or real-person likenesses. Red only as specified above; no red paper strips or blocks. No digital-looking annotation.
 
-#### SB-055 — THE COURT ALSO DESCRIBED IT
+#### SB-077 — The Seventh Circuit also described the settlement in its opinion.
 
-**Exact narration:** “And the fact of a settlement does not establish that the settling parties knowingly participated in Crundwell's fraud.”
-
-**Editorial purpose:** The Seventh Circuit opinion source plate is layered behind the settlement card. The visual must clarify this sentence's specific narrative function, not merely decorate it.
-
-**Composition / art direction:** The Seventh Circuit opinion source plate is layered behind the settlement card. A thin bracket links the court opinion to the settlement reference, not to a finding of knowing participation.
-
-**Editorial title (on-image):** NONE
-**Handwritten annotation:** Graphite note: “Court's description of settlement.”  
-**On-screen text / source treatment:** Use only the exact verified wording specified in the composition. Source labels are editorial captions, not simulated document text. Keep all essential text legible at 16:9 playback size.  
+**Exact narration:** “The Seventh Circuit also described the settlement in its opinion.”  
+**Visual idea and composition:** The Seventh Circuit opinion is layered behind the settlement card; a fine bracket links the opinion to the settlement reference, not to knowing participation.  
+**On-image editorial title:** NONE  
+**Handwritten annotation:** NONE — no annotation improves this frame.  
 **Asset family:** AS-008  
-**Classification / disclosure:** GENERATED ILLUSTRATION / ORIGINAL DATA GRAPHIC; source references are editorial labels. Identify any reconstruction explicitly; do not pass generated artwork off as authentic evidence.  
-**Source / claim traceability:** Sequence 6 source basis: Seventh Circuit opinion, Nov. 15, 2013, p. 3; District Court Doc. 217, Jan. 21, 2015; U.S. motion Doc. 263, Sept. 23, 2015; City of Dixon statement, May 13, 2020 (SRC-003/SRC-011/SRC-014/SRC-018). Claim IDs: CL-014, CL-015, CL-020, CL-021, CL-022, CL-025. Consult the exact claim-source rows in `evidence/EVIDENCE_LEDGER.md` before building the final graphic.  
-**Visual Memory:** NEW — original direction; no stored IMG reference exists.  
-**Frame safeguards:** 16:9 landscape; flat matte paper-collage; one dominant idea; purposeful negative space; restrained archive palette; no invented evidence, document fields, dates, names, amounts, signatures, seals, logos, or real-person likenesses. Red only as specified in the annotation system; any red mark must be hairline-thin and hand-drawn. No red paper strips or blocks.
+**Classification / disclosure:** GENERATED ILLUSTRATION / ORIGINAL DATA GRAPHIC; source records appear only as verified, separately supplied source plates. Source labels are editorial captions, not simulated document text.  
+**Source / claim traceability:** Seventh Circuit opinion, Nov. 15, 2013, p. 3; District Court Doc. 217, Jan. 21, 2015; U.S. motion Doc. 263, Sept. 23, 2015; City of Dixon statement, May 13, 2020. Claim IDs: CL-014, CL-015, CL-020, CL-021, CL-022, CL-025. Check exact claim-source rows in `evidence/EVIDENCE_LEDGER.md` and pinpoint references in `research/SOURCE_REGISTER.md`.  
+**Visual Memory:** NEW — no stored IMG reference exists.  
+**Safeguards:** 16:9 landscape; flat matte paper collage; one dominant idea; purpose-led supporting elements; archival paper-stock variation; no fabricated evidence, source text, dates, amounts, seals, logos, signatures, or real-person likenesses. Red only as specified above; no red paper strips or blocks. No digital-looking annotation.
 
-#### SB-056 — SETTLEMENT IS NOT A RECOVERY LEDGER
+#### SB-078 — But a settlement is not the same thing as a final recovery ledger.
 
-**Exact narration:** “There was also the federal criminal case.”
-
-**Editorial purpose:** The settlement card sits on one side; an empty ledger page sits on the other, separated by a wide cream gap. The visual must clarify this sentence's specific narrative function, not merely decorate it.
-
-**Composition / art direction:** The settlement card sits on one side; an empty ledger page sits on the other, separated by a wide cream gap. The composition makes the distinction visible.
-
-**Editorial title (on-image):** NONE
-**Handwritten annotation:** Editorial title: “NOT THE SAME RECORD.”  
-**On-screen text / source treatment:** Use only the exact verified wording specified in the composition. Source labels are editorial captions, not simulated document text. Keep all essential text legible at 16:9 playback size.  
+**Exact narration:** “But a settlement is not the same thing as a final recovery ledger.”  
+**Visual idea and composition:** The settlement card sits on one side and an empty recovery ledger on the other, separated by a wide cream gap. The distinction is the focal point.  
+**On-image editorial title:** NONE  
+**Handwritten annotation:** NONE — no annotation improves this frame.  
 **Asset family:** AS-008  
-**Classification / disclosure:** GENERATED ILLUSTRATION / ORIGINAL DATA GRAPHIC; source references are editorial labels. Identify any reconstruction explicitly; do not pass generated artwork off as authentic evidence.  
-**Source / claim traceability:** Sequence 6 source basis: Seventh Circuit opinion, Nov. 15, 2013, p. 3; District Court Doc. 217, Jan. 21, 2015; U.S. motion Doc. 263, Sept. 23, 2015; City of Dixon statement, May 13, 2020 (SRC-003/SRC-011/SRC-014/SRC-018). Claim IDs: CL-014, CL-015, CL-020, CL-021, CL-022, CL-025. Consult the exact claim-source rows in `evidence/EVIDENCE_LEDGER.md` before building the final graphic.  
-**Visual Memory:** NEW — original direction; no stored IMG reference exists.  
-**Frame safeguards:** 16:9 landscape; flat matte paper-collage; one dominant idea; purposeful negative space; restrained archive palette; no invented evidence, document fields, dates, names, amounts, signatures, seals, logos, or real-person likenesses. Red only as specified in the annotation system; any red mark must be hairline-thin and hand-drawn. No red paper strips or blocks.
+**Classification / disclosure:** GENERATED ILLUSTRATION / ORIGINAL DATA GRAPHIC; source records appear only as verified, separately supplied source plates. Source labels are editorial captions, not simulated document text.  
+**Source / claim traceability:** Seventh Circuit opinion, Nov. 15, 2013, p. 3; District Court Doc. 217, Jan. 21, 2015; U.S. motion Doc. 263, Sept. 23, 2015; City of Dixon statement, May 13, 2020. Claim IDs: CL-014, CL-015, CL-020, CL-021, CL-022, CL-025. Check exact claim-source rows in `evidence/EVIDENCE_LEDGER.md` and pinpoint references in `research/SOURCE_REGISTER.md`.  
+**Visual Memory:** NEW — no stored IMG reference exists.  
+**Safeguards:** 16:9 landscape; flat matte paper collage; one dominant idea; purpose-led supporting elements; archival paper-stock variation; no fabricated evidence, source text, dates, amounts, seals, logos, signatures, or real-person likenesses. Red only as specified above; no red paper strips or blocks. No digital-looking annotation.
 
-#### SB-057 — NO IMPLIED KNOWING PARTICIPATION
+#### SB-079 — And the fact of a settlement does not establish that the settling partie
 
-**Exact narration:** “Those are separate legal obligations, not two names for the same payment.”
-
-**Editorial purpose:** The two institutional cutouts are placed behind a translucent neutral divider labeled “SETTLEMENT. The visual must clarify this sentence's specific narrative function, not merely decorate it.
-
-**Composition / art direction:** The two institutional cutouts are placed behind a translucent neutral divider labeled “SETTLEMENT.” The guilty-plea record remains in a separate lane, with no line connecting the institutions to criminal conduct.
-
-**Editorial title (on-image):** 28 PERCENT
-**Handwritten annotation:** Graphite note: “Settlement does not establish knowing participation.”  
-**On-screen text / source treatment:** Use only the exact verified wording specified in the composition. Source labels are editorial captions, not simulated document text. Keep all essential text legible at 16:9 playback size.  
+**Exact narration:** “And the fact of a settlement does not establish that the settling parties knowingly participated in Crundwell's fraud.”  
+**Visual idea and composition:** Generic institutional cutouts remain behind a neutral settlement divider; the guilty-plea record sits in a separate lane with no connector implying criminal participation.  
+**On-image editorial title:** NONE  
+**Handwritten annotation:** NONE — no annotation improves this frame.  
 **Asset family:** AS-008  
-**Classification / disclosure:** GENERATED ILLUSTRATION / ORIGINAL DATA GRAPHIC; source references are editorial labels. Identify any reconstruction explicitly; do not pass generated artwork off as authentic evidence.  
-**Source / claim traceability:** Sequence 6 source basis: Seventh Circuit opinion, Nov. 15, 2013, p. 3; District Court Doc. 217, Jan. 21, 2015; U.S. motion Doc. 263, Sept. 23, 2015; City of Dixon statement, May 13, 2020 (SRC-003/SRC-011/SRC-014/SRC-018). Claim IDs: CL-014, CL-015, CL-020, CL-021, CL-022, CL-025. Consult the exact claim-source rows in `evidence/EVIDENCE_LEDGER.md` before building the final graphic.  
-**Visual Memory:** NEW — original direction; no stored IMG reference exists.  
-**Frame safeguards:** 16:9 landscape; flat matte paper-collage; one dominant idea; purposeful negative space; restrained archive palette; no invented evidence, document fields, dates, names, amounts, signatures, seals, logos, or real-person likenesses. Red only as specified in the annotation system; any red mark must be hairline-thin and hand-drawn. No red paper strips or blocks.
+**Classification / disclosure:** GENERATED ILLUSTRATION / ORIGINAL DATA GRAPHIC; source records appear only as verified, separately supplied source plates. Source labels are editorial captions, not simulated document text.  
+**Source / claim traceability:** Seventh Circuit opinion, Nov. 15, 2013, p. 3; District Court Doc. 217, Jan. 21, 2015; U.S. motion Doc. 263, Sept. 23, 2015; City of Dixon statement, May 13, 2020. Claim IDs: CL-014, CL-015, CL-020, CL-021, CL-022, CL-025. Check exact claim-source rows in `evidence/EVIDENCE_LEDGER.md` and pinpoint references in `research/SOURCE_REGISTER.md`.  
+**Visual Memory:** NEW — no stored IMG reference exists.  
+**Safeguards:** 16:9 landscape; flat matte paper collage; one dominant idea; purpose-led supporting elements; archival paper-stock variation; no fabricated evidence, source text, dates, amounts, seals, logos, signatures, or real-person likenesses. Red only as specified above; no red paper strips or blocks. No digital-looking annotation.
 
-#### SB-058 — THE FEDERAL CASE
+#### SB-080 — There was also the federal criminal case.
 
-**Exact narration:** “The judge explained that restitution and forfeiture were separate matters and cumulative, not alternative punishments.”
-
-**Editorial purpose:** A federal case-file folder enters as a new layer from the lower edge, visually separate from the civil settlement folder. The visual must clarify this sentence's specific narrative function, not merely decorate it.
-
-**Composition / art direction:** A federal case-file folder enters as a new layer from the lower edge, visually separate from the civil settlement folder.
-
-**Editorial title (on-image):** NONE
-**Handwritten annotation:** Small label: “FEDERAL CRIMINAL CASE.”  
-**On-screen text / source treatment:** Use only the exact verified wording specified in the composition. Source labels are editorial captions, not simulated document text. Keep all essential text legible at 16:9 playback size.  
+**Exact narration:** “There was also the federal criminal case.”  
+**Visual idea and composition:** A federal criminal-case folder enters from the lower edge, visually separate from the civil settlement folder.  
+**On-image editorial title:** NONE  
+**Handwritten annotation:** NONE — no annotation improves this frame.  
 **Asset family:** AS-008  
-**Classification / disclosure:** GENERATED ILLUSTRATION / ORIGINAL DATA GRAPHIC; source references are editorial labels. Identify any reconstruction explicitly; do not pass generated artwork off as authentic evidence.  
-**Source / claim traceability:** Sequence 6 source basis: Seventh Circuit opinion, Nov. 15, 2013, p. 3; District Court Doc. 217, Jan. 21, 2015; U.S. motion Doc. 263, Sept. 23, 2015; City of Dixon statement, May 13, 2020 (SRC-003/SRC-011/SRC-014/SRC-018). Claim IDs: CL-014, CL-015, CL-020, CL-021, CL-022, CL-025. Consult the exact claim-source rows in `evidence/EVIDENCE_LEDGER.md` before building the final graphic.  
-**Visual Memory:** NEW — original direction; no stored IMG reference exists.  
-**Frame safeguards:** 16:9 landscape; flat matte paper-collage; one dominant idea; purposeful negative space; restrained archive palette; no invented evidence, document fields, dates, names, amounts, signatures, seals, logos, or real-person likenesses. Red only as specified in the annotation system; any red mark must be hairline-thin and hand-drawn. No red paper strips or blocks.
+**Classification / disclosure:** GENERATED ILLUSTRATION / ORIGINAL DATA GRAPHIC; source records appear only as verified, separately supplied source plates. Source labels are editorial captions, not simulated document text.  
+**Source / claim traceability:** Seventh Circuit opinion, Nov. 15, 2013, p. 3; District Court Doc. 217, Jan. 21, 2015; U.S. motion Doc. 263, Sept. 23, 2015; City of Dixon statement, May 13, 2020. Claim IDs: CL-014, CL-015, CL-020, CL-021, CL-022, CL-025. Check exact claim-source rows in `evidence/EVIDENCE_LEDGER.md` and pinpoint references in `research/SOURCE_REGISTER.md`.  
+**Visual Memory:** NEW — no stored IMG reference exists.  
+**Safeguards:** 16:9 landscape; flat matte paper collage; one dominant idea; purpose-led supporting elements; archival paper-stock variation; no fabricated evidence, source text, dates, amounts, seals, logos, signatures, or real-person likenesses. Red only as specified above; no red paper strips or blocks. No digital-looking annotation.
 
-#### SB-059 — RESTITUTION
+#### SB-081 — Crundwell was ordered to pay restitution.
 
-**Exact narration:** “The judge also noted that Crundwell did not claim full restitution had been made.”
-
-**Editorial purpose:** A court-order paper card labeled “RESTITUTION” sits in its own vertical lane. The visual must clarify this sentence's specific narrative function, not merely decorate it.
-
-**Composition / art direction:** A court-order paper card labeled “RESTITUTION” sits in its own vertical lane. No cash or payment receipt is depicted.
-
-**Editorial title (on-image):** NONE
-**Handwritten annotation:** Source label: “Criminal judgment / restitution.”  
-**On-screen text / source treatment:** Use only the exact verified wording specified in the composition. Source labels are editorial captions, not simulated document text. Keep all essential text legible at 16:9 playback size.  
+**Exact narration:** “Crundwell was ordered to pay restitution.”  
+**Visual idea and composition:** A court-order card labeled RESTITUTION occupies its own lane. No cash, paid stamp, or payment receipt is depicted.  
+**On-image editorial title:** NONE  
+**Handwritten annotation:** NONE — no annotation improves this frame.  
 **Asset family:** AS-008  
-**Classification / disclosure:** GENERATED ILLUSTRATION / ORIGINAL DATA GRAPHIC; source references are editorial labels. Identify any reconstruction explicitly; do not pass generated artwork off as authentic evidence.  
-**Source / claim traceability:** Sequence 6 source basis: Seventh Circuit opinion, Nov. 15, 2013, p. 3; District Court Doc. 217, Jan. 21, 2015; U.S. motion Doc. 263, Sept. 23, 2015; City of Dixon statement, May 13, 2020 (SRC-003/SRC-011/SRC-014/SRC-018). Claim IDs: CL-014, CL-015, CL-020, CL-021, CL-022, CL-025. Consult the exact claim-source rows in `evidence/EVIDENCE_LEDGER.md` before building the final graphic.  
-**Visual Memory:** NEW — original direction; no stored IMG reference exists.  
-**Frame safeguards:** 16:9 landscape; flat matte paper-collage; one dominant idea; purposeful negative space; restrained archive palette; no invented evidence, document fields, dates, names, amounts, signatures, seals, logos, or real-person likenesses. Red only as specified in the annotation system; any red mark must be hairline-thin and hand-drawn. No red paper strips or blocks.
+**Classification / disclosure:** GENERATED ILLUSTRATION / ORIGINAL DATA GRAPHIC; source records appear only as verified, separately supplied source plates. Source labels are editorial captions, not simulated document text.  
+**Source / claim traceability:** Seventh Circuit opinion, Nov. 15, 2013, p. 3; District Court Doc. 217, Jan. 21, 2015; U.S. motion Doc. 263, Sept. 23, 2015; City of Dixon statement, May 13, 2020. Claim IDs: CL-014, CL-015, CL-020, CL-021, CL-022, CL-025. Check exact claim-source rows in `evidence/EVIDENCE_LEDGER.md` and pinpoint references in `research/SOURCE_REGISTER.md`.  
+**Visual Memory:** NEW — no stored IMG reference exists.  
+**Safeguards:** 16:9 landscape; flat matte paper collage; one dominant idea; purpose-led supporting elements; archival paper-stock variation; no fabricated evidence, source text, dates, amounts, seals, logos, signatures, or real-person likenesses. Red only as specified above; no red paper strips or blocks. No digital-looking annotation.
 
-#### SB-060 — FORFEITURE
+#### SB-082 — The government also pursued forfeiture.
 
-**Exact narration:** “The court ordered two pools of money turned over: seventy-three thousand, one hundred four dollars and fifty cents in pension contributions, and seventeen thousand, four hundred sixty-one dollars and thirty-six cents in deferred compensation, subject to legally required tax withholding.”
-
-**Editorial purpose:** A second court-file card labeled “FORFEITURE” sits beside the restitution lane, with distinct paper stock and a separate folder tab. The visual must clarify this sentence's specific narrative function, not merely decorate it.
-
-**Composition / art direction:** A second court-file card labeled “FORFEITURE” sits beside the restitution lane, with distinct paper stock and a separate folder tab.
-
-**Editorial title (on-image):** NONE
-**Handwritten annotation:** NONE  
-**On-screen text / source treatment:** Use only the exact verified wording specified in the composition. Source labels are editorial captions, not simulated document text. Keep all essential text legible at 16:9 playback size.  
+**Exact narration:** “The government also pursued forfeiture.”  
+**Visual idea and composition:** A separate court-file card labeled FORFEITURE sits beside the restitution lane, with distinct paper stock and folder tab.  
+**On-image editorial title:** NONE  
+**Handwritten annotation:** NONE — no annotation improves this frame.  
 **Asset family:** AS-008  
-**Classification / disclosure:** GENERATED ILLUSTRATION / ORIGINAL DATA GRAPHIC; source references are editorial labels. Identify any reconstruction explicitly; do not pass generated artwork off as authentic evidence.  
-**Source / claim traceability:** Sequence 6 source basis: Seventh Circuit opinion, Nov. 15, 2013, p. 3; District Court Doc. 217, Jan. 21, 2015; U.S. motion Doc. 263, Sept. 23, 2015; City of Dixon statement, May 13, 2020 (SRC-003/SRC-011/SRC-014/SRC-018). Claim IDs: CL-014, CL-015, CL-020, CL-021, CL-022, CL-025. Consult the exact claim-source rows in `evidence/EVIDENCE_LEDGER.md` before building the final graphic.  
-**Visual Memory:** NEW — original direction; no stored IMG reference exists.  
-**Frame safeguards:** 16:9 landscape; flat matte paper-collage; one dominant idea; purposeful negative space; restrained archive palette; no invented evidence, document fields, dates, names, amounts, signatures, seals, logos, or real-person likenesses. Red only as specified in the annotation system; any red mark must be hairline-thin and hand-drawn. No red paper strips or blocks.
+**Classification / disclosure:** GENERATED ILLUSTRATION / ORIGINAL DATA GRAPHIC; source records appear only as verified, separately supplied source plates. Source labels are editorial captions, not simulated document text.  
+**Source / claim traceability:** Seventh Circuit opinion, Nov. 15, 2013, p. 3; District Court Doc. 217, Jan. 21, 2015; U.S. motion Doc. 263, Sept. 23, 2015; City of Dixon statement, May 13, 2020. Claim IDs: CL-014, CL-015, CL-020, CL-021, CL-022, CL-025. Check exact claim-source rows in `evidence/EVIDENCE_LEDGER.md` and pinpoint references in `research/SOURCE_REGISTER.md`.  
+**Visual Memory:** NEW — no stored IMG reference exists.  
+**Safeguards:** 16:9 landscape; flat matte paper collage; one dominant idea; purpose-led supporting elements; archival paper-stock variation; no fabricated evidence, source text, dates, amounts, seals, logos, signatures, or real-person likenesses. Red only as specified above; no red paper strips or blocks. No digital-looking annotation.
 
-#### SB-061 — SEPARATE LEGAL TRACKS
+#### SB-083 — Those are separate legal obligations, not two names for the same payment
 
-**Exact narration:** “It does not, by itself, prove the date the money was received or provide a final recovery total.”
-
-**Editorial purpose:** Restitution and forfeiture folders are shown side by side with a clear gap; no arrows merge them into a total. The visual must clarify this sentence's specific narrative function, not merely decorate it.
-
-**Composition / art direction:** Restitution and forfeiture folders are shown side by side with a clear gap; no arrows merge them into a total. A narrow typewriter strip reads “SEPARATE OBLIGATIONS.”
-
-**Editorial title (on-image):** NONE
-**Handwritten annotation:** Fine graphite bracket under each folder; no red connecting line.  
-**On-screen text / source treatment:** Use only the exact verified wording specified in the composition. Source labels are editorial captions, not simulated document text. Keep all essential text legible at 16:9 playback size.  
+**Exact narration:** “Those are separate legal obligations, not two names for the same payment.”  
+**Visual idea and composition:** Restitution and forfeiture folders remain side by side with a clear gap. A small typewriter strip reads SEPARATE OBLIGATIONS.  
+**On-image editorial title:** DON'T ADD THEM  
+**Handwritten annotation:** NONE — no annotation improves this frame.  
 **Asset family:** AS-008  
-**Classification / disclosure:** GENERATED ILLUSTRATION / ORIGINAL DATA GRAPHIC; source references are editorial labels. Identify any reconstruction explicitly; do not pass generated artwork off as authentic evidence.  
-**Source / claim traceability:** Sequence 6 source basis: Seventh Circuit opinion, Nov. 15, 2013, p. 3; District Court Doc. 217, Jan. 21, 2015; U.S. motion Doc. 263, Sept. 23, 2015; City of Dixon statement, May 13, 2020 (SRC-003/SRC-011/SRC-014/SRC-018). Claim IDs: CL-014, CL-015, CL-020, CL-021, CL-022, CL-025. Consult the exact claim-source rows in `evidence/EVIDENCE_LEDGER.md` before building the final graphic.  
-**Visual Memory:** NEW — original direction; no stored IMG reference exists.  
-**Frame safeguards:** 16:9 landscape; flat matte paper-collage; one dominant idea; purposeful negative space; restrained archive palette; no invented evidence, document fields, dates, names, amounts, signatures, seals, logos, or real-person likenesses. Red only as specified in the annotation system; any red mark must be hairline-thin and hand-drawn. No red paper strips or blocks.
+**Classification / disclosure:** GENERATED ILLUSTRATION / ORIGINAL DATA GRAPHIC; source records appear only as verified, separately supplied source plates. Source labels are editorial captions, not simulated document text.  
+**Source / claim traceability:** Seventh Circuit opinion, Nov. 15, 2013, p. 3; District Court Doc. 217, Jan. 21, 2015; U.S. motion Doc. 263, Sept. 23, 2015; City of Dixon statement, May 13, 2020. Claim IDs: CL-014, CL-015, CL-020, CL-021, CL-022, CL-025. Check exact claim-source rows in `evidence/EVIDENCE_LEDGER.md` and pinpoint references in `research/SOURCE_REGISTER.md`.  
+**Visual Memory:** NEW — no stored IMG reference exists.  
+**Safeguards:** 16:9 landscape; flat matte paper collage; one dominant idea; purpose-led supporting elements; archival paper-stock variation; no fabricated evidence, source text, dates, amounts, seals, logos, signatures, or real-person likenesses. Red only as specified above; no red paper strips or blocks. No digital-looking annotation.
 
-#### SB-062 — JANUARY 2015 ORDER
+#### SB-084 — A January 2015 district-court order addressed additional funds held in p
 
-**Exact narration:** “It does not prove that every requested asset was ultimately collected.”
-
-**Editorial purpose:** A dated district-court order plate is layered over two small account folders labeled “PENSION” and “DEFERRED COMPENSATION. The visual must clarify this sentence's specific narrative function, not merely decorate it.
-
-**Composition / art direction:** A dated district-court order plate is layered over two small account folders labeled “PENSION” and “DEFERRED COMPENSATION.” The order itself is not recreated as an authentic page.
-
-**Editorial title (on-image):** NONE
-**Handwritten annotation:** Date tab: “JANUARY 21, 2015.” Source label: “District Court Doc. 217.”  
-**On-screen text / source treatment:** Use only the exact verified wording specified in the composition. Source labels are editorial captions, not simulated document text. Keep all essential text legible at 16:9 playback size.  
+**Exact narration:** “A January 2015 district-court order addressed additional funds held in pension and deferred-compensation accounts.”  
+**Visual idea and composition:** A dated district-court order plate sits over two small folders labeled PENSION and DEFERRED COMPENSATION. It is not recreated as an authentic court page.  
+**On-image editorial title:** NONE  
+**Handwritten annotation:** NONE — no annotation improves this frame.  
 **Asset family:** AS-008  
-**Classification / disclosure:** GENERATED ILLUSTRATION / ORIGINAL DATA GRAPHIC; source references are editorial labels. Identify any reconstruction explicitly; do not pass generated artwork off as authentic evidence.  
-**Source / claim traceability:** Sequence 6 source basis: Seventh Circuit opinion, Nov. 15, 2013, p. 3; District Court Doc. 217, Jan. 21, 2015; U.S. motion Doc. 263, Sept. 23, 2015; City of Dixon statement, May 13, 2020 (SRC-003/SRC-011/SRC-014/SRC-018). Claim IDs: CL-014, CL-015, CL-020, CL-021, CL-022, CL-025. Consult the exact claim-source rows in `evidence/EVIDENCE_LEDGER.md` before building the final graphic.  
-**Visual Memory:** NEW — original direction; no stored IMG reference exists.  
-**Frame safeguards:** 16:9 landscape; flat matte paper-collage; one dominant idea; purposeful negative space; restrained archive palette; no invented evidence, document fields, dates, names, amounts, signatures, seals, logos, or real-person likenesses. Red only as specified in the annotation system; any red mark must be hairline-thin and hand-drawn. No red paper strips or blocks.
+**Classification / disclosure:** GENERATED ILLUSTRATION / ORIGINAL DATA GRAPHIC; source records appear only as verified, separately supplied source plates. Source labels are editorial captions, not simulated document text.  
+**Source / claim traceability:** Seventh Circuit opinion, Nov. 15, 2013, p. 3; District Court Doc. 217, Jan. 21, 2015; U.S. motion Doc. 263, Sept. 23, 2015; City of Dixon statement, May 13, 2020. Claim IDs: CL-014, CL-015, CL-020, CL-021, CL-022, CL-025. Check exact claim-source rows in `evidence/EVIDENCE_LEDGER.md` and pinpoint references in `research/SOURCE_REGISTER.md`.  
+**Visual Memory:** NEW — no stored IMG reference exists.  
+**Safeguards:** 16:9 landscape; flat matte paper collage; one dominant idea; purpose-led supporting elements; archival paper-stock variation; no fabricated evidence, source text, dates, amounts, seals, logos, signatures, or real-person likenesses. Red only as specified above; no red paper strips or blocks. No digital-looking annotation.
 
-#### SB-063 — CUMULATIVE, NOT ALTERNATIVE
+#### SB-085 — The judge explained that restitution and forfeiture were separate matter
 
-**Exact narration:** “Then there is the city's own later statement.”
-
-**Editorial purpose:** Two separate legal folders remain open at once. The visual must clarify this sentence's specific narrative function, not merely decorate it.
-
-**Composition / art direction:** Two separate legal folders remain open at once. A small central typewriter strip reads “CUMULATIVE,” while “NOT ALTERNATIVE” sits beneath in smaller type.
-
-**Editorial title (on-image):** NONE
-**Handwritten annotation:** Graphite underline beneath “cumulative.”  
-**On-screen text / source treatment:** Use only the exact verified wording specified in the composition. Source labels are editorial captions, not simulated document text. Keep all essential text legible at 16:9 playback size.  
+**Exact narration:** “The judge explained that restitution and forfeiture were separate matters and cumulative, not alternative punishments.”  
+**Visual idea and composition:** Both legal folders remain open at once. A centered typewriter strip reads CUMULATIVE / NOT ALTERNATIVE, showing their relationship without summing amounts.  
+**On-image editorial title:** FINAL NET UNKNOWN  
+**Handwritten annotation:** NONE — no annotation improves this frame.  
 **Asset family:** AS-008  
-**Classification / disclosure:** GENERATED ILLUSTRATION / ORIGINAL DATA GRAPHIC; source references are editorial labels. Identify any reconstruction explicitly; do not pass generated artwork off as authentic evidence.  
-**Source / claim traceability:** Sequence 6 source basis: Seventh Circuit opinion, Nov. 15, 2013, p. 3; District Court Doc. 217, Jan. 21, 2015; U.S. motion Doc. 263, Sept. 23, 2015; City of Dixon statement, May 13, 2020 (SRC-003/SRC-011/SRC-014/SRC-018). Claim IDs: CL-014, CL-015, CL-020, CL-021, CL-022, CL-025. Consult the exact claim-source rows in `evidence/EVIDENCE_LEDGER.md` before building the final graphic.  
-**Visual Memory:** NEW — original direction; no stored IMG reference exists.  
-**Frame safeguards:** 16:9 landscape; flat matte paper-collage; one dominant idea; purposeful negative space; restrained archive palette; no invented evidence, document fields, dates, names, amounts, signatures, seals, logos, or real-person likenesses. Red only as specified in the annotation system; any red mark must be hairline-thin and hand-drawn. No red paper strips or blocks.
+**Classification / disclosure:** GENERATED ILLUSTRATION / ORIGINAL DATA GRAPHIC; source records appear only as verified, separately supplied source plates. Source labels are editorial captions, not simulated document text.  
+**Source / claim traceability:** Seventh Circuit opinion, Nov. 15, 2013, p. 3; District Court Doc. 217, Jan. 21, 2015; U.S. motion Doc. 263, Sept. 23, 2015; City of Dixon statement, May 13, 2020. Claim IDs: CL-014, CL-015, CL-020, CL-021, CL-022, CL-025. Check exact claim-source rows in `evidence/EVIDENCE_LEDGER.md` and pinpoint references in `research/SOURCE_REGISTER.md`.  
+**Visual Memory:** NEW — no stored IMG reference exists.  
+**Safeguards:** 16:9 landscape; flat matte paper collage; one dominant idea; purpose-led supporting elements; archival paper-stock variation; no fabricated evidence, source text, dates, amounts, seals, logos, signatures, or real-person likenesses. Red only as specified above; no red paper strips or blocks. No digital-looking annotation.
 
-#### SB-064 — FULL RESTITUTION NOT CLAIMED
+#### SB-086 — The judge also noted that Crundwell did not claim full restitution had b
 
-**Exact narration:** “On May 13, 2020, the City of Dixon said it had recovered approximately forty million dollars of the nearly fifty-four million stolen.”
-
-**Editorial purpose:** A court-order excerpt is represented by a source-labeled paper plate; beside it, an empty payment ledger remains unfilled. The visual must clarify this sentence's specific narrative function, not merely decorate it.
-
-**Composition / art direction:** A court-order excerpt is represented by a source-labeled paper plate; beside it, an empty payment ledger remains unfilled. Do not invent a quote or imply a court finding of full payment.
-
-**Editorial title (on-image):** PUBLIC CONSEQUENCES
-**Handwritten annotation:** Graphite note: “No claim full restitution had been made.”  
-**On-screen text / source treatment:** Use only the exact verified wording specified in the composition. Source labels are editorial captions, not simulated document text. Keep all essential text legible at 16:9 playback size.  
+**Exact narration:** “The judge also noted that Crundwell did not claim full restitution had been made.”  
+**Visual idea and composition:** A court-order source plate sits beside an empty payment ledger. The visual records that full restitution was not claimed as paid, without inventing a receipt.  
+**On-image editorial title:** GUILTY PLEA — 2012  
+**Handwritten annotation:** NONE — no annotation improves this frame.  
 **Asset family:** AS-008  
-**Classification / disclosure:** GENERATED ILLUSTRATION / ORIGINAL DATA GRAPHIC; source references are editorial labels. Identify any reconstruction explicitly; do not pass generated artwork off as authentic evidence.  
-**Source / claim traceability:** Sequence 6 source basis: Seventh Circuit opinion, Nov. 15, 2013, p. 3; District Court Doc. 217, Jan. 21, 2015; U.S. motion Doc. 263, Sept. 23, 2015; City of Dixon statement, May 13, 2020 (SRC-003/SRC-011/SRC-014/SRC-018). Claim IDs: CL-014, CL-015, CL-020, CL-021, CL-022, CL-025. Consult the exact claim-source rows in `evidence/EVIDENCE_LEDGER.md` before building the final graphic.  
-**Visual Memory:** NEW — original direction; no stored IMG reference exists.  
-**Frame safeguards:** 16:9 landscape; flat matte paper-collage; one dominant idea; purposeful negative space; restrained archive palette; no invented evidence, document fields, dates, names, amounts, signatures, seals, logos, or real-person likenesses. Red only as specified in the annotation system; any red mark must be hairline-thin and hand-drawn. No red paper strips or blocks.
+**Classification / disclosure:** GENERATED ILLUSTRATION / ORIGINAL DATA GRAPHIC; source records appear only as verified, separately supplied source plates. Source labels are editorial captions, not simulated document text.  
+**Source / claim traceability:** Seventh Circuit opinion, Nov. 15, 2013, p. 3; District Court Doc. 217, Jan. 21, 2015; U.S. motion Doc. 263, Sept. 23, 2015; City of Dixon statement, May 13, 2020. Claim IDs: CL-014, CL-015, CL-020, CL-021, CL-022, CL-025. Check exact claim-source rows in `evidence/EVIDENCE_LEDGER.md` and pinpoint references in `research/SOURCE_REGISTER.md`.  
+**Visual Memory:** NEW — no stored IMG reference exists.  
+**Safeguards:** 16:9 landscape; flat matte paper collage; one dominant idea; purpose-led supporting elements; archival paper-stock variation; no fabricated evidence, source text, dates, amounts, seals, logos, signatures, or real-person likenesses. Red only as specified above; no red paper strips or blocks. No digital-looking annotation.
 
-#### SB-065 — TWO TURNOVER POOLS
+#### SB-087 — The court ordered two pools of money turned over: seventy-three thousand
 
-**Exact narration:** “It is not a final audited accounting of every receipt, expense, settlement payment, forfeiture distribution, or remaining balance.”
-
-**Editorial purpose:** Two exact amount cards occupy equal space: “$73,104. The visual must clarify this sentence's specific narrative function, not merely decorate it.
-
-**Composition / art direction:** Two exact amount cards occupy equal space: “$73,104.50 — PENSION CONTRIBUTIONS” and “$17,461.36 — DEFERRED COMPENSATION.” A small tax-withholding note sits below both.
-
-**Editorial title (on-image):** WHAT CAME BACK?
-**Handwritten annotation:** Fine red circles around each amount separately; source label “ORDERED FOR TURNOVER.”  
-**On-screen text / source treatment:** Use only the exact verified wording specified in the composition. Source labels are editorial captions, not simulated document text. Keep all essential text legible at 16:9 playback size.  
+**Exact narration:** “The court ordered two pools of money turned over: seventy-three thousand, one hundred four dollars and fifty cents in pension contributions, and seventeen thousand, four hundred sixty-one dollars and thirty-six cents in deferred compensation, subject to legally required tax withholding.”  
+**Visual idea and composition:** Two equal amount cards: $73,104.50 — PENSION CONTRIBUTIONS and $17,461.36 — DEFERRED COMPENSATION. A small note states subject to legally required tax withholding.  
+**On-image editorial title:** NONE  
+**Handwritten annotation:** A fine red circle around the exact dated figure or ordered amount; graphite source/date note. Do not connect different recovery categories.  
 **Asset family:** AS-008  
-**Classification / disclosure:** GENERATED ILLUSTRATION / ORIGINAL DATA GRAPHIC; source references are editorial labels. Identify any reconstruction explicitly; do not pass generated artwork off as authentic evidence.  
-**Source / claim traceability:** Sequence 6 source basis: Seventh Circuit opinion, Nov. 15, 2013, p. 3; District Court Doc. 217, Jan. 21, 2015; U.S. motion Doc. 263, Sept. 23, 2015; City of Dixon statement, May 13, 2020 (SRC-003/SRC-011/SRC-014/SRC-018). Claim IDs: CL-014, CL-015, CL-020, CL-021, CL-022, CL-025. Consult the exact claim-source rows in `evidence/EVIDENCE_LEDGER.md` before building the final graphic.  
-**Visual Memory:** NEW — original direction; no stored IMG reference exists.  
-**Frame safeguards:** 16:9 landscape; flat matte paper-collage; one dominant idea; purposeful negative space; restrained archive palette; no invented evidence, document fields, dates, names, amounts, signatures, seals, logos, or real-person likenesses. Red only as specified in the annotation system; any red mark must be hairline-thin and hand-drawn. No red paper strips or blocks.
+**Classification / disclosure:** GENERATED ILLUSTRATION / ORIGINAL DATA GRAPHIC; source records appear only as verified, separately supplied source plates. Source labels are editorial captions, not simulated document text.  
+**Source / claim traceability:** Seventh Circuit opinion, Nov. 15, 2013, p. 3; District Court Doc. 217, Jan. 21, 2015; U.S. motion Doc. 263, Sept. 23, 2015; City of Dixon statement, May 13, 2020. Claim IDs: CL-014, CL-015, CL-020, CL-021, CL-022, CL-025. Check exact claim-source rows in `evidence/EVIDENCE_LEDGER.md` and pinpoint references in `research/SOURCE_REGISTER.md`.  
+**Visual Memory:** NEW — no stored IMG reference exists.  
+**Safeguards:** 16:9 landscape; flat matte paper collage; one dominant idea; purpose-led supporting elements; archival paper-stock variation; no fabricated evidence, source text, dates, amounts, seals, logos, signatures, or real-person likenesses. Red only as specified above; no red paper strips or blocks. No digital-looking annotation.
 
-#### SB-066 — WHAT THE ORDER DIRECTED
+#### SB-088 — That order tells us what the court directed.
 
-**Exact narration:** “So there are several figures in this story—but they do not all measure the same thing.”
-
-**Editorial purpose:** The two amount cards are placed directly over a court-order source plate. The visual must clarify this sentence's specific narrative function, not merely decorate it.
-
-**Composition / art direction:** The two amount cards are placed directly over a court-order source plate. A narrow bracket identifies them as ordered amounts, not received cash.
-
-**Editorial title (on-image):** NONE
-**Handwritten annotation:** Graphite label: “Court direction.”  
-**On-screen text / source treatment:** Use only the exact verified wording specified in the composition. Source labels are editorial captions, not simulated document text. Keep all essential text legible at 16:9 playback size.  
+**Exact narration:** “That order tells us what the court directed.”  
+**Visual idea and composition:** The two amount cards sit directly over a court-order source plate, with an attached label ORDERED FOR TURNOVER.  
+**On-image editorial title:** NONE  
+**Handwritten annotation:** NONE — no annotation improves this frame.  
 **Asset family:** AS-008  
-**Classification / disclosure:** GENERATED ILLUSTRATION / ORIGINAL DATA GRAPHIC; source references are editorial labels. Identify any reconstruction explicitly; do not pass generated artwork off as authentic evidence.  
-**Source / claim traceability:** Sequence 6 source basis: Seventh Circuit opinion, Nov. 15, 2013, p. 3; District Court Doc. 217, Jan. 21, 2015; U.S. motion Doc. 263, Sept. 23, 2015; City of Dixon statement, May 13, 2020 (SRC-003/SRC-011/SRC-014/SRC-018). Claim IDs: CL-014, CL-015, CL-020, CL-021, CL-022, CL-025. Consult the exact claim-source rows in `evidence/EVIDENCE_LEDGER.md` before building the final graphic.  
-**Visual Memory:** NEW — original direction; no stored IMG reference exists.  
-**Frame safeguards:** 16:9 landscape; flat matte paper-collage; one dominant idea; purposeful negative space; restrained archive palette; no invented evidence, document fields, dates, names, amounts, signatures, seals, logos, or real-person likenesses. Red only as specified in the annotation system; any red mark must be hairline-thin and hand-drawn. No red paper strips or blocks.
+**Classification / disclosure:** GENERATED ILLUSTRATION / ORIGINAL DATA GRAPHIC; source records appear only as verified, separately supplied source plates. Source labels are editorial captions, not simulated document text.  
+**Source / claim traceability:** Seventh Circuit opinion, Nov. 15, 2013, p. 3; District Court Doc. 217, Jan. 21, 2015; U.S. motion Doc. 263, Sept. 23, 2015; City of Dixon statement, May 13, 2020. Claim IDs: CL-014, CL-015, CL-020, CL-021, CL-022, CL-025. Check exact claim-source rows in `evidence/EVIDENCE_LEDGER.md` and pinpoint references in `research/SOURCE_REGISTER.md`.  
+**Visual Memory:** NEW — no stored IMG reference exists.  
+**Safeguards:** 16:9 landscape; flat matte paper collage; one dominant idea; purpose-led supporting elements; archival paper-stock variation; no fabricated evidence, source text, dates, amounts, seals, logos, signatures, or real-person likenesses. Red only as specified above; no red paper strips or blocks. No digital-looking annotation.
 
-#### SB-067 — RECEIPT NOT ESTABLISHED
+#### SB-089 — It does not, by itself, prove the date the money was received or provide
 
-**Exact narration:** “And a city statement about the amount recovered by a particular date.”
-
-**Editorial purpose:** The amount cards remain in the foreground, but the receipt ledger behind them has no date or completion mark. The visual must clarify this sentence's specific narrative function, not merely decorate it.
-
-**Composition / art direction:** The amount cards remain in the foreground, but the receipt ledger behind them has no date or completion mark. The absence is intentional and factual.
-
-**Editorial title (on-image):** NONE
-**Handwritten annotation:** Fine graphite note: “Order ≠ proof of receipt.” No red mark.  
-**On-screen text / source treatment:** Use only the exact verified wording specified in the composition. Source labels are editorial captions, not simulated document text. Keep all essential text legible at 16:9 playback size.  
+**Exact narration:** “It does not, by itself, prove the date the money was received or provide a final recovery total.”  
+**Visual idea and composition:** The amount cards remain in front; a receipt ledger behind them has no date or completion mark. The blank receipt field is intentional.  
+**On-image editorial title:** NONE  
+**Handwritten annotation:** NONE — no annotation improves this frame.  
 **Asset family:** AS-008  
-**Classification / disclosure:** GENERATED ILLUSTRATION / ORIGINAL DATA GRAPHIC; source references are editorial labels. Identify any reconstruction explicitly; do not pass generated artwork off as authentic evidence.  
-**Source / claim traceability:** Sequence 6 source basis: Seventh Circuit opinion, Nov. 15, 2013, p. 3; District Court Doc. 217, Jan. 21, 2015; U.S. motion Doc. 263, Sept. 23, 2015; City of Dixon statement, May 13, 2020 (SRC-003/SRC-011/SRC-014/SRC-018). Claim IDs: CL-014, CL-015, CL-020, CL-021, CL-022, CL-025. Consult the exact claim-source rows in `evidence/EVIDENCE_LEDGER.md` before building the final graphic.  
-**Visual Memory:** NEW — original direction; no stored IMG reference exists.  
-**Frame safeguards:** 16:9 landscape; flat matte paper-collage; one dominant idea; purposeful negative space; restrained archive palette; no invented evidence, document fields, dates, names, amounts, signatures, seals, logos, or real-person likenesses. Red only as specified in the annotation system; any red mark must be hairline-thin and hand-drawn. No red paper strips or blocks.
+**Classification / disclosure:** GENERATED ILLUSTRATION / ORIGINAL DATA GRAPHIC; source records appear only as verified, separately supplied source plates. Source labels are editorial captions, not simulated document text.  
+**Source / claim traceability:** Seventh Circuit opinion, Nov. 15, 2013, p. 3; District Court Doc. 217, Jan. 21, 2015; U.S. motion Doc. 263, Sept. 23, 2015; City of Dixon statement, May 13, 2020. Claim IDs: CL-014, CL-015, CL-020, CL-021, CL-022, CL-025. Check exact claim-source rows in `evidence/EVIDENCE_LEDGER.md` and pinpoint references in `research/SOURCE_REGISTER.md`.  
+**Visual Memory:** NEW — no stored IMG reference exists.  
+**Safeguards:** 16:9 landscape; flat matte paper collage; one dominant idea; purpose-led supporting elements; archival paper-stock variation; no fabricated evidence, source text, dates, amounts, seals, logos, signatures, or real-person likenesses. Red only as specified above; no red paper strips or blocks. No digital-looking annotation.
 
-#### SB-068 — THE 2015 ASSET MOTION
+#### SB-090 — Later in 2015, federal prosecutors filed another motion seeking addition
 
-**Exact narration:** “Add them together carelessly, and the result would be misleading.”
-
-**Editorial purpose:** A dated federal motion folder sits beside a generic horse-industry incentive-fund ledger tab. The visual must clarify this sentence's specific narrative function, not merely decorate it.
-
-**Composition / art direction:** A dated federal motion folder sits beside a generic horse-industry incentive-fund ledger tab. The motion is visually distinct from a judge's order.
-
-**Editorial title (on-image):** NONE
-**Handwritten annotation:** Date/source strip: “U.S. motion, Sept. 23, 2015.”  
-**On-screen text / source treatment:** Use only the exact verified wording specified in the composition. Source labels are editorial captions, not simulated document text. Keep all essential text legible at 16:9 playback size.  
+**Exact narration:** “Later in 2015, federal prosecutors filed another motion seeking additional assets connected to horse-industry incentive funds and earnings.”  
+**Visual idea and composition:** A dated 2015 federal motion folder sits beside a generic horse-industry incentive-fund ledger tab. The filing is visually distinct from a court ruling.  
+**On-image editorial title:** A LATER CHANGE  
+**Handwritten annotation:** NONE — no annotation improves this frame.  
 **Asset family:** AS-008  
-**Classification / disclosure:** GENERATED ILLUSTRATION / ORIGINAL DATA GRAPHIC; source references are editorial labels. Identify any reconstruction explicitly; do not pass generated artwork off as authentic evidence.  
-**Source / claim traceability:** Sequence 6 source basis: Seventh Circuit opinion, Nov. 15, 2013, p. 3; District Court Doc. 217, Jan. 21, 2015; U.S. motion Doc. 263, Sept. 23, 2015; City of Dixon statement, May 13, 2020 (SRC-003/SRC-011/SRC-014/SRC-018). Claim IDs: CL-014, CL-015, CL-020, CL-021, CL-022, CL-025. Consult the exact claim-source rows in `evidence/EVIDENCE_LEDGER.md` before building the final graphic.  
-**Visual Memory:** NEW — original direction; no stored IMG reference exists.  
-**Frame safeguards:** 16:9 landscape; flat matte paper-collage; one dominant idea; purposeful negative space; restrained archive palette; no invented evidence, document fields, dates, names, amounts, signatures, seals, logos, or real-person likenesses. Red only as specified in the annotation system; any red mark must be hairline-thin and hand-drawn. No red paper strips or blocks.
+**Classification / disclosure:** GENERATED ILLUSTRATION / ORIGINAL DATA GRAPHIC; source records appear only as verified, separately supplied source plates. Source labels are editorial captions, not simulated document text.  
+**Source / claim traceability:** Seventh Circuit opinion, Nov. 15, 2013, p. 3; District Court Doc. 217, Jan. 21, 2015; U.S. motion Doc. 263, Sept. 23, 2015; City of Dixon statement, May 13, 2020. Claim IDs: CL-014, CL-015, CL-020, CL-021, CL-022, CL-025. Check exact claim-source rows in `evidence/EVIDENCE_LEDGER.md` and pinpoint references in `research/SOURCE_REGISTER.md`.  
+**Visual Memory:** NEW — no stored IMG reference exists.  
+**Safeguards:** 16:9 landscape; flat matte paper collage; one dominant idea; purpose-led supporting elements; archival paper-stock variation; no fabricated evidence, source text, dates, amounts, seals, logos, signatures, or real-person likenesses. Red only as specified above; no red paper strips or blocks. No digital-looking annotation.
 
-#### SB-069 — WHAT PROSECUTORS ASKED
+#### SB-091 — That filing shows what prosecutors asked the court to do.
 
-**Exact narration:** “The final net recovery figure is not established by the records reviewed here.”
-
-**Editorial purpose:** A paper filing is shown with a narrow tab “REQUESTED ASSETS. The visual must clarify this sentence's specific narrative function, not merely decorate it.
-
-**Composition / art direction:** A paper filing is shown with a narrow tab “REQUESTED ASSETS.” It is clearly a motion, not a judicial ruling.
-
-**Editorial title (on-image):** NONE
-**Handwritten annotation:** Graphite note: “Prosecutors' request.”  
-**On-screen text / source treatment:** Use only the exact verified wording specified in the composition. Source labels are editorial captions, not simulated document text. Keep all essential text legible at 16:9 playback size.  
+**Exact narration:** “That filing shows what prosecutors asked the court to do.”  
+**Visual idea and composition:** The motion page is represented by a paper folder tab reading REQUESTED ASSETS. No judge's ruling or completed collection is shown.  
+**On-image editorial title:** NONE  
+**Handwritten annotation:** NONE — no annotation improves this frame.  
 **Asset family:** AS-008  
-**Classification / disclosure:** GENERATED ILLUSTRATION / ORIGINAL DATA GRAPHIC; source references are editorial labels. Identify any reconstruction explicitly; do not pass generated artwork off as authentic evidence.  
-**Source / claim traceability:** Sequence 6 source basis: Seventh Circuit opinion, Nov. 15, 2013, p. 3; District Court Doc. 217, Jan. 21, 2015; U.S. motion Doc. 263, Sept. 23, 2015; City of Dixon statement, May 13, 2020 (SRC-003/SRC-011/SRC-014/SRC-018). Claim IDs: CL-014, CL-015, CL-020, CL-021, CL-022, CL-025. Consult the exact claim-source rows in `evidence/EVIDENCE_LEDGER.md` before building the final graphic.  
-**Visual Memory:** NEW — original direction; no stored IMG reference exists.  
-**Frame safeguards:** 16:9 landscape; flat matte paper-collage; one dominant idea; purposeful negative space; restrained archive palette; no invented evidence, document fields, dates, names, amounts, signatures, seals, logos, or real-person likenesses. Red only as specified in the annotation system; any red mark must be hairline-thin and hand-drawn. No red paper strips or blocks.
+**Classification / disclosure:** GENERATED ILLUSTRATION / ORIGINAL DATA GRAPHIC; source records appear only as verified, separately supplied source plates. Source labels are editorial captions, not simulated document text.  
+**Source / claim traceability:** Seventh Circuit opinion, Nov. 15, 2013, p. 3; District Court Doc. 217, Jan. 21, 2015; U.S. motion Doc. 263, Sept. 23, 2015; City of Dixon statement, May 13, 2020. Claim IDs: CL-014, CL-015, CL-020, CL-021, CL-022, CL-025. Check exact claim-source rows in `evidence/EVIDENCE_LEDGER.md` and pinpoint references in `research/SOURCE_REGISTER.md`.  
+**Visual Memory:** NEW — no stored IMG reference exists.  
+**Safeguards:** 16:9 landscape; flat matte paper collage; one dominant idea; purpose-led supporting elements; archival paper-stock variation; no fabricated evidence, source text, dates, amounts, seals, logos, signatures, or real-person likenesses. Red only as specified above; no red paper strips or blocks. No digital-looking annotation.
+
+#### SB-092 — It does not prove that every requested asset was ultimately collected.
+
+**Exact narration:** “It does not prove that every requested asset was ultimately collected.”  
+**Visual idea and composition:** The motion folder is separated from a blank asset-receipt ledger by a visible gap. No asset is depicted as seized, sold, or collected.  
+**On-image editorial title:** NONE  
+**Handwritten annotation:** NONE — no annotation improves this frame.  
+**Asset family:** AS-008  
+**Classification / disclosure:** GENERATED ILLUSTRATION / ORIGINAL DATA GRAPHIC; source records appear only as verified, separately supplied source plates. Source labels are editorial captions, not simulated document text.  
+**Source / claim traceability:** Seventh Circuit opinion, Nov. 15, 2013, p. 3; District Court Doc. 217, Jan. 21, 2015; U.S. motion Doc. 263, Sept. 23, 2015; City of Dixon statement, May 13, 2020. Claim IDs: CL-014, CL-015, CL-020, CL-021, CL-022, CL-025. Check exact claim-source rows in `evidence/EVIDENCE_LEDGER.md` and pinpoint references in `research/SOURCE_REGISTER.md`.  
+**Visual Memory:** NEW — no stored IMG reference exists.  
+**Safeguards:** 16:9 landscape; flat matte paper collage; one dominant idea; purpose-led supporting elements; archival paper-stock variation; no fabricated evidence, source text, dates, amounts, seals, logos, signatures, or real-person likenesses. Red only as specified above; no red paper strips or blocks. No digital-looking annotation.
+
+#### SB-093 — Then there is the city's own later statement.
+
+**Exact narration:** “Then there is the city's own later statement.”  
+**Visual idea and composition:** A City of Dixon statement card dated MAY 13, 2020 occupies the foreground, with a municipal-building cutout behind it. It is an editorial card, not a facsimile.  
+**On-image editorial title:** NONE  
+**Handwritten annotation:** NONE — no annotation improves this frame.  
+**Asset family:** AS-008  
+**Classification / disclosure:** GENERATED ILLUSTRATION / ORIGINAL DATA GRAPHIC; source records appear only as verified, separately supplied source plates. Source labels are editorial captions, not simulated document text.  
+**Source / claim traceability:** Seventh Circuit opinion, Nov. 15, 2013, p. 3; District Court Doc. 217, Jan. 21, 2015; U.S. motion Doc. 263, Sept. 23, 2015; City of Dixon statement, May 13, 2020. Claim IDs: CL-014, CL-015, CL-020, CL-021, CL-022, CL-025. Check exact claim-source rows in `evidence/EVIDENCE_LEDGER.md` and pinpoint references in `research/SOURCE_REGISTER.md`.  
+**Visual Memory:** NEW — no stored IMG reference exists.  
+**Safeguards:** 16:9 landscape; flat matte paper collage; one dominant idea; purpose-led supporting elements; archival paper-stock variation; no fabricated evidence, source text, dates, amounts, seals, logos, signatures, or real-person likenesses. Red only as specified above; no red paper strips or blocks. No digital-looking annotation.
+
+#### SB-094 — On May 13, 2020, the City of Dixon said it had recovered approximately f
+
+**Exact narration:** “On May 13, 2020, the City of Dixon said it had recovered approximately forty million dollars of the nearly fifty-four million stolen.”  
+**Visual idea and composition:** “APPROX. $40 MILLION” sits above “OF NEARLY $54 MILLION,” with MAY 13, 2020 attached. Keep it separate from the 2013 settlement.  
+**On-image editorial title:** WHAT WE CAN SAY  
+**Handwritten annotation:** A fine red circle around the exact dated figure or ordered amount; graphite source/date note. Do not connect different recovery categories.  
+**Asset family:** AS-008  
+**Classification / disclosure:** GENERATED ILLUSTRATION / ORIGINAL DATA GRAPHIC; source records appear only as verified, separately supplied source plates. Source labels are editorial captions, not simulated document text.  
+**Source / claim traceability:** Seventh Circuit opinion, Nov. 15, 2013, p. 3; District Court Doc. 217, Jan. 21, 2015; U.S. motion Doc. 263, Sept. 23, 2015; City of Dixon statement, May 13, 2020. Claim IDs: CL-014, CL-015, CL-020, CL-021, CL-022, CL-025. Check exact claim-source rows in `evidence/EVIDENCE_LEDGER.md` and pinpoint references in `research/SOURCE_REGISTER.md`.  
+**Visual Memory:** NEW — no stored IMG reference exists.  
+**Safeguards:** 16:9 landscape; flat matte paper collage; one dominant idea; purpose-led supporting elements; archival paper-stock variation; no fabricated evidence, source text, dates, amounts, seals, logos, signatures, or real-person likenesses. Red only as specified above; no red paper strips or blocks. No digital-looking annotation.
+
+#### SB-095 — That is a dated statement by the city.
+
+**Exact narration:** “That is a dated statement by the city.”  
+**Visual idea and composition:** The city statement rests on a calendar page ending at May 2020. The dated edge of the page signals a snapshot, not an all-time total.  
+**On-image editorial title:** NONE  
+**Handwritten annotation:** NONE — no annotation improves this frame.  
+**Asset family:** AS-008  
+**Classification / disclosure:** GENERATED ILLUSTRATION / ORIGINAL DATA GRAPHIC; source records appear only as verified, separately supplied source plates. Source labels are editorial captions, not simulated document text.  
+**Source / claim traceability:** Seventh Circuit opinion, Nov. 15, 2013, p. 3; District Court Doc. 217, Jan. 21, 2015; U.S. motion Doc. 263, Sept. 23, 2015; City of Dixon statement, May 13, 2020. Claim IDs: CL-014, CL-015, CL-020, CL-021, CL-022, CL-025. Check exact claim-source rows in `evidence/EVIDENCE_LEDGER.md` and pinpoint references in `research/SOURCE_REGISTER.md`.  
+**Visual Memory:** NEW — no stored IMG reference exists.  
+**Safeguards:** 16:9 landscape; flat matte paper collage; one dominant idea; purpose-led supporting elements; archival paper-stock variation; no fabricated evidence, source text, dates, amounts, seals, logos, signatures, or real-person likenesses. Red only as specified above; no red paper strips or blocks. No digital-looking annotation.
+
+#### SB-096 — It is not a final audited accounting of every receipt, expense, settleme
+
+**Exact narration:** “It is not a final audited accounting of every receipt, expense, settlement payment, forfeiture distribution, or remaining balance.”  
+**Visual idea and composition:** A blank municipal recovery ledger sits behind the dated statement. Do not fill invented receipt categories, expenses, or balances.  
+**On-image editorial title:** NONE  
+**Handwritten annotation:** NONE — no annotation improves this frame.  
+**Asset family:** AS-008  
+**Classification / disclosure:** GENERATED ILLUSTRATION / ORIGINAL DATA GRAPHIC; source records appear only as verified, separately supplied source plates. Source labels are editorial captions, not simulated document text.  
+**Source / claim traceability:** Seventh Circuit opinion, Nov. 15, 2013, p. 3; District Court Doc. 217, Jan. 21, 2015; U.S. motion Doc. 263, Sept. 23, 2015; City of Dixon statement, May 13, 2020. Claim IDs: CL-014, CL-015, CL-020, CL-021, CL-022, CL-025. Check exact claim-source rows in `evidence/EVIDENCE_LEDGER.md` and pinpoint references in `research/SOURCE_REGISTER.md`.  
+**Visual Memory:** NEW — no stored IMG reference exists.  
+**Safeguards:** 16:9 landscape; flat matte paper collage; one dominant idea; purpose-led supporting elements; archival paper-stock variation; no fabricated evidence, source text, dates, amounts, seals, logos, signatures, or real-person likenesses. Red only as specified above; no red paper strips or blocks. No digital-looking annotation.
+
+#### SB-097 — So there are several figures in this story—but they do not all measure t
+
+**Exact narration:** “So there are several figures in this story—but they do not all measure the same thing.”  
+**Visual idea and composition:** Five separate record cards—settlement, restitution, forfeiture, turnover, city-reported recovery—sit in distinct lanes with no implied shared scale.  
+**On-image editorial title:** THE RECORDS  
+**Handwritten annotation:** NONE — no annotation improves this frame.  
+**Asset family:** AS-008  
+**Classification / disclosure:** GENERATED ILLUSTRATION / ORIGINAL DATA GRAPHIC; source records appear only as verified, separately supplied source plates. Source labels are editorial captions, not simulated document text.  
+**Source / claim traceability:** Seventh Circuit opinion, Nov. 15, 2013, p. 3; District Court Doc. 217, Jan. 21, 2015; U.S. motion Doc. 263, Sept. 23, 2015; City of Dixon statement, May 13, 2020. Claim IDs: CL-014, CL-015, CL-020, CL-021, CL-022, CL-025. Check exact claim-source rows in `evidence/EVIDENCE_LEDGER.md` and pinpoint references in `research/SOURCE_REGISTER.md`.  
+**Visual Memory:** NEW — no stored IMG reference exists.  
+**Safeguards:** 16:9 landscape; flat matte paper collage; one dominant idea; purpose-led supporting elements; archival paper-stock variation; no fabricated evidence, source text, dates, amounts, seals, logos, signatures, or real-person likenesses. Red only as specified above; no red paper strips or blocks. No digital-looking annotation.
+
+#### SB-098 — A civil settlement.
+
+**Exact narration:** “A civil settlement.”  
+**Visual idea and composition:** A single civil-settlement card is isolated on pale cream stock; its 2013 date and approximate reported amount remain attached to its source.  
+**On-image editorial title:** NONE  
+**Handwritten annotation:** NONE — no annotation improves this frame.  
+**Asset family:** AS-008  
+**Classification / disclosure:** GENERATED ILLUSTRATION / ORIGINAL DATA GRAPHIC; source records appear only as verified, separately supplied source plates. Source labels are editorial captions, not simulated document text.  
+**Source / claim traceability:** Seventh Circuit opinion, Nov. 15, 2013, p. 3; District Court Doc. 217, Jan. 21, 2015; U.S. motion Doc. 263, Sept. 23, 2015; City of Dixon statement, May 13, 2020. Claim IDs: CL-014, CL-015, CL-020, CL-021, CL-022, CL-025. Check exact claim-source rows in `evidence/EVIDENCE_LEDGER.md` and pinpoint references in `research/SOURCE_REGISTER.md`.  
+**Visual Memory:** NEW — no stored IMG reference exists.  
+**Safeguards:** 16:9 landscape; flat matte paper collage; one dominant idea; purpose-led supporting elements; archival paper-stock variation; no fabricated evidence, source text, dates, amounts, seals, logos, signatures, or real-person likenesses. Red only as specified above; no red paper strips or blocks. No digital-looking annotation.
+
+#### SB-099 — A restitution judgment.
+
+**Exact narration:** “A restitution judgment.”  
+**Visual idea and composition:** A narrow court-judgment strip sits in a separate folder labeled RESTITUTION. No money icon or paid stamp.  
+**On-image editorial title:** NONE  
+**Handwritten annotation:** NONE — no annotation improves this frame.  
+**Asset family:** AS-008  
+**Classification / disclosure:** GENERATED ILLUSTRATION / ORIGINAL DATA GRAPHIC; source records appear only as verified, separately supplied source plates. Source labels are editorial captions, not simulated document text.  
+**Source / claim traceability:** Seventh Circuit opinion, Nov. 15, 2013, p. 3; District Court Doc. 217, Jan. 21, 2015; U.S. motion Doc. 263, Sept. 23, 2015; City of Dixon statement, May 13, 2020. Claim IDs: CL-014, CL-015, CL-020, CL-021, CL-022, CL-025. Check exact claim-source rows in `evidence/EVIDENCE_LEDGER.md` and pinpoint references in `research/SOURCE_REGISTER.md`.  
+**Visual Memory:** NEW — no stored IMG reference exists.  
+**Safeguards:** 16:9 landscape; flat matte paper collage; one dominant idea; purpose-led supporting elements; archival paper-stock variation; no fabricated evidence, source text, dates, amounts, seals, logos, signatures, or real-person likenesses. Red only as specified above; no red paper strips or blocks. No digital-looking annotation.
+
+#### SB-100 — A forfeiture judgment.
+
+**Exact narration:** “A forfeiture judgment.”  
+**Visual idea and composition:** A distinct legal folder marked FORFEITURE is shown from overhead, with its own source tab and no merged total.  
+**On-image editorial title:** NONE  
+**Handwritten annotation:** NONE — no annotation improves this frame.  
+**Asset family:** AS-008  
+**Classification / disclosure:** GENERATED ILLUSTRATION / ORIGINAL DATA GRAPHIC; source records appear only as verified, separately supplied source plates. Source labels are editorial captions, not simulated document text.  
+**Source / claim traceability:** Seventh Circuit opinion, Nov. 15, 2013, p. 3; District Court Doc. 217, Jan. 21, 2015; U.S. motion Doc. 263, Sept. 23, 2015; City of Dixon statement, May 13, 2020. Claim IDs: CL-014, CL-015, CL-020, CL-021, CL-022, CL-025. Check exact claim-source rows in `evidence/EVIDENCE_LEDGER.md` and pinpoint references in `research/SOURCE_REGISTER.md`.  
+**Visual Memory:** NEW — no stored IMG reference exists.  
+**Safeguards:** 16:9 landscape; flat matte paper collage; one dominant idea; purpose-led supporting elements; archival paper-stock variation; no fabricated evidence, source text, dates, amounts, seals, logos, signatures, or real-person likenesses. Red only as specified above; no red paper strips or blocks. No digital-looking annotation.
+
+#### SB-101 — Court-ordered turnover.
+
+**Exact narration:** “Court-ordered turnover.”  
+**Visual idea and composition:** Two amount cards sit beneath a court-order header; ORDERED FOR TURNOVER is attached to them, not RECEIVED.  
+**On-image editorial title:** NONE  
+**Handwritten annotation:** NONE — no annotation improves this frame.  
+**Asset family:** AS-008  
+**Classification / disclosure:** GENERATED ILLUSTRATION / ORIGINAL DATA GRAPHIC; source records appear only as verified, separately supplied source plates. Source labels are editorial captions, not simulated document text.  
+**Source / claim traceability:** Seventh Circuit opinion, Nov. 15, 2013, p. 3; District Court Doc. 217, Jan. 21, 2015; U.S. motion Doc. 263, Sept. 23, 2015; City of Dixon statement, May 13, 2020. Claim IDs: CL-014, CL-015, CL-020, CL-021, CL-022, CL-025. Check exact claim-source rows in `evidence/EVIDENCE_LEDGER.md` and pinpoint references in `research/SOURCE_REGISTER.md`.  
+**Visual Memory:** NEW — no stored IMG reference exists.  
+**Safeguards:** 16:9 landscape; flat matte paper collage; one dominant idea; purpose-led supporting elements; archival paper-stock variation; no fabricated evidence, source text, dates, amounts, seals, logos, signatures, or real-person likenesses. Red only as specified above; no red paper strips or blocks. No digital-looking annotation.
+
+#### SB-102 — Asset-sale proceeds.
+
+**Exact narration:** “Asset-sale proceeds.”  
+**Visual idea and composition:** A generic asset-sale receipt silhouette sits alone in its own lane. No amount, date, horse name, or receipt details are invented.  
+**On-image editorial title:** NONE  
+**Handwritten annotation:** NONE — no annotation improves this frame.  
+**Asset family:** AS-008  
+**Classification / disclosure:** GENERATED ILLUSTRATION / ORIGINAL DATA GRAPHIC; source records appear only as verified, separately supplied source plates. Source labels are editorial captions, not simulated document text.  
+**Source / claim traceability:** Seventh Circuit opinion, Nov. 15, 2013, p. 3; District Court Doc. 217, Jan. 21, 2015; U.S. motion Doc. 263, Sept. 23, 2015; City of Dixon statement, May 13, 2020. Claim IDs: CL-014, CL-015, CL-020, CL-021, CL-022, CL-025. Check exact claim-source rows in `evidence/EVIDENCE_LEDGER.md` and pinpoint references in `research/SOURCE_REGISTER.md`.  
+**Visual Memory:** NEW — no stored IMG reference exists.  
+**Safeguards:** 16:9 landscape; flat matte paper collage; one dominant idea; purpose-led supporting elements; archival paper-stock variation; no fabricated evidence, source text, dates, amounts, seals, logos, signatures, or real-person likenesses. Red only as specified above; no red paper strips or blocks. No digital-looking annotation.
+
+#### SB-103 — And a city statement about the amount recovered by a particular date.
+
+**Exact narration:** “And a city statement about the amount recovered by a particular date.”  
+**Visual idea and composition:** The dated City of Dixon statement returns as the only card with a 2020 date tab; its figure remains explicitly approximate.  
+**On-image editorial title:** THE LIMITS  
+**Handwritten annotation:** NONE — no annotation improves this frame.  
+**Asset family:** AS-008  
+**Classification / disclosure:** GENERATED ILLUSTRATION / ORIGINAL DATA GRAPHIC; source records appear only as verified, separately supplied source plates. Source labels are editorial captions, not simulated document text.  
+**Source / claim traceability:** Seventh Circuit opinion, Nov. 15, 2013, p. 3; District Court Doc. 217, Jan. 21, 2015; U.S. motion Doc. 263, Sept. 23, 2015; City of Dixon statement, May 13, 2020. Claim IDs: CL-014, CL-015, CL-020, CL-021, CL-022, CL-025. Check exact claim-source rows in `evidence/EVIDENCE_LEDGER.md` and pinpoint references in `research/SOURCE_REGISTER.md`.  
+**Visual Memory:** NEW — no stored IMG reference exists.  
+**Safeguards:** 16:9 landscape; flat matte paper collage; one dominant idea; purpose-led supporting elements; archival paper-stock variation; no fabricated evidence, source text, dates, amounts, seals, logos, signatures, or real-person likenesses. Red only as specified above; no red paper strips or blocks. No digital-looking annotation.
+
+#### SB-104 — Add them together carelessly, and the result would be misleading.
+
+**Exact narration:** “Add them together carelessly, and the result would be misleading.”  
+**Visual idea and composition:** The five category cards surround a large empty total box, but none connects into it. The blank box is the warning against careless addition.  
+**On-image editorial title:** NONE  
+**Handwritten annotation:** NONE — no annotation improves this frame.  
+**Asset family:** AS-008  
+**Classification / disclosure:** GENERATED ILLUSTRATION / ORIGINAL DATA GRAPHIC; source records appear only as verified, separately supplied source plates. Source labels are editorial captions, not simulated document text.  
+**Source / claim traceability:** Seventh Circuit opinion, Nov. 15, 2013, p. 3; District Court Doc. 217, Jan. 21, 2015; U.S. motion Doc. 263, Sept. 23, 2015; City of Dixon statement, May 13, 2020. Claim IDs: CL-014, CL-015, CL-020, CL-021, CL-022, CL-025. Check exact claim-source rows in `evidence/EVIDENCE_LEDGER.md` and pinpoint references in `research/SOURCE_REGISTER.md`.  
+**Visual Memory:** NEW — no stored IMG reference exists.  
+**Safeguards:** 16:9 landscape; flat matte paper collage; one dominant idea; purpose-led supporting elements; archival paper-stock variation; no fabricated evidence, source text, dates, amounts, seals, logos, signatures, or real-person likenesses. Red only as specified above; no red paper strips or blocks. No digital-looking annotation.
+
+#### SB-105 — The responsible answer is narrower: the city reported recovering about f
+
+**Exact narration:** “The responsible answer is narrower: the city reported recovering about forty million dollars by May 2020.”  
+**Visual idea and composition:** One City statement card is isolated beside its date strip; the reported amount is attributed to the city and bounded to May 2020.  
+**On-image editorial title:** NONE  
+**Handwritten annotation:** A fine red circle around the exact dated figure or ordered amount; graphite source/date note. Do not connect different recovery categories.  
+**Asset family:** AS-008  
+**Classification / disclosure:** GENERATED ILLUSTRATION / ORIGINAL DATA GRAPHIC; source records appear only as verified, separately supplied source plates. Source labels are editorial captions, not simulated document text.  
+**Source / claim traceability:** Seventh Circuit opinion, Nov. 15, 2013, p. 3; District Court Doc. 217, Jan. 21, 2015; U.S. motion Doc. 263, Sept. 23, 2015; City of Dixon statement, May 13, 2020. Claim IDs: CL-014, CL-015, CL-020, CL-021, CL-022, CL-025. Check exact claim-source rows in `evidence/EVIDENCE_LEDGER.md` and pinpoint references in `research/SOURCE_REGISTER.md`.  
+**Visual Memory:** NEW — no stored IMG reference exists.  
+**Safeguards:** 16:9 landscape; flat matte paper collage; one dominant idea; purpose-led supporting elements; archival paper-stock variation; no fabricated evidence, source text, dates, amounts, seals, logos, signatures, or real-person likenesses. Red only as specified above; no red paper strips or blocks. No digital-looking annotation.
+
+#### SB-106 — The final net recovery figure is not established by the records reviewed
+
+**Exact narration:** “The final net recovery figure is not established by the records reviewed here.”  
+**Visual idea and composition:** A final-recovery ledger remains blank, with the dated city statement resting beside it rather than filling it. Negative space communicates the unknown.  
+**On-image editorial title:** NONE  
+**Handwritten annotation:** NONE — no annotation improves this frame.  
+**Asset family:** AS-008  
+**Classification / disclosure:** GENERATED ILLUSTRATION / ORIGINAL DATA GRAPHIC; source records appear only as verified, separately supplied source plates. Source labels are editorial captions, not simulated document text.  
+**Source / claim traceability:** Seventh Circuit opinion, Nov. 15, 2013, p. 3; District Court Doc. 217, Jan. 21, 2015; U.S. motion Doc. 263, Sept. 23, 2015; City of Dixon statement, May 13, 2020. Claim IDs: CL-014, CL-015, CL-020, CL-021, CL-022, CL-025. Check exact claim-source rows in `evidence/EVIDENCE_LEDGER.md` and pinpoint references in `research/SOURCE_REGISTER.md`.  
+**Visual Memory:** NEW — no stored IMG reference exists.  
+**Safeguards:** 16:9 landscape; flat matte paper collage; one dominant idea; purpose-led supporting elements; archival paper-stock variation; no fabricated evidence, source text, dates, amounts, seals, logos, signatures, or real-person likenesses. Red only as specified above; no red paper strips or blocks. No digital-looking annotation.
 
 ### Sequence 7 — The legal afterlife
 
-#### SB-070 — GUILTY PLEA — 2012
+#### SB-107 — Crundwell pleaded guilty to wire fraud on November 14, 2012.
 
-**Exact narration:** “Crundwell pleaded guilty to wire fraud on November 14, 2012.”
-
-**Editorial purpose:** A plea-agreement folder sits on a courtroom-paper surface. The visual must clarify this sentence's specific narrative function, not merely decorate it.
-
-**Composition / art direction:** A plea-agreement folder sits on a courtroom-paper surface. A clear date tab reads “NOVEMBER 14, 2012” and a smaller legal label reads “WIRE FRAUD — GUILTY PLEA.” No courtroom reenactment.
-
-**Editorial title (on-image):** NONE
-**Handwritten annotation:** Fine red circle around the date; source label “Plea Agreement.”  
-**On-screen text / source treatment:** Use only the exact verified wording specified in the composition. Source labels are editorial captions, not simulated document text. Keep all essential text legible at 16:9 playback size.  
+**Exact narration:** “Crundwell pleaded guilty to wire fraud on November 14, 2012.”  
+**Visual idea and composition:** A plea-agreement folder rests on a courtroom-paper surface; a date tab reads NOVEMBER 14, 2012 and a separate label reads WIRE FRAUD — GUILTY PLEA.  
+**On-image editorial title:** NONE  
+**Handwritten annotation:** Fine red circle around the exact legal date or sentence figure; graphite bracket to distinguish legal components.  
 **Asset family:** AS-005  
-**Classification / disclosure:** GENERATED ILLUSTRATION / ORIGINAL DATA GRAPHIC; source references are editorial labels. Identify any reconstruction explicitly; do not pass generated artwork off as authentic evidence.  
-**Source / claim traceability:** Sequence 7 source basis: Plea Agreement, Nov. 14, 2012; DOJ sentencing announcement, Feb. 14, 2013; Seventh Circuit opinion, Nov. 15, 2013; DOJ clemency warrant, Dec. 12, 2024. Claim IDs: CL-011, CL-012, CL-013, CL-018, CL-028. Consult the exact claim-source rows in `evidence/EVIDENCE_LEDGER.md` before building the final graphic.  
-**Visual Memory:** NEW — original direction; no stored IMG reference exists.  
-**Frame safeguards:** 16:9 landscape; flat matte paper-collage; one dominant idea; purposeful negative space; restrained archive palette; no invented evidence, document fields, dates, names, amounts, signatures, seals, logos, or real-person likenesses. Red only as specified in the annotation system; any red mark must be hairline-thin and hand-drawn. No red paper strips or blocks.
+**Classification / disclosure:** GENERATED ILLUSTRATION / ORIGINAL DATA GRAPHIC; source records appear only as verified, separately supplied source plates. Source labels are editorial captions, not simulated document text.  
+**Source / claim traceability:** Plea Agreement, Nov. 14, 2012; DOJ sentencing announcement, Feb. 14, 2013; Seventh Circuit opinion, Nov. 15, 2013; DOJ clemency warrant, Dec. 12, 2024. Claim IDs: CL-011, CL-012, CL-013, CL-018, CL-028. Check exact claim-source rows in `evidence/EVIDENCE_LEDGER.md` and pinpoint references in `research/SOURCE_REGISTER.md`.  
+**Visual Memory:** NEW — no stored IMG reference exists.  
+**Safeguards:** 16:9 landscape; flat matte paper collage; one dominant idea; purpose-led supporting elements; archival paper-stock variation; no fabricated evidence, source text, dates, amounts, seals, logos, signatures, or real-person likenesses. Red only as specified above; no red paper strips or blocks. No digital-looking annotation.
 
-#### SB-071 — 235 MONTHS
+#### SB-108 — On February 14, 2013, she was sentenced to two hundred and thirty-five m
 
-**Exact narration:** “On February 14, 2013, she was sentenced to two hundred and thirty-five months in federal prison—nineteen years and seven months—and ordered to pay restitution of fifty-three million, seven hundred forty thousand, three hundred ninety-four dollars.”
-
-**Editorial purpose:** A legal timeline strip pairs “235 MONTHS” with “19 YEARS, 7 MONTHS. The visual must clarify this sentence's specific narrative function, not merely decorate it.
-
-**Composition / art direction:** A legal timeline strip pairs “235 MONTHS” with “19 YEARS, 7 MONTHS.” A separate restitution strip reads “$53,740,394” so the sentence and money obligation remain distinct.
-
-**Editorial title (on-image):** NONE
-**Handwritten annotation:** Fine red circle around “235 months”; graphite bracket separating sentence from restitution.  
-**On-screen text / source treatment:** Use only the exact verified wording specified in the composition. Source labels are editorial captions, not simulated document text. Keep all essential text legible at 16:9 playback size.  
+**Exact narration:** “On February 14, 2013, she was sentenced to two hundred and thirty-five months in federal prison—nineteen years and seven months—and ordered to pay restitution of fifty-three million, seven hundred forty thousand, three hundred ninety-four dollars.”  
+**Visual idea and composition:** A legal timeline pairs 235 MONTHS with 19 YEARS, 7 MONTHS. A separate restitution strip shows $53,740,394, keeping sentence and financial obligation distinct.  
+**On-image editorial title:** NONE  
+**Handwritten annotation:** Fine red circle around the exact legal date or sentence figure; graphite bracket to distinguish legal components.  
 **Asset family:** AS-005  
-**Classification / disclosure:** GENERATED ILLUSTRATION / ORIGINAL DATA GRAPHIC; source references are editorial labels. Identify any reconstruction explicitly; do not pass generated artwork off as authentic evidence.  
-**Source / claim traceability:** Sequence 7 source basis: Plea Agreement, Nov. 14, 2012; DOJ sentencing announcement, Feb. 14, 2013; Seventh Circuit opinion, Nov. 15, 2013; DOJ clemency warrant, Dec. 12, 2024. Claim IDs: CL-011, CL-012, CL-013, CL-018, CL-028. Consult the exact claim-source rows in `evidence/EVIDENCE_LEDGER.md` before building the final graphic.  
-**Visual Memory:** NEW — original direction; no stored IMG reference exists.  
-**Frame safeguards:** 16:9 landscape; flat matte paper-collage; one dominant idea; purposeful negative space; restrained archive palette; no invented evidence, document fields, dates, names, amounts, signatures, seals, logos, or real-person likenesses. Red only as specified in the annotation system; any red mark must be hairline-thin and hand-drawn. No red paper strips or blocks.
+**Classification / disclosure:** GENERATED ILLUSTRATION / ORIGINAL DATA GRAPHIC; source records appear only as verified, separately supplied source plates. Source labels are editorial captions, not simulated document text.  
+**Source / claim traceability:** Plea Agreement, Nov. 14, 2012; DOJ sentencing announcement, Feb. 14, 2013; Seventh Circuit opinion, Nov. 15, 2013; DOJ clemency warrant, Dec. 12, 2024. Claim IDs: CL-011, CL-012, CL-013, CL-018, CL-028. Check exact claim-source rows in `evidence/EVIDENCE_LEDGER.md` and pinpoint references in `research/SOURCE_REGISTER.md`.  
+**Visual Memory:** NEW — no stored IMG reference exists.  
+**Safeguards:** 16:9 landscape; flat matte paper collage; one dominant idea; purpose-led supporting elements; archival paper-stock variation; no fabricated evidence, source text, dates, amounts, seals, logos, signatures, or real-person likenesses. Red only as specified above; no red paper strips or blocks. No digital-looking annotation.
 
-#### SB-072 — AFFIRMED
+#### SB-109 — The Seventh Circuit affirmed the sentence later that year.
 
-**Exact narration:** “The Seventh Circuit affirmed the sentence later that year.”
-
-**Editorial purpose:** A Seventh Circuit opinion page sits at the end of the legal timeline, with a paper tab reading “SENTENCE AFFIRMED. The visual must clarify this sentence's specific narrative function, not merely decorate it.
-
-**Composition / art direction:** A Seventh Circuit opinion page sits at the end of the legal timeline, with a paper tab reading “SENTENCE AFFIRMED.” No judge portrait or courthouse seal.
-
-**Editorial title (on-image):** NONE
-**Handwritten annotation:** Graphite label: “Seventh Circuit — 2013.”  
-**On-screen text / source treatment:** Use only the exact verified wording specified in the composition. Source labels are editorial captions, not simulated document text. Keep all essential text legible at 16:9 playback size.  
+**Exact narration:** “The Seventh Circuit affirmed the sentence later that year.”  
+**Visual idea and composition:** A Seventh Circuit opinion page sits at the end of the legal timeline with a paper tab SENTENCE AFFIRMED. No judge portrait or courthouse seal.  
+**On-image editorial title:** NONE  
+**Handwritten annotation:** NONE — no annotation improves this frame.  
 **Asset family:** AS-005  
-**Classification / disclosure:** GENERATED ILLUSTRATION / ORIGINAL DATA GRAPHIC; source references are editorial labels. Identify any reconstruction explicitly; do not pass generated artwork off as authentic evidence.  
-**Source / claim traceability:** Sequence 7 source basis: Plea Agreement, Nov. 14, 2012; DOJ sentencing announcement, Feb. 14, 2013; Seventh Circuit opinion, Nov. 15, 2013; DOJ clemency warrant, Dec. 12, 2024. Claim IDs: CL-011, CL-012, CL-013, CL-018, CL-028. Consult the exact claim-source rows in `evidence/EVIDENCE_LEDGER.md` before building the final graphic.  
-**Visual Memory:** NEW — original direction; no stored IMG reference exists.  
-**Frame safeguards:** 16:9 landscape; flat matte paper-collage; one dominant idea; purposeful negative space; restrained archive palette; no invented evidence, document fields, dates, names, amounts, signatures, seals, logos, or real-person likenesses. Red only as specified in the annotation system; any red mark must be hairline-thin and hand-drawn. No red paper strips or blocks.
+**Classification / disclosure:** GENERATED ILLUSTRATION / ORIGINAL DATA GRAPHIC; source records appear only as verified, separately supplied source plates. Source labels are editorial captions, not simulated document text.  
+**Source / claim traceability:** Plea Agreement, Nov. 14, 2012; DOJ sentencing announcement, Feb. 14, 2013; Seventh Circuit opinion, Nov. 15, 2013; DOJ clemency warrant, Dec. 12, 2024. Claim IDs: CL-011, CL-012, CL-013, CL-018, CL-028. Check exact claim-source rows in `evidence/EVIDENCE_LEDGER.md` and pinpoint references in `research/SOURCE_REGISTER.md`.  
+**Visual Memory:** NEW — no stored IMG reference exists.  
+**Safeguards:** 16:9 landscape; flat matte paper collage; one dominant idea; purpose-led supporting elements; archival paper-stock variation; no fabricated evidence, source text, dates, amounts, seals, logos, signatures, or real-person likenesses. Red only as specified above; no red paper strips or blocks. No digital-looking annotation.
 
-#### SB-073 — THE RECORD CHANGES
+#### SB-110 — More than a decade after the sentence, the legal record changed again.
 
-**Exact narration:** “More than a decade after the sentence, the legal record changed again.”
-
-**Editorial purpose:** A long timeline approaches a blank 2024 segment. The visual must clarify this sentence's specific narrative function, not merely decorate it.
-
-**Composition / art direction:** A long timeline approaches a blank 2024 segment. Earlier plea/sentence/appeal cards recede into the left side; the new segment remains empty, awaiting the clemency record.
-
-**Editorial title (on-image):** NONE
-**Handwritten annotation:** Editorial title: “A LATER CHANGE.”  
-**On-screen text / source treatment:** Use only the exact verified wording specified in the composition. Source labels are editorial captions, not simulated document text. Keep all essential text legible at 16:9 playback size.  
+**Exact narration:** “More than a decade after the sentence, the legal record changed again.”  
+**Visual idea and composition:** Earlier plea, sentence, and appeal cards recede left; an empty 2024 timeline segment opens on the right, preparing the later legal change.  
+**On-image editorial title:** NONE  
+**Handwritten annotation:** NONE — no annotation improves this frame.  
 **Asset family:** AS-005  
-**Classification / disclosure:** GENERATED ILLUSTRATION / ORIGINAL DATA GRAPHIC; source references are editorial labels. Identify any reconstruction explicitly; do not pass generated artwork off as authentic evidence.  
-**Source / claim traceability:** Sequence 7 source basis: Plea Agreement, Nov. 14, 2012; DOJ sentencing announcement, Feb. 14, 2013; Seventh Circuit opinion, Nov. 15, 2013; DOJ clemency warrant, Dec. 12, 2024. Claim IDs: CL-011, CL-012, CL-013, CL-018, CL-028. Consult the exact claim-source rows in `evidence/EVIDENCE_LEDGER.md` before building the final graphic.  
-**Visual Memory:** NEW — original direction; no stored IMG reference exists.  
-**Frame safeguards:** 16:9 landscape; flat matte paper-collage; one dominant idea; purposeful negative space; restrained archive palette; no invented evidence, document fields, dates, names, amounts, signatures, seals, logos, or real-person likenesses. Red only as specified in the annotation system; any red mark must be hairline-thin and hand-drawn. No red paper strips or blocks.
+**Classification / disclosure:** GENERATED ILLUSTRATION / ORIGINAL DATA GRAPHIC; source records appear only as verified, separately supplied source plates. Source labels are editorial captions, not simulated document text.  
+**Source / claim traceability:** Plea Agreement, Nov. 14, 2012; DOJ sentencing announcement, Feb. 14, 2013; Seventh Circuit opinion, Nov. 15, 2013; DOJ clemency warrant, Dec. 12, 2024. Claim IDs: CL-011, CL-012, CL-013, CL-018, CL-028. Check exact claim-source rows in `evidence/EVIDENCE_LEDGER.md` and pinpoint references in `research/SOURCE_REGISTER.md`.  
+**Visual Memory:** NEW — no stored IMG reference exists.  
+**Safeguards:** 16:9 landscape; flat matte paper collage; one dominant idea; purpose-led supporting elements; archival paper-stock variation; no fabricated evidence, source text, dates, amounts, seals, logos, signatures, or real-person likenesses. Red only as specified above; no red paper strips or blocks. No digital-looking annotation.
 
-#### SB-074 — DECEMBER 22, 2024
+#### SB-111 — In December 2024, President Joe Biden issued a commutation that reduced 
 
-**Exact narration:** “In December 2024, President Joe Biden issued a commutation that reduced the confinement portion of Crundwell's sentence, effective December 22.”
-
-**Editorial purpose:** An official clemency-warrant source plate sits behind a large date card. The visual must clarify this sentence's specific narrative function, not merely decorate it.
-
-**Composition / art direction:** An official clemency-warrant source plate sits behind a large date card. A narrow strip reads “CONFINEMENT PORTION COMMUTED.” The president is not depicted; no invented signature or seal.
-
-**Editorial title (on-image):** NONE
-**Handwritten annotation:** Fine red circle around “DECEMBER 22, 2024”; source label identifies DOJ clemency warrant.  
-**On-screen text / source treatment:** Use only the exact verified wording specified in the composition. Source labels are editorial captions, not simulated document text. Keep all essential text legible at 16:9 playback size.  
+**Exact narration:** “In December 2024, President Joe Biden issued a commutation that reduced the confinement portion of Crundwell's sentence, effective December 22.”  
+**Visual idea and composition:** An official clemency-warrant source plate sits behind a large date card DECEMBER 22, 2024. A separate strip reads CONFINEMENT PORTION COMMUTED.  
+**On-image editorial title:** NONE  
+**Handwritten annotation:** Fine red circle around the exact legal date or sentence figure; graphite bracket to distinguish legal components.  
 **Asset family:** AS-005  
-**Classification / disclosure:** GENERATED ILLUSTRATION / ORIGINAL DATA GRAPHIC; source references are editorial labels. Identify any reconstruction explicitly; do not pass generated artwork off as authentic evidence.  
-**Source / claim traceability:** Sequence 7 source basis: Plea Agreement, Nov. 14, 2012; DOJ sentencing announcement, Feb. 14, 2013; Seventh Circuit opinion, Nov. 15, 2013; DOJ clemency warrant, Dec. 12, 2024. Claim IDs: CL-011, CL-012, CL-013, CL-018, CL-028. Consult the exact claim-source rows in `evidence/EVIDENCE_LEDGER.md` before building the final graphic.  
-**Visual Memory:** NEW — original direction; no stored IMG reference exists.  
-**Frame safeguards:** 16:9 landscape; flat matte paper-collage; one dominant idea; purposeful negative space; restrained archive palette; no invented evidence, document fields, dates, names, amounts, signatures, seals, logos, or real-person likenesses. Red only as specified in the annotation system; any red mark must be hairline-thin and hand-drawn. No red paper strips or blocks.
+**Classification / disclosure:** GENERATED ILLUSTRATION / ORIGINAL DATA GRAPHIC; source records appear only as verified, separately supplied source plates. Source labels are editorial captions, not simulated document text.  
+**Source / claim traceability:** Plea Agreement, Nov. 14, 2012; DOJ sentencing announcement, Feb. 14, 2013; Seventh Circuit opinion, Nov. 15, 2013; DOJ clemency warrant, Dec. 12, 2024. Claim IDs: CL-011, CL-012, CL-013, CL-018, CL-028. Check exact claim-source rows in `evidence/EVIDENCE_LEDGER.md` and pinpoint references in `research/SOURCE_REGISTER.md`.  
+**Visual Memory:** NEW — no stored IMG reference exists.  
+**Safeguards:** 16:9 landscape; flat matte paper collage; one dominant idea; purpose-led supporting elements; archival paper-stock variation; no fabricated evidence, source text, dates, amounts, seals, logos, signatures, or real-person likenesses. Red only as specified above; no red paper strips or blocks. No digital-looking annotation.
 
-#### SB-075 — NOT A PARDON
+#### SB-112 — The warrant did not pardon her or vacate the conviction.
 
-**Exact narration:** “It stated that the term of supervised release and the other components of the sentence remained in effect.”
-
-**Editorial purpose:** Two legal terms are placed in clear opposition: “COMMUTATION” foregrounded; “PARDON” crossed out only as an editorial vocabulary correction, not on the warrant itself. The visual must clarify this sentence's specific narrative function, not merely decorate it.
-
-**Composition / art direction:** Two legal terms are placed in clear opposition: “COMMUTATION” foregrounded; “PARDON” crossed out only as an editorial vocabulary correction, not on the warrant itself. The conviction record remains intact behind them.
-
-**Editorial title (on-image):** NONE
-**Handwritten annotation:** Graphite note: “Conviction not vacated.” No red cross-out.  
-**On-screen text / source treatment:** Use only the exact verified wording specified in the composition. Source labels are editorial captions, not simulated document text. Keep all essential text legible at 16:9 playback size.  
+**Exact narration:** “The warrant did not pardon her or vacate the conviction.”  
+**Visual idea and composition:** COMMUTATION is foregrounded; PARDON is placed in a separate vocabulary card with a neutral “not the same” note. The conviction record remains visible behind.  
+**On-image editorial title:** NONE  
+**Handwritten annotation:** NONE — no annotation improves this frame.  
 **Asset family:** AS-005  
-**Classification / disclosure:** GENERATED ILLUSTRATION / ORIGINAL DATA GRAPHIC; source references are editorial labels. Identify any reconstruction explicitly; do not pass generated artwork off as authentic evidence.  
-**Source / claim traceability:** Sequence 7 source basis: Plea Agreement, Nov. 14, 2012; DOJ sentencing announcement, Feb. 14, 2013; Seventh Circuit opinion, Nov. 15, 2013; DOJ clemency warrant, Dec. 12, 2024. Claim IDs: CL-011, CL-012, CL-013, CL-018, CL-028. Consult the exact claim-source rows in `evidence/EVIDENCE_LEDGER.md` before building the final graphic.  
-**Visual Memory:** NEW — original direction; no stored IMG reference exists.  
-**Frame safeguards:** 16:9 landscape; flat matte paper-collage; one dominant idea; purposeful negative space; restrained archive palette; no invented evidence, document fields, dates, names, amounts, signatures, seals, logos, or real-person likenesses. Red only as specified in the annotation system; any red mark must be hairline-thin and hand-drawn. No red paper strips or blocks.
+**Classification / disclosure:** GENERATED ILLUSTRATION / ORIGINAL DATA GRAPHIC; source records appear only as verified, separately supplied source plates. Source labels are editorial captions, not simulated document text.  
+**Source / claim traceability:** Plea Agreement, Nov. 14, 2012; DOJ sentencing announcement, Feb. 14, 2013; Seventh Circuit opinion, Nov. 15, 2013; DOJ clemency warrant, Dec. 12, 2024. Claim IDs: CL-011, CL-012, CL-013, CL-018, CL-028. Check exact claim-source rows in `evidence/EVIDENCE_LEDGER.md` and pinpoint references in `research/SOURCE_REGISTER.md`.  
+**Visual Memory:** NEW — no stored IMG reference exists.  
+**Safeguards:** 16:9 landscape; flat matte paper collage; one dominant idea; purpose-led supporting elements; archival paper-stock variation; no fabricated evidence, source text, dates, amounts, seals, logos, signatures, or real-person likenesses. Red only as specified above; no red paper strips or blocks. No digital-looking annotation.
 
-#### SB-076 — SUPERVISED RELEASE REMAINED
+#### SB-113 — It stated that the term of supervised release and the other components o
 
-**Exact narration:** “The records reviewed for this episode do not establish whether she later completed supervised release, was discharged early, or remains under supervision today.”
-
-**Editorial purpose:** A two-part sentence card shows “CONFINEMENT” on one layer and “SUPERVISED RELEASE” on another. The visual must clarify this sentence's specific narrative function, not merely decorate it.
-
-**Composition / art direction:** A two-part sentence card shows “CONFINEMENT” on one layer and “SUPERVISED RELEASE” on another. The confinement layer is marked commuted; supervised release remains visibly attached to the warrant at that time.
-
-**Editorial title (on-image):** NONE
-**Handwritten annotation:** Fine graphite bracket around both components; source label: “Warrant, Dec. 12, 2024.”  
-**On-screen text / source treatment:** Use only the exact verified wording specified in the composition. Source labels are editorial captions, not simulated document text. Keep all essential text legible at 16:9 playback size.  
+**Exact narration:** “It stated that the term of supervised release and the other components of the sentence remained in effect.”  
+**Visual idea and composition:** A two-part sentence card separates CONFINEMENT and SUPERVISED RELEASE. The confinement portion is marked commuted; supervised release remains attached to the warrant at that time.  
+**On-image editorial title:** NONE  
+**Handwritten annotation:** Fine red circle around the exact legal date or sentence figure; graphite bracket to distinguish legal components.  
 **Asset family:** AS-005  
-**Classification / disclosure:** GENERATED ILLUSTRATION / ORIGINAL DATA GRAPHIC; source references are editorial labels. Identify any reconstruction explicitly; do not pass generated artwork off as authentic evidence.  
-**Source / claim traceability:** Sequence 7 source basis: Plea Agreement, Nov. 14, 2012; DOJ sentencing announcement, Feb. 14, 2013; Seventh Circuit opinion, Nov. 15, 2013; DOJ clemency warrant, Dec. 12, 2024. Claim IDs: CL-011, CL-012, CL-013, CL-018, CL-028. Consult the exact claim-source rows in `evidence/EVIDENCE_LEDGER.md` before building the final graphic.  
-**Visual Memory:** NEW — original direction; no stored IMG reference exists.  
-**Frame safeguards:** 16:9 landscape; flat matte paper-collage; one dominant idea; purposeful negative space; restrained archive palette; no invented evidence, document fields, dates, names, amounts, signatures, seals, logos, or real-person likenesses. Red only as specified in the annotation system; any red mark must be hairline-thin and hand-drawn. No red paper strips or blocks.
+**Classification / disclosure:** GENERATED ILLUSTRATION / ORIGINAL DATA GRAPHIC; source records appear only as verified, separately supplied source plates. Source labels are editorial captions, not simulated document text.  
+**Source / claim traceability:** Plea Agreement, Nov. 14, 2012; DOJ sentencing announcement, Feb. 14, 2013; Seventh Circuit opinion, Nov. 15, 2013; DOJ clemency warrant, Dec. 12, 2024. Claim IDs: CL-011, CL-012, CL-013, CL-018, CL-028. Check exact claim-source rows in `evidence/EVIDENCE_LEDGER.md` and pinpoint references in `research/SOURCE_REGISTER.md`.  
+**Visual Memory:** NEW — no stored IMG reference exists.  
+**Safeguards:** 16:9 landscape; flat matte paper collage; one dominant idea; purpose-led supporting elements; archival paper-stock variation; no fabricated evidence, source text, dates, amounts, seals, logos, signatures, or real-person likenesses. Red only as specified above; no red paper strips or blocks. No digital-looking annotation.
 
-#### SB-077 — CURRENT STATUS UNKNOWN
+#### SB-114 — The records reviewed for this episode do not establish whether she later
 
-**Exact narration:** “Anything beyond that requires a later court or supervision record.”
-
-**Editorial purpose:** An open docket folder has a final-status tab left blank. The visual must clarify this sentence's specific narrative function, not merely decorate it.
-
-**Composition / art direction:** An open docket folder has a final-status tab left blank. The 2024 warrant is visible behind it, but no later termination or compliance record is invented.
-
-**Editorial title (on-image):** DIFFERENT MEASURES
-**Handwritten annotation:** Handwritten graphite note: “Later status not established.”  
-**On-screen text / source treatment:** Use only the exact verified wording specified in the composition. Source labels are editorial captions, not simulated document text. Keep all essential text legible at 16:9 playback size.  
+**Exact narration:** “The records reviewed for this episode do not establish whether she later completed supervised release, was discharged early, or remains under supervision today.”  
+**Visual idea and composition:** An open docket folder has a later-status tab left blank. The 2024 warrant remains visible, but no later termination or compliance record is invented.  
+**On-image editorial title:** NONE  
+**Handwritten annotation:** NONE — no annotation improves this frame.  
 **Asset family:** AS-005  
-**Classification / disclosure:** GENERATED ILLUSTRATION / ORIGINAL DATA GRAPHIC; source references are editorial labels. Identify any reconstruction explicitly; do not pass generated artwork off as authentic evidence.  
-**Source / claim traceability:** Sequence 7 source basis: Plea Agreement, Nov. 14, 2012; DOJ sentencing announcement, Feb. 14, 2013; Seventh Circuit opinion, Nov. 15, 2013; DOJ clemency warrant, Dec. 12, 2024. Claim IDs: CL-011, CL-012, CL-013, CL-018, CL-028. Consult the exact claim-source rows in `evidence/EVIDENCE_LEDGER.md` before building the final graphic.  
-**Visual Memory:** NEW — original direction; no stored IMG reference exists.  
-**Frame safeguards:** 16:9 landscape; flat matte paper-collage; one dominant idea; purposeful negative space; restrained archive palette; no invented evidence, document fields, dates, names, amounts, signatures, seals, logos, or real-person likenesses. Red only as specified in the annotation system; any red mark must be hairline-thin and hand-drawn. No red paper strips or blocks.
+**Classification / disclosure:** GENERATED ILLUSTRATION / ORIGINAL DATA GRAPHIC; source records appear only as verified, separately supplied source plates. Source labels are editorial captions, not simulated document text.  
+**Source / claim traceability:** Plea Agreement, Nov. 14, 2012; DOJ sentencing announcement, Feb. 14, 2013; Seventh Circuit opinion, Nov. 15, 2013; DOJ clemency warrant, Dec. 12, 2024. Claim IDs: CL-011, CL-012, CL-013, CL-018, CL-028. Check exact claim-source rows in `evidence/EVIDENCE_LEDGER.md` and pinpoint references in `research/SOURCE_REGISTER.md`.  
+**Visual Memory:** NEW — no stored IMG reference exists.  
+**Safeguards:** 16:9 landscape; flat matte paper collage; one dominant idea; purpose-led supporting elements; archival paper-stock variation; no fabricated evidence, source text, dates, amounts, seals, logos, signatures, or real-person likenesses. Red only as specified above; no red paper strips or blocks. No digital-looking annotation.
+
+#### SB-115 — So the accurate account is limited: her confinement sentence was commute
+
+**Exact narration:** “So the accurate account is limited: her confinement sentence was commuted to expire on December 22, 2024.”  
+**Visual idea and composition:** A legal timeline stops at DECEMBER 22, 2024, leaving a clean blank beyond. The clemency record is the evidence endpoint, not a claim about later events.  
+**On-image editorial title:** NONE  
+**Handwritten annotation:** NONE — no annotation improves this frame.  
+**Asset family:** AS-005  
+**Classification / disclosure:** GENERATED ILLUSTRATION / ORIGINAL DATA GRAPHIC; source records appear only as verified, separately supplied source plates. Source labels are editorial captions, not simulated document text.  
+**Source / claim traceability:** Plea Agreement, Nov. 14, 2012; DOJ sentencing announcement, Feb. 14, 2013; Seventh Circuit opinion, Nov. 15, 2013; DOJ clemency warrant, Dec. 12, 2024. Claim IDs: CL-011, CL-012, CL-013, CL-018, CL-028. Check exact claim-source rows in `evidence/EVIDENCE_LEDGER.md` and pinpoint references in `research/SOURCE_REGISTER.md`.  
+**Visual Memory:** NEW — no stored IMG reference exists.  
+**Safeguards:** 16:9 landscape; flat matte paper collage; one dominant idea; purpose-led supporting elements; archival paper-stock variation; no fabricated evidence, source text, dates, amounts, seals, logos, signatures, or real-person likenesses. Red only as specified above; no red paper strips or blocks. No digital-looking annotation.
+
+#### SB-116 — The warrant left supervised release intact at that time.
+
+**Exact narration:** “The warrant left supervised release intact at that time.”  
+**Visual idea and composition:** A close editorial summary card reads SUPERVISED RELEASE REMAINED IN EFFECT AT THAT TIME. It is a paraphrase label, not a fabricated document quotation.  
+**On-image editorial title:** THE PAPER TRAIL  
+**Handwritten annotation:** NONE — no annotation improves this frame.  
+**Asset family:** AS-005  
+**Classification / disclosure:** GENERATED ILLUSTRATION / ORIGINAL DATA GRAPHIC; source records appear only as verified, separately supplied source plates. Source labels are editorial captions, not simulated document text.  
+**Source / claim traceability:** Plea Agreement, Nov. 14, 2012; DOJ sentencing announcement, Feb. 14, 2013; Seventh Circuit opinion, Nov. 15, 2013; DOJ clemency warrant, Dec. 12, 2024. Claim IDs: CL-011, CL-012, CL-013, CL-018, CL-028. Check exact claim-source rows in `evidence/EVIDENCE_LEDGER.md` and pinpoint references in `research/SOURCE_REGISTER.md`.  
+**Visual Memory:** NEW — no stored IMG reference exists.  
+**Safeguards:** 16:9 landscape; flat matte paper collage; one dominant idea; purpose-led supporting elements; archival paper-stock variation; no fabricated evidence, source text, dates, amounts, seals, logos, signatures, or real-person likenesses. Red only as specified above; no red paper strips or blocks. No digital-looking annotation.
+
+#### SB-117 — Anything beyond that requires a later court or supervision record.
+
+**Exact narration:** “Anything beyond that requires a later court or supervision record.”  
+**Visual idea and composition:** The open docket folder sits beside an unfilled supervision-record tab, indicating that a later court or supervision record would be needed.  
+**On-image editorial title:** NONE  
+**Handwritten annotation:** NONE — no annotation improves this frame.  
+**Asset family:** AS-005  
+**Classification / disclosure:** GENERATED ILLUSTRATION / ORIGINAL DATA GRAPHIC; source records appear only as verified, separately supplied source plates. Source labels are editorial captions, not simulated document text.  
+**Source / claim traceability:** Plea Agreement, Nov. 14, 2012; DOJ sentencing announcement, Feb. 14, 2013; Seventh Circuit opinion, Nov. 15, 2013; DOJ clemency warrant, Dec. 12, 2024. Claim IDs: CL-011, CL-012, CL-013, CL-018, CL-028. Check exact claim-source rows in `evidence/EVIDENCE_LEDGER.md` and pinpoint references in `research/SOURCE_REGISTER.md`.  
+**Visual Memory:** NEW — no stored IMG reference exists.  
+**Safeguards:** 16:9 landscape; flat matte paper collage; one dominant idea; purpose-led supporting elements; archival paper-stock variation; no fabricated evidence, source text, dates, amounts, seals, logos, signatures, or real-person likenesses. Red only as specified above; no red paper strips or blocks. No digital-looking annotation.
 
 ### Sequence 8 — What the paper trail can prove
 
-#### SB-078 — THE RECORDS
+#### SB-118 — The records tell us a great deal.
 
-**Exact narration:** “The records tell us a great deal.”
-
-**Editorial purpose:** A large case-file folder opens onto four carefully separated paper plates: plea, transaction diagram, appellate opinion, and city statement. The visual must clarify this sentence's specific narrative function, not merely decorate it.
-
-**Composition / art direction:** A large case-file folder opens onto four carefully separated paper plates: plea, transaction diagram, appellate opinion, and city statement. The frame feels organized, not cluttered.
-
-**Editorial title (on-image):** NONE
-**Handwritten annotation:** Editorial title: “THE RECORDS.”  
-**On-screen text / source treatment:** Use only the exact verified wording specified in the composition. Source labels are editorial captions, not simulated document text. Keep all essential text legible at 16:9 playback size.  
+**Exact narration:** “The records tell us a great deal.”  
+**Visual idea and composition:** A large case-file folder opens onto four separated plates: plea, transaction diagram, appellate opinion, and city statement. The arrangement is orderly and source-led.  
+**On-image editorial title:** NONE  
+**Handwritten annotation:** NONE — no annotation improves this frame.  
 **Asset family:** AS-001 / AS-003 / AS-005 / AS-006 / AS-008  
-**Classification / disclosure:** GENERATED ILLUSTRATION / ORIGINAL DATA GRAPHIC; source references are editorial labels. Identify any reconstruction explicitly; do not pass generated artwork off as authentic evidence.  
-**Source / claim traceability:** Sequence 8 source basis: Selected primary and secondary sources listed in the approved script and episode source register. Claim IDs: CL-001–005, CL-010–016, CL-018, CL-020–028. Consult the exact claim-source rows in `evidence/EVIDENCE_LEDGER.md` before building the final graphic.  
-**Visual Memory:** NEW — original direction; no stored IMG reference exists.  
-**Frame safeguards:** 16:9 landscape; flat matte paper-collage; one dominant idea; purposeful negative space; restrained archive palette; no invented evidence, document fields, dates, names, amounts, signatures, seals, logos, or real-person likenesses. Red only as specified in the annotation system; any red mark must be hairline-thin and hand-drawn. No red paper strips or blocks.
+**Classification / disclosure:** GENERATED ILLUSTRATION / ORIGINAL DATA GRAPHIC; source records appear only as verified, separately supplied source plates. Source labels are editorial captions, not simulated document text.  
+**Source / claim traceability:** Selected primary and secondary sources listed in the approved script and episode source register. Claim IDs: CL-001–005, CL-010–016, CL-018, CL-020–028. Check exact claim-source rows in `evidence/EVIDENCE_LEDGER.md` and pinpoint references in `research/SOURCE_REGISTER.md`.  
+**Visual Memory:** NEW — no stored IMG reference exists.  
+**Safeguards:** 16:9 landscape; flat matte paper collage; one dominant idea; purpose-led supporting elements; archival paper-stock variation; no fabricated evidence, source text, dates, amounts, seals, logos, signatures, or real-person likenesses. Red only as specified above; no red paper strips or blocks. No digital-looking annotation.
 
-#### SB-079 — THE ADMITTED MECHANISM
+#### SB-119 — They establish that Crundwell admitted opening a hidden city-named accou
 
-**Exact narration:** “They establish that Crundwell admitted opening a hidden city-named account, moving public money into it, and using fictitious invoices to support the transfers.”
-
-**Editorial purpose:** The plea agreement is the central plate; around it, a hidden-account tab, city-fund route, and disclosed invoice reconstruction form a tight triangular arrangement. The visual must clarify this sentence's specific narrative function, not merely decorate it.
-
-**Composition / art direction:** The plea agreement is the central plate; around it, a hidden-account tab, city-fund route, and disclosed invoice reconstruction form a tight triangular arrangement. All remain distinct source/illustration types.
-
-**Editorial title (on-image):** NONE
-**Handwritten annotation:** Thin red circle around the RSCDA destination; graphite labels identify “admitted account,” “transfers,” and “fictitious invoices.”  
-**On-screen text / source treatment:** Use only the exact verified wording specified in the composition. Source labels are editorial captions, not simulated document text. Keep all essential text legible at 16:9 playback size.  
+**Exact narration:** “They establish that Crundwell admitted opening a hidden city-named account, moving public money into it, and using fictitious invoices to support the transfers.”  
+**Visual idea and composition:** The plea agreement is central; hidden-account tab, city-fund route, and disclosed invoice reconstruction form a compact triangle around it.  
+**On-image editorial title:** NONE  
+**Handwritten annotation:** Selective fine red circle on the key evidence tab only; graphite note for source attribution or uncertainty. No red connector between separate unknowns.  
 **Asset family:** AS-001 / AS-003 / AS-005 / AS-006 / AS-008  
-**Classification / disclosure:** GENERATED ILLUSTRATION / ORIGINAL DATA GRAPHIC; source references are editorial labels. Identify any reconstruction explicitly; do not pass generated artwork off as authentic evidence.  
-**Source / claim traceability:** Sequence 8 source basis: Selected primary and secondary sources listed in the approved script and episode source register. Claim IDs: CL-001–005, CL-010–016, CL-018, CL-020–028. Consult the exact claim-source rows in `evidence/EVIDENCE_LEDGER.md` before building the final graphic.  
-**Visual Memory:** NEW — original direction; no stored IMG reference exists.  
-**Frame safeguards:** 16:9 landscape; flat matte paper-collage; one dominant idea; purposeful negative space; restrained archive palette; no invented evidence, document fields, dates, names, amounts, signatures, seals, logos, or real-person likenesses. Red only as specified in the annotation system; any red mark must be hairline-thin and hand-drawn. No red paper strips or blocks.
+**Classification / disclosure:** GENERATED ILLUSTRATION / ORIGINAL DATA GRAPHIC; source records appear only as verified, separately supplied source plates. Source labels are editorial captions, not simulated document text.  
+**Source / claim traceability:** Selected primary and secondary sources listed in the approved script and episode source register. Claim IDs: CL-001–005, CL-010–016, CL-018, CL-020–028. Check exact claim-source rows in `evidence/EVIDENCE_LEDGER.md` and pinpoint references in `research/SOURCE_REGISTER.md`.  
+**Visual Memory:** NEW — no stored IMG reference exists.  
+**Safeguards:** 16:9 landscape; flat matte paper collage; one dominant idea; purpose-led supporting elements; archival paper-stock variation; no fabricated evidence, source text, dates, amounts, seals, logos, signatures, or real-person likenesses. Red only as specified above; no red paper strips or blocks. No digital-looking annotation.
 
-#### SB-080 — AMOUNT / PLEA / SENTENCE / APPEAL
+#### SB-120 — They establish the amount identified in the plea agreement, the guilty p
 
-**Exact narration:** “They establish the amount identified in the plea agreement, the guilty plea, the sentence, and the appeal.”
-
-**Editorial purpose:** Four narrow evidence cards form a horizontal legal-financial timeline: amount in plea agreement, guilty plea, sentence, appeal. The visual must clarify this sentence's specific narrative function, not merely decorate it.
-
-**Composition / art direction:** Four narrow evidence cards form a horizontal legal-financial timeline: amount in plea agreement, guilty plea, sentence, appeal. Each carries its own date/source tag; no one card implies the others prove the same thing.
-
-**Editorial title (on-image):** NONE
-**Handwritten annotation:** Graphite connectors only; no red chain.  
-**On-screen text / source treatment:** Use only the exact verified wording specified in the composition. Source labels are editorial captions, not simulated document text. Keep all essential text legible at 16:9 playback size.  
+**Exact narration:** “They establish the amount identified in the plea agreement, the guilty plea, the sentence, and the appeal.”  
+**Visual idea and composition:** Four evidence cards form a horizontal sequence: amount in plea agreement, guilty plea, sentence, appeal. Each carries its own date/source label.  
+**On-image editorial title:** NONE  
+**Handwritten annotation:** NONE — no annotation improves this frame.  
 **Asset family:** AS-001 / AS-003 / AS-005 / AS-006 / AS-008  
-**Classification / disclosure:** GENERATED ILLUSTRATION / ORIGINAL DATA GRAPHIC; source references are editorial labels. Identify any reconstruction explicitly; do not pass generated artwork off as authentic evidence.  
-**Source / claim traceability:** Sequence 8 source basis: Selected primary and secondary sources listed in the approved script and episode source register. Claim IDs: CL-001–005, CL-010–016, CL-018, CL-020–028. Consult the exact claim-source rows in `evidence/EVIDENCE_LEDGER.md` before building the final graphic.  
-**Visual Memory:** NEW — original direction; no stored IMG reference exists.  
-**Frame safeguards:** 16:9 landscape; flat matte paper-collage; one dominant idea; purposeful negative space; restrained archive palette; no invented evidence, document fields, dates, names, amounts, signatures, seals, logos, or real-person likenesses. Red only as specified in the annotation system; any red mark must be hairline-thin and hand-drawn. No red paper strips or blocks.
+**Classification / disclosure:** GENERATED ILLUSTRATION / ORIGINAL DATA GRAPHIC; source records appear only as verified, separately supplied source plates. Source labels are editorial captions, not simulated document text.  
+**Source / claim traceability:** Selected primary and secondary sources listed in the approved script and episode source register. Claim IDs: CL-001–005, CL-010–016, CL-018, CL-020–028. Check exact claim-source rows in `evidence/EVIDENCE_LEDGER.md` and pinpoint references in `research/SOURCE_REGISTER.md`.  
+**Visual Memory:** NEW — no stored IMG reference exists.  
+**Safeguards:** 16:9 landscape; flat matte paper collage; one dominant idea; purpose-led supporting elements; archival paper-stock variation; no fabricated evidence, source text, dates, amounts, seals, logos, signatures, or real-person likenesses. Red only as specified above; no red paper strips or blocks. No digital-looking annotation.
 
-#### SB-081 — THE DISCOVERY ACCOUNT
+#### SB-121 — A former deputy treasurer later described how an ordinary request for ba
 
-**Exact narration:** “A former deputy treasurer later described how an ordinary request for bank statements led her to an account she did not recognize—and how she brought it to the mayor.”
-
-**Editorial purpose:** A deputy-treasurer figure, seen from behind, stands beside a stack of bank statements; one unfamiliar account tab is visible. The visual must clarify this sentence's specific narrative function, not merely decorate it.
-
-**Composition / art direction:** A deputy-treasurer figure, seen from behind, stands beside a stack of bank statements; one unfamiliar account tab is visible. A small PBS interview source label identifies this as a later recollection.
-
-**Editorial title (on-image):** NONE
-**Handwritten annotation:** Fine red circle around the unfamiliar account tab; label: “Swanson's later account.”  
-**On-screen text / source treatment:** Use only the exact verified wording specified in the composition. Source labels are editorial captions, not simulated document text. Keep all essential text legible at 16:9 playback size.  
+**Exact narration:** “A former deputy treasurer later described how an ordinary request for bank statements led her to an account she did not recognize—and how she brought it to the mayor.”  
+**Visual idea and composition:** A generic deputy-treasurer figure, seen from behind, stands beside bank statements; one unfamiliar account tab is visible and attributed to Swanson's later interview.  
+**On-image editorial title:** NONE  
+**Handwritten annotation:** Selective fine red circle on the key evidence tab only; graphite note for source attribution or uncertainty. No red connector between separate unknowns.  
 **Asset family:** AS-001 / AS-003 / AS-005 / AS-006 / AS-008  
-**Classification / disclosure:** GENERATED ILLUSTRATION / ORIGINAL DATA GRAPHIC; source references are editorial labels. Identify any reconstruction explicitly; do not pass generated artwork off as authentic evidence.  
-**Source / claim traceability:** Sequence 8 source basis: Selected primary and secondary sources listed in the approved script and episode source register. Claim IDs: CL-001–005, CL-010–016, CL-018, CL-020–028. Consult the exact claim-source rows in `evidence/EVIDENCE_LEDGER.md` before building the final graphic.  
-**Visual Memory:** NEW — original direction; no stored IMG reference exists.  
-**Frame safeguards:** 16:9 landscape; flat matte paper-collage; one dominant idea; purposeful negative space; restrained archive palette; no invented evidence, document fields, dates, names, amounts, signatures, seals, logos, or real-person likenesses. Red only as specified in the annotation system; any red mark must be hairline-thin and hand-drawn. No red paper strips or blocks.
+**Classification / disclosure:** GENERATED ILLUSTRATION / ORIGINAL DATA GRAPHIC; source records appear only as verified, separately supplied source plates. Source labels are editorial captions, not simulated document text.  
+**Source / claim traceability:** Selected primary and secondary sources listed in the approved script and episode source register. Claim IDs: CL-001–005, CL-010–016, CL-018, CL-020–028. Check exact claim-source rows in `evidence/EVIDENCE_LEDGER.md` and pinpoint references in `research/SOURCE_REGISTER.md`.  
+**Visual Memory:** NEW — no stored IMG reference exists.  
+**Safeguards:** 16:9 landscape; flat matte paper collage; one dominant idea; purpose-led supporting elements; archival paper-stock variation; no fabricated evidence, source text, dates, amounts, seals, logos, signatures, or real-person likenesses. Red only as specified above; no red paper strips or blocks. No digital-looking annotation.
 
-#### SB-082 — THE COURT'S IMPACT ACCOUNT
+#### SB-122 — The appellate court described the consequences for public services.
 
-**Exact narration:** “And years later, the city said it had recovered approximately forty million dollars.”
-
-**Editorial purpose:** The Seventh Circuit opinion sits behind three small civic-service cutouts: police equipment shelf, street crew, and road grid. The visual must clarify this sentence's specific narrative function, not merely decorate it.
-
-**Composition / art direction:** The Seventh Circuit opinion sits behind three small civic-service cutouts: police equipment shelf, street crew, and road grid. The court is visibly the source of the description.
-
-**Editorial title (on-image):** NONE
-**Handwritten annotation:** Source strip: “Seventh Circuit opinion.”  
-**On-screen text / source treatment:** Use only the exact verified wording specified in the composition. Source labels are editorial captions, not simulated document text. Keep all essential text legible at 16:9 playback size.  
+**Exact narration:** “The appellate court described the consequences for public services.”  
+**Visual idea and composition:** The Seventh Circuit opinion sits behind three civic-service cutouts: police equipment shelf, street crew, and road grid. The court is visibly the source.  
+**On-image editorial title:** NONE  
+**Handwritten annotation:** NONE — no annotation improves this frame.  
 **Asset family:** AS-001 / AS-003 / AS-005 / AS-006 / AS-008  
-**Classification / disclosure:** GENERATED ILLUSTRATION / ORIGINAL DATA GRAPHIC; source references are editorial labels. Identify any reconstruction explicitly; do not pass generated artwork off as authentic evidence.  
-**Source / claim traceability:** Sequence 8 source basis: Selected primary and secondary sources listed in the approved script and episode source register. Claim IDs: CL-001–005, CL-010–016, CL-018, CL-020–028. Consult the exact claim-source rows in `evidence/EVIDENCE_LEDGER.md` before building the final graphic.  
-**Visual Memory:** NEW — original direction; no stored IMG reference exists.  
-**Frame safeguards:** 16:9 landscape; flat matte paper-collage; one dominant idea; purposeful negative space; restrained archive palette; no invented evidence, document fields, dates, names, amounts, signatures, seals, logos, or real-person likenesses. Red only as specified in the annotation system; any red mark must be hairline-thin and hand-drawn. No red paper strips or blocks.
+**Classification / disclosure:** GENERATED ILLUSTRATION / ORIGINAL DATA GRAPHIC; source records appear only as verified, separately supplied source plates. Source labels are editorial captions, not simulated document text.  
+**Source / claim traceability:** Selected primary and secondary sources listed in the approved script and episode source register. Claim IDs: CL-001–005, CL-010–016, CL-018, CL-020–028. Check exact claim-source rows in `evidence/EVIDENCE_LEDGER.md` and pinpoint references in `research/SOURCE_REGISTER.md`.  
+**Visual Memory:** NEW — no stored IMG reference exists.  
+**Safeguards:** 16:9 landscape; flat matte paper collage; one dominant idea; purpose-led supporting elements; archival paper-stock variation; no fabricated evidence, source text, dates, amounts, seals, logos, signatures, or real-person likenesses. Red only as specified above; no red paper strips or blocks. No digital-looking annotation.
 
-#### SB-083 — THE CITY'S RECOVERY STATEMENT
+#### SB-123 — And years later, the city said it had recovered approximately forty mill
 
-**Exact narration:** “But the records also have limits.”
-
-**Editorial purpose:** The May 2020 city statement card sits alone on a date-stamped calendar fragment. The visual must clarify this sentence's specific narrative function, not merely decorate it.
-
-**Composition / art direction:** The May 2020 city statement card sits alone on a date-stamped calendar fragment. The approx. $40m figure is clearly attributed and not added to other records.
-
-**Editorial title (on-image):** NONE
-**Handwritten annotation:** Fine red circle around the date, not the amount; graphite note: “Dated city statement.”  
-**On-screen text / source treatment:** Use only the exact verified wording specified in the composition. Source labels are editorial captions, not simulated document text. Keep all essential text legible at 16:9 playback size.  
+**Exact narration:** “And years later, the city said it had recovered approximately forty million dollars.”  
+**Visual idea and composition:** The May 2020 city statement sits alone on a date-stamped calendar fragment; its approximate recovery figure is attributed and not added to other records.  
+**On-image editorial title:** NONE  
+**Handwritten annotation:** NONE — no annotation improves this frame.  
 **Asset family:** AS-001 / AS-003 / AS-005 / AS-006 / AS-008  
-**Classification / disclosure:** GENERATED ILLUSTRATION / ORIGINAL DATA GRAPHIC; source references are editorial labels. Identify any reconstruction explicitly; do not pass generated artwork off as authentic evidence.  
-**Source / claim traceability:** Sequence 8 source basis: Selected primary and secondary sources listed in the approved script and episode source register. Claim IDs: CL-001–005, CL-010–016, CL-018, CL-020–028. Consult the exact claim-source rows in `evidence/EVIDENCE_LEDGER.md` before building the final graphic.  
-**Visual Memory:** NEW — original direction; no stored IMG reference exists.  
-**Frame safeguards:** 16:9 landscape; flat matte paper-collage; one dominant idea; purposeful negative space; restrained archive palette; no invented evidence, document fields, dates, names, amounts, signatures, seals, logos, or real-person likenesses. Red only as specified in the annotation system; any red mark must be hairline-thin and hand-drawn. No red paper strips or blocks.
+**Classification / disclosure:** GENERATED ILLUSTRATION / ORIGINAL DATA GRAPHIC; source records appear only as verified, separately supplied source plates. Source labels are editorial captions, not simulated document text.  
+**Source / claim traceability:** Selected primary and secondary sources listed in the approved script and episode source register. Claim IDs: CL-001–005, CL-010–016, CL-018, CL-020–028. Check exact claim-source rows in `evidence/EVIDENCE_LEDGER.md` and pinpoint references in `research/SOURCE_REGISTER.md`.  
+**Visual Memory:** NEW — no stored IMG reference exists.  
+**Safeguards:** 16:9 landscape; flat matte paper collage; one dominant idea; purpose-led supporting elements; archival paper-stock variation; no fabricated evidence, source text, dates, amounts, seals, logos, signatures, or real-person likenesses. Red only as specified above; no red paper strips or blocks. No digital-looking annotation.
 
-#### SB-084 — THE LIMITS
+#### SB-124 — But the records also have limits.
 
-**Exact narration:** “The exact invoice count remains disputed.”
-
-**Editorial purpose:** A neat case-file arrangement has three paper tabs extending beyond the page edge, each unfinished. The visual must clarify this sentence's specific narrative function, not merely decorate it.
-
-**Composition / art direction:** A neat case-file arrangement has three paper tabs extending beyond the page edge, each unfinished. The composition signals known boundaries, not a mystery conspiracy.
-
-**Editorial title (on-image):** NONE
-**Handwritten annotation:** Editorial title: “THE LIMITS.”  
-**On-screen text / source treatment:** Use only the exact verified wording specified in the composition. Source labels are editorial captions, not simulated document text. Keep all essential text legible at 16:9 playback size.  
+**Exact narration:** “But the records also have limits.”  
+**Visual idea and composition:** Three paper tabs extend beyond the edge of a neat case file. The tabs represent limits in the record, not a hidden conspiracy.  
+**On-image editorial title:** NONE  
+**Handwritten annotation:** NONE — no annotation improves this frame.  
 **Asset family:** AS-001 / AS-003 / AS-005 / AS-006 / AS-008  
-**Classification / disclosure:** GENERATED ILLUSTRATION / ORIGINAL DATA GRAPHIC; source references are editorial labels. Identify any reconstruction explicitly; do not pass generated artwork off as authentic evidence.  
-**Source / claim traceability:** Sequence 8 source basis: Selected primary and secondary sources listed in the approved script and episode source register. Claim IDs: CL-001–005, CL-010–016, CL-018, CL-020–028. Consult the exact claim-source rows in `evidence/EVIDENCE_LEDGER.md` before building the final graphic.  
-**Visual Memory:** NEW — original direction; no stored IMG reference exists.  
-**Frame safeguards:** 16:9 landscape; flat matte paper-collage; one dominant idea; purposeful negative space; restrained archive palette; no invented evidence, document fields, dates, names, amounts, signatures, seals, logos, or real-person likenesses. Red only as specified in the annotation system; any red mark must be hairline-thin and hand-drawn. No red paper strips or blocks.
+**Classification / disclosure:** GENERATED ILLUSTRATION / ORIGINAL DATA GRAPHIC; source records appear only as verified, separately supplied source plates. Source labels are editorial captions, not simulated document text.  
+**Source / claim traceability:** Selected primary and secondary sources listed in the approved script and episode source register. Claim IDs: CL-001–005, CL-010–016, CL-018, CL-020–028. Check exact claim-source rows in `evidence/EVIDENCE_LEDGER.md` and pinpoint references in `research/SOURCE_REGISTER.md`.  
+**Visual Memory:** NEW — no stored IMG reference exists.  
+**Safeguards:** 16:9 landscape; flat matte paper collage; one dominant idea; purpose-led supporting elements; archival paper-stock variation; no fabricated evidence, source text, dates, amounts, seals, logos, signatures, or real-person likenesses. Red only as specified above; no red paper strips or blocks. No digital-looking annotation.
 
-#### SB-085 — INVOICE COUNT DISPUTED
+#### SB-125 — The exact invoice count remains disputed.
 
-**Exact narration:** “The final audited recovery total is not established by the material reviewed here.”
-
-**Editorial purpose:** Two separate source cards sit opposite each other with a blank center. The visual must clarify this sentence's specific narrative function, not merely decorate it.
-
-**Composition / art direction:** Two separate source cards sit opposite each other with a blank center. A small typewriter strip reads “COUNT DISPUTED — OMITTED.” Do not render the conflicting numbers.
-
-**Editorial title (on-image):** DON'T ADD THEM
-**Handwritten annotation:** Graphite note: “Not reconciled.”  
-**On-screen text / source treatment:** Use only the exact verified wording specified in the composition. Source labels are editorial captions, not simulated document text. Keep all essential text legible at 16:9 playback size.  
+**Exact narration:** “The exact invoice count remains disputed.”  
+**Visual idea and composition:** Two source cards face each other across a blank center. A strip reads COUNT DISPUTED — OMITTED; neither disputed invoice count is rendered.  
+**On-image editorial title:** NONE  
+**Handwritten annotation:** Selective fine red circle on the key evidence tab only; graphite note for source attribution or uncertainty. No red connector between separate unknowns.  
 **Asset family:** AS-001 / AS-003 / AS-005 / AS-006 / AS-008  
-**Classification / disclosure:** GENERATED ILLUSTRATION / ORIGINAL DATA GRAPHIC; source references are editorial labels. Identify any reconstruction explicitly; do not pass generated artwork off as authentic evidence.  
-**Source / claim traceability:** Sequence 8 source basis: Selected primary and secondary sources listed in the approved script and episode source register. Claim IDs: CL-001–005, CL-010–016, CL-018, CL-020–028. Consult the exact claim-source rows in `evidence/EVIDENCE_LEDGER.md` before building the final graphic.  
-**Visual Memory:** NEW — original direction; no stored IMG reference exists.  
-**Frame safeguards:** 16:9 landscape; flat matte paper-collage; one dominant idea; purposeful negative space; restrained archive palette; no invented evidence, document fields, dates, names, amounts, signatures, seals, logos, or real-person likenesses. Red only as specified in the annotation system; any red mark must be hairline-thin and hand-drawn. No red paper strips or blocks.
+**Classification / disclosure:** GENERATED ILLUSTRATION / ORIGINAL DATA GRAPHIC; source records appear only as verified, separately supplied source plates. Source labels are editorial captions, not simulated document text.  
+**Source / claim traceability:** Selected primary and secondary sources listed in the approved script and episode source register. Claim IDs: CL-001–005, CL-010–016, CL-018, CL-020–028. Check exact claim-source rows in `evidence/EVIDENCE_LEDGER.md` and pinpoint references in `research/SOURCE_REGISTER.md`.  
+**Visual Memory:** NEW — no stored IMG reference exists.  
+**Safeguards:** 16:9 landscape; flat matte paper collage; one dominant idea; purpose-led supporting elements; archival paper-stock variation; no fabricated evidence, source text, dates, amounts, seals, logos, signatures, or real-person likenesses. Red only as specified above; no red paper strips or blocks. No digital-looking annotation.
 
-#### SB-086 — NO FINAL AUDITED RECOVERY
+#### SB-126 — The final audited recovery total is not established by the material revi
 
-**Exact narration:** “And the current status of supervised release is not established by the clemency warrant or the docket index examined for this episode.”
-
-**Editorial purpose:** A blank final-recovery ledger page fills the frame; the May 2020 statement remains a small dated card at the edge. The visual must clarify this sentence's specific narrative function, not merely decorate it.
-
-**Composition / art direction:** A blank final-recovery ledger page fills the frame; the May 2020 statement remains a small dated card at the edge. The blank page is not a zero balance.
-
-**Editorial title (on-image):** NONE
-**Handwritten annotation:** Handwritten graphite note: “Not established by reviewed records.”  
-**On-screen text / source treatment:** Use only the exact verified wording specified in the composition. Source labels are editorial captions, not simulated document text. Keep all essential text legible at 16:9 playback size.  
+**Exact narration:** “The final audited recovery total is not established by the material reviewed here.”  
+**Visual idea and composition:** A blank final-recovery ledger fills the frame; the May 2020 city statement remains a small dated card at the edge. Blank does not mean zero.  
+**On-image editorial title:** NONE  
+**Handwritten annotation:** Selective fine red circle on the key evidence tab only; graphite note for source attribution or uncertainty. No red connector between separate unknowns.  
 **Asset family:** AS-001 / AS-003 / AS-005 / AS-006 / AS-008  
-**Classification / disclosure:** GENERATED ILLUSTRATION / ORIGINAL DATA GRAPHIC; source references are editorial labels. Identify any reconstruction explicitly; do not pass generated artwork off as authentic evidence.  
-**Source / claim traceability:** Sequence 8 source basis: Selected primary and secondary sources listed in the approved script and episode source register. Claim IDs: CL-001–005, CL-010–016, CL-018, CL-020–028. Consult the exact claim-source rows in `evidence/EVIDENCE_LEDGER.md` before building the final graphic.  
-**Visual Memory:** NEW — original direction; no stored IMG reference exists.  
-**Frame safeguards:** 16:9 landscape; flat matte paper-collage; one dominant idea; purposeful negative space; restrained archive palette; no invented evidence, document fields, dates, names, amounts, signatures, seals, logos, or real-person likenesses. Red only as specified in the annotation system; any red mark must be hairline-thin and hand-drawn. No red paper strips or blocks.
+**Classification / disclosure:** GENERATED ILLUSTRATION / ORIGINAL DATA GRAPHIC; source records appear only as verified, separately supplied source plates. Source labels are editorial captions, not simulated document text.  
+**Source / claim traceability:** Selected primary and secondary sources listed in the approved script and episode source register. Claim IDs: CL-001–005, CL-010–016, CL-018, CL-020–028. Check exact claim-source rows in `evidence/EVIDENCE_LEDGER.md` and pinpoint references in `research/SOURCE_REGISTER.md`.  
+**Visual Memory:** NEW — no stored IMG reference exists.  
+**Safeguards:** 16:9 landscape; flat matte paper collage; one dominant idea; purpose-led supporting elements; archival paper-stock variation; no fabricated evidence, source text, dates, amounts, seals, logos, signatures, or real-person likenesses. Red only as specified above; no red paper strips or blocks. No digital-looking annotation.
 
-#### SB-087 — SUPERVISION STATUS UNKNOWN
+#### SB-127 — And the current status of supervised release is not established by the c
 
-**Exact narration:** “Those gaps do not erase what is known.”
-
-**Editorial purpose:** A 2024 clemency warrant tab is visible; a later supervised-release status folder remains empty. The visual must clarify this sentence's specific narrative function, not merely decorate it.
-
-**Composition / art direction:** A 2024 clemency warrant tab is visible; a later supervised-release status folder remains empty. The frame must not imply current incarceration or current supervision.
-
-**Editorial title (on-image):** FINAL NET UNKNOWN
-**Handwritten annotation:** Graphite note: “Current status unknown.”  
-**On-screen text / source treatment:** Use only the exact verified wording specified in the composition. Source labels are editorial captions, not simulated document text. Keep all essential text legible at 16:9 playback size.  
+**Exact narration:** “And the current status of supervised release is not established by the clemency warrant or the docket index examined for this episode.”  
+**Visual idea and composition:** A 2024 clemency-warrant tab is visible; a later supervised-release status folder remains empty. No current incarceration or supervision claim.  
+**On-image editorial title:** NONE  
+**Handwritten annotation:** Selective fine red circle on the key evidence tab only; graphite note for source attribution or uncertainty. No red connector between separate unknowns.  
 **Asset family:** AS-001 / AS-003 / AS-005 / AS-006 / AS-008  
-**Classification / disclosure:** GENERATED ILLUSTRATION / ORIGINAL DATA GRAPHIC; source references are editorial labels. Identify any reconstruction explicitly; do not pass generated artwork off as authentic evidence.  
-**Source / claim traceability:** Sequence 8 source basis: Selected primary and secondary sources listed in the approved script and episode source register. Claim IDs: CL-001–005, CL-010–016, CL-018, CL-020–028. Consult the exact claim-source rows in `evidence/EVIDENCE_LEDGER.md` before building the final graphic.  
-**Visual Memory:** NEW — original direction; no stored IMG reference exists.  
-**Frame safeguards:** 16:9 landscape; flat matte paper-collage; one dominant idea; purposeful negative space; restrained archive palette; no invented evidence, document fields, dates, names, amounts, signatures, seals, logos, or real-person likenesses. Red only as specified in the annotation system; any red mark must be hairline-thin and hand-drawn. No red paper strips or blocks.
+**Classification / disclosure:** GENERATED ILLUSTRATION / ORIGINAL DATA GRAPHIC; source records appear only as verified, separately supplied source plates. Source labels are editorial captions, not simulated document text.  
+**Source / claim traceability:** Selected primary and secondary sources listed in the approved script and episode source register. Claim IDs: CL-001–005, CL-010–016, CL-018, CL-020–028. Check exact claim-source rows in `evidence/EVIDENCE_LEDGER.md` and pinpoint references in `research/SOURCE_REGISTER.md`.  
+**Visual Memory:** NEW — no stored IMG reference exists.  
+**Safeguards:** 16:9 landscape; flat matte paper collage; one dominant idea; purpose-led supporting elements; archival paper-stock variation; no fabricated evidence, source text, dates, amounts, seals, logos, signatures, or real-person likenesses. Red only as specified above; no red paper strips or blocks. No digital-looking annotation.
 
-#### SB-088 — THE GAPS DO NOT ERASE THE RECORD
+#### SB-128 — Those gaps do not erase what is known.
 
-**Exact narration:** “and a claim we should not make.”
-
-**Editorial purpose:** Three known evidence cards remain firmly attached to the page while three unresolved tabs sit at the margin. The visual must clarify this sentence's specific narrative function, not merely decorate it.
-
-**Composition / art direction:** Three known evidence cards remain firmly attached to the page while three unresolved tabs sit at the margin. The known record is visually larger and stable; gaps are bounded, not dominant.
-
-**Editorial title (on-image):** GUILTY PLEA — 2012
-**Handwritten annotation:** No red marks; graphite bracket separates “established” from “unknown.”  
-**On-screen text / source treatment:** Use only the exact verified wording specified in the composition. Source labels are editorial captions, not simulated document text. Keep all essential text legible at 16:9 playback size.  
+**Exact narration:** “Those gaps do not erase what is known.”  
+**Visual idea and composition:** Known evidence cards remain firmly attached to the page while unresolved tabs sit at the margin. The established record is visually stable and dominant.  
+**On-image editorial title:** NONE  
+**Handwritten annotation:** NONE — no annotation improves this frame.  
 **Asset family:** AS-001 / AS-003 / AS-005 / AS-006 / AS-008  
-**Classification / disclosure:** GENERATED ILLUSTRATION / ORIGINAL DATA GRAPHIC; source references are editorial labels. Identify any reconstruction explicitly; do not pass generated artwork off as authentic evidence.  
-**Source / claim traceability:** Sequence 8 source basis: Selected primary and secondary sources listed in the approved script and episode source register. Claim IDs: CL-001–005, CL-010–016, CL-018, CL-020–028. Consult the exact claim-source rows in `evidence/EVIDENCE_LEDGER.md` before building the final graphic.  
-**Visual Memory:** NEW — original direction; no stored IMG reference exists.  
-**Frame safeguards:** 16:9 landscape; flat matte paper-collage; one dominant idea; purposeful negative space; restrained archive palette; no invented evidence, document fields, dates, names, amounts, signatures, seals, logos, or real-person likenesses. Red only as specified in the annotation system; any red mark must be hairline-thin and hand-drawn. No red paper strips or blocks.
+**Classification / disclosure:** GENERATED ILLUSTRATION / ORIGINAL DATA GRAPHIC; source records appear only as verified, separately supplied source plates. Source labels are editorial captions, not simulated document text.  
+**Source / claim traceability:** Selected primary and secondary sources listed in the approved script and episode source register. Claim IDs: CL-001–005, CL-010–016, CL-018, CL-020–028. Check exact claim-source rows in `evidence/EVIDENCE_LEDGER.md` and pinpoint references in `research/SOURCE_REGISTER.md`.  
+**Visual Memory:** NEW — no stored IMG reference exists.  
+**Safeguards:** 16:9 landscape; flat matte paper collage; one dominant idea; purpose-led supporting elements; archival paper-stock variation; no fabricated evidence, source text, dates, amounts, seals, logos, signatures, or real-person likenesses. Red only as specified above; no red paper strips or blocks. No digital-looking annotation.
 
-#### SB-089 — BOUNDARY OF THE EVIDENCE
+#### SB-129 — They define the boundary between a fact we can show… and a claim we shou
 
-**Exact narration:** “In a case built around paperwork, the paper trail is more than a way to tell the story.”
-
-**Editorial purpose:** A fine hand-drawn boundary line separates a completed evidence plate from an empty claim area. The visual must clarify this sentence's specific narrative function, not merely decorate it.
-
-**Composition / art direction:** A fine hand-drawn boundary line separates a completed evidence plate from an empty claim area. The line is not a dramatic barrier; it is a precise editorial distinction.
-
-**Editorial title (on-image):** NONE
-**Handwritten annotation:** Handwritten graphite label: “Evidence boundary.”  
-**On-screen text / source treatment:** Use only the exact verified wording specified in the composition. Source labels are editorial captions, not simulated document text. Keep all essential text legible at 16:9 playback size.  
+**Exact narration:** “They define the boundary between a fact we can show… and a claim we should not make.”  
+**Visual idea and composition:** A fine hand-drawn boundary separates a completed evidence plate from an empty claim area. The line is precise and editorial, not dramatic; it marks the boundary between what can be shown and what should not be claimed.  
+**On-image editorial title:** NONE  
+**Handwritten annotation:** NONE — no annotation improves this frame.  
 **Asset family:** AS-001 / AS-003 / AS-005 / AS-006 / AS-008  
-**Classification / disclosure:** GENERATED ILLUSTRATION / ORIGINAL DATA GRAPHIC; source references are editorial labels. Identify any reconstruction explicitly; do not pass generated artwork off as authentic evidence.  
-**Source / claim traceability:** Sequence 8 source basis: Selected primary and secondary sources listed in the approved script and episode source register. Claim IDs: CL-001–005, CL-010–016, CL-018, CL-020–028. Consult the exact claim-source rows in `evidence/EVIDENCE_LEDGER.md` before building the final graphic.  
-**Visual Memory:** NEW — original direction; no stored IMG reference exists.  
-**Frame safeguards:** 16:9 landscape; flat matte paper-collage; one dominant idea; purposeful negative space; restrained archive palette; no invented evidence, document fields, dates, names, amounts, signatures, seals, logos, or real-person likenesses. Red only as specified in the annotation system; any red mark must be hairline-thin and hand-drawn. No red paper strips or blocks.
+**Classification / disclosure:** GENERATED ILLUSTRATION / ORIGINAL DATA GRAPHIC; source records appear only as verified, separately supplied source plates. Source labels are editorial captions, not simulated document text.  
+**Source / claim traceability:** Selected primary and secondary sources listed in the approved script and episode source register. Claim IDs: CL-001–005, CL-010–016, CL-018, CL-020–028. Check exact claim-source rows in `evidence/EVIDENCE_LEDGER.md` and pinpoint references in `research/SOURCE_REGISTER.md`.  
+**Visual Memory:** NEW — no stored IMG reference exists.  
+**Safeguards:** 16:9 landscape; flat matte paper collage; one dominant idea; purpose-led supporting elements; archival paper-stock variation; no fabricated evidence, source text, dates, amounts, seals, logos, signatures, or real-person likenesses. Red only as specified above; no red paper strips or blocks. No digital-looking annotation.
 
-#### SB-090 — WHAT WE SHOULD NOT CLAIM
+#### SB-130 — In a case built around paperwork, the paper trail is more than a way to 
 
-**Exact narration:** “It is the test of the story.”
-
-**Editorial purpose:** A blank caption strip sits beside the open evidence file, with no speculative text inside. The visual must clarify this sentence's specific narrative function, not merely decorate it.
-
-**Composition / art direction:** A blank caption strip sits beside the open evidence file, with no speculative text inside. The empty space is intentional and restrained.
-
-**Editorial title (on-image):** NONE
-**Handwritten annotation:** Editorial title: “NO UNSUPPORTED CLAIM.”  
-**On-screen text / source treatment:** Use only the exact verified wording specified in the composition. Source labels are editorial captions, not simulated document text. Keep all essential text legible at 16:9 playback size.  
+**Exact narration:** “In a case built around paperwork, the paper trail is more than a way to tell the story.”  
+**Visual idea and composition:** Return to the opening ledger, now fully opened. RSCDA tab, fund route, plea source, discovery record, recovery lanes, and legal timeline are organized around it.  
+**On-image editorial title:** NONE  
+**Handwritten annotation:** Selective fine red circle on the key evidence tab only; graphite note for source attribution or uncertainty. No red connector between separate unknowns.  
 **Asset family:** AS-001 / AS-003 / AS-005 / AS-006 / AS-008  
-**Classification / disclosure:** GENERATED ILLUSTRATION / ORIGINAL DATA GRAPHIC; source references are editorial labels. Identify any reconstruction explicitly; do not pass generated artwork off as authentic evidence.  
-**Source / claim traceability:** Sequence 8 source basis: Selected primary and secondary sources listed in the approved script and episode source register. Claim IDs: CL-001–005, CL-010–016, CL-018, CL-020–028. Consult the exact claim-source rows in `evidence/EVIDENCE_LEDGER.md` before building the final graphic.  
-**Visual Memory:** NEW — original direction; no stored IMG reference exists.  
-**Frame safeguards:** 16:9 landscape; flat matte paper-collage; one dominant idea; purposeful negative space; restrained archive palette; no invented evidence, document fields, dates, names, amounts, signatures, seals, logos, or real-person likenesses. Red only as specified in the annotation system; any red mark must be hairline-thin and hand-drawn. No red paper strips or blocks.
+**Classification / disclosure:** GENERATED ILLUSTRATION / ORIGINAL DATA GRAPHIC; source records appear only as verified, separately supplied source plates. Source labels are editorial captions, not simulated document text.  
+**Source / claim traceability:** Selected primary and secondary sources listed in the approved script and episode source register. Claim IDs: CL-001–005, CL-010–016, CL-018, CL-020–028. Check exact claim-source rows in `evidence/EVIDENCE_LEDGER.md` and pinpoint references in `research/SOURCE_REGISTER.md`.  
+**Visual Memory:** NEW — no stored IMG reference exists.  
+**Safeguards:** 16:9 landscape; flat matte paper collage; one dominant idea; purpose-led supporting elements; archival paper-stock variation; no fabricated evidence, source text, dates, amounts, seals, logos, signatures, or real-person likenesses. Red only as specified above; no red paper strips or blocks. No digital-looking annotation.
 
----
+#### SB-131 — It is the test of the story.
 
-## 3. Sequence-level continuity and pacing
+**Exact narration:** “It is the test of the story.”  
+**Visual idea and composition:** The ledger closes to a single cream cover reading THE TEST OF THE STORY. A small edge of the RSCDA tab remains caught inside the pages; Proofline wordmark is a separate approved asset.  
+**On-image editorial title:** THE TEST  
+**Handwritten annotation:** NONE — no annotation improves this frame.  
+**Asset family:** AS-001 / AS-003 / AS-005 / AS-006 / AS-008  
+**Classification / disclosure:** GENERATED ILLUSTRATION / ORIGINAL DATA GRAPHIC; source records appear only as verified, separately supplied source plates. Source labels are editorial captions, not simulated document text.  
+**Source / claim traceability:** Selected primary and secondary sources listed in the approved script and episode source register. Claim IDs: CL-001–005, CL-010–016, CL-018, CL-020–028. Check exact claim-source rows in `evidence/EVIDENCE_LEDGER.md` and pinpoint references in `research/SOURCE_REGISTER.md`.  
+**Visual Memory:** NEW — no stored IMG reference exists.  
+**Safeguards:** 16:9 landscape; flat matte paper collage; one dominant idea; purpose-led supporting elements; archival paper-stock variation; no fabricated evidence, source text, dates, amounts, seals, logos, signatures, or real-person likenesses. Red only as specified above; no red paper strips or blocks. No digital-looking annotation.
 
-| Sequence | Visual progression | Primary motif | Transition logic |
-|---|---|---|---|
-| 1. The account no one was supposed to see | Ledger paradox → municipal location → institutional access → account identity/control → central question | The hidden account tab | The ledger's lifted page edge becomes the first route-card edge in Sequence 2. |
-| 2. How the money moved | Internal source → legitimate funds → RSCDA → invoice cover → mail separation → one documented 2009 example → bounded mechanism | Account cards and the documented transfer path | Follow the thin route line into the date strip at the start of Sequence 3. |
-| 3. The scale of the scheme | Duration → exact transferred amount → restitution distinction → repetition → source conflict → deliberate omission → admitted method | Timeline and repeated paper slips | The blank count field becomes a blank statement space in Sequence 4. |
-| 4. The request for every bank statement | Routine office context → absence → report task → list boundary → all-statements request → unfamiliar tab → Swanson's attributed recollection → mayor/FBI handoff | The statement stack and one unfamiliar tab | The statement tab becomes a court-opinion page corner in Sequence 5. |
-| 5. What the court said the city lost | Appellate source → budget share → police/staff/roads → causal attribution and limits | Civic-service cutouts over court paper | The road-grid negative space becomes the empty recovery ledger in Sequence 6. |
-| 6. The recovery puzzle | Civil settlement → restitution/forfeiture → turnover order → motion → city statement → distinct measures → no careless sum → bounded answer | Separate legal/financial record lanes | The dated city statement's edge becomes the legal timeline edge in Sequence 7. |
-| 7. The legal afterlife | Plea → sentence → affirmance → commutation → supervised-release caveat → unknown current status | Legal timeline and clemency warrant | The final blank docket tab becomes one of the three unresolved tabs in Sequence 8. |
-| 8. What the paper trail can prove | Established record → attributed discovery/impact/recovery → limits → evidence boundary → return to ledger → closing thesis | The opening ledger, now fully understood | Close on the ledger cover; no new evidence or conclusion is introduced. |
+## 3. Sequence continuity
 
-## 4. Coverage audit
+| Sequence | Visual progression | Motif / transition |
+|---|---|---|
+| 1 | Hidden ledger line → Dixon institution → insider access → account identity/control → central question | The lifted ledger edge becomes the route-card edge in Sequence 2. |
+| 2 | Internal city funds → Capital Development Fund → RSCDA → invoice cover → mail separation → documented 2009 example | Follow the fine route line into the date strip in Sequence 3. |
+| 3 | Duration → transferred amount → restitution distinction → repetition → source conflict → deliberate omission → admitted method | The blank count field becomes the blank statement space in Sequence 4. |
+| 4 | Routine request → absence → report task → all-statements decision → unfamiliar tab → attributed discovery → mayor/FBI handoff | The statement tab becomes the appellate-opinion page corner in Sequence 5. |
+| 5 | Court source → 28% budget share → police/staff/roads → attribution and limits | The street-grid negative space becomes the empty recovery ledger in Sequence 6. |
+| 6 | Civil settlement → restitution/forfeiture → turnover order → motion → dated city statement → separate measures → no careless sum | The May 2020 statement edge becomes the legal timeline edge in Sequence 7. |
+| 7 | Plea → sentence → affirmance → commutation → supervised-release caveat → unknown current status | The blank docket tab becomes one unresolved tab in Sequence 8. |
+| 8 | Established record → attributed discovery/impact/recovery → limits → evidence boundary → return to ledger → closing thesis | Close on the ledger cover; introduce no new evidence or conclusion. |
 
-- Script source inspected: `scripts/EPISODE_SCRIPT.md`, fact-checked and editorially approved 2026-12-05.
-- Sentence-level extraction from the current narration yields **135 sentences** across eight sequences: 12 / 22 / 14 / 15 / 12 / 34 / 11 / 15.
-- Storyboard mapping: **135 beats**, SB-001 through SB-135, one beat per narration sentence. No merges, splits, or silent omissions.
-- The exact narration sentence is reproduced at the top of each beat for direct script comparison.
-- Sequence claim IDs and source basis are carried into each beat; exact claim/source pinpointing remains governed by the evidence ledger and source register.
-- The script's existing visual/editorial notes are respected but are not treated as permission to fabricate or reproduce source assets.
+## 4. Coverage and QA
 
-## 5. Pre-prompt storyboard QA
+- Current approved script parsed directly from `scripts/EPISODE_SCRIPT.md`: 131 narration sentences; sequence counts 10 / 21 / 14 / 15 / 12 / 34 / 11 / 14.
+- Storyboard coverage: 131 beats, SB-001–SB-131, one beat per sentence. No merges, splits, or silent omissions.
+- Every beat reproduces its exact narration sentence and includes an individual composition, selective title decision, annotation decision, asset family, classification/disclosure, source basis, claim IDs, and Visual Memory status.
+- [x] Eight script sequences covered; sentence count audited against the current approved script.
+- [x] Story-first composition; no random stock visuals or generic mystery props.
+- [x] Authentic evidence separated from illustration and reconstruction.
+- [x] Disputed invoice count omitted; recovery categories and legal outcomes kept distinct.
+- [x] Red restricted to fine hand-drawn circles/connectors/arrows; no red paper strips/cards/blocks.
+- [x] Handwriting specified as physical, imperfect editorial marks, not digital UI.
+- [x] Editorial titles used selectively; internal frame headings are not on-image titles.
+- [x] Visual Memory refs are truthful: all new directions marked NEW.
+- [ ] User visual review and LOCKED status — pending.
 
-- [x] All eight approved script sequences are represented.
-- [x] Every narration sentence is mapped one-to-one to a storyboard Visual ID.
-- [x] Each beat has a distinct visual idea and a deliberate composition direction.
-- [x] Human figures are generic, adult, and non-identifiable; no fabricated likeness is requested.
-- [x] Authentic evidence is distinguished from original diagrams, generated illustrations, and reconstructions.
-- [x] Financial categories and legal outcomes remain separate; no unsupported totals or status claims are introduced.
-- [x] Disputed invoice count is omitted from rendered text.
-- [x] Annotation use is selective, purpose-led, hand-drawn, and specified; red is limited to fine circles/connectors/arrows and never used for paper strips or blocks.
-- [x] Editorial titles are selective and meaning-bearing, not mandatory on every frame.
-- [x] Visual Memory references are truthful: all original directions marked NEW.
-- [ ] User visual approval / lock — pending.
+## 5. Workflow boundary
 
-## 6. Workflow boundary
-
-**Current stage:** Storyboard draft for user review.  
-**Next stage after user approval:** Create `visuals/VISUAL_PROMPTS.md`, with one complete, independently pasteable prompt per approved storyboard ID, following `templates/VISUAL_PROMPTS.md`. Include exact narration, composition, text handling, source provenance, classification/disclosure, annotation target/material/wording, evidence locks, and beat-specific negative constraints.  
+**Current status:** STORYBOARD DRAFT — AWAITING USER REVIEW.  
+**Separate next stage:** On the user's instruction, create `visuals/VISUAL_PROMPTS.md` with one complete, independently pasteable prompt per storyboard ID, using `templates/VISUAL_PROMPTS.md`. The user will generate and inspect the images.  
 **Not started:** Image prompts, image generation, asset decoding, animation prompts, animation, editing, sound, packaging, publication.  
-**Status control:** Do not change this storyboard from DRAFT to LOCKED until the user has visualized the generated frames and explicitly instructs that it is locked.
+**Status rule:** Do not change DRAFT to LOCKED until the user reviews the generated visuals and explicitly asks for the lock.
