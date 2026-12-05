@@ -39,18 +39,18 @@
 - [ ] Asset has passed visual/audio QA and is approved for the final cut.
 
 
-## Storyboard linkage — 2026-12-05
-The following storyboard Visual IDs use these planned asset families. This is a planning cross-reference, not a claim that any asset has been created, rights-cleared, or approved.
+## Direct visual-prompt linkage — 2026-12-05
+The following visual-prompt IDs map directly to the approved narration sentences. They are production-planning references, not a storyboard layer and not a claim that any asset has been created, rights-cleared, or approved.
 
-| Storyboard Visual IDs | Planned asset IDs | Purpose |
+| Visual Prompt IDs | Planned asset IDs | Purpose |
 |---|---|---|
-| SB-001–005 | AS-001, AS-002, AS-003, AS-010 | Opening ledger motif, Dixon locator, hidden-account reveal, generic office illustration |
-| SB-006–020 | AS-003, AS-004, AS-005 | Money-route diagrams, illustrative invoice reconstruction, timeline and source-integrity graphics |
-| SB-021–026 | AS-007, AS-010 | Swanson discovery illustration, statement/mail reconstruction, discovery timeline |
-| SB-027–031 | AS-006 | Court-attributed civic impact graphics |
-| SB-032–040 | AS-001, AS-008 | Recovery-category lanes, legal/financial distinctions, dated city recovery snapshot |
-| SB-041–046 | AS-005, AS-008 | Legal timeline, sentence/restitution labels, commutation and supervision distinction |
-| SB-047–051 | AS-001, AS-003, AS-005, AS-006, AS-007, AS-008 | Evidence recap, unresolved ledger rows, closing motif |
+| VIS-001–005 | AS-001, AS-002, AS-003, AS-010 | Opening ledger motif, Dixon locator, hidden-account reveal, generic office illustration |
+| VIS-006–020 | AS-003, AS-004, AS-005 | Money-route diagrams, illustrative invoice reconstruction, timeline and source-integrity graphics |
+| VIS-021–026 | AS-007, AS-010 | Swanson discovery illustration, statement/mail reconstruction, discovery timeline |
+| VIS-027–031 | AS-006 | Court-attributed civic impact graphics |
+| VIS-032–040 | AS-001, AS-008 | Recovery-category lanes, legal/financial distinctions, dated city recovery snapshot |
+| VIS-041–046 | AS-005, AS-008 | Legal timeline, sentence/restitution labels, commutation and supervision distinction |
+| VIS-047–051 | AS-001, AS-003, AS-005, AS-006, AS-007, AS-008 | Evidence recap, unresolved ledger rows, closing motif |
 
-**Visual Memory Ref:** none; the canonical intake index is empty. All storyboard directions are NEW.  
+**Visual Memory Ref:** none; the canonical intake index is empty. All original visual directions are NEW.  
 **Status:** planned only. Every asset still requires provenance, rights, disclosure, evidence-fidelity and visual QA before use.
