@@ -48,7 +48,7 @@ Follow `core/OPERATING_RULES.md` and the session continuity section of `workflow
 Follow the authoritative details in `workflow/END_TO_END_WORKFLOW.md`. These gates are identical across all platforms.
 
 **Case-selection hard gates** — all must pass; a weighted score cannot override a failure:
-1. Rights/access for key assets has a defensible plan.
+1. Rights cleared for key assets.
 2. Resolution supports responsible naming.
 3. No unsupported title claim.
 
