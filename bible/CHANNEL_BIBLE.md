@@ -1,7 +1,7 @@
 # Proofline Channel Bible
 
 **Status:** Consolidated from user-approved decisions  
-**Last consolidated:** 2026-12-03  
+**Last consolidated:** 2026-12-05  
 **Change control:** Significant changes to identity, editorial standards, research rules, or production systems require the user's approval. Preserve prior versions and change history.
 
 ## 1. Channel identity and promise
