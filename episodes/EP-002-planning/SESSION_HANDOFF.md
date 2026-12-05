@@ -150,3 +150,16 @@ Obtain the original Wipfli forensic audit (or document a formal access barrier),
 - Every prompt repeats essential style, composition, text, provenance, classification, evidence-protection, annotation, and negative instructions; source/claim IDs are internal provenance references and should not be rendered as image text by default.
 - User will generate images and review whether each image satisfies the visual direction.
 - Storyboard remains DRAFT FOR USER REVIEW. Only after explicit user approval should its status be changed to APPROVED. Do not create animation prompts or proceed to animation/editing/publication without further instruction.
+
+
+## Current resume override — Editorial storyboard redesign V2
+- This section supersedes the prior storyboard and visual-prompt handoff notes below where they conflict.
+- Active branch remains `episode/ep-002-planning`; no work was written to `main`.
+- Rebuilt `episodes/EP-002-planning/visuals/STORYBOARD.md` as a 131-frame, sentence-level Editorial Redesign V2. Exact narration coverage and evidence/claim references were preserved from the prior 131-beat storyboard.
+- Frame design now includes a named emotional register, editorial headline/typewriter label, specific composition, selective handwritten annotation with exact wording/target, paper/print treatment, asset family, and disclosure constraints.
+- User's direction: premium VOX-inspired editorial paper-collage cutouts and illustrations; carefully composed magazine/newsroom feel; handwritten annotations; thin connectors/arrows/circles/highlights; typewriter labels; selective paper pins/clips; no red paper strips.
+- No paper-cutout arrow devices remain in the new storyboard. Typewriter labels are required on every frame. Handwriting remains selective and purposeful, in line with `workflow/HANDWRITTEN_ANNOTATIONS.md`.
+- Corrected planned asset-family cross-references against `visuals/ASSET_LEDGER.md`.
+- The old `visuals/VISUAL_PROMPTS.md` has been marked SUPERSEDED — DO NOT USE FOR IMAGE GENERATION. It is retained as legacy history only; do not use its prompts.
+- Current status: STORYBOARD V2 DRAFT — AWAITING USER REVIEW. Do not generate a new prompt set or images until the user explicitly approves the storyboard. Animation, editing, publication, PR merge, and main-branch changes remain unauthorized.
+- Exact next action: user reviews STORYBOARD.md and either approves it or requests frame-specific revisions.
