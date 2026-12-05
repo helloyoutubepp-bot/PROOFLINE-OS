@@ -218,3 +218,15 @@ Obtain the original Wipfli forensic audit (or document a formal access barrier),
 - Corrected the Sept. 8, 2009 visual classification: the $350,000 check is an original data diagram; the sewer-project invoice is a disclosed illustrative reconstruction.
 - Storyboard remains DRAFT — AWAITING USER REVIEW. No new `VISUAL_PROMPTS.md` has been created. Stage two (one standalone prompt per storyboard ID) begins only when the user asks for it. Do not lock the storyboard until the user reviews generated visuals and explicitly instructs LOCKED.
 - Latest verified storyboard commit: `4aa7d971da3b471e75e0b4fbae6e18749a6388ac`. Latest episode-log audit commit: `352256589b71a6249926b11863c22570cea3ea65`.
+
+
+## Current resume override — EP-002 visual prompt pack ready — 2026-12-06
+- Active branch: `episode/ep-002-planning`; no changes to `main`.
+- Current storyboard: `episodes/EP-002-planning/visuals/STORYBOARD.md`, SB-001–SB-131, remains DRAFT pending user-led visual review.
+- Current prompt pack: `episodes/EP-002-planning/visuals/VISUAL_PROMPTS.md`, commit `d45da4babc11fb567ea66dd1edf2d1083470d2d5`.
+- The prompt pack contains 131 independently pasteable, model-agnostic 16:9 still-image prompts, VIS-001–VIS-131, mapped one-to-one to SB-001–SB-131 and exact narration excerpts.
+- Each prompt contains the specific storyboard composition, exact title/no-title decision, annotation rules, repeated Proofline art direction, evidence safeguards, negative prompt, and review checks.
+- User workflow: copy/paste prompts into their chosen image models, generate the visuals, inspect them, then explicitly say APPROVED or DEFERRED (with frame-specific feedback as needed). Do not generate images on the user's behalf.
+- Do not change storyboard status to LOCKED or APPROVED until the user explicitly approves after visual review. If deferred, keep DRAFT and revise only as directed.
+- No assistant-generated images, animation prompts, animation, editing, sound design, publication, PR merge, or main-branch changes.
+- Next exact action: wait for user-led image visualization and their approval/defer decision; track revisions by SB ID.
