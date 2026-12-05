@@ -3,7 +3,7 @@
 **Subject:** Rita Crundwell / City of Dixon, Illinois  
 **Research stage:** Completed research pass; unresolved records and case-selection gates are explicitly bounded  
 **Last researched:** 2026-12-05  
-**Status:** Research dossier complete for this pass. Sources below were opened or inspected through available search/open extracts; this is not a claim that every underlying exhibit has been obtained. Case greenlight remains NOT PASSED.
+**Status:** Research dossier complete for this pass; EP-002 is GREENLIT FOR SCRIPT DEVELOPMENT AND PRE-PRODUCTION. Sources below were opened or inspected through available search/open extracts; this is not a claim that every underlying exhibit has been obtained. The current script draft has passed claim-by-claim fact-check with bounded unknowns retained. Publication remains unauthorized.
 
 ## T1 — Primary / direct / authoritative
 
