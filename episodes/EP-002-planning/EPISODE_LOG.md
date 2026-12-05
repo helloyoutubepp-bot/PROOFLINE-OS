@@ -239,3 +239,13 @@
 - No replacement `VISUAL_PROMPTS.md`, generated images, animation prompts, animation, editing, sound, or publication work has been started. The prompt stage is separate and will begin only when the user asks to proceed.
 - Exact next action: user reviews the saved storyboard. On request, create the separate standalone image-prompt document with one complete prompt per approved storyboard Visual ID.
 - No changes to `main`; no PR merge or publication authorization.
+
+
+## Storyboard coverage correction — 2026-12-06
+- The initial replacement-storyboard checkpoint temporarily recorded 135 beats because an automated sentence split treated mid-sentence ellipses as sentence boundaries. That count was corrected before handoff.
+- Final `visuals/STORYBOARD.md` is verified at 131 beats, SB-001–SB-131, matching the current approved script sentence by sentence. Sequence counts: 10 / 21 / 14 / 15 / 12 / 34 / 11 / 14.
+- Automated comparison of all 131 storyboard narration lines against the current approved script returned 0 mismatches.
+- Corrected the on-image editorial-title assignments so only 25 selected beats carry a title; other frame headings are internal labels, not text to render.
+- Corrected the transaction/invoice classification around the September 8, 2009 example: the $350,000 check is an original data diagram; the sewer-project invoice is a disclosed illustrative reconstruction.
+- Latest storyboard update commit: `4aa7d971da3b471e75e0b4fbae6e18749a6388ac`. Storyboard remains DRAFT. No new visual prompt file or image-generation work has been created.
+- Next action remains user review; create the separate prompt document only when the user asks for stage two.
