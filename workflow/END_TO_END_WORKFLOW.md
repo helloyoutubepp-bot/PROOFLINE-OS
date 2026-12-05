@@ -44,27 +44,27 @@ Evaluate:
 - Verifiable aftermath.
 - Solo production feasibility.
 
-Use the Content Playbook's weighted case score when available. Its stated decision bands are: 21+ greenlight, 17–20 reserve, below 17 reject. Hard gates override score: rights cleared for key assets; at least two independent sources per key claim; resolution supports responsible naming; no unsupported title claim. If a hard gate fails, do not greenlight merely because the score is high.
+Use the Content Playbook's weighted case score when available. Its stated decision bands are: 21+ greenlight, 17–20 reserve, below 17 reject. Hard gates override score: rights/access for key assets has a defensible plan; resolution supports responsible naming; no unsupported title claim. There is no fixed source-count hard gate. Assess evidence sufficiency claim by claim under core/RESEARCH_STANDARDS.md; single-source claims may be accepted with tier, attribution, and limitations disclosed.
 - Save: greenlight decision and rationale to `episodes/<EP>/EPISODE_LOG.md`; create `episodes/EP-<NNN>-<short-slug>/` from `episodes/_TEMPLATE/` at greenlight.
 
 ## 3. Investigative research
-- Build a research plan prioritizing primary sources.
-- Collect primary records and reputable secondary context.
-- Independently verify material claims.
-- Maintain source metadata and precise page/time references.
-- Distinguish fact, inference, dispute, hypothesis, and unknown.
-- Identify gaps and unresolved questions.
+- Follow core/RESEARCH_STANDARDS.md; prefer T1 primary/direct evidence, but do not make it a prerequisite.
+- If T1 is unavailable or impractical, use suitable T2 or T3 sources, or a genuinely widely accepted background fact where appropriate.
+- Record source tier, source relationship, publication date, direct link, precise page/time reference, and limitations.
+- Distinguish source quality, claim status, and corroboration; a single suitable source may be accepted with clear attribution.
+- Seek independent corroboration when claim importance and risk justify it; repeated derivative coverage does not count as independent.
+- Distinguish established facts, widely accepted background, allegations, inference, dispute, hypothesis, and unknowns.
+- Document the exact remaining gap and stop repeating broad searches when further retrieval is unlikely to change responsible wording.
 - Save: research plan and source notes to `episodes/<EP>/research/`.
 
 ## 4. Evidence ledger
-Create an evidence ledger before script finalization. Each material claim must include:
-- Claim ID and exact wording.
-- Supporting source(s), direct links, and source classification.
+Create an evidence ledger before script finalization using templates/EVIDENCE_LEDGER.md. Each claim-source row must include:
+- Claim ID, exact wording, and claim status.
+- Source title/issuer/author/date, direct URL, and T1/T2/T3 tier (or justified WIDELY ACCEPTED FACT basis).
 - Relevant page, timestamp, or passage.
-- Independent corroboration.
-- Evidence status.
-- Safe narration and on-screen wording.
-- Caveats, counter-evidence, and unresolved issues.
+- Source independence/relationship and corroboration status; do not require a fixed source count.
+- Reliability notes, access limits, counter-evidence, and unresolved issues.
+- Safe attributed narration and on-screen wording. A single suitable source is acceptable when its limitations are explicit.
 - Save: evidence ledger to `episodes/<EP>/evidence/`.
 
 ## 5. Script and fact-check
