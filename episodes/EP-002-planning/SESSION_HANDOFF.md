@@ -92,5 +92,5 @@ Obtain the original Wipfli forensic audit (or document a formal access barrier),
 - Source register adds SRC-021–SRC-023 for official film scope and Kelly Richmond Pope creator/specialist interviews. These inform differentiation and expert context; they do not replace primary evidence for case claims.
 - Differentiation: independent evidence audit of the money trail, claim provenance, disputed details, and limits of recovery/legal-afterlife records. Do not market this as a new exclusive discovery or copy the prior documentary.
 - Factual caveats: omit disputed invoice count; the City’s approx. $40m figure is a dated May 2020 city statement, not final audited recovery; current supervised-release compliance/termination is unknown.
-- Next exact action: create the evidence-linked script outline and TTS-ready first draft, then run claim-by-claim fact-check before storyboard.
+- Next exact action: draft the full TTS-ready script in scripts/EPISODE_SCRIPT.md from scripts/SCRIPT_OUTLINE.md, then run claim-by-claim fact-check before storyboard.
 - Publication remains blocked pending all eight QA gates and separate user authorization. No PR merge or main-branch changes.
