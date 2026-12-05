@@ -164,3 +164,13 @@
 - Script remains the approved narration baseline. Storyboard is a draft and has not received separate user visual approval.
 - No image assets, animation prompts, animation, TTS, soundtrack, or editing work has been started.
 - Next: audit sentence-level coverage and claim/source mapping; then create standalone `visuals/VISUAL_PROMPTS.md` in the next stage, with one complete prompt per Visual ID. No image generation or asset production before prompt and rights QA.
+
+
+## Storyboard redesign checkpoint — 2026-12-05
+- Re-read the full current Channel Bible, End-to-End Workflow, Visual Intelligence Learning protocol, Handwritten Annotation rules, and canonical Visual Memory before redesign.
+- Replaced the earlier 51-beat storyboard with a 131-beat sentence-level storyboard: one visual beat for each of the 131 narration sentences across all eight sequences.
+- The Channel Bible sets one illustration per sentence as the default and does not specify a maximum word count per beat. No sentences were merged or split in this redesign.
+- Each beat now quotes its exact narration sentence and has a dedicated visual concept, composition/hierarchy direction, on-screen-text guidance, source/claim traceability, disclosure/constraints, annotation rule, and NEW Visual Memory marker.
+- The redesign varies visual forms according to narrative function; the ledger remains a motif rather than a repeated frame. Financial, recovery, legal, reconstruction, and source-attribution safeguards are retained.
+- Current storyboard status: REDESIGNED DRAFT FOR USER REVIEW; not separately approved. No image prompts, image generation, animation, editing, or publication work has started.
+- Next action: complete a sentence-by-sentence editorial review of all 131 beats against the approved script and evidence ledger; wait for user's storyboard approval before creating VISUAL_PROMPTS.md.
