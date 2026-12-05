@@ -1,6 +1,6 @@
 # PROOFLINE OS — Project State
 
-**As of:** 2026-12-04  
+**As of:** 2026-12-05  
 **Implementation version:** 0.4.0
 
 ## Project
@@ -41,6 +41,13 @@ Implementation. Channel Bible interview is closed. Do not restart it or ask the 
 - “The White Bundle on CCTV” — pipeline concept; publication status unconfirmed.
 
 No completed episode archive or channel analytics are established in this package. Do not fabricate them.
+
+## Active episode workspace — EP-002 (initialized 2026-12-05)
+- Path: `episodes/EP-002-planning/` (from `episodes/_TEMPLATE/` via `/episode get 002`)
+- Status: PLANNED / **not greenlit** — no case selected, no research, script, beats, or assets yet. Initialization does not greenlight a case.
+- Canonical branch per `core/GIT_WORKFLOW.md` + `commands/COMMAND_REGISTRY.md`: `episode/ep-002-planning`, from verified `main` `4db0c3825b9a6b9d27558fd6e17244c5dbdc1d5a`. Actual branch in the initializing Arena session: `arena/b0f60742-proofline-os` (Arena session branch is fixed and must not be switched in-session; the canonical episode branch was not created there — see `episodes/EP-002-planning/SESSION_HANDOFF.md`).
+- Stages 0–1 complete: EP-001 analytics baseline reviewed (`episodes/EP-001-single-pixel-bleed/publication/ANALYTICS_REVIEW.md`; Experiments A–C carried into EP-002 as hypotheses only) and Visual Memory read (empty — no authorized decodes yet).
+- Exact next action: User selects or supplies the EP-002 case candidate, then `/case evaluate` in `episodes/EP-002-planning/EPISODE_LOG.md` against all four hard gates before any greenlight decision.
 
 ## GitHub status
 Repository: `helloyoutubepp-bot/PROOFLINE-OS`, default branch `main`. Repository contents and the three platform entry points were checked during the 0.3.3 alignment audit. Platform import-path validation and end-to-end scenario tests remain pending; repository presence alone does not prove a platform has imported or loaded the Skill.
