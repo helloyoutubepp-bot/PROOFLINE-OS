@@ -305,7 +305,7 @@ Every frame must have one designed idea, one dominant focal point, a clear readi
 - **Handwritten annotation:** A fine pencil line separates the two piles; handwritten note: “kept apart”. All marks are separate editorial overlays, never source handwriting; preserve all factual text and evidence areas untouched.
 - **Paper / print treatment:** Layered cream, newsprint, manila, or pale-grey stocks selected to suit the frame; visible fibers, matte ink, selective halftone, careful cut edges, soft paper shadows. Add a small clip, pin, or newspaper/magazine fragment only where specified by the composition; no generic decorative clutter.
 - **Evidence / claims:** SRC-002; sequence claim references: CL-004, CL-005, CL-007, CL-008, CL-009.
-- **Planned asset family:** AS-003, AS-004, AS-005 (planning reference only; no asset is created or rights-cleared by this storyboard).
+- **Planned asset family:** AS-007, AS-010 (planning reference only; no asset is created or rights-cleared by this storyboard).
 - **Disclosure / constraints:** Mark invented paper props ILLUSTRATIVE RECONSTRUCTION; no authentic-looking records or invented readable data. Never fabricate source documents or present illustration as evidence.
 - **Visual Memory:** NEW.
 
@@ -318,7 +318,7 @@ Every frame must have one designed idea, one dominant focal point, a clear readi
 - **Handwritten annotation:** Hand-drawn bracket labels the lanes “transfer support” and “bank information”; no connector between them. All marks are separate editorial overlays, never source handwriting; preserve all factual text and evidence areas untouched.
 - **Paper / print treatment:** Layered cream, newsprint, manila, or pale-grey stocks selected to suit the frame; visible fibers, matte ink, selective halftone, careful cut edges, soft paper shadows. Add a small clip, pin, or newspaper/magazine fragment only where specified by the composition; no generic decorative clutter.
 - **Evidence / claims:** SRC-002; sequence claim references: CL-004, CL-005, CL-007, CL-008, CL-009.
-- **Planned asset family:** AS-003, AS-004, AS-005 (planning reference only; no asset is created or rights-cleared by this storyboard).
+- **Planned asset family:** AS-007, AS-010 (planning reference only; no asset is created or rights-cleared by this storyboard).
 - **Disclosure / constraints:** Mark invented paper props ILLUSTRATIVE RECONSTRUCTION; no authentic-looking records or invented readable data. Never fabricate source documents or present illustration as evidence.
 - **Visual Memory:** NEW.
 
@@ -331,7 +331,7 @@ Every frame must have one designed idea, one dominant focal point, a clear readi
 - **Handwritten annotation:** A thin graphite circle around the date; handwritten note: “one example”. All marks are separate editorial overlays, never source handwriting; preserve all factual text and evidence areas untouched.
 - **Paper / print treatment:** Layered cream, newsprint, manila, or pale-grey stocks selected to suit the frame; visible fibers, matte ink, selective halftone, careful cut edges, soft paper shadows. Add a small clip, pin, or newspaper/magazine fragment only where specified by the composition; no generic decorative clutter.
 - **Evidence / claims:** SRC-002; sequence claim references: CL-004, CL-005, CL-007, CL-008, CL-009.
-- **Planned asset family:** AS-003, AS-004, AS-005 (planning reference only; no asset is created or rights-cleared by this storyboard).
+- **Planned asset family:** AS-007, AS-010 (planning reference only; no asset is created or rights-cleared by this storyboard).
 - **Disclosure / constraints:** Editorial illustration or explanatory graphic, not an authentic source document. Preserve factual wording, figures and source qualifications. Never fabricate source documents or present illustration as evidence.
 - **Visual Memory:** NEW.
 
@@ -344,7 +344,7 @@ Every frame must have one designed idea, one dominant focal point, a clear readi
 - **Handwritten annotation:** A fine pencil brace groups the two amounts; handwritten note: “$350,000 combined”. All marks are separate editorial overlays, never source handwriting; preserve all factual text and evidence areas untouched.
 - **Paper / print treatment:** Layered cream, newsprint, manila, or pale-grey stocks selected to suit the frame; visible fibers, matte ink, selective halftone, careful cut edges, soft paper shadows. Add a small clip, pin, or newspaper/magazine fragment only where specified by the composition; no generic decorative clutter.
 - **Evidence / claims:** SRC-002; sequence claim references: CL-004, CL-005, CL-007, CL-008, CL-009.
-- **Planned asset family:** AS-003, AS-004, AS-005 (planning reference only; no asset is created or rights-cleared by this storyboard).
+- **Planned asset family:** AS-007, AS-010 (planning reference only; no asset is created or rights-cleared by this storyboard).
 - **Disclosure / constraints:** Editorial illustration or explanatory graphic, not an authentic source document. Preserve factual wording, figures and source qualifications. Never fabricate source documents or present illustration as evidence.
 - **Visual Memory:** NEW.
 
@@ -357,7 +357,7 @@ Every frame must have one designed idea, one dominant focal point, a clear readi
 - **Handwritten annotation:** Two fine graphite connector strokes meet at the fund card; note: “both deposited”. All marks are separate editorial overlays, never source handwriting; preserve all factual text and evidence areas untouched.
 - **Paper / print treatment:** Layered cream, newsprint, manila, or pale-grey stocks selected to suit the frame; visible fibers, matte ink, selective halftone, careful cut edges, soft paper shadows. Add a small clip, pin, or newspaper/magazine fragment only where specified by the composition; no generic decorative clutter.
 - **Evidence / claims:** SRC-002; sequence claim references: CL-004, CL-005, CL-007, CL-008, CL-009.
-- **Planned asset family:** AS-003, AS-004, AS-005 (planning reference only; no asset is created or rights-cleared by this storyboard).
+- **Planned asset family:** AS-007, AS-010 (planning reference only; no asset is created or rights-cleared by this storyboard).
 - **Disclosure / constraints:** Editorial illustration or explanatory graphic, not an authentic source document. Preserve factual wording, figures and source qualifications. Never fabricate source documents or present illustration as evidence.
 - **Visual Memory:** NEW.
 
@@ -370,7 +370,7 @@ Every frame must have one designed idea, one dominant focal point, a clear readi
 - **Handwritten annotation:** A fine graphite circle around “$350,000” and a small note: “same day”. All marks are separate editorial overlays, never source handwriting; preserve all factual text and evidence areas untouched.
 - **Paper / print treatment:** Layered cream, newsprint, manila, or pale-grey stocks selected to suit the frame; visible fibers, matte ink, selective halftone, careful cut edges, soft paper shadows. Add a small clip, pin, or newspaper/magazine fragment only where specified by the composition; no generic decorative clutter.
 - **Evidence / claims:** SRC-002; sequence claim references: CL-004, CL-005, CL-007, CL-008, CL-009.
-- **Planned asset family:** AS-003, AS-004, AS-005 (planning reference only; no asset is created or rights-cleared by this storyboard).
+- **Planned asset family:** AS-007, AS-010 (planning reference only; no asset is created or rights-cleared by this storyboard).
 - **Disclosure / constraints:** Editorial illustration or explanatory graphic, not an authentic source document. Preserve factual wording, figures and source qualifications. Never fabricate source documents or present illustration as evidence.
 - **Visual Memory:** NEW.
 
@@ -383,7 +383,7 @@ Every frame must have one designed idea, one dominant focal point, a clear readi
 - **Handwritten annotation:** Handwritten note outside the invoice: “claimed purpose”; fine underline beneath “State of Illinois”. All marks are separate editorial overlays, never source handwriting; preserve all factual text and evidence areas untouched.
 - **Paper / print treatment:** Layered cream, newsprint, manila, or pale-grey stocks selected to suit the frame; visible fibers, matte ink, selective halftone, careful cut edges, soft paper shadows. Add a small clip, pin, or newspaper/magazine fragment only where specified by the composition; no generic decorative clutter.
 - **Evidence / claims:** SRC-002; sequence claim references: CL-004, CL-005, CL-007, CL-008, CL-009.
-- **Planned asset family:** AS-003, AS-004, AS-005 (planning reference only; no asset is created or rights-cleared by this storyboard).
+- **Planned asset family:** AS-006 (planning reference only; no asset is created or rights-cleared by this storyboard).
 - **Disclosure / constraints:** Mark invented paper props ILLUSTRATIVE RECONSTRUCTION; no authentic-looking records or invented readable data. Never fabricate source documents or present illustration as evidence.
 - **Visual Memory:** NEW.
 
@@ -396,7 +396,7 @@ Every frame must have one designed idea, one dominant focal point, a clear readi
 - **Handwritten annotation:** A hand-drawn circle around the destination label; note: “$225,000 moved”. All marks are separate editorial overlays, never source handwriting; preserve all factual text and evidence areas untouched.
 - **Paper / print treatment:** Layered cream, newsprint, manila, or pale-grey stocks selected to suit the frame; visible fibers, matte ink, selective halftone, careful cut edges, soft paper shadows. Add a small clip, pin, or newspaper/magazine fragment only where specified by the composition; no generic decorative clutter.
 - **Evidence / claims:** SRC-002; sequence claim references: CL-004, CL-005, CL-007, CL-008, CL-009.
-- **Planned asset family:** AS-003, AS-004, AS-005 (planning reference only; no asset is created or rights-cleared by this storyboard).
+- **Planned asset family:** AS-006 (planning reference only; no asset is created or rights-cleared by this storyboard).
 - **Disclosure / constraints:** Editorial illustration or explanatory graphic, not an authentic source document. Preserve factual wording, figures and source qualifications. Never fabricate source documents or present illustration as evidence.
 - **Visual Memory:** NEW.
 
@@ -409,7 +409,7 @@ Every frame must have one designed idea, one dominant focal point, a clear readi
 - **Handwritten annotation:** A thin graphite line connects the check amount to the horse name; handwritten note: “check cleared”. All marks are separate editorial overlays, never source handwriting; preserve all factual text and evidence areas untouched.
 - **Paper / print treatment:** Layered cream, newsprint, manila, or pale-grey stocks selected to suit the frame; visible fibers, matte ink, selective halftone, careful cut edges, soft paper shadows. Add a small clip, pin, or newspaper/magazine fragment only where specified by the composition; no generic decorative clutter.
 - **Evidence / claims:** SRC-002; sequence claim references: CL-004, CL-005, CL-007, CL-008, CL-009.
-- **Planned asset family:** AS-003, AS-004, AS-005 (planning reference only; no asset is created or rights-cleared by this storyboard).
+- **Planned asset family:** AS-006 (planning reference only; no asset is created or rights-cleared by this storyboard).
 - **Disclosure / constraints:** Editorial illustration or explanatory graphic, not an authentic source document. Preserve factual wording, figures and source qualifications. Never fabricate source documents or present illustration as evidence.
 - **Visual Memory:** NEW.
 
@@ -422,7 +422,7 @@ Every frame must have one designed idea, one dominant focal point, a clear readi
 - **Handwritten annotation:** A hand-drawn bracket encloses only the documented inset; note: “documented example”. All marks are separate editorial overlays, never source handwriting; preserve all factual text and evidence areas untouched.
 - **Paper / print treatment:** Layered cream, newsprint, manila, or pale-grey stocks selected to suit the frame; visible fibers, matte ink, selective halftone, careful cut edges, soft paper shadows. Add a small clip, pin, or newspaper/magazine fragment only where specified by the composition; no generic decorative clutter.
 - **Evidence / claims:** SRC-002; sequence claim references: CL-004, CL-005, CL-007, CL-008, CL-009.
-- **Planned asset family:** AS-003, AS-004, AS-005 (planning reference only; no asset is created or rights-cleared by this storyboard).
+- **Planned asset family:** AS-006 (planning reference only; no asset is created or rights-cleared by this storyboard).
 - **Disclosure / constraints:** Editorial illustration or explanatory graphic, not an authentic source document. Preserve factual wording, figures and source qualifications. Never fabricate source documents or present illustration as evidence.
 - **Visual Memory:** NEW.
 
@@ -435,7 +435,7 @@ Every frame must have one designed idea, one dominant focal point, a clear readi
 - **Handwritten annotation:** Three tiny handwritten labels identify “public”, “hidden”, “private”; no extra symbols. All marks are separate editorial overlays, never source handwriting; preserve all factual text and evidence areas untouched.
 - **Paper / print treatment:** Layered cream, newsprint, manila, or pale-grey stocks selected to suit the frame; visible fibers, matte ink, selective halftone, careful cut edges, soft paper shadows. Add a small clip, pin, or newspaper/magazine fragment only where specified by the composition; no generic decorative clutter.
 - **Evidence / claims:** SRC-002; sequence claim references: CL-004, CL-005, CL-007, CL-008, CL-009.
-- **Planned asset family:** AS-003, AS-004, AS-005 (planning reference only; no asset is created or rights-cleared by this storyboard).
+- **Planned asset family:** AS-006 (planning reference only; no asset is created or rights-cleared by this storyboard).
 - **Disclosure / constraints:** Editorial illustration or explanatory graphic, not an authentic source document. Preserve factual wording, figures and source qualifications. Never fabricate source documents or present illustration as evidence.
 - **Visual Memory:** NEW.
 
@@ -568,7 +568,7 @@ Every frame must have one designed idea, one dominant focal point, a clear readi
 - **Handwritten annotation:** Handwritten margin note: “not reconciled in reviewed records”. All marks are separate editorial overlays, never source handwriting; preserve all factual text and evidence areas untouched.
 - **Paper / print treatment:** Layered cream, newsprint, manila, or pale-grey stocks selected to suit the frame; visible fibers, matte ink, selective halftone, careful cut edges, soft paper shadows. Add a small clip, pin, or newspaper/magazine fragment only where specified by the composition; no generic decorative clutter.
 - **Evidence / claims:** SRC-002; SRC-001; SRC-006; sequence claim references: CL-001, CL-002, CL-005, CL-006.
-- **Planned asset family:** AS-001, AS-008 (planning reference only; no asset is created or rights-cleared by this storyboard).
+- **Planned asset family:** AS-005, AS-008 (planning reference only; no asset is created or rights-cleared by this storyboard).
 - **Disclosure / constraints:** Editorial illustration or explanatory graphic, not an authentic source document. Preserve factual wording, figures and source qualifications. Never fabricate source documents or present illustration as evidence.
 - **Visual Memory:** NEW.
 
@@ -581,7 +581,7 @@ Every frame must have one designed idea, one dominant focal point, a clear readi
 - **Handwritten annotation:** A tiny pencil underline beneath “not stated”; no handwritten note. All marks are separate editorial overlays, never source handwriting; preserve all factual text and evidence areas untouched.
 - **Paper / print treatment:** Layered cream, newsprint, manila, or pale-grey stocks selected to suit the frame; visible fibers, matte ink, selective halftone, careful cut edges, soft paper shadows. Add a small clip, pin, or newspaper/magazine fragment only where specified by the composition; no generic decorative clutter.
 - **Evidence / claims:** SRC-002; SRC-001; SRC-006; sequence claim references: CL-001, CL-002, CL-005, CL-006.
-- **Planned asset family:** AS-001, AS-008 (planning reference only; no asset is created or rights-cleared by this storyboard).
+- **Planned asset family:** AS-005, AS-008 (planning reference only; no asset is created or rights-cleared by this storyboard).
 - **Disclosure / constraints:** Editorial illustration or explanatory graphic, not an authentic source document. Preserve factual wording, figures and source qualifications. Never fabricate source documents or present illustration as evidence.
 - **Visual Memory:** NEW.
 
@@ -594,7 +594,7 @@ Every frame must have one designed idea, one dominant focal point, a clear readi
 - **Handwritten annotation:** A thin graphite circle marks the generic invoice-purpose field; handwritten note: “used to support transfers”. All marks are separate editorial overlays, never source handwriting; preserve all factual text and evidence areas untouched.
 - **Paper / print treatment:** Layered cream, newsprint, manila, or pale-grey stocks selected to suit the frame; visible fibers, matte ink, selective halftone, careful cut edges, soft paper shadows. Add a small clip, pin, or newspaper/magazine fragment only where specified by the composition; no generic decorative clutter.
 - **Evidence / claims:** SRC-002; SRC-001; SRC-006; sequence claim references: CL-001, CL-002, CL-005, CL-006.
-- **Planned asset family:** AS-001, AS-008 (planning reference only; no asset is created or rights-cleared by this storyboard).
+- **Planned asset family:** AS-005, AS-008 (planning reference only; no asset is created or rights-cleared by this storyboard).
 - **Disclosure / constraints:** Editorial illustration or explanatory graphic, not an authentic source document. Preserve factual wording, figures and source qualifications. Never fabricate source documents or present illustration as evidence.
 - **Visual Memory:** NEW.
 
@@ -607,7 +607,7 @@ Every frame must have one designed idea, one dominant focal point, a clear readi
 - **Handwritten annotation:** A pencil bracket separates “count” from “method”; note: “method established”. All marks are separate editorial overlays, never source handwriting; preserve all factual text and evidence areas untouched.
 - **Paper / print treatment:** Layered cream, newsprint, manila, or pale-grey stocks selected to suit the frame; visible fibers, matte ink, selective halftone, careful cut edges, soft paper shadows. Add a small clip, pin, or newspaper/magazine fragment only where specified by the composition; no generic decorative clutter.
 - **Evidence / claims:** SRC-002; SRC-001; SRC-006; sequence claim references: CL-001, CL-002, CL-005, CL-006.
-- **Planned asset family:** AS-001, AS-008 (planning reference only; no asset is created or rights-cleared by this storyboard).
+- **Planned asset family:** AS-005, AS-008 (planning reference only; no asset is created or rights-cleared by this storyboard).
 - **Disclosure / constraints:** Editorial illustration or explanatory graphic, not an authentic source document. Preserve factual wording, figures and source qualifications. Never fabricate source documents or present illustration as evidence.
 - **Visual Memory:** NEW.
 
@@ -620,7 +620,7 @@ Every frame must have one designed idea, one dominant focal point, a clear readi
 - **Handwritten annotation:** A thin hand-drawn underline beneath “admitted method”; no extra annotation. All marks are separate editorial overlays, never source handwriting; preserve all factual text and evidence areas untouched.
 - **Paper / print treatment:** Layered cream, newsprint, manila, or pale-grey stocks selected to suit the frame; visible fibers, matte ink, selective halftone, careful cut edges, soft paper shadows. Add a small clip, pin, or newspaper/magazine fragment only where specified by the composition; no generic decorative clutter.
 - **Evidence / claims:** SRC-002; SRC-001; SRC-006; sequence claim references: CL-001, CL-002, CL-005, CL-006.
-- **Planned asset family:** AS-001, AS-008 (planning reference only; no asset is created or rights-cleared by this storyboard).
+- **Planned asset family:** AS-005, AS-008 (planning reference only; no asset is created or rights-cleared by this storyboard).
 - **Disclosure / constraints:** Editorial illustration or explanatory graphic, not an authentic source document. Preserve factual wording, figures and source qualifications. Never fabricate source documents or present illustration as evidence.
 - **Visual Memory:** NEW.
 
@@ -636,7 +636,7 @@ Every frame must have one designed idea, one dominant focal point, a clear readi
 - **Handwritten annotation:** Handwritten pencil note in the margin: “all statements”. All marks are separate editorial overlays, never source handwriting; preserve all factual text and evidence areas untouched.
 - **Paper / print treatment:** Layered cream, newsprint, manila, or pale-grey stocks selected to suit the frame; visible fibers, matte ink, selective halftone, careful cut edges, soft paper shadows. Add a small clip, pin, or newspaper/magazine fragment only where specified by the composition; no generic decorative clutter.
 - **Evidence / claims:** SRC-016; SRC-004; sequence claim references: CL-010, CL-024.
-- **Planned asset family:** AS-007, AS-010 (planning reference only; no asset is created or rights-cleared by this storyboard).
+- **Planned asset family:** AS-005, AS-008 (planning reference only; no asset is created or rights-cleared by this storyboard).
 - **Disclosure / constraints:** Attribute Swanson's personal sequence to her later PBS interview; all office/vehicle imagery is illustrative, not documentary footage. Never fabricate source documents or present illustration as evidence.
 - **Visual Memory:** NEW.
 
