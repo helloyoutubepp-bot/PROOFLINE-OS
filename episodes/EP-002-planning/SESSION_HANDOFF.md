@@ -142,3 +142,11 @@ Obtain the original Wipfli forensic audit (or document a formal access barrier),
 - Current storyboard status: REDESIGNED DRAFT FOR USER REVIEW, not separately approved. No visual prompts, image generation, animation, editing, or publication work has started.
 - Next exact action: audit the 131 beat concepts and claim/source links sentence by sentence against the approved script and evidence ledger; then wait for explicit storyboard approval before creating VISUAL_PROMPTS.md.
 - Publication remains unauthorized; no PR merge or main-branch changes.
+
+
+## Visual prompt handoff — 2026-12-05
+- Standalone prompt file created: `episodes/EP-002-planning/visuals/VISUAL_PROMPTS.md`.
+- Contains 131 independently pasteable 16:9 still-image prompts, mapped one-to-one to SB-001–SB-131.
+- Every prompt repeats essential style, composition, text, provenance, classification, evidence-protection, annotation, and negative instructions; source/claim IDs are internal provenance references and should not be rendered as image text by default.
+- User will generate images and review whether each image satisfies the visual direction.
+- Storyboard remains DRAFT FOR USER REVIEW. Only after explicit user approval should its status be changed to APPROVED. Do not create animation prompts or proceed to animation/editing/publication without further instruction.
