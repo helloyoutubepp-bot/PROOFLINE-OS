@@ -144,3 +144,13 @@
 - Disputed invoice count (159 vs. 179) remains omitted. Original Wipfli audit, signed settlement/payment records, final recovery ledger, and post-clemency supervision record remain unavailable; no script claim depends on them.
 - Next action: user editorial approval of the fact-checked draft. After approval, read Visual Memory and relevant records before storyboard. No storyboard or visual/animation prompts created yet.
 - Publication remains blocked pending all eight QA gates and separate user authorization. No PR merge, no main-branch changes, and repository validator not run.
+
+
+## Editorial approval checkpoint — 2026-12-05
+- User explicitly approved the fact-checked EP-002 script: “I approve it.”
+- Editorial notes: Storyboarding must follow the Channel Bible; visuals must not be assigned randomly; every beat must be carefully designed. The user reiterated that storyboard work must not begin before explicit script approval; that approval has now been received.
+- Approval scope: narration and eight-sequence story structure approved as the editorial baseline. Working title remains provisional. No publication approval.
+- Channel Bible, core operating rules, visual memory, visual intelligence workflow, annotation standard, and episode asset ledger reviewed before storyboard design.
+- Visual Memory has an empty intake index and no verified IMG records or reusable technique/recipe IDs. No image decoding was authorized or performed. Use NEW for original beat directions; do not invent IMG references or learned visual precedents.
+- Storyboard stage is now authorized. Apply sentence-level narration coverage by default, evidence/claim traceability, beat-specific narrative purpose, composition/hierarchy, paper-stock and palette variation, authentic-vs-reconstruction disclosure, and selective purposeful annotations only.
+- Do not create animation prompts, image assets, or production outputs as part of storyboard approval. Storyboard and prompt handoff remain planning documents; per-asset rights and evidence QA remain mandatory.
