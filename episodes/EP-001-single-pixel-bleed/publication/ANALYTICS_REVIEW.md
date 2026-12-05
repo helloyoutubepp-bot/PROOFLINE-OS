@@ -80,7 +80,7 @@ These are separate time snapshots, not contradictory replacements. The later use
 - No full retention export, thumbnail experiment history, or controlled title/thumbnail test was supplied.
 - The assistant has not independently accessed the private YouTube Studio page or verified the analytics directly.
 
-## Experiment to test — candidate EP-002 learning
+## Experiments to test — candidate future-episode learning
 
 ### Experiment A: Opening payoff
 - Variable: Move the episode's central anomaly or first concrete evidence reveal earlier, then introduce broad context once the viewer understands the mystery.
@@ -89,7 +89,7 @@ These are separate time snapshots, not contradictory replacements. The later use
 - Status: PROPOSED — not yet approved as a permanent rule.
 
 ### Experiment B: Thumbnail promise clarity
-- Variable: For EP-002, explore a thumbnail that makes the episode's specific hero evidence object or mystery immediately legible at small size.
+- Variable: For a future episode, explore a thumbnail that makes the specific hero evidence object or mystery immediately legible at small size.
 - What remains constant: Proofline's approved premium crime-documentary key-art direction and paper-collage identity; title and thumbnail should complement rather than repeat each other.
 - Success measure: CTR alongside first-30-second retention and average view duration, segmented by traffic source where available. Do not optimize CTR in isolation.
 - Status: PROPOSED — episode-specific creative test, not a change to the Channel Bible.
@@ -104,4 +104,4 @@ These are separate time snapshots, not contradictory replacements. The later use
 - Use this review as a historical channel/audience baseline only.
 - EP-001 was produced outside PROOFLINE-OS; its metrics do not validate or invalidate the OS.
 - Do not change the Channel Bible, animation rules, visual identity, production gates, or global storytelling rules based on this single episode.
-- When EP-002 is initialized, link this review in its stage-0 analytics review and carry the proposed experiments as hypotheses to evaluate during case/story development.
+- When the next episode is initialized, link this review in its stage-0 analytics review and carry the proposed experiments as hypotheses to evaluate during case/story development.

@@ -29,4 +29,4 @@
 - Analytics review: publication/ANALYTICS_REVIEW.md
 - Viewer feedback and corrections: No comments were reported in the supplied snapshot; no correction record was supplied.
 - Interpretation status: Initial, small-sample observations and hypotheses only. Do not promote these findings into permanent channel rules or claim causation from this single episode.
-- Next action: Use the documented observations as hypotheses for EP-002 experiments, then compare EP-002's results with this baseline after publication.
+- Next action: Use the documented observations as hypotheses for the next approved episode's experiments; assign its episode ID only when initialized. Compare its results with this baseline after publication.
