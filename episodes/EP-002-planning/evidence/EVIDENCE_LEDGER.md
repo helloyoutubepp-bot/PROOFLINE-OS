@@ -1,7 +1,7 @@
 # EP-002 — Evidence Ledger (Research Pass Complete)
 
 **Case:** Rita Crundwell / City of Dixon, Illinois  
-**Status:** RESEARCH DOSSIER COMPLETE FOR THIS PASS — not script-ready; key records, discrepancies, and access barriers remain.  
+**Status:** SCRIPT DEVELOPMENT — research pass complete with bounded factual limitations; use the approved production clearance plan and source-linked outline.  
 **Last updated:** 2026-12-05
 
 One row per claim-source relationship. Claim status, source tier, and corroboration are separate. See `research/SOURCE_REGISTER.md` for the full source register.
