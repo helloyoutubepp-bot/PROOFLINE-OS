@@ -1,19 +1,13 @@
-# EP-002 — Standalone Visual Generation Prompts
+# EP-002 — Legacy Visual Prompt Set (Superseded)
 
 **Episode:** Rita Crundwell / City of Dixon, Illinois  
 **Branch:** `episode/ep-002-planning`  
-**Status:** PROMPT DRAFT FOR USER IMAGE TESTING — STORYBOARD NOT APPROVED  
-**Prompt count:** 131; one independently pasteable prompt per storyboard Visual ID.  
-**Use:** Generate one still image per prompt. Review the generated result against the narration and evidence before deciding whether to approve the storyboard.
+**Status:** SUPERSEDED — DO NOT USE FOR IMAGE GENERATION  
+**Prompt count:** 131 legacy prompts, retained for historical reference only.
 
-## Instructions for image testing
+> **Important:** These prompts were written for the previous storyboard design and do not reflect the new 131-frame Editorial Redesign V2. Do not generate images from this file. After the user approves `visuals/STORYBOARD.md`, create a completely revised prompt set from that approved storyboard, following its typewriter-label, handwritten-annotation, magazine/newsprint, paper-clip/pin, and no-red-paper-strip direction.
 
-- Copy one complete prompt at a time, including its Visual ID heading only as your own reference (the heading need not be pasted into the image generator).
-- Generate a single 16:9 landscape still for each prompt. These are still-image prompts only; they do not request animation, sound, or editing.
-- The prompts are self-contained: each includes the visual idea, art direction, composition, text restrictions, provenance references, classification/disclosure, evidence protection, annotation policy, and negative constraints.
-- Internal source and claim IDs are production references; do not render them as labels in the artwork unless a later approved design specifically calls for a human-readable source caption.
-- Generated images are editorial illustrations, not authentic records or archival photographs. Keep any required reconstruction disclosure visible.
-- Do not treat image generation or this prompt document as approval. The storyboard remains a draft until the user explicitly approves it.
+The legacy prompt bodies below are intentionally preserved for traceability. They are not current production instructions and must not be treated as approved.
 
 ---
 
