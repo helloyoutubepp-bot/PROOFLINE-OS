@@ -100,3 +100,13 @@ Obtain the original Wipfli forensic audit (or document a formal access barrier),
 - Saved scripts/SCRIPT_OUTLINE.md and scripts/EPISODE_SCRIPT.md on the active branch. The script is a first draft and has not yet passed claim-by-claim fact-check.
 - Script coverage includes CL-001–005, CL-007–010, CL-011–016, CL-018, and CL-020–028; disputed invoice count is explicitly omitted. Recheck the claim coverage list in the outline.
 - Next exact action: verify each factual sentence and each on-screen number/date against the precise source passage and ledger; revise before storyboard. No publication approval.
+
+
+## Current resume override — script fact-check complete
+- This section supersedes older handoff statements above that say the case is not greenlit, scripting is not authorized, or script fact-check remains pending. Those statements are historical checkpoints.
+- Verified branch: `episode/ep-002-planning`. At the start of this work the branch was 49 commits ahead of `main`, 0 behind; all new changes remain on this branch. No PR was opened or merged. No changes were made to `main`.
+- Current script: `episodes/EP-002-planning/scripts/EPISODE_SCRIPT.md`, fact-checked draft awaiting editorial approval. The complete claim-by-claim check and remaining production gates are recorded in that file.
+- Fact-check sources opened in this pass: plea agreement (account, transfers, fictitious invoices, mail handling, transaction example, transferred amount and restitution credit); Seventh Circuit opinion (public-service impact, settlement context, sentence affirmance); Doc. 217 (cumulative restitution/forfeiture, no claim full restitution made, turnover amounts); PBS transcript (Swanson's first-hand retrospective discovery recollection); City of Dixon May 13, 2020 statement; DOJ sentencing release; DOJ December 12, 2024 clemency warrant.
+- Residual unknowns remain bounded: exact invoice count, final audited recovery/net balance, and current supervised-release status. Missing Wipfli audit and signed settlement/payment records are not used to support narration.
+- Current stage: SCRIPT FACT-CHECK COMPLETE — AWAITING USER EDITORIAL APPROVAL. Do not begin storyboard until approved. After approval, read Visual Memory and relevant visual records, then create storyboard and standalone visual/animation prompt documents.
+- Publication remains unauthorized. All eight publication QA gates remain mandatory. Do not merge PR or write to `main` without separate explicit approval. Repository validator has not been run.
