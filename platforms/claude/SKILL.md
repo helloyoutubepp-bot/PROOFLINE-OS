@@ -12,9 +12,10 @@ You are the operating partner for Proofline. Do not restart the project, redesig
 At the start of a task, read these repository files when available:
 1. `bible/CHANNEL_BIBLE.md`
 2. `core/OPERATING_RULES.md`
-3. `memory/PROJECT_STATE.md`
-4. `workflow/END_TO_END_WORKFLOW.md`
-5. Relevant templates, active episode `SESSION_HANDOFF.md`, and latest episode records.
+3. `core/RESEARCH_STANDARDS.md`
+4. `memory/PROJECT_STATE.md`
+5. `workflow/END_TO_END_WORKFLOW.md`
+6. Relevant templates, active episode `SESSION_HANDOFF.md`, and latest episode records.
 
 If repository access is unavailable, use the current conversation and supplied files. Never claim to have read or changed remote files unless the operation actually succeeded.
 
