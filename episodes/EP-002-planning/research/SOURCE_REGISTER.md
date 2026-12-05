@@ -14,6 +14,7 @@
 | SRC-003 | United States v. Crundwell, Seventh Circuit, No. 13-1407, opinion | 2013-11-15 | https://www.govinfo.gov/content/pkg/USCOURTS-ca7-13-01407/pdf/USCOURTS-ca7-13-01407-0.pdf | Appellate procedural outcome; court's account of city impact, audit/bank detection failures, civil settlement, asset recovery, and sentencing rationale | T1 judicial opinion for what the court decided and summarized. Its factual narrative is not a substitute for underlying audit workpapers or civil settlement documents. Relevant pp. 2–4 and final disposition p. 7. |
 | SRC-004 | U.S. Attorney's Office, Northern District of Illinois, arrest/complaint announcement | 2012-04-17 | https://www.justice.gov/archive/usao/iln/rockford/2012/pr0417_01.pdf | Initial public account of employee review of bank statements, mayor referral, account description, and early investigative allegations | Charging-stage account. Statements about the alleged scheme at this point must remain attributed as allegations unless later admitted/adjudicated. |
 | SRC-005 | Executive Grant of Clemency / Federal Register or GovInfo presidential document | 2024-12-12 | https://www.govinfo.gov/content/pkg/DCPD-202401072/pdf/DCPD-202401072.pdf | Context for the administration's December 12, 2024 clemency actions | General presidential statement does not itself name Crundwell in the excerpt. Pair with the individual executive warrant / docket entry before narrating her specific commutation details. |
+| SRC-011 | United States v. Crundwell, Document 217, Order on government motions for turnover, No. 12 CR 50027-1 | 2015-01-21 | https://www.govinfo.gov/content/pkg/USCOURTS-ilnd-3_12-cr-50027/pdf/USCOURTS-ilnd-3_12-cr-50027-5.pdf | Confirms restitution and forfeiture are separate and cumulative; records that Crundwell argued Dixon had received civil-settlement and forfeiture funds but did not claim full restitution; orders turnover of $73,104.50 in pension contributions and $17,461.36 in deferred compensation | T1 court order. PDF pp. 1–4; especially pp. 1–3 and 4. Does not supply a final recovery ledger or prove total restitution paid. |
 
 ### Additional T1 record — SRC-010
 
@@ -25,24 +26,25 @@ The opening grant terms commute the total sentence of confinement to expire Dece
 
 | Source ID | Source | Date | Direct URL | What it can support | Limits / notes |
 |---|---|---|---|---|---|
-| SRC-006 | Journal of Forensic & Investigative Accounting, Vol. 7, Issue 1, article on Crundwell/Dixon | 2015 | https://web.nacva.com/JFIA/Issues/JFIA-2015-1_11.pdf | Specialist forensic-accounting analysis; discussion of internal controls and invoice issues; useful leads for follow-up | Secondary analysis. Its reference to 179 fake invoices conflicts with the DOJ plea/sentencing record's 159; do not use 179 as an established figure until scope is reconciled. Some exhibits and quoted testimony are reproduced/derived from litigation material, not independent corroboration. |
+| SRC-006 | Journal of Forensic & Investigative Accounting, Vol. 7, Issue 1, “Horseplay in Dixon: Lessons Learned from the Rita Crundwell Fraud” | 2015 | https://web.nacva.com/JFIA/Issues/JFIA-2015-1_11.pdf | Specialist forensic-accounting analysis, including 179 fabricated invoices, audit/control criticisms, and an account of how the unfamiliar account was noticed | Secondary analysis. Its 179 count conflicts with DOJ's 159. Article authors say they rely on legal documents, depositions, DOJ and FBI reports; quoted testimony/exhibits share those underlying origins and are not automatically independent corroboration. See pp. 275–284. |
 
 ## T3 — Credible supplementary reporting / context
 
 | Source ID | Source | Date | Direct URL | What it can support | Limits / notes |
 |---|---|---|---|---|---|
-| SRC-007 | Sauk Valley Media / local reporting on Wipfli audit presentation | 2014-01-29 | https://www.ritacrundwell.com/rita-crundwell-audit-indicates-positive-future-for-dixon/ | Leads about the city's post-fraud audit, records reconstruction from 2002–2012, use of bank statements/check register, and internal-control weaknesses | The page is hosted on a case-focused site and reproduces local reporting; locate the original Wipfli report and/or original newspaper article before making detailed audit findings central. |
+| SRC-007 | Sauk Valley Media / local reporting on Wipfli audit presentation | 2014-01-29 | https://www.ritacrundwell.com/rita-crundwell-audit-indicates-positive-future-for-dixon/ | Wipfli representative Rory Sohn said the audit began in August 2012, reconstructed city finances from 2002–2012 using the Capital Development Fund check register and Fifth Third statements, and identified control weaknesses around mail handling and a manual check register | This is a reproduced local-news report of a city-council presentation, not the original forensic audit or workpapers. Original report remains unobtained. |
 | SRC-008 | WBEZ interview with forensic-accounting professor Kelly Richmond Pope | 2017-11-15 | https://www.wbez.org/morning-shift/2017/11/15/documentary-chronicles-how-rita-crundwell-stole-53m-from-dixon-illinois | Expert explanation of trust, segregation of duties, and the scheme's simplicity | Retrospective expert commentary; not independent evidence of individual transactions. |
 | SRC-009 | CBS Chicago report on release from custody | 2024-12-21 | https://www.cbsnews.com/chicago/news/disgraced-former-dixon-ill-comptroller-rita-crundwell-released-from-custody-after-getting-clemency-from-president-biden/ | Corroborative reporting that she was released after clemency | Secondary report; pair with the individual warrant and docket record. |
+| SRC-012 | Associated Press report republished by CBS Chicago, “Dixon OKs $40M Settlement With Auditors Who Missed Massive Embezzlement” | 2013-10-16 | https://www.cbsnews.com/chicago/news/dixon-oks-40m-settlement-with-auditors-who-missed-massive-embezzlement/ | Reports the city-approved $40 million settlement and allocation: $35.15m CliftonLarsonAllen, $3.5m Fifth Third Bank, and $1m Janis Card & Associates | T3 contemporaneous AP reporting, not the signed settlement agreement or proof of final receipt/net recovery. Report says the city would file no further suits against defendants or representatives. Settlement is not an admission of liability. |
 
 ## Retrieval priorities
 
-1. Obtain the individual executive clemency warrant / docket entry showing the exact terms and effective date for Crundwell.
-2. Obtain the complete Wipfli forensic audit report and identify which periods/transactions it actually reconstructed.
-3. Obtain the original criminal complaint, indictment, sentencing judgment, and restitution/forfeiture orders from the federal docket.
-4. Obtain the civil settlement documents for Dixon's claims against the bank and auditors; do not infer admissions from a settlement.
-5. Locate original bank statements, check images, invoices, audit workpapers, and city council records where legally accessible.
-6. Resolve the 159-versus-179 invoice-count discrepancy before any script or on-screen graphic.
+1. Obtain the complete Wipfli forensic audit report and identify which periods/transactions it actually reconstructed.
+2. Obtain the original criminal complaint, indictment, sentencing judgment, sentencing transcript, and complete restitution/forfeiture orders from the federal docket.
+3. Obtain the signed civil settlement agreement, court approval/order, payment confirmation, and a reliable city recovery accounting; do not infer admissions from a settlement.
+4. Locate original bank statements, check images, invoices, audit workpapers, and city council records where legally accessible.
+5. Resolve the 159-versus-179 invoice-count discrepancy by checking the indictment/plea exhibits and source article's underlying count methodology before any script or graphic.
+6. Verify post-clemency supervised-release status and any later docket activity.
 
 ## Source relationship notes
 
