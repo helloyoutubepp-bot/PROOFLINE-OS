@@ -214,3 +214,13 @@
 - `visuals/ASSET_LEDGER.md` now maps planned asset families to the direct visual-prompt IDs, not storyboard IDs.
 - Historical entries above record decisions and work that occurred at the time; they are retained as an audit trail and are superseded by this override wherever they describe a current storyboard stage, draft, or approval gate.
 - Current stage: direct visual prompt and asset planning from the approved script. Image generation remains user-led; per-asset evidence, rights, disclosure, and QA checks remain mandatory. Animation, editing, sound design, publication, PR merge, and main-branch changes remain unauthorized absent separate approval.
+
+
+## Current resume correction — storyboard retained, prior materials discarded — 2026-12-05
+- User clarified that the current EP-002 storyboard is to be discarded, not that storyboarding should be removed from the episode workflow.
+- The existing storyboard file remains deleted. Do not restore or reuse it.
+- User also directed that the 131 visual prompts derived from that storyboard be discarded. `visuals/VISUAL_PROMPTS.md` has been deleted; do not restore or reuse that prompt set.
+- The storyboarding stage remains part of EP-002. A replacement storyboard is a future task and must be recreated from the approved script and current evidence/visual rules, then presented for user review. No replacement storyboard or prompt set is approved or created by this correction.
+- The asset ledger retains the planned asset inventory and rights safeguards, but its mappings to the discarded VIS prompt IDs have been removed. Asset planning does not authorize asset creation or use.
+- Script editorial approval remains in force; this correction does not authorize image generation, animation, editing, publication, PR merge, or main-branch changes.
+- This correction supersedes the prior entry titled “Current resume override — EP-002 storyboard stage removed” and any later statements that EP-002 has no storyboard stage or that the direct VIS prompt set is active.
