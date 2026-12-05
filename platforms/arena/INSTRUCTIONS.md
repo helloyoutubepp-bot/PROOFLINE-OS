@@ -45,7 +45,7 @@ Use `workflow/HANDWRITTEN_ANNOTATIONS.md` for optional still-image handwritten a
 Enforce the same gates as every other Proofline platform. No platform-specific shortcut or Arena capability overrides them.
 
 ### Case-selection hard gates
-1. Rights/access for key assets has a defensible plan.
+1. Rights cleared for key assets.
 2. Resolution supports responsible naming.
 3. No unsupported title claim.
 
