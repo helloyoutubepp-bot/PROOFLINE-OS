@@ -64,7 +64,7 @@ The episode is an evidence-led reconstruction of a municipal paper trail. The vi
 
 **Composition / art direction:** A municipal ledger is open across the frame. All visible account rows are orderly; one lower row is partly tucked beneath a lifted paper flap, suggesting an account in the city's own name that the city does not see.
 
-**Editorial title:** THE HIDDEN LINE  
+**Editorial title (on-image):** THE HIDDEN LINE
 **Handwritten annotation:** NONE  
 **On-screen text / source treatment:** Use only the exact verified wording specified in the composition. Source labels are editorial captions, not simulated document text. Keep all essential text legible at 16:9 playback size.  
 **Asset family:** AS-001  
@@ -81,7 +81,7 @@ The episode is an evidence-led reconstruction of a municipal paper trail. The vi
 
 **Composition / art direction:** Hold the same ledger but shift to a tighter overhead crop. The concealed row is now visible at the page edge while the main account register remains dominant; the contradiction is spatial, not a fake document reveal.
 
-**Editorial title:** OUT OF VIEW  
+**Editorial title (on-image):** NONE
 **Handwritten annotation:** Graphite margin note: “Not in the visible register.”  
 **On-screen text / source treatment:** Use only the exact verified wording specified in the composition. Source labels are editorial captions, not simulated document text. Keep all essential text legible at 16:9 playback size.  
 **Asset family:** AS-001  
@@ -98,7 +98,7 @@ The episode is an evidence-led reconstruction of a municipal paper trail. The vi
 
 **Composition / art direction:** An independently drawn Illinois locator map sits behind a cutout of Dixon's modest municipal building. A long narrow timeline recedes behind both, giving the local institution a twenty-year horizon.
 
-**Editorial title:** DIXON / ILLINOIS  
+**Editorial title (on-image):** NONE
 **Handwritten annotation:** Tiny graphite location label: “Dixon, Illinois.” No red route line.  
 **On-screen text / source treatment:** Use only the exact verified wording specified in the composition. Source labels are editorial captions, not simulated document text. Keep all essential text legible at 16:9 playback size.  
 **Asset family:** AS-002  
@@ -115,7 +115,7 @@ The episode is an evidence-led reconstruction of a municipal paper trail. The vi
 
 **Composition / art direction:** A municipal office doorway and comptroller's desk occupy the center. A generic outside-intruder silhouette is reduced to a small discarded cutout beyond the doorway, visually de-emphasized; the interior office is the real subject. Avoid hacker iconography.
 
-**Editorial title:** NOT AN OUTSIDER  
+**Editorial title (on-image):** NOT AN OUTSIDER
 **Handwritten annotation:** NONE  
 **On-screen text / source treatment:** Use only the exact verified wording specified in the composition. Source labels are editorial captions, not simulated document text. Keep all essential text legible at 16:9 playback size.  
 **Asset family:** AS-010  
@@ -132,7 +132,7 @@ The episode is an evidence-led reconstruction of a municipal paper trail. The vi
 
 **Composition / art direction:** A carefully designed adult female office-worker cutout, shown from behind/three-quarter profile with face unidentifiable, sits at a substantial comptroller desk. A paper nameplate identifies the office, not a real portrait.
 
-**Editorial title:** THE OFFICE WITH ACCESS  
+**Editorial title (on-image):** NONE
 **Handwritten annotation:** Fine graphite label: “City comptroller.”  
 **On-screen text / source treatment:** Use only the exact verified wording specified in the composition. Source labels are editorial captions, not simulated document text. Keep all essential text legible at 16:9 playback size.  
 **Asset family:** AS-010  
@@ -149,7 +149,7 @@ The episode is an evidence-led reconstruction of a municipal paper trail. The vi
 
 **Composition / art direction:** A quiet name-reveal: “RITA CRUNDWELL” on a large cream typewriter strip, with a small neutral female figure cutout behind the strip. No likeness, portrait, or villain styling.
 
-**Editorial title:** RITA CRUNDWELL  
+**Editorial title (on-image):** NONE
 **Handwritten annotation:** NONE  
 **On-screen text / source treatment:** Use only the exact verified wording specified in the composition. Source labels are editorial captions, not simulated document text. Keep all essential text legible at 16:9 playback size.  
 **Asset family:** AS-010  
@@ -166,7 +166,7 @@ The episode is an evidence-led reconstruction of a municipal paper trail. The vi
 
 **Composition / art direction:** A dated plea-agreement reference card sits beside an original city-account schematic. The date is the dominant typographic element; a new account tab is inserted into the city-name column.
 
-**Editorial title:** DECEMBER 18, 1990  
+**Editorial title (on-image):** NONE
 **Handwritten annotation:** Fine red hand-drawn circle around the date only; thin graphite pointer to the new account tab. Editorial overlay, not source handwriting.  
 **On-screen text / source treatment:** Use only the exact verified wording specified in the composition. Source labels are editorial captions, not simulated document text. Keep all essential text legible at 16:9 playback size.  
 **Asset family:** AS-010  
@@ -185,7 +185,7 @@ The episode is an evidence-led reconstruction of a municipal paper trail. The vi
 
 **Composition / art direction:** The frame begins inside a municipal ledger: the first visible paper layer is a city fund card, not an outside figure or anonymous cash source. A blank outer margin keeps the origin firmly institutional.
 
-**Editorial title:** NO OUTSIDE SOURCE  
+**Editorial title (on-image):** NONE
 **Handwritten annotation:** NONE  
 **On-screen text / source treatment:** Use only the exact verified wording specified in the composition. Source labels are editorial captions, not simulated document text. Keep all essential text legible at 16:9 playback size.  
 **Asset family:** AS-003  
@@ -202,7 +202,7 @@ The episode is an evidence-led reconstruction of a municipal paper trail. The vi
 
 **Composition / art direction:** A clean overhead route map made from three paper cards and one thin graphite line. The plea-agreement source strip anchors the lower edge; the route is an original diagram, not a reproduced bank record.
 
-**Editorial title:** THE DOCUMENTED ROUTE  
+**Editorial title (on-image):** SOLE CONTROL
 **Handwritten annotation:** Graphite note: “Route described in plea agreement.”  
 **On-screen text / source treatment:** Use only the exact verified wording specified in the composition. Source labels are editorial captions, not simulated document text. Keep all essential text legible at 16:9 playback size.  
 **Asset family:** AS-003  
@@ -219,7 +219,7 @@ The episode is an evidence-led reconstruction of a municipal paper trail. The vi
 
 **Composition / art direction:** Two municipal fund cards sit at left, aligned like ordinary entries in a city ledger. Their paper edges feed into a larger central Capital Development Fund card.
 
-**Editorial title:** LEGITIMATE CITY ACCOUNTS  
+**Editorial title (on-image):** NONE
 **Handwritten annotation:** NONE  
 **On-screen text / source treatment:** Use only the exact verified wording specified in the composition. Source labels are editorial captions, not simulated document text. Keep all essential text legible at 16:9 playback size.  
 **Asset family:** AS-003  
@@ -236,7 +236,7 @@ The episode is an evidence-led reconstruction of a municipal paper trail. The vi
 
 **Composition / art direction:** The central fund card is now linked to a separated RSCDA card at far right. A single check-shaped paper silhouette bridges the gap; it has no invented check number, signature, or bank logo.
 
-**Editorial title:** CHECKS INTO RSCDA  
+**Editorial title (on-image):** THE ROUTE
 **Handwritten annotation:** Very thin red connecting line between fund and RSCDA; red circle around the RSCDA destination label.  
 **On-screen text / source treatment:** Use only the exact verified wording specified in the composition. Source labels are editorial captions, not simulated document text. Keep all essential text legible at 16:9 playback size.  
 **Asset family:** AS-003  
@@ -253,7 +253,7 @@ The episode is an evidence-led reconstruction of a municipal paper trail. The vi
 
 **Composition / art direction:** A stack of invoice-shaped reconstruction sheets sits in front of the transfer route, partially covering it. Their repeated alignment creates the idea of paperwork used to support transfers.
 
-**Editorial title:** INVOICES AS COVER  
+**Editorial title (on-image):** NONE
 **Handwritten annotation:** Editorial title: “PAPER COVER.” Small disclosure strip: “ILLUSTRATIVE RECONSTRUCTION.”  
 **On-screen text / source treatment:** Use only the exact verified wording specified in the composition. Source labels are editorial captions, not simulated document text. Keep all essential text legible at 16:9 playback size.  
 **Asset family:** AS-004  
@@ -270,7 +270,7 @@ The episode is an evidence-led reconstruction of a municipal paper trail. The vi
 
 **Composition / art direction:** One reconstructed invoice is shown as a paper plate with a generic heading area reading “State of Illinois” only as an attributed claim, never with a seal or official design. Behind it, the Capital Development Fund card remains visible.
 
-**Editorial title:** A STATE-CLAIMED ORIGIN  
+**Editorial title (on-image):** NONE
 **Handwritten annotation:** Graphite handwritten label: “Purported source.” No red marks implying authenticity.  
 **On-screen text / source treatment:** Use only the exact verified wording specified in the composition. Source labels are editorial captions, not simulated document text. Keep all essential text legible at 16:9 playback size.  
 **Asset family:** AS-004  
@@ -287,7 +287,7 @@ The episode is an evidence-led reconstruction of a municipal paper trail. The vi
 
 **Composition / art direction:** Close crop on the edge of an invoice laid over a ledger. The invoice's paper corner physically overlaps the transfer entry, making the document's explanatory role legible without readable fabricated fields.
 
-**Editorial title:** THE PAPERWORK MATTERED  
+**Editorial title (on-image):** NONE
 **Handwritten annotation:** NONE  
 **On-screen text / source treatment:** Use only the exact verified wording specified in the composition. Source labels are editorial captions, not simulated document text. Keep all essential text legible at 16:9 playback size.  
 **Asset family:** AS-010  
@@ -304,7 +304,7 @@ The episode is an evidence-led reconstruction of a municipal paper trail. The vi
 
 **Composition / art direction:** One plain transfer card floats in generous negative space above an open ledger. Its memo area is blank; the composition leaves a question-shaped gap beside it.
 
-**Editorial title:** A TRANSFER ALONE  
+**Editorial title (on-image):** PAPER COVER
 **Handwritten annotation:** Graphite note: “What was the stated purpose?”  
 **On-screen text / source treatment:** Use only the exact verified wording specified in the composition. Source labels are editorial captions, not simulated document text. Keep all essential text legible at 16:9 playback size.  
 **Asset family:** AS-010  
@@ -321,7 +321,7 @@ The episode is an evidence-led reconstruction of a municipal paper trail. The vi
 
 **Composition / art direction:** The same transaction card now sits beneath a generic reconstructed invoice. The invoice supplies a visual explanation layer; a narrow gap still shows that this is a claimed purpose, not proof of a real project.
 
-**Editorial title:** AN EXPLANATION ON PAPER  
+**Editorial title (on-image):** NONE
 **Handwritten annotation:** Fine red circle around the word “purpose” on an editorial label only; invoice remains disclosed reconstruction.  
 **On-screen text / source treatment:** Use only the exact verified wording specified in the composition. Source labels are editorial captions, not simulated document text. Keep all essential text legible at 16:9 playback size.  
 **Asset family:** AS-010  
@@ -338,7 +338,7 @@ The episode is an evidence-led reconstruction of a municipal paper trail. The vi
 
 **Composition / art direction:** A municipal mail tray viewed from above. Ordinary envelopes fill the tray; one statement-sized envelope is separated by its position, not by a fabricated logo or readable account data.
 
-**Editorial title:** CITY MAIL  
+**Editorial title (on-image):** NONE
 **Handwritten annotation:** Graphite label: “RSCDA statements.”  
 **On-screen text / source treatment:** Use only the exact verified wording specified in the composition. Source labels are editorial captions, not simulated document text. Keep all essential text legible at 16:9 playback size.  
 **Asset family:** AS-010  
@@ -355,7 +355,7 @@ The episode is an evidence-led reconstruction of a municipal paper trail. The vi
 
 **Composition / art direction:** Two paper trays sit side by side: “GENERAL CITY MAIL” and “SEPARATE MAIL.” An anonymous hand is shown moving an unmarked envelope between them as a conceptual illustration, not a reenactment of a specific moment.
 
-**Editorial title:** MAIL SEPARATED  
+**Editorial title (on-image):** NONE
 **Handwritten annotation:** Graphite note: “As admitted in the plea.” Keep labels editorial.  
 **On-screen text / source treatment:** Use only the exact verified wording specified in the composition. Source labels are editorial captions, not simulated document text. Keep all essential text legible at 16:9 playback size.  
 **Asset family:** AS-010  
@@ -372,7 +372,7 @@ The episode is an evidence-led reconstruction of a municipal paper trail. The vi
 
 **Composition / art direction:** Invoice reconstructions and transfer cards form one orderly stream across the upper half of the frame. Their alignment creates the appearance of administrative completeness.
 
-**Editorial title:** THE SUPPORTING PAPER TRAIL  
+**Editorial title (on-image):** NONE
 **Handwritten annotation:** Editorial title: “THE VISIBLE TRAIL.”  
 **On-screen text / source treatment:** Use only the exact verified wording specified in the composition. Source labels are editorial captions, not simulated document text. Keep all essential text legible at 16:9 playback size.  
 **Asset family:** AS-010  
@@ -389,7 +389,7 @@ The episode is an evidence-led reconstruction of a municipal paper trail. The vi
 
 **Composition / art direction:** A separate statement stack sits below a horizontal paper divider, physically isolated from the people-facing city ledger above. The people/oversight side is represented by empty desks, not caricatured officials.
 
-**Editorial title:** THE MISSING BANK INFORMATION  
+**Editorial title (on-image):** NONE
 **Handwritten annotation:** Fine red circle around the isolated statement stack; thin graphite connector to the empty oversight desk. Do not imply a specific person received or ignored a particular statement.  
 **On-screen text / source treatment:** Use only the exact verified wording specified in the composition. Source labels are editorial captions, not simulated document text. Keep all essential text legible at 16:9 playback size.  
 **Asset family:** AS-010  
@@ -406,7 +406,7 @@ The episode is an evidence-led reconstruction of a municipal paper trail. The vi
 
 **Composition / art direction:** An open plea-agreement page is shown as a source plate on the left, with one transaction route beginning to unfold on the right. Only the Sept. 8, 2009 example is highlighted.
 
-**Editorial title:** ONE EXAMPLE, NOT THE WHOLE MAP  
+**Editorial title (on-image):** NONE
 **Handwritten annotation:** Small source label: “Plea Agreement, pp. 3–7.”  
 **On-screen text / source treatment:** Use only the exact verified wording specified in the composition. Source labels are editorial captions, not simulated document text. Keep all essential text legible at 16:9 playback size.  
 **Asset family:** AS-003  
@@ -423,7 +423,7 @@ The episode is an evidence-led reconstruction of a municipal paper trail. The vi
 
 **Composition / art direction:** Two separate transaction cards sit side by side: “SALES TAX FUND — $150,000” and “CORPORATE FUND — $200,000.” A date tab at top reads “SEPTEMBER 8, 2009.” Keep the amounts large and unambiguous.
 
-**Editorial title:** TWO SOURCE CHECKS  
+**Editorial title (on-image):** ONE DOCUMENTED EXAMPLE
 **Handwritten annotation:** Fine red circles around the two amounts; handwritten graphite labels identify the source funds.  
 **On-screen text / source treatment:** Use only the exact verified wording specified in the composition. Source labels are editorial captions, not simulated document text. Keep all essential text legible at 16:9 playback size.  
 **Asset family:** AS-003 / AS-004  
@@ -442,7 +442,7 @@ The episode is an evidence-led reconstruction of a municipal paper trail. The vi
 
 **Composition / art direction:** A long horizontal paper timeline spans the frame. December 18, 1990 and April 17, 2012 anchor opposite ends; year marks remain sparse and evenly spaced.
 
-**Editorial title:** 1990 TO 2012  
+**Editorial title (on-image):** NONE
 **Handwritten annotation:** Fine red circles around the two endpoint dates only.  
 **On-screen text / source treatment:** Use only the exact verified wording specified in the composition. Source labels are editorial captions, not simulated document text. Keep all essential text legible at 16:9 playback size.  
 **Asset family:** AS-005  
@@ -459,7 +459,7 @@ The episode is an evidence-led reconstruction of a municipal paper trail. The vi
 
 **Composition / art direction:** The exact amount is set as the dominant typographic object on a warm cream paper field. Beneath it, a small RSCDA destination card makes clear what the amount refers to.
 
-**Editorial title:** $53,740,394  
+**Editorial title (on-image):** NONE
 **Handwritten annotation:** Fine red hand-drawn circle around the full figure; source note: “Plea Agreement — transferred into RSCDA.”  
 **On-screen text / source treatment:** Use only the exact verified wording specified in the composition. Source labels are editorial captions, not simulated document text. Keep all essential text legible at 16:9 playback size.  
 **Asset family:** AS-005 / AS-008  
@@ -476,7 +476,7 @@ The episode is an evidence-led reconstruction of a municipal paper trail. The vi
 
 **Composition / art direction:** Two parallel document strips: one says “TRANSFERRED INTO RSCDA — $53,740,394”; the other says “RESTITUTION — subject to credits for pre-sentencing repayments.” Keep them parallel, not merged.
 
-**Editorial title:** RESTITUTION, SEPARATELY  
+**Editorial title (on-image):** 1990 TO 2012
 **Handwritten annotation:** Graphite bracket separates the two records; no red line joining them.  
 **On-screen text / source treatment:** Use only the exact verified wording specified in the composition. Source labels are editorial captions, not simulated document text. Keep all essential text legible at 16:9 playback size.  
 **Asset family:** AS-005 / AS-008  
@@ -493,7 +493,7 @@ The episode is an evidence-led reconstruction of a municipal paper trail. The vi
 
 **Composition / art direction:** The restitution strip sits in foreground while a later-dated empty recovery ledger remains behind it, visibly unfilled. This prevents the amount being mistaken for a final city recovery figure.
 
-**Editorial title:** NOT A RECOVERY TOTAL  
+**Editorial title (on-image):** $53,740,394
 **Handwritten annotation:** Handwritten graphite note: “Not the final recovery accounting.”  
 **On-screen text / source treatment:** Use only the exact verified wording specified in the composition. Source labels are editorial captions, not simulated document text. Keep all essential text legible at 16:9 playback size.  
 **Asset family:** AS-005 / AS-008  
@@ -510,7 +510,7 @@ The episode is an evidence-led reconstruction of a municipal paper trail. The vi
 
 **Composition / art direction:** A single oversized check silhouette is pushed to the far edge and de-emphasized. The main frame remains an ordinary sequence of repeated small transfer cards, previewing the actual method.
 
-**Editorial title:** NOT ONE SPECTACULAR CHECK  
+**Editorial title (on-image):** NONE
 **Handwritten annotation:** Editorial title: “NOT ONE TRANSFER.”  
 **On-screen text / source treatment:** Use only the exact verified wording specified in the composition. Source labels are editorial captions, not simulated document text. Keep all essential text legible at 16:9 playback size.  
 **Asset family:** AS-003  
@@ -527,7 +527,7 @@ The episode is an evidence-led reconstruction of a municipal paper trail. The vi
 
 **Composition / art direction:** A carefully aligned series of small account cards repeats across the canvas, each feeding into the same concealed RSCDA tab. Invoice slips sit as recurring middle layers; no dollar values are invented.
 
-**Editorial title:** REPETITION AS METHOD  
+**Editorial title (on-image):** NONE
 **Handwritten annotation:** Thin graphite rhythm line; one restrained red circle around the repeated destination.  
 **On-screen text / source treatment:** Use only the exact verified wording specified in the composition. Source labels are editorial captions, not simulated document text. Keep all essential text legible at 16:9 playback size.  
 **Asset family:** AS-003  
@@ -544,7 +544,7 @@ The episode is an evidence-led reconstruction of a municipal paper trail. The vi
 
 **Composition / art direction:** Two source cards face each other with a visible gap between them. They are labeled only by source identity, not by the disputed invoice numbers; a central strip reads “COUNT DISPUTED.”
 
-**Editorial title:** THE COUNT DOES NOT MATCH  
+**Editorial title (on-image):** NONE
 **Handwritten annotation:** Graphite note: “Sources conflict.” No red connector between the sources.  
 **On-screen text / source treatment:** Use only the exact verified wording specified in the composition. Source labels are editorial captions, not simulated document text. Keep all essential text legible at 16:9 playback size.  
 **Asset family:** AS-004  
@@ -561,7 +561,7 @@ The episode is an evidence-led reconstruction of a municipal paper trail. The vi
 
 **Composition / art direction:** A small official-source document silhouette is placed on the left, with a source label “DOJ sentencing announcement.” No number is rendered. The card is clearly a source reference, not a document facsimile.
 
-**Editorial title:** JUSTICE DEPARTMENT SOURCE  
+**Editorial title (on-image):** NONE
 **Handwritten annotation:** NONE  
 **On-screen text / source treatment:** Use only the exact verified wording specified in the composition. Source labels are editorial captions, not simulated document text. Keep all essential text legible at 16:9 playback size.  
 **Asset family:** AS-004  
@@ -578,7 +578,7 @@ The episode is an evidence-led reconstruction of a municipal paper trail. The vi
 
 **Composition / art direction:** A separate specialist-publication card sits on the right with its own source label. Its paper stock differs from the DOJ card to show a separate source path.
 
-**Editorial title:** SPECIALIST SOURCE  
+**Editorial title (on-image):** NONE
 **Handwritten annotation:** NONE  
 **On-screen text / source treatment:** Use only the exact verified wording specified in the composition. Source labels are editorial captions, not simulated document text. Keep all essential text legible at 16:9 playback size.  
 **Asset family:** AS-004  
@@ -595,7 +595,7 @@ The episode is an evidence-led reconstruction of a municipal paper trail. The vi
 
 **Composition / art direction:** The two source cards remain separated by a clean vertical strip of empty cream paper. The strip carries “NOT RECONCILED,” emphasizing an unresolved difference without displaying either count.
 
-**Editorial title:** NOT RECONCILED  
+**Editorial title (on-image):** THE METHOD
 **Handwritten annotation:** Editorial title: “UNRESOLVED.” Graphite underline beneath “not reconciled.”  
 **On-screen text / source treatment:** Use only the exact verified wording specified in the composition. Source labels are editorial captions, not simulated document text. Keep all essential text legible at 16:9 playback size.  
 **Asset family:** AS-004  
@@ -614,7 +614,7 @@ The episode is an evidence-led reconstruction of a municipal paper trail. The vi
 
 **Composition / art direction:** A municipal desk with a routine report folder and a neat stack of bank-statement envelopes. The scene is quiet and administrative; the stack, not a person, is the focal point.
 
-**Editorial title:** AN ORDINARY REQUEST  
+**Editorial title (on-image):** NONE
 **Handwritten annotation:** Editorial title: “ALL OF THEM.”  
 **On-screen text / source treatment:** Use only the exact verified wording specified in the composition. Source labels are editorial captions, not simulated document text. Keep all essential text legible at 16:9 playback size.  
 **Asset family:** AS-007 / AS-010  
@@ -631,7 +631,7 @@ The episode is an evidence-led reconstruction of a municipal paper trail. The vi
 
 **Composition / art direction:** A desk calendar fragment marked “OCTOBER 2011” sits beside an empty comptroller chair. The empty chair is a factual visual shorthand for Crundwell being out of town, not a reenactment.
 
-**Editorial title:** OCTOBER 2011 — ABSENCE  
+**Editorial title (on-image):** NONE
 **Handwritten annotation:** Graphite date label; no red accent.  
 **On-screen text / source treatment:** Use only the exact verified wording specified in the composition. Source labels are editorial captions, not simulated document text. Keep all essential text legible at 16:9 playback size.  
 **Asset family:** AS-007 / AS-010  
@@ -648,7 +648,7 @@ The episode is an evidence-led reconstruction of a municipal paper trail. The vi
 
 **Composition / art direction:** A deputy-treasurer work surface: report folder open, calculator-like blank prop, and a short list of requested statements. A generic adult staff cutout is seen from behind, no likeness.
 
-**Editorial title:** THE TREASURER'S REPORT  
+**Editorial title (on-image):** NONE
 **Handwritten annotation:** Graphite handwritten label: “Preparing the report.”  
 **On-screen text / source treatment:** Use only the exact verified wording specified in the composition. Source labels are editorial captions, not simulated document text. Keep all essential text legible at 16:9 playback size.  
 **Asset family:** AS-007 / AS-010  
@@ -665,7 +665,7 @@ The episode is an evidence-led reconstruction of a municipal paper trail. The vi
 
 **Composition / art direction:** A narrow paper list with several blank rows sits on top of a bank-statement stack. The list is shown as a conceptual prop, not an authentic source document or fabricated account list.
 
-**Editorial title:** THE USUAL LIST  
+**Editorial title (on-image):** NONE
 **Handwritten annotation:** Graphite note: “Usually limited to listed statements.”  
 **On-screen text / source treatment:** Use only the exact verified wording specified in the composition. Source labels are editorial captions, not simulated document text. Keep all essential text legible at 16:9 playback size.  
 **Asset family:** AS-007 / AS-010  
@@ -682,7 +682,7 @@ The episode is an evidence-led reconstruction of a municipal paper trail. The vi
 
 **Composition / art direction:** A hand pulls the full statement stack toward the center of the desk; the list is moved aside. The action is the turning point: a routine boundary is widened.
 
-**Editorial title:** ASK FOR EVERY STATEMENT  
+**Editorial title (on-image):** NONE
 **Handwritten annotation:** Fine red hand-drawn circle around the entire stack, not any invented statement details.  
 **On-screen text / source treatment:** Use only the exact verified wording specified in the composition. Source labels are editorial captions, not simulated document text. Keep all essential text legible at 16:9 playback size.  
 **Asset family:** AS-007 / AS-010  
@@ -699,7 +699,7 @@ The episode is an evidence-led reconstruction of a municipal paper trail. The vi
 
 **Composition / art direction:** A fan of neutral statement sheets spreads across the desk. One plain tab sits at a different angle and stock tone, visually interrupting the pattern.
 
-**Editorial title:** AN UNFAMILIAR ACCOUNT  
+**Editorial title (on-image):** ALL OF THEM
 **Handwritten annotation:** Editorial title: “ONE UNFAMILIAR ACCOUNT.” A thin red circle around the tab.  
 **On-screen text / source treatment:** Use only the exact verified wording specified in the composition. Source labels are editorial captions, not simulated document text. Keep all essential text legible at 16:9 playback size.  
 **Asset family:** AS-007 / AS-010  
@@ -716,7 +716,7 @@ The episode is an evidence-led reconstruction of a municipal paper trail. The vi
 
 **Composition / art direction:** A clean editorial label sits beside—not printed onto—a generic statement silhouette: “RSCDA / CITY OF DIXON / IN CARE OF RITA CRUNDWELL.” The label is clearly a graphic transcription of the interview account, not a bank-statement facsimile.
 
-**Editorial title:** RSCDA — CITY OF DIXON  
+**Editorial title (on-image):** NONE
 **Handwritten annotation:** Fine red circle around “RSCDA”; small caption: “Editorial label based on Swanson's recollection.”  
 **On-screen text / source treatment:** Use only the exact verified wording specified in the composition. Source labels are editorial captions, not simulated document text. Keep all essential text legible at 16:9 playback size.  
 **Asset family:** AS-007 / AS-010  
@@ -733,7 +733,7 @@ The episode is an evidence-led reconstruction of a municipal paper trail. The vi
 
 **Composition / art direction:** A single adult staff silhouette, seen from behind, stands between the desk and two empty office doorways. The statement rests in her hand. The composition communicates uncertainty without inventing facial emotion or exact room details.
 
-**Editorial title:** WHO DO I TELL?  
+**Editorial title (on-image):** NONE
 **Handwritten annotation:** Handwritten graphite note: “Who should know?” Clearly editorial, not a quote.  
 **On-screen text / source treatment:** Use only the exact verified wording specified in the composition. Source labels are editorial captions, not simulated document text. Keep all essential text legible at 16:9 playback size.  
 **Asset family:** AS-007 / AS-010  
@@ -750,7 +750,7 @@ The episode is an evidence-led reconstruction of a municipal paper trail. The vi
 
 **Composition / art direction:** A simplified cut-paper car interior viewed from above; one folded blank statement envelope rests on the passenger seat. No visible account data, make/model, or license plate.
 
-**Editorial title:** THE CAR  
+**Editorial title (on-image):** NONE
 **Handwritten annotation:** Graphite note: “Swanson later recalled keeping it in her car.”  
 **On-screen text / source treatment:** Use only the exact verified wording specified in the composition. Source labels are editorial captions, not simulated document text. Keep all essential text legible at 16:9 playback size.  
 **Asset family:** AS-007 / AS-010  
@@ -769,7 +769,7 @@ The episode is an evidence-led reconstruction of a municipal paper trail. The vi
 
 **Composition / art direction:** A court-opinion page is present as a small source plate in the background. In the foreground, a municipal street grid and a quiet civic-building cutout give the public impact physical scale.
 
-**Editorial title:** MORE THAN A NUMBER  
+**Editorial title (on-image):** NONE
 **Handwritten annotation:** Editorial title: “THE CITY'S LOSS.”  
 **On-screen text / source treatment:** Use only the exact verified wording specified in the composition. Source labels are editorial captions, not simulated document text. Keep all essential text legible at 16:9 playback size.  
 **Asset family:** AS-006  
@@ -786,7 +786,7 @@ The episode is an evidence-led reconstruction of a municipal paper trail. The vi
 
 **Composition / art direction:** A tall, carefully cut judicial-opinion paper plate occupies the left third. On the right, the city is represented by a municipal building, road grid, and small public-service cutouts. No courthouse seal or invented document text.
 
-**Editorial title:** THE APPELLATE RECORD  
+**Editorial title (on-image):** ONE UNFAMILIAR ACCOUNT
 **Handwritten annotation:** Small source strip: “Seventh Circuit opinion, Nov. 15, 2013.”  
 **On-screen text / source treatment:** Use only the exact verified wording specified in the composition. Source labels are editorial captions, not simulated document text. Keep all essential text legible at 16:9 playback size.  
 **Asset family:** AS-006  
@@ -803,7 +803,7 @@ The episode is an evidence-led reconstruction of a municipal paper trail. The vi
 
 **Composition / art direction:** A clean circular budget graphic dominates the frame, with one 28% wedge cut from mustard paper and the remainder in pale newsprint. A clear source caption ties it to the final six years.
 
-**Editorial title:** 28 PERCENT  
+**Editorial title (on-image):** NONE
 **Handwritten annotation:** Fine red circle around “28%”; no red wedge.  
 **On-screen text / source treatment:** Use only the exact verified wording specified in the composition. Source labels are editorial captions, not simulated document text. Keep all essential text legible at 16:9 playback size.  
 **Asset family:** AS-006  
@@ -820,7 +820,7 @@ The episode is an evidence-led reconstruction of a municipal paper trail. The vi
 
 **Composition / art direction:** The budget circle shifts into a narrow strip across the top. Below it, three paper windows open onto police equipment, street staff, and road maintenance—each a distinct public-service consequence.
 
-**Editorial title:** WHAT THAT MEANT  
+**Editorial title (on-image):** NONE
 **Handwritten annotation:** Graphite bracket: “Court's description.”  
 **On-screen text / source treatment:** Use only the exact verified wording specified in the composition. Source labels are editorial captions, not simulated document text. Keep all essential text legible at 16:9 playback size.  
 **Asset family:** AS-006  
@@ -837,7 +837,7 @@ The episode is an evidence-led reconstruction of a municipal paper trail. The vi
 
 **Composition / art direction:** A municipal equipment shelf is shown with several empty spaces and a small police-department label. No weapons, badges, real insignia, or staged officer portrait.
 
-**Editorial title:** POLICE EQUIPMENT  
+**Editorial title (on-image):** NONE
 **Handwritten annotation:** Graphite note: “Court described equipment shortages.”  
 **On-screen text / source treatment:** Use only the exact verified wording specified in the composition. Source labels are editorial captions, not simulated document text. Keep all essential text legible at 16:9 playback size.  
 **Asset family:** AS-006  
@@ -854,7 +854,7 @@ The episode is an evidence-led reconstruction of a municipal paper trail. The vi
 
 **Composition / art direction:** Nine small worker cutouts are arranged in a clear row; three are gently separated to the side, leaving six in the main line. A Street Department work truck is a simple generic silhouette, not a real fleet depiction.
 
-**Editorial title:** NINE TO SIX  
+**Editorial title (on-image):** NONE
 **Handwritten annotation:** Fine red circle around “9 → 6”; handwritten graphite label: “Street Department.”  
 **On-screen text / source treatment:** Use only the exact verified wording specified in the composition. Source labels are editorial captions, not simulated document text. Keep all essential text legible at 16:9 playback size.  
 **Asset family:** AS-006  
@@ -871,7 +871,7 @@ The episode is an evidence-led reconstruction of a municipal paper trail. The vi
 
 **Composition / art direction:** A simplified street-grid map shows a small group of 65 highlighted blocks within a much larger pale road network. The phrase “100+ MILES OF PAVED ROADS” sits beside the grid; avoid implying a precise city map.
 
-**Editorial title:** 65 BLOCKS / 100+ MILES  
+**Editorial title (on-image):** NONE
 **Handwritten annotation:** Red circle around “65 BLOCKS” only; graphite note: “Court's account, decade before arrest.”  
 **On-screen text / source treatment:** Use only the exact verified wording specified in the composition. Source labels are editorial captions, not simulated document text. Keep all essential text legible at 16:9 playback size.  
 **Asset family:** AS-006  
@@ -888,7 +888,7 @@ The episode is an evidence-led reconstruction of a municipal paper trail. The vi
 
 **Composition / art direction:** Two source-context cards—“THEFT” and “ECONOMIC CONDITIONS / STATE PAYMENTS”—sit on opposite sides of a court-opinion strip. The court's stated attribution is placed centrally; do not imply independent audit certainty beyond the opinion.
 
-**Editorial title:** CAUSE AND CONTEXT  
+**Editorial title (on-image):** NONE
 **Handwritten annotation:** Graphite bracket identifies the court's reasoning; no red causal arrow.  
 **On-screen text / source treatment:** Use only the exact verified wording specified in the composition. Source labels are editorial captions, not simulated document text. Keep all essential text legible at 16:9 playback size.  
 **Asset family:** AS-006  
@@ -905,7 +905,7 @@ The episode is an evidence-led reconstruction of a municipal paper trail. The vi
 
 **Composition / art direction:** The appellate opinion is shown as a source plate with a small tab “SENTENCING RECORD.” The public-service graphics sit behind it, visually establishing the source of the claims.
 
-**Editorial title:** A SENTENCING-RECORD ACCOUNT  
+**Editorial title (on-image):** NONE
 **Handwritten annotation:** Source label: “Appellate court's account.”  
 **On-screen text / source treatment:** Use only the exact verified wording specified in the composition. Source labels are editorial captions, not simulated document text. Keep all essential text legible at 16:9 playback size.  
 **Asset family:** AS-006  
@@ -924,7 +924,7 @@ The episode is an evidence-led reconstruction of a municipal paper trail. The vi
 
 **Composition / art direction:** An open case file has the hidden-account diagram on one page and an empty recovery ledger on the facing page. The visual question moves from diversion to what returned.
 
-**Editorial title:** THE NEXT QUESTION  
+**Editorial title (on-image):** NONE
 **Handwritten annotation:** Editorial title: “WHAT CAME BACK?”  
 **On-screen text / source treatment:** Use only the exact verified wording specified in the composition. Source labels are editorial captions, not simulated document text. Keep all essential text legible at 16:9 playback size.  
 **Asset family:** AS-008  
@@ -941,7 +941,7 @@ The episode is an evidence-led reconstruction of a municipal paper trail. The vi
 
 **Composition / art direction:** A large empty balance column occupies the center. On one side sits a small city-hall cutout; on the other, an unfinished recovery ledger. Leave the answer blank for the next frames.
 
-**Editorial title:** HOW MUCH?  
+**Editorial title (on-image):** THE SMALL BREAK
 **Handwritten annotation:** Handwritten graphite question: “How much returned?”  
 **On-screen text / source treatment:** Use only the exact verified wording specified in the composition. Source labels are editorial captions, not simulated document text. Keep all essential text legible at 16:9 playback size.  
 **Asset family:** AS-008  
@@ -958,7 +958,7 @@ The episode is an evidence-led reconstruction of a municipal paper trail. The vi
 
 **Composition / art direction:** Several paper slips of different sizes and dates are scattered in an orderly, not chaotic, arrangement. They have no amounts yet; the challenge is classification.
 
-**Editorial title:** NOT ONE HEADLINE NUMBER  
+**Editorial title (on-image):** NONE
 **Handwritten annotation:** NONE  
 **On-screen text / source treatment:** Use only the exact verified wording specified in the composition. Source labels are editorial captions, not simulated document text. Keep all essential text legible at 16:9 playback size.  
 **Asset family:** AS-008  
@@ -975,7 +975,7 @@ The episode is an evidence-led reconstruction of a municipal paper trail. The vi
 
 **Composition / art direction:** A settlement-document silhouette sits between two generic institutional building cutouts, representing the bank and auditing firms. The amount “APPROX. $40 MILLION” is shown with the date and reported status.
 
-**Editorial title:** THE 2013 CIVIL SETTLEMENT  
+**Editorial title (on-image):** NONE
 **Handwritten annotation:** Fine red circle around “approx. $40 million”; source strip attributes the report. No admission language.  
 **On-screen text / source treatment:** Use only the exact verified wording specified in the composition. Source labels are editorial captions, not simulated document text. Keep all essential text legible at 16:9 playback size.  
 **Asset family:** AS-008  
@@ -992,7 +992,7 @@ The episode is an evidence-led reconstruction of a municipal paper trail. The vi
 
 **Composition / art direction:** The Seventh Circuit opinion source plate is layered behind the settlement card. A thin bracket links the court opinion to the settlement reference, not to a finding of knowing participation.
 
-**Editorial title:** THE COURT ALSO DESCRIBED IT  
+**Editorial title (on-image):** NONE
 **Handwritten annotation:** Graphite note: “Court's description of settlement.”  
 **On-screen text / source treatment:** Use only the exact verified wording specified in the composition. Source labels are editorial captions, not simulated document text. Keep all essential text legible at 16:9 playback size.  
 **Asset family:** AS-008  
@@ -1009,7 +1009,7 @@ The episode is an evidence-led reconstruction of a municipal paper trail. The vi
 
 **Composition / art direction:** The settlement card sits on one side; an empty ledger page sits on the other, separated by a wide cream gap. The composition makes the distinction visible.
 
-**Editorial title:** SETTLEMENT IS NOT A RECOVERY LEDGER  
+**Editorial title (on-image):** NONE
 **Handwritten annotation:** Editorial title: “NOT THE SAME RECORD.”  
 **On-screen text / source treatment:** Use only the exact verified wording specified in the composition. Source labels are editorial captions, not simulated document text. Keep all essential text legible at 16:9 playback size.  
 **Asset family:** AS-008  
@@ -1026,7 +1026,7 @@ The episode is an evidence-led reconstruction of a municipal paper trail. The vi
 
 **Composition / art direction:** The two institutional cutouts are placed behind a translucent neutral divider labeled “SETTLEMENT.” The guilty-plea record remains in a separate lane, with no line connecting the institutions to criminal conduct.
 
-**Editorial title:** NO IMPLIED KNOWING PARTICIPATION  
+**Editorial title (on-image):** 28 PERCENT
 **Handwritten annotation:** Graphite note: “Settlement does not establish knowing participation.”  
 **On-screen text / source treatment:** Use only the exact verified wording specified in the composition. Source labels are editorial captions, not simulated document text. Keep all essential text legible at 16:9 playback size.  
 **Asset family:** AS-008  
@@ -1043,7 +1043,7 @@ The episode is an evidence-led reconstruction of a municipal paper trail. The vi
 
 **Composition / art direction:** A federal case-file folder enters as a new layer from the lower edge, visually separate from the civil settlement folder.
 
-**Editorial title:** THE FEDERAL CASE  
+**Editorial title (on-image):** NONE
 **Handwritten annotation:** Small label: “FEDERAL CRIMINAL CASE.”  
 **On-screen text / source treatment:** Use only the exact verified wording specified in the composition. Source labels are editorial captions, not simulated document text. Keep all essential text legible at 16:9 playback size.  
 **Asset family:** AS-008  
@@ -1060,7 +1060,7 @@ The episode is an evidence-led reconstruction of a municipal paper trail. The vi
 
 **Composition / art direction:** A court-order paper card labeled “RESTITUTION” sits in its own vertical lane. No cash or payment receipt is depicted.
 
-**Editorial title:** RESTITUTION  
+**Editorial title (on-image):** NONE
 **Handwritten annotation:** Source label: “Criminal judgment / restitution.”  
 **On-screen text / source treatment:** Use only the exact verified wording specified in the composition. Source labels are editorial captions, not simulated document text. Keep all essential text legible at 16:9 playback size.  
 **Asset family:** AS-008  
@@ -1077,7 +1077,7 @@ The episode is an evidence-led reconstruction of a municipal paper trail. The vi
 
 **Composition / art direction:** A second court-file card labeled “FORFEITURE” sits beside the restitution lane, with distinct paper stock and a separate folder tab.
 
-**Editorial title:** FORFEITURE  
+**Editorial title (on-image):** NONE
 **Handwritten annotation:** NONE  
 **On-screen text / source treatment:** Use only the exact verified wording specified in the composition. Source labels are editorial captions, not simulated document text. Keep all essential text legible at 16:9 playback size.  
 **Asset family:** AS-008  
@@ -1094,7 +1094,7 @@ The episode is an evidence-led reconstruction of a municipal paper trail. The vi
 
 **Composition / art direction:** Restitution and forfeiture folders are shown side by side with a clear gap; no arrows merge them into a total. A narrow typewriter strip reads “SEPARATE OBLIGATIONS.”
 
-**Editorial title:** SEPARATE LEGAL TRACKS  
+**Editorial title (on-image):** NONE
 **Handwritten annotation:** Fine graphite bracket under each folder; no red connecting line.  
 **On-screen text / source treatment:** Use only the exact verified wording specified in the composition. Source labels are editorial captions, not simulated document text. Keep all essential text legible at 16:9 playback size.  
 **Asset family:** AS-008  
@@ -1111,7 +1111,7 @@ The episode is an evidence-led reconstruction of a municipal paper trail. The vi
 
 **Composition / art direction:** A dated district-court order plate is layered over two small account folders labeled “PENSION” and “DEFERRED COMPENSATION.” The order itself is not recreated as an authentic page.
 
-**Editorial title:** JANUARY 2015 ORDER  
+**Editorial title (on-image):** NONE
 **Handwritten annotation:** Date tab: “JANUARY 21, 2015.” Source label: “District Court Doc. 217.”  
 **On-screen text / source treatment:** Use only the exact verified wording specified in the composition. Source labels are editorial captions, not simulated document text. Keep all essential text legible at 16:9 playback size.  
 **Asset family:** AS-008  
@@ -1128,7 +1128,7 @@ The episode is an evidence-led reconstruction of a municipal paper trail. The vi
 
 **Composition / art direction:** Two separate legal folders remain open at once. A small central typewriter strip reads “CUMULATIVE,” while “NOT ALTERNATIVE” sits beneath in smaller type.
 
-**Editorial title:** CUMULATIVE, NOT ALTERNATIVE  
+**Editorial title (on-image):** NONE
 **Handwritten annotation:** Graphite underline beneath “cumulative.”  
 **On-screen text / source treatment:** Use only the exact verified wording specified in the composition. Source labels are editorial captions, not simulated document text. Keep all essential text legible at 16:9 playback size.  
 **Asset family:** AS-008  
@@ -1145,7 +1145,7 @@ The episode is an evidence-led reconstruction of a municipal paper trail. The vi
 
 **Composition / art direction:** A court-order excerpt is represented by a source-labeled paper plate; beside it, an empty payment ledger remains unfilled. Do not invent a quote or imply a court finding of full payment.
 
-**Editorial title:** FULL RESTITUTION NOT CLAIMED  
+**Editorial title (on-image):** PUBLIC CONSEQUENCES
 **Handwritten annotation:** Graphite note: “No claim full restitution had been made.”  
 **On-screen text / source treatment:** Use only the exact verified wording specified in the composition. Source labels are editorial captions, not simulated document text. Keep all essential text legible at 16:9 playback size.  
 **Asset family:** AS-008  
@@ -1162,7 +1162,7 @@ The episode is an evidence-led reconstruction of a municipal paper trail. The vi
 
 **Composition / art direction:** Two exact amount cards occupy equal space: “$73,104.50 — PENSION CONTRIBUTIONS” and “$17,461.36 — DEFERRED COMPENSATION.” A small tax-withholding note sits below both.
 
-**Editorial title:** TWO TURNOVER POOLS  
+**Editorial title (on-image):** WHAT CAME BACK?
 **Handwritten annotation:** Fine red circles around each amount separately; source label “ORDERED FOR TURNOVER.”  
 **On-screen text / source treatment:** Use only the exact verified wording specified in the composition. Source labels are editorial captions, not simulated document text. Keep all essential text legible at 16:9 playback size.  
 **Asset family:** AS-008  
@@ -1179,7 +1179,7 @@ The episode is an evidence-led reconstruction of a municipal paper trail. The vi
 
 **Composition / art direction:** The two amount cards are placed directly over a court-order source plate. A narrow bracket identifies them as ordered amounts, not received cash.
 
-**Editorial title:** WHAT THE ORDER DIRECTED  
+**Editorial title (on-image):** NONE
 **Handwritten annotation:** Graphite label: “Court direction.”  
 **On-screen text / source treatment:** Use only the exact verified wording specified in the composition. Source labels are editorial captions, not simulated document text. Keep all essential text legible at 16:9 playback size.  
 **Asset family:** AS-008  
@@ -1196,7 +1196,7 @@ The episode is an evidence-led reconstruction of a municipal paper trail. The vi
 
 **Composition / art direction:** The amount cards remain in the foreground, but the receipt ledger behind them has no date or completion mark. The absence is intentional and factual.
 
-**Editorial title:** RECEIPT NOT ESTABLISHED  
+**Editorial title (on-image):** NONE
 **Handwritten annotation:** Fine graphite note: “Order ≠ proof of receipt.” No red mark.  
 **On-screen text / source treatment:** Use only the exact verified wording specified in the composition. Source labels are editorial captions, not simulated document text. Keep all essential text legible at 16:9 playback size.  
 **Asset family:** AS-008  
@@ -1213,7 +1213,7 @@ The episode is an evidence-led reconstruction of a municipal paper trail. The vi
 
 **Composition / art direction:** A dated federal motion folder sits beside a generic horse-industry incentive-fund ledger tab. The motion is visually distinct from a judge's order.
 
-**Editorial title:** THE 2015 ASSET MOTION  
+**Editorial title (on-image):** NONE
 **Handwritten annotation:** Date/source strip: “U.S. motion, Sept. 23, 2015.”  
 **On-screen text / source treatment:** Use only the exact verified wording specified in the composition. Source labels are editorial captions, not simulated document text. Keep all essential text legible at 16:9 playback size.  
 **Asset family:** AS-008  
@@ -1230,7 +1230,7 @@ The episode is an evidence-led reconstruction of a municipal paper trail. The vi
 
 **Composition / art direction:** A paper filing is shown with a narrow tab “REQUESTED ASSETS.” It is clearly a motion, not a judicial ruling.
 
-**Editorial title:** WHAT PROSECUTORS ASKED  
+**Editorial title (on-image):** NONE
 **Handwritten annotation:** Graphite note: “Prosecutors' request.”  
 **On-screen text / source treatment:** Use only the exact verified wording specified in the composition. Source labels are editorial captions, not simulated document text. Keep all essential text legible at 16:9 playback size.  
 **Asset family:** AS-008  
@@ -1249,7 +1249,7 @@ The episode is an evidence-led reconstruction of a municipal paper trail. The vi
 
 **Composition / art direction:** A plea-agreement folder sits on a courtroom-paper surface. A clear date tab reads “NOVEMBER 14, 2012” and a smaller legal label reads “WIRE FRAUD — GUILTY PLEA.” No courtroom reenactment.
 
-**Editorial title:** GUILTY PLEA — 2012  
+**Editorial title (on-image):** NONE
 **Handwritten annotation:** Fine red circle around the date; source label “Plea Agreement.”  
 **On-screen text / source treatment:** Use only the exact verified wording specified in the composition. Source labels are editorial captions, not simulated document text. Keep all essential text legible at 16:9 playback size.  
 **Asset family:** AS-005  
@@ -1266,7 +1266,7 @@ The episode is an evidence-led reconstruction of a municipal paper trail. The vi
 
 **Composition / art direction:** A legal timeline strip pairs “235 MONTHS” with “19 YEARS, 7 MONTHS.” A separate restitution strip reads “$53,740,394” so the sentence and money obligation remain distinct.
 
-**Editorial title:** 235 MONTHS  
+**Editorial title (on-image):** NONE
 **Handwritten annotation:** Fine red circle around “235 months”; graphite bracket separating sentence from restitution.  
 **On-screen text / source treatment:** Use only the exact verified wording specified in the composition. Source labels are editorial captions, not simulated document text. Keep all essential text legible at 16:9 playback size.  
 **Asset family:** AS-005  
@@ -1283,7 +1283,7 @@ The episode is an evidence-led reconstruction of a municipal paper trail. The vi
 
 **Composition / art direction:** A Seventh Circuit opinion page sits at the end of the legal timeline, with a paper tab reading “SENTENCE AFFIRMED.” No judge portrait or courthouse seal.
 
-**Editorial title:** AFFIRMED  
+**Editorial title (on-image):** NONE
 **Handwritten annotation:** Graphite label: “Seventh Circuit — 2013.”  
 **On-screen text / source treatment:** Use only the exact verified wording specified in the composition. Source labels are editorial captions, not simulated document text. Keep all essential text legible at 16:9 playback size.  
 **Asset family:** AS-005  
@@ -1300,7 +1300,7 @@ The episode is an evidence-led reconstruction of a municipal paper trail. The vi
 
 **Composition / art direction:** A long timeline approaches a blank 2024 segment. Earlier plea/sentence/appeal cards recede into the left side; the new segment remains empty, awaiting the clemency record.
 
-**Editorial title:** THE RECORD CHANGES  
+**Editorial title (on-image):** NONE
 **Handwritten annotation:** Editorial title: “A LATER CHANGE.”  
 **On-screen text / source treatment:** Use only the exact verified wording specified in the composition. Source labels are editorial captions, not simulated document text. Keep all essential text legible at 16:9 playback size.  
 **Asset family:** AS-005  
@@ -1317,7 +1317,7 @@ The episode is an evidence-led reconstruction of a municipal paper trail. The vi
 
 **Composition / art direction:** An official clemency-warrant source plate sits behind a large date card. A narrow strip reads “CONFINEMENT PORTION COMMUTED.” The president is not depicted; no invented signature or seal.
 
-**Editorial title:** DECEMBER 22, 2024  
+**Editorial title (on-image):** NONE
 **Handwritten annotation:** Fine red circle around “DECEMBER 22, 2024”; source label identifies DOJ clemency warrant.  
 **On-screen text / source treatment:** Use only the exact verified wording specified in the composition. Source labels are editorial captions, not simulated document text. Keep all essential text legible at 16:9 playback size.  
 **Asset family:** AS-005  
@@ -1334,7 +1334,7 @@ The episode is an evidence-led reconstruction of a municipal paper trail. The vi
 
 **Composition / art direction:** Two legal terms are placed in clear opposition: “COMMUTATION” foregrounded; “PARDON” crossed out only as an editorial vocabulary correction, not on the warrant itself. The conviction record remains intact behind them.
 
-**Editorial title:** NOT A PARDON  
+**Editorial title (on-image):** NONE
 **Handwritten annotation:** Graphite note: “Conviction not vacated.” No red cross-out.  
 **On-screen text / source treatment:** Use only the exact verified wording specified in the composition. Source labels are editorial captions, not simulated document text. Keep all essential text legible at 16:9 playback size.  
 **Asset family:** AS-005  
@@ -1351,7 +1351,7 @@ The episode is an evidence-led reconstruction of a municipal paper trail. The vi
 
 **Composition / art direction:** A two-part sentence card shows “CONFINEMENT” on one layer and “SUPERVISED RELEASE” on another. The confinement layer is marked commuted; supervised release remains visibly attached to the warrant at that time.
 
-**Editorial title:** SUPERVISED RELEASE REMAINED  
+**Editorial title (on-image):** NONE
 **Handwritten annotation:** Fine graphite bracket around both components; source label: “Warrant, Dec. 12, 2024.”  
 **On-screen text / source treatment:** Use only the exact verified wording specified in the composition. Source labels are editorial captions, not simulated document text. Keep all essential text legible at 16:9 playback size.  
 **Asset family:** AS-005  
@@ -1368,7 +1368,7 @@ The episode is an evidence-led reconstruction of a municipal paper trail. The vi
 
 **Composition / art direction:** An open docket folder has a final-status tab left blank. The 2024 warrant is visible behind it, but no later termination or compliance record is invented.
 
-**Editorial title:** CURRENT STATUS UNKNOWN  
+**Editorial title (on-image):** DIFFERENT MEASURES
 **Handwritten annotation:** Handwritten graphite note: “Later status not established.”  
 **On-screen text / source treatment:** Use only the exact verified wording specified in the composition. Source labels are editorial captions, not simulated document text. Keep all essential text legible at 16:9 playback size.  
 **Asset family:** AS-005  
@@ -1387,7 +1387,7 @@ The episode is an evidence-led reconstruction of a municipal paper trail. The vi
 
 **Composition / art direction:** A large case-file folder opens onto four carefully separated paper plates: plea, transaction diagram, appellate opinion, and city statement. The frame feels organized, not cluttered.
 
-**Editorial title:** THE RECORDS  
+**Editorial title (on-image):** NONE
 **Handwritten annotation:** Editorial title: “THE RECORDS.”  
 **On-screen text / source treatment:** Use only the exact verified wording specified in the composition. Source labels are editorial captions, not simulated document text. Keep all essential text legible at 16:9 playback size.  
 **Asset family:** AS-001 / AS-003 / AS-005 / AS-006 / AS-008  
@@ -1404,7 +1404,7 @@ The episode is an evidence-led reconstruction of a municipal paper trail. The vi
 
 **Composition / art direction:** The plea agreement is the central plate; around it, a hidden-account tab, city-fund route, and disclosed invoice reconstruction form a tight triangular arrangement. All remain distinct source/illustration types.
 
-**Editorial title:** THE ADMITTED MECHANISM  
+**Editorial title (on-image):** NONE
 **Handwritten annotation:** Thin red circle around the RSCDA destination; graphite labels identify “admitted account,” “transfers,” and “fictitious invoices.”  
 **On-screen text / source treatment:** Use only the exact verified wording specified in the composition. Source labels are editorial captions, not simulated document text. Keep all essential text legible at 16:9 playback size.  
 **Asset family:** AS-001 / AS-003 / AS-005 / AS-006 / AS-008  
@@ -1421,7 +1421,7 @@ The episode is an evidence-led reconstruction of a municipal paper trail. The vi
 
 **Composition / art direction:** Four narrow evidence cards form a horizontal legal-financial timeline: amount in plea agreement, guilty plea, sentence, appeal. Each carries its own date/source tag; no one card implies the others prove the same thing.
 
-**Editorial title:** AMOUNT / PLEA / SENTENCE / APPEAL  
+**Editorial title (on-image):** NONE
 **Handwritten annotation:** Graphite connectors only; no red chain.  
 **On-screen text / source treatment:** Use only the exact verified wording specified in the composition. Source labels are editorial captions, not simulated document text. Keep all essential text legible at 16:9 playback size.  
 **Asset family:** AS-001 / AS-003 / AS-005 / AS-006 / AS-008  
@@ -1438,7 +1438,7 @@ The episode is an evidence-led reconstruction of a municipal paper trail. The vi
 
 **Composition / art direction:** A deputy-treasurer figure, seen from behind, stands beside a stack of bank statements; one unfamiliar account tab is visible. A small PBS interview source label identifies this as a later recollection.
 
-**Editorial title:** THE DISCOVERY ACCOUNT  
+**Editorial title (on-image):** NONE
 **Handwritten annotation:** Fine red circle around the unfamiliar account tab; label: “Swanson's later account.”  
 **On-screen text / source treatment:** Use only the exact verified wording specified in the composition. Source labels are editorial captions, not simulated document text. Keep all essential text legible at 16:9 playback size.  
 **Asset family:** AS-001 / AS-003 / AS-005 / AS-006 / AS-008  
@@ -1455,7 +1455,7 @@ The episode is an evidence-led reconstruction of a municipal paper trail. The vi
 
 **Composition / art direction:** The Seventh Circuit opinion sits behind three small civic-service cutouts: police equipment shelf, street crew, and road grid. The court is visibly the source of the description.
 
-**Editorial title:** THE COURT'S IMPACT ACCOUNT  
+**Editorial title (on-image):** NONE
 **Handwritten annotation:** Source strip: “Seventh Circuit opinion.”  
 **On-screen text / source treatment:** Use only the exact verified wording specified in the composition. Source labels are editorial captions, not simulated document text. Keep all essential text legible at 16:9 playback size.  
 **Asset family:** AS-001 / AS-003 / AS-005 / AS-006 / AS-008  
@@ -1472,7 +1472,7 @@ The episode is an evidence-led reconstruction of a municipal paper trail. The vi
 
 **Composition / art direction:** The May 2020 city statement card sits alone on a date-stamped calendar fragment. The approx. $40m figure is clearly attributed and not added to other records.
 
-**Editorial title:** THE CITY'S RECOVERY STATEMENT  
+**Editorial title (on-image):** NONE
 **Handwritten annotation:** Fine red circle around the date, not the amount; graphite note: “Dated city statement.”  
 **On-screen text / source treatment:** Use only the exact verified wording specified in the composition. Source labels are editorial captions, not simulated document text. Keep all essential text legible at 16:9 playback size.  
 **Asset family:** AS-001 / AS-003 / AS-005 / AS-006 / AS-008  
@@ -1489,7 +1489,7 @@ The episode is an evidence-led reconstruction of a municipal paper trail. The vi
 
 **Composition / art direction:** A neat case-file arrangement has three paper tabs extending beyond the page edge, each unfinished. The composition signals known boundaries, not a mystery conspiracy.
 
-**Editorial title:** THE LIMITS  
+**Editorial title (on-image):** NONE
 **Handwritten annotation:** Editorial title: “THE LIMITS.”  
 **On-screen text / source treatment:** Use only the exact verified wording specified in the composition. Source labels are editorial captions, not simulated document text. Keep all essential text legible at 16:9 playback size.  
 **Asset family:** AS-001 / AS-003 / AS-005 / AS-006 / AS-008  
@@ -1506,7 +1506,7 @@ The episode is an evidence-led reconstruction of a municipal paper trail. The vi
 
 **Composition / art direction:** Two separate source cards sit opposite each other with a blank center. A small typewriter strip reads “COUNT DISPUTED — OMITTED.” Do not render the conflicting numbers.
 
-**Editorial title:** INVOICE COUNT DISPUTED  
+**Editorial title (on-image):** DON'T ADD THEM
 **Handwritten annotation:** Graphite note: “Not reconciled.”  
 **On-screen text / source treatment:** Use only the exact verified wording specified in the composition. Source labels are editorial captions, not simulated document text. Keep all essential text legible at 16:9 playback size.  
 **Asset family:** AS-001 / AS-003 / AS-005 / AS-006 / AS-008  
@@ -1523,7 +1523,7 @@ The episode is an evidence-led reconstruction of a municipal paper trail. The vi
 
 **Composition / art direction:** A blank final-recovery ledger page fills the frame; the May 2020 statement remains a small dated card at the edge. The blank page is not a zero balance.
 
-**Editorial title:** NO FINAL AUDITED RECOVERY  
+**Editorial title (on-image):** NONE
 **Handwritten annotation:** Handwritten graphite note: “Not established by reviewed records.”  
 **On-screen text / source treatment:** Use only the exact verified wording specified in the composition. Source labels are editorial captions, not simulated document text. Keep all essential text legible at 16:9 playback size.  
 **Asset family:** AS-001 / AS-003 / AS-005 / AS-006 / AS-008  
@@ -1540,7 +1540,7 @@ The episode is an evidence-led reconstruction of a municipal paper trail. The vi
 
 **Composition / art direction:** A 2024 clemency warrant tab is visible; a later supervised-release status folder remains empty. The frame must not imply current incarceration or current supervision.
 
-**Editorial title:** SUPERVISION STATUS UNKNOWN  
+**Editorial title (on-image):** FINAL NET UNKNOWN
 **Handwritten annotation:** Graphite note: “Current status unknown.”  
 **On-screen text / source treatment:** Use only the exact verified wording specified in the composition. Source labels are editorial captions, not simulated document text. Keep all essential text legible at 16:9 playback size.  
 **Asset family:** AS-001 / AS-003 / AS-005 / AS-006 / AS-008  
@@ -1557,7 +1557,7 @@ The episode is an evidence-led reconstruction of a municipal paper trail. The vi
 
 **Composition / art direction:** Three known evidence cards remain firmly attached to the page while three unresolved tabs sit at the margin. The known record is visually larger and stable; gaps are bounded, not dominant.
 
-**Editorial title:** THE GAPS DO NOT ERASE THE RECORD  
+**Editorial title (on-image):** GUILTY PLEA — 2012
 **Handwritten annotation:** No red marks; graphite bracket separates “established” from “unknown.”  
 **On-screen text / source treatment:** Use only the exact verified wording specified in the composition. Source labels are editorial captions, not simulated document text. Keep all essential text legible at 16:9 playback size.  
 **Asset family:** AS-001 / AS-003 / AS-005 / AS-006 / AS-008  
@@ -1574,7 +1574,7 @@ The episode is an evidence-led reconstruction of a municipal paper trail. The vi
 
 **Composition / art direction:** A fine hand-drawn boundary line separates a completed evidence plate from an empty claim area. The line is not a dramatic barrier; it is a precise editorial distinction.
 
-**Editorial title:** BOUNDARY OF THE EVIDENCE  
+**Editorial title (on-image):** NONE
 **Handwritten annotation:** Handwritten graphite label: “Evidence boundary.”  
 **On-screen text / source treatment:** Use only the exact verified wording specified in the composition. Source labels are editorial captions, not simulated document text. Keep all essential text legible at 16:9 playback size.  
 **Asset family:** AS-001 / AS-003 / AS-005 / AS-006 / AS-008  
@@ -1591,7 +1591,7 @@ The episode is an evidence-led reconstruction of a municipal paper trail. The vi
 
 **Composition / art direction:** A blank caption strip sits beside the open evidence file, with no speculative text inside. The empty space is intentional and restrained.
 
-**Editorial title:** WHAT WE SHOULD NOT CLAIM  
+**Editorial title (on-image):** NONE
 **Handwritten annotation:** Editorial title: “NO UNSUPPORTED CLAIM.”  
 **On-screen text / source treatment:** Use only the exact verified wording specified in the composition. Source labels are editorial captions, not simulated document text. Keep all essential text legible at 16:9 playback size.  
 **Asset family:** AS-001 / AS-003 / AS-005 / AS-006 / AS-008  
