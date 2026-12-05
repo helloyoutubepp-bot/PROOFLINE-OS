@@ -163,3 +163,14 @@ Obtain the original Wipfli forensic audit (or document a formal access barrier),
 - The old `visuals/VISUAL_PROMPTS.md` has been marked SUPERSEDED — DO NOT USE FOR IMAGE GENERATION. It is retained as legacy history only; do not use its prompts.
 - Current status: STORYBOARD V2 DRAFT — AWAITING USER REVIEW. Do not generate a new prompt set or images until the user explicitly approves the storyboard. Animation, editing, publication, PR merge, and main-branch changes remain unauthorized.
 - Exact next action: user reviews STORYBOARD.md and either approves it or requests frame-specific revisions.
+
+
+## Current resume override — provisional image prompts V2
+- This is the latest authoritative handoff for the current EP-002 stage.
+- Active branch: `episode/ep-002-planning`. No changes to `main`.
+- Storyboard: `visuals/STORYBOARD.md` remains **REDESIGNED DRAFT V2 — AWAITING USER REVIEW**. The user explicitly asked to treat it as a draft while visualizing images.
+- Prompts: `visuals/VISUAL_PROMPTS.md` now contains 131 independently pasteable still-image prompts, SB-001 through SB-131, mapped to the eight sequences and each narration sentence. Structure follows the uploaded Made by AI Playbook, Prompt 2.
+- Visual prompt rules: premium editorial paper collage; distinct careful composition per frame; 1–4-word editorial headline; small typewriter label; selective thin handwritten annotations; paper pins/clips and news/magazine fragments only where useful; no red paper strips/labels; restrained muted palette; no fake evidence or real-person likenesses.
+- Legacy prompt file archived at `visuals/VISUAL_PROMPTS_LEGACY.md`; do not use it.
+- User's next action: generate/visualize the still images from the provisional prompts, then provide feedback/approval. Track accepted/rejected frame IDs and prompt changes. Do not mark storyboard approved before explicit user approval.
+- No assistant-generated images. Do not create animation prompts or begin animation, editing, sound design, publication, PR merge, or main-branch work without separate authorization.
