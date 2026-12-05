@@ -41,7 +41,7 @@ Implementation. Channel Bible interview is closed. Do not restart it or ask the 
 - “The Payroll Records That Hid $26 Million” — pipeline concept; publication status unconfirmed.
 - “The White Bundle on CCTV” — pipeline concept; publication status unconfirmed.
 
-No completed episode archive or channel analytics are established in this package. Do not fabricate them.
+EP-001 is a published historical baseline (2026-11-14), produced before PROOFLINE-OS was used. Its partial user-reported analytics are recorded in episodes/EP-001-single-pixel-bleed/publication/ANALYTICS_REVIEW.md and have not been independently verified through YouTube Studio. No other published episode is established in this package; do not fabricate missing records or analytics.
 
 ## GitHub status
 Repository: `helloyoutubepp-bot/PROOFLINE-OS`, default branch `main`. Repository contents and the three platform entry points were checked during the 0.3.3 alignment audit. Platform import-path validation and end-to-end scenario tests remain pending; repository presence alone does not prove a platform has imported or loaded the Skill.
