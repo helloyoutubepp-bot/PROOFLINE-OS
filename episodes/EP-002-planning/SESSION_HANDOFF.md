@@ -208,3 +208,13 @@ Obtain the original Wipfli forensic audit (or document a formal access barrier),
 - Status: STORYBOARD DRAFT — AWAITING USER REVIEW. Do not mark LOCKED until the user reviews the generated visuals and explicitly requests the status change.
 - No new `VISUAL_PROMPTS.md` exists yet. Do not create image prompts until the user asks to proceed to the separate second stage. No image generation, animation prompts, animation, editing, sound design, publication, PR merge, or main-branch changes are authorized by this checkpoint.
 - Exact next action: user reviews `visuals/STORYBOARD.md`; when instructed, create the standalone prompt set with one complete, paste-ready prompt per storyboard ID.
+
+
+## Coverage audit correction — final storyboard verified (2026-12-06)
+- A temporary sentence-splitting pass counted mid-sentence ellipses as sentence boundaries and incorrectly reported 135. This was corrected before handoff; the current approved script contains 131 sentences under the Channel Bible's sentence-level coverage rule.
+- Final storyboard: `episodes/EP-002-planning/visuals/STORYBOARD.md`, SB-001–SB-131. Sequence counts are 10 / 21 / 14 / 15 / 12 / 34 / 11 / 14.
+- Compared all 131 storyboard narration lines with the current approved script: 131 expected, 131 actual, zero mismatches.
+- Corrected on-image editorial-title assignments: 25 selected frames have titles; all other storyboard headings are internal labels only.
+- Corrected the Sept. 8, 2009 visual classification: the $350,000 check is an original data diagram; the sewer-project invoice is a disclosed illustrative reconstruction.
+- Storyboard remains DRAFT — AWAITING USER REVIEW. No new `VISUAL_PROMPTS.md` has been created. Stage two (one standalone prompt per storyboard ID) begins only when the user asks for it. Do not lock the storyboard until the user reviews generated visuals and explicitly instructs LOCKED.
+- Latest verified storyboard commit: `4aa7d971da3b471e75e0b4fbae6e18749a6388ac`. Latest episode-log audit commit: `352256589b71a6249926b11863c22570cea3ea65`.
