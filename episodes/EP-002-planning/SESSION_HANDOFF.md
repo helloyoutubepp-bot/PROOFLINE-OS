@@ -121,3 +121,14 @@ Obtain the original Wipfli forensic audit (or document a formal access barrier),
 - Storyboard has not yet been saved. No image generation, animation prompts, or production assets have been created.
 - Next exact action: create and audit `visuals/STORYBOARD.md` against every narration sentence, claim ledger, Channel Bible, and asset ledger; then produce standalone visual prompts in the next workflow stage.
 - Publication remains unauthorized; no PR merge or main-branch changes.
+
+
+## Storyboard draft saved — 2026-12-05
+- User's explicit script approval received; storyboard work was therefore permitted to begin.
+- Created `episodes/EP-002-planning/visuals/STORYBOARD.md` (51 beats across 8 sequences), commit `93e44741060e3393ba3d9f43413aa63979004871`.
+- Art direction follows the Channel Bible's editorial paper-collage identity, story-first visual choices, varied paper stocks, restrained red/mustard signals, evidence/reconstruction distinction, and optional non-decorative annotations.
+- Visual Memory was read and is empty: no IMG IDs or reusable techniques/recipes exist. All beat directions are original and marked NEW.
+- Each beat includes narration coverage, purpose, composition, materials/palette, text, source/claim IDs, asset references, classification/disclosure, annotation choice, constraints, and memory status.
+- Storyboard status: DRAFT FOR REVIEW; it is not yet separately approved. No visual prompts, generated images, animation prompts, or production assets have been created.
+- Next exact action: run a sentence-by-sentence script-to-storyboard coverage audit and reconcile asset/claim IDs. Then create standalone `visuals/VISUAL_PROMPTS.md`, one complete prompt per storyboard Visual ID. No image generation or animation until prompt/rights/evidence checks are complete.
+- Publication remains unauthorized; no PR merge or main-branch changes.
