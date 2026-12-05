@@ -55,9 +55,8 @@ Repository: `helloyoutubepp-bot/PROOFLINE-OS`, default branch `main`. Repository
 - Behavioral scenarios S01–S30 remain pending in Claude, ChatGPT, and Arena. Do not report platform runtime passes until actual transcripts/results are recorded in `tests/SCENARIO_TESTS.md`.
 
 ## Next implementation actions
-1. v0.3.9 static integrity validation passed in GitHub Actions: 251 checks (run [47285563337](https://github.com/helloyoutubepp-bot/PROOFLINE-OS/actions/runs/47285563337)).
-2. Static integrity validation passed in GitHub Actions for v0.3.8 (226 checks); a local checkout run is optional.
-3. Import/load the adapters in Claude, ChatGPT, and Arena, then execute scenarios S01–S30 and record platform-specific results, including the new interruption and recovery cases.
+1. Run and verify v0.5.0 static validation on the policy branch; update the validation record with the actual run and result.
+2. Import/load the adapters in Claude, ChatGPT, and Arena, then execute scenarios S01–S30 and record platform-specific results, including the research fallback cases.
 4. When the user explicitly authorizes decoding of their editorial VOX-style paper-collage reference images, run the visual intelligence pipeline: decode each authorized image, append its IMG record, synthesize verified batch patterns when requested, and update the four knowledge libraries in `memory/visual/VISUAL_MEMORY.md`. Keep candidate learning distinct from user-approved standards. The memory remains empty until authorized references arrive.
 5. Add episode records only when supported by actual user or source data.
 6. Apply the optional still-image handwritten annotation standard in `workflow/HANDWRITTEN_ANNOTATIONS.md` when it improves clarity; it is not a mandatory visual element and does not modify animation.
