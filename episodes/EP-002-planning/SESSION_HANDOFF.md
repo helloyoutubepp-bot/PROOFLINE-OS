@@ -24,9 +24,9 @@
 - Core records inspected include the 2012 plea agreement and indictment, 2013 Seventh Circuit opinion, DOJ arrest and sentencing releases, December 12, 2024 DOJ group clemency warrant, January 21, 2015 district-court turnover order (Doc. 217), and September 23, 2015 government motion for forfeiture of substitute assets (Doc. 263). The 2015 order explains that restitution and forfeiture are separate and cumulative, records that full restitution had not yet been made, and orders turnover of $73,104.50 and $17,461.36 from two third-party-held accounts. Doc. 263 shows further collection efforts against horse-association incentive interests, but not final recovery.
 
 ## Research completion assessment
-- Status: COMPLETED FOR THIS PASS WITH DOCUMENTED LIMITATIONS.
-- Meaning: Core case facts, timeline, source relationships, legal-status caveats, public-impact leads, and the unresolved record requests are captured in the repository. This is not equivalent to obtaining every original exhibit or passing the case-selection gates.
-- Case status: RESEARCH CANDIDATE ONLY; NOT GREENLIT. Rights/access are uncleared, differentiation has not been assessed, current supervision terms are unverified, and material primary-record gaps remain.
+- Status: COMPLETED FOR THIS PASS USING T1/T2/T3 FALLBACKS; residual unknowns are bounded.
+- Meaning: Each material claim now has the strongest reasonably available source tier, claim status, corroboration status, limitations, and safe wording. Where T1 was unavailable, suitable T2/T3 evidence was used with attribution. Where disagreement remains, wording was narrowed or the detail omitted. This does not mean every underlying original exhibit was obtained.
+- Case status: RESEARCH CANDIDATE ONLY; NOT GREENLIT. Rights/access are uncleared, differentiation has not been assessed, and current supervision compliance/termination remains unknown. Several original documents remain unobtained, but the claims needed for a bounded research narrative now have documented T2/T3 fallbacks.
 
 ## Work in progress
 - Current item: Case-selection/greenlight review is the next stage; do not begin script or production.
@@ -35,7 +35,7 @@
   - Obtain the original Wipfli forensic audit report; the public presentation details remain secondary reporting only.
   - Obtain district-court judgment and sentencing transcript.
   - Obtain signed civil settlement agreement, payment confirmation, and final city recovery accounting.
-  - Reconcile the 159-versus-179 fictitious-invoice count; it remains unresolved.
+  - Invoice count remains numerically disputed (159 vs. 179); do not state a number. The admitted use of fabricated invoices is established.
   - Retrieve the actual Illinois FY2012–FY2014 financial statements listed in the official City of Dixon archive; a similarly named California report was excluded.
   - Verify the discovery chronology and public-service impact against city records.
   - Keep the 1988–1990 Sister City theft distinct and establish its scope before deciding whether to include it.
@@ -62,7 +62,7 @@ Obtain the original Wipfli forensic audit (or document a formal access barrier),
 ## Recovery verification
 - Files read and verified in this session: core/GIT_WORKFLOW.md, core/OPERATING_RULES.md, core/RESEARCH_STANDARDS.md, workflow/END_TO_END_WORKFLOW.md, bible/CHANNEL_BIBLE.md, memory/PROJECT_STATE.md, templates/EVIDENCE_LEDGER.md, templates/EPISODE_LOG.md, templates/SESSION_HANDOFF.md, episodes/EP-002-planning/EPISODE_LOG.md, episodes/EP-002-planning/SESSION_HANDOFF.md.
 - Latest relevant episode-log update: episodes/EP-002-planning/EPISODE_LOG.md.
-- Saved research artifacts: research/SOURCE_REGISTER.md (SRC-011 turnover order, SRC-012 settlement report, SRC-013 indictment, SRC-014 substitute-assets motion, SRC-015 official municipal archive), research/INVESTIGATION_TIMELINE.md (settlement, turnover, and September 2015 continuing-collection chronology), evidence/EVIDENCE_LEDGER.md (23 claims; CL-020/021 settlement and turnover; CL-022 continuing forfeiture collection; CL-023 official municipal document archive).
+- Saved research artifacts: research/SOURCE_REGISTER.md (SRC-011 turnover order, SRC-012 settlement report, SRC-013 indictment, SRC-014 substitute-assets motion, SRC-015 municipal archive, SRC-016 PBS first-hand interview, SRC-017 ACFE specialist article, SRC-018 official city recovery statement, SRC-019 AP/NPR recovery snapshot, SRC-020 docket index), research/INVESTIGATION_TIMELINE.md (settlement, turnover, and September 2015 continuing-collection chronology), evidence/EVIDENCE_LEDGER.md (23 claims; CL-020/021 settlement and turnover; CL-022 continuing forfeiture collection; CL-023 municipal archive; CL-024 discovery testimony; CL-025 approximate recovery; CL-026 disputed invoice count; CL-027 attributed Wipfli presentation; CL-028 current supervision unknown).
 - Any partial or failed writes: Initial evidence-ledger update failed because the expected open-gap anchor did not match; no partial write occurred. The revised exact-anchor update succeeded. Repository validator and local diff inspection were unavailable through the connector; no validation pass is claimed.
 - Possible unsaved chat-only work: None of the structured research artifacts are intentionally left only in chat. Some exploratory notes are represented in the saved source register and gap list.
 
