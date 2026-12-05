@@ -15,7 +15,11 @@
 | SRC-004 | U.S. Attorney's Office, Northern District of Illinois, arrest/complaint announcement | 2012-04-17 | https://www.justice.gov/archive/usao/iln/rockford/2012/pr0417_01.pdf | Initial public account of employee review of bank statements, mayor referral, account description, and early investigative allegations | Charging-stage account. Statements about the alleged scheme at this point must remain attributed as allegations unless later admitted/adjudicated. |
 | SRC-005 | Executive Grant of Clemency / Federal Register or GovInfo presidential document | 2024-12-12 | https://www.govinfo.gov/content/pkg/DCPD-202401072/pdf/DCPD-202401072.pdf | Context for the administration's December 12, 2024 clemency actions | General presidential statement does not itself name Crundwell in the excerpt. Pair with the individual executive warrant / docket entry before narrating her specific commutation details. |
 
-| SRC-010 | Executive Grant of Clemency, group warrant signed by President Joseph R. Biden Jr. | 2024-12-12 | https://www.justice.gov/pardon/media/1380216/dl | Identifies Rita Crundwell by name and registration number; commutes her total sentence of confinement to expire Dec. 22, 2024, while leaving supervised release and other sentence components intact | T1 individual executive warrant; primary document. Relevant PDF page 5 (Rita Crundwell listed) and opening grant terms. |
+### Additional T1 record — SRC-010
+
+**Executive Grant of Clemency (group warrant), signed by President Joseph R. Biden Jr., 2024-12-12**  
+URL: https://www.justice.gov/pardon/media/1380216/dl  
+The opening grant terms commute the total sentence of confinement to expire December 22, 2024, leaving supervised release and all other sentence components intact. Rita Crundwell is listed by name and registration number on PDF page 5. This is the individual primary warrant record, not merely the general presidential announcement.
 
 ## T2 — Strong secondary / specialist analysis
 
