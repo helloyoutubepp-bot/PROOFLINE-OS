@@ -3,74 +3,95 @@
 ## Identity
 - Episode ID: EP-002
 - Working title: Not selected
-- Case / subject: Not selected
-- Status: PLANNED
-- Target geography: Not selected
+- Case / subject: Rita Crundwell / City of Dixon, Illinois
+- Status: RESEARCH
+- Target geography: Dixon, Illinois, United States
 - Created: 2026-12-05
-- Last updated: 2026-12-05
+- Last updated: 2026-12-05 15:52 +05:00
 - Publication URL: Not applicable
 
 ## Case greenlight
-- Proof spine: Not assessed
-- Novelty / fresh angle: Not assessed
-- Rights and access: Not assessed
-- Legal / ethical resolution: Not assessed
-- Title specificity: Not assessed
-- Verifiable aftermath: Not assessed
-- Solo feasibility: Not assessed
-- Score: Not assessed
-- Hard gates: NOT ASSESSED
-- Decision and rationale: NOT GREENLIT. Workspace initialization does not select or approve a case.
+- Proof spine: Preliminary: admitted diversion of $53,740,394 through an undisclosed RSCDA account and fictitious paperwork; exact narrative angle remains under evaluation.
+- Novelty / fresh angle: Not assessed. Existing extensive coverage creates a differentiation requirement.
+- Rights and access: NOT CLEARED. No key archival image, video, document-reproduction, or music rights have been cleared.
+- Legal / ethical resolution: Core federal wire-fraud case resolved by guilty plea and sentence; appeal affirmed. December 2024 commutation and current supervised-release details require primary warrant/docket verification.
+- Title specificity: Not approved; avoid unsupported claim language.
+- Verifiable aftermath: Partially documented by appellate opinion (civil settlement and asset-sale snapshot); underlying settlement/recovery records not yet obtained.
+- Solo feasibility: Preliminary only; no production plan or rights review completed.
+- Score: Not finalized; no weighted Content Playbook score entered.
+- Hard gates: NOT PASSED — rights/access not cleared; current legal status and documentary angle still require verification.
+- Decision and rationale: RESEARCH CANDIDATE ONLY. User selected the case and authorized research. Not greenlit for scripting or production.
 
 ## Research
-- Research plan: Not started
-- Primary sources: None recorded
-- Secondary sources: None recorded
-- Open questions: Case not selected.
-- Known disputes / unknowns: Not assessed.
+- Research plan: Build claim-level evidence ledger, chronological timeline, source register, and gap list. Prefer primary court filings, appellate opinion, DOJ records, individual clemency warrant, city audit, civil litigation and municipal records. Research standards permit suitable single-source claims when clearly attributed and bounded; no fixed source-count requirement.
+- Primary sources:
+  - Plea Agreement, United States v. Crundwell, No. 12 CR 50027 (2012-11-14): https://www.justice.gov/archive/usao/iln/chicago/2012/pr1114_01a.pdf
+  - DOJ sentencing announcement (2013-02-14): https://www.justice.gov/usao-ndil/pr/former-dixon-comptroller-rita-crundwell-sentenced-nearly-20-years-federal-prison-537
+  - Seventh Circuit opinion, No. 13-1407 (2013-11-15): https://www.govinfo.gov/content/pkg/USCOURTS-ca7-13-01407/pdf/USCOURTS-ca7-13-01407-0.pdf
+  - DOJ arrest/complaint announcement (2012-04-17): https://www.justice.gov/archive/usao/iln/rockford/2012/pr0417_01.pdf
+- Secondary sources:
+  - Journal of Forensic & Investigative Accounting (2015): https://web.nacva.com/JFIA/Issues/JFIA-2015-1_11.pdf
+  - Local reporting on Wipfli audit presentation (2014-01-29): https://www.ritacrundwell.com/rita-crundwell-audit-indicates-positive-future-for-dixon/
+  - WBEZ interview with forensic-accounting professor Kelly Richmond Pope (2017-11-15): https://www.wbez.org/morning-shift/2017/11/15/documentary-chronicles-how-rita-crundwell-stole-53m-from-dixon-illinois
+  - CBS Chicago report on release after clemency (2024-12-21): https://www.cbsnews.com/chicago/news/disgraced-former-dixon-ill-comptroller-rita-crundwell-released-from-custody-after-getting-clemency-from-president-biden/
+- Evidence ledger: evidence/EVIDENCE_LEDGER.md (initial 19 claim records; open gaps recorded).
+- Source register: research/SOURCE_REGISTER.md.
+- Investigation timeline: research/INVESTIGATION_TIMELINE.md.
+- Open questions:
+  1. Resolve invoice count discrepancy: DOJ sentencing announcement says 159; 2015 specialist article says 179.
+  2. Obtain original Wipfli forensic audit report and establish exact scope/findings.
+  3. Obtain criminal complaint, indictment, judgment, sentencing transcript, restitution/forfeiture orders.
+  4. Obtain individual 2024 clemency warrant and verify supervised-release terms/status.
+  5. Obtain civil pleadings/settlement documents and a reliable recovery accounting; settlement is not an admission.
+  6. Verify discovery chronology using contemporaneous city records/testimony.
+  7. Independently test public-service impact using municipal budgets, staffing, road and police records.
+  8. Keep the 1988–1990 Sister City theft separate from the RSCDA scheme; verify scope before including.
+- Known disputes / unknowns: Invoice count 159 vs 179; audit report not obtained; civil settlement and asset recovery only summarized in appellate opinion; exact clemency warrant not yet obtained; exact discovery date requires corroboration.
 
 ## Production links
-- Evidence ledger: Not started
-- Script: Not started
-- Storyboard: Not started
-- Asset ledger: Not started
-- Image prompts: Not started
+- Evidence ledger: evidence/EVIDENCE_LEDGER.md
+- Source register: research/SOURCE_REGISTER.md
+- Investigation timeline: research/INVESTIGATION_TIMELINE.md
+- Script: Not started — research gate not complete.
+- Storyboard: Not started.
+- Asset ledger: Not started.
+- Image prompts: Not started.
 - Visual memory: Canonical memory read; empty intake index. No image decoding authorized or performed.
-- Animation plan: Not started
-- Sound plan: Not started
-- Thumbnail: Not started
-- Title: Not started
-- Description / source list: Not started
+- Animation plan: Not started.
+- Sound plan: Not started.
+- Thumbnail: Not started.
+- Title: Not approved.
+- Description / source list: Not started.
 
 ## Session continuity
-- Latest checkpoint timestamp (include timezone): 2026-12-05
-- Repository revision read before this checkpoint (base commit): e548bb3b6d16691ae8941d839709e2ce0d14372b
+- Latest checkpoint timestamp (include timezone): 2026-12-05 15:52 +05:00
+- Repository revision read before this checkpoint (base commit): f4ef9c384607792e0b2c5cff2792cebb6e49f594
 - Active platform: ChatGPT
-- Current workflow stage: 0 — workspace initialized; case not selected or greenlit
+- Current workflow stage: 3–4 — initial investigative research and evidence-ledger checkpoint
 - Handoff file: SESSION_HANDOFF.md
-- Last verified completed action: Read required Proofline policies, project state, prior episode baseline, templates, and created the dedicated episode branch.
-- Current in-progress item: Episode planning has not started.
-- Exact next action: Before case planning, obtain the latest available YouTube Studio analytics export/screenshots or user-supplied metrics; then review case pipeline options and evaluate a case.
-- Pending user approvals / blockers: No case selected or greenlit. Latest analytics beyond the 2026-12-04 partial EP-001 snapshot are not available through this repository connection.
+- Last verified completed action: Created and committed initial source register, investigation timeline, and evidence ledger on the episode branch.
+- Current in-progress item: Primary-source retrieval and resolution of the specific research gaps.
+- Exact next action: Retrieve the individual clemency warrant/docket record, original Wipfli audit, and district-court judgment/sentencing records; update source register and claim rows with pinpoint citations and revised status.
+- Pending user approvals / blockers: User authorized research and repository updates. Case greenlight, script approval, production, and publication remain pending.
 
 ## QA
-- Factual accuracy: NOT STARTED
-- Source integrity: NOT STARTED
-- Narrative: NOT STARTED
-- Visual integrity: NOT STARTED
-- Audio: NOT STARTED
-- Packaging: NOT STARTED
-- Legal / ethical: NOT STARTED
-- Technical: NOT STARTED
-- Final decision: NOT APPLICABLE
+- Factual accuracy: NOT STARTED — research in progress.
+- Source integrity: IN PROGRESS — initial sources catalogued; several primary records outstanding.
+- Narrative: NOT STARTED.
+- Visual integrity: NOT STARTED.
+- Audio: NOT STARTED.
+- Packaging: NOT STARTED.
+- Legal / ethical: IN PROGRESS — core conviction resolved; current legal status and rights checks outstanding.
+- Technical: NOT STARTED.
+- Final decision: NOT APPLICABLE — not in publication QA.
 
 ## Publication and learning
-- Publish date: Not published
-- Analytics snapshots: Prior channel baseline linked in publication/ANALYTICS_REVIEW.md; not a new EP-002 performance record.
-- Viewer feedback: Not applicable
-- Corrections: None recorded
-- Observations: Workspace only; no case-specific work has begun.
-- Hypotheses: None
-- Tests: None
-- Lessons: None
-- Next action: Obtain latest available YouTube analytics before case planning.
+- Publish date: Not published.
+- Analytics snapshots: EP-001 baseline only; no EP-002 analytics.
+- Viewer feedback: Not applicable.
+- Corrections: None.
+- Observations: The plea agreement directly admits the core account/transfer scheme and gives a specific Sept. 8, 2009 transaction. The appellate opinion supplies an important public-service and audit-failure narrative, but it summarizes underlying proceedings rather than replacing audit workpapers.
+- Hypotheses: The most distinctive angle may be the institutional control failures and the precise record trail that exposed the account; this remains a hypothesis until audit and city records are examined.
+- Tests: Resolve the 159/179 invoice discrepancy; verify city audit, civil settlement, recovery and clemency records.
+- Lessons: Keep the earlier 1988–1990 conduct separate from the principal RSCDA scheme; do not treat a settlement as admission or asset-sale figures as final recovery.
+- Next action: Continue primary-record retrieval and update evidence ledger before scripting.
