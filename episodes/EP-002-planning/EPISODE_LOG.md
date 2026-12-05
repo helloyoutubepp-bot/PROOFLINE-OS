@@ -132,3 +132,15 @@
 - Script structure follows the approved paper-trail/evidence-audit angle. It distinguishes plea admissions, Swanson's retrospective recollection, the Seventh Circuit's impact account, the 2013 civil settlement, the 2015 court collection orders/motion, the May 2020 City recovery statement, and the 2024 clemency warrant.
 - Script explicitly omits the disputed invoice count and does not assert a final net recovery total or current supervised-release status.
 - Next: source-by-source fact-check each narration sentence and on-screen label; revise before storyboard.
+
+
+## Script fact-check checkpoint — 2026-12-05
+- User approved proceeding. The first TTS draft was checked claim by claim against the primary plea agreement, Seventh Circuit opinion, 2015 district-court order, 2024 DOJ clemency warrant, official City of Dixon statement, and Kathe Swanson's PBS Wisconsin interview transcript.
+- Revised `scripts/EPISODE_SCRIPT.md` and saved it as FACT-CHECKED DRAFT — AWAITING EDITORIAL APPROVAL.
+- Confirmed: hidden account opened Dec. 18, 1990; sole control/withdrawal authority; legitimate-account and Capital Development Fund route; fictitious State of Illinois invoices; city-mail handling; Sept. 8, 2009 transaction ($150,000 + $200,000 into Capital Development Fund, $350,000 to RSCDA, $225,000 to RC Quarter Horses, enabling the Pizzazzy Lady check); $53,740,394 transferred; scheme end date Apr. 17, 2012.
+- Confirmed and attributed: Swanson's October 2011 request for all bank statements, discovery of the RSCDA account, holding the statement in her car, and telling Mayor Burke three days later; Seventh Circuit impact figures (28% of budget, Street Department staffing from nine to six, reduced maintenance, 65 blocks resurfaced across more than 100 miles).
+- Recovery wording tightened: 2013 civil settlement, restitution judgment, forfeiture judgment, 2015 turnover orders, Doc. 263 motion, and May 13, 2020 City recovery statement remain separate. Turnover orders are not represented as confirmed receipts. No final net recovery total is asserted.
+- Legal wording checked: 235-month sentence and restitution; Seventh Circuit affirmance; Dec. 12, 2024 commutation effective Dec. 22, 2024, leaving supervised release and other sentence components intact. Current supervision status is not asserted.
+- Disputed invoice count (159 vs. 179) remains omitted. Original Wipfli audit, signed settlement/payment records, final recovery ledger, and post-clemency supervision record remain unavailable; no script claim depends on them.
+- Next action: user editorial approval of the fact-checked draft. After approval, read Visual Memory and relevant records before storyboard. No storyboard or visual/animation prompts created yet.
+- Publication remains blocked pending all eight QA gates and separate user authorization. No PR merge, no main-branch changes, and repository validator not run.
