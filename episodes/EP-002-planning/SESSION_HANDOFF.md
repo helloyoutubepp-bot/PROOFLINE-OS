@@ -196,3 +196,15 @@ Obtain the original Wipfli forensic audit (or document a formal access barrier),
 - Script editorial approval remains valid. No image generation, animation, editing, publication, PR merge, or main-branch work is authorized by this correction.
 - This entry supersedes the earlier handoff override claiming that EP-002 had no storyboard stage and that the direct visual-prompt set was active.
 - Exact next production action: when the user is ready, recreate the EP-002 storyboard for review. Do not generate replacement visual prompts until the new storyboard is explicitly approved.
+
+
+## Current resume override — replacement storyboard draft saved (2026-12-06)
+- Verified active branch: `episode/ep-002-planning`. Latest known storyboard commit: `7af5b768af6d226ef4356827a2060b551cd75a8c`; episode-log checkpoint commit: `04c2b1f6ed21c386c1d9f0bfae99882f39947fea`.
+- The user restarted storyboarding after explicitly discarding the earlier storyboard and all prompts derived from it. The discarded files/content were not reused.
+- New file: `episodes/EP-002-planning/visuals/STORYBOARD.md`. It maps the current approved script's 135 narration sentences one-to-one to SB-001–SB-135 across eight sequences (12 / 22 / 14 / 15 / 12 / 34 / 11 / 15). Older historical 131-beat checkpoints refer to prior work and are superseded by this fresh storyboard.
+- Storyboard entries include verbatim narration, individual visual idea/composition, selective title use, handwritten-annotation decision, asset-family link, classification/disclosure constraints, and sequence source/claim traceability.
+- Current visual direction: intentional premium editorial paper collage; Made by AI Playbook principles adapted under Channel Bible authority. Red only for very fine hand-drawn circles, extremely thin connectors, and fine arrows; no red paper strips/cards/blocks. Handwritten notes are graphite/ink, visibly hand-drawn, concise, and purposeful. Editorial titles are selective. No digital-looking UI annotation or chunky arrow devices.
+- Visual Memory is empty; all original visual directions are marked NEW. Asset IDs are planned asset families only; no assets have been created or rights-cleared.
+- Status: STORYBOARD DRAFT — AWAITING USER REVIEW. Do not mark LOCKED until the user reviews the generated visuals and explicitly requests the status change.
+- No new `VISUAL_PROMPTS.md` exists yet. Do not create image prompts until the user asks to proceed to the separate second stage. No image generation, animation prompts, animation, editing, sound design, publication, PR merge, or main-branch changes are authorized by this checkpoint.
+- Exact next action: user reviews `visuals/STORYBOARD.md`; when instructed, create the standalone prompt set with one complete, paste-ready prompt per storyboard ID.
