@@ -14,7 +14,7 @@
 - Proof spine: Preliminary: admitted diversion of $53,740,394 through an undisclosed RSCDA account and fictitious paperwork; exact narrative angle remains under evaluation.
 - Novelty / fresh angle: Not assessed. Existing extensive coverage creates a differentiation requirement.
 - Rights and access: NOT CLEARED. No key archival image, video, document-reproduction, or music rights have been cleared.
-- Legal / ethical resolution: Core federal wire-fraud case resolved by guilty plea and sentence; appeal affirmed. December 2024 commutation and current supervised-release details require primary warrant/docket verification.
+- Legal / ethical resolution: Core federal wire-fraud case resolved by guilty plea and sentence; appeal affirmed. Primary group clemency warrant verifies confinement commuted to expire 2024-12-22, with supervised release and other sentence components left intact; current supervision status/terms still require later docket verification.
 - Title specificity: Not approved; avoid unsupported claim language.
 - Verifiable aftermath: Partially documented by appellate opinion (civil settlement and asset-sale snapshot); underlying settlement/recovery records not yet obtained.
 - Solo feasibility: Preliminary only; no production plan or rights review completed.
@@ -29,6 +29,7 @@
   - DOJ sentencing announcement (2013-02-14): https://www.justice.gov/usao-ndil/pr/former-dixon-comptroller-rita-crundwell-sentenced-nearly-20-years-federal-prison-537
   - Seventh Circuit opinion, No. 13-1407 (2013-11-15): https://www.govinfo.gov/content/pkg/USCOURTS-ca7-13-01407/pdf/USCOURTS-ca7-13-01407-0.pdf
   - DOJ arrest/complaint announcement (2012-04-17): https://www.justice.gov/archive/usao/iln/rockford/2012/pr0417_01.pdf
+  - Executive Grant of Clemency group warrant (2024-12-12): https://www.justice.gov/pardon/media/1380216/dl
 - Secondary sources:
   - Journal of Forensic & Investigative Accounting (2015): https://web.nacva.com/JFIA/Issues/JFIA-2015-1_11.pdf
   - Local reporting on Wipfli audit presentation (2014-01-29): https://www.ritacrundwell.com/rita-crundwell-audit-indicates-positive-future-for-dixon/
@@ -41,12 +42,11 @@
   1. Resolve invoice count discrepancy: DOJ sentencing announcement says 159; 2015 specialist article says 179.
   2. Obtain original Wipfli forensic audit report and establish exact scope/findings.
   3. Obtain criminal complaint, indictment, judgment, sentencing transcript, restitution/forfeiture orders.
-  4. Obtain individual 2024 clemency warrant and verify supervised-release terms/status.
   5. Obtain civil pleadings/settlement documents and a reliable recovery accounting; settlement is not an admission.
   6. Verify discovery chronology using contemporaneous city records/testimony.
   7. Independently test public-service impact using municipal budgets, staffing, road and police records.
   8. Keep the 1988–1990 Sister City theft separate from the RSCDA scheme; verify scope before including.
-- Known disputes / unknowns: Invoice count 159 vs 179; audit report not obtained; civil settlement and asset recovery only summarized in appellate opinion; exact clemency warrant not yet obtained; exact discovery date requires corroboration.
+- Known disputes / unknowns: Invoice count 159 vs 179; audit report not obtained; civil settlement and asset recovery only summarized in appellate opinion; exact discovery date requires corroboration. The individual clemency warrant is obtained; current supervised-release status/terms still require later docket verification.
 
 ## Production links
 - Evidence ledger: evidence/EVIDENCE_LEDGER.md
