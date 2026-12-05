@@ -46,7 +46,7 @@
 
 ## Current validation record
 
-- v0.5.0 policy-branch validation: **PENDING** GitHub Actions; do not treat prior-version runs as validation of this change.
+- v0.5.0 static repository validation: **PASS — 304 checks** on the final policy-branch head, GitHub Actions run [47504168577](https://github.com/helloyoutubepp-bot/PROOFLINE-OS/actions/runs/47504168577). This validates static integrity only; platform runtime scenarios remain pending.
 - Last verified main baseline: v0.4.0 static validation passed on GitHub Actions run [47293520499](https://github.com/helloyoutubepp-bot/PROOFLINE-OS/actions/runs/47293520499).
 - Historical baseline: v0.3.9 passed 251 checks (run [47285563337](https://github.com/helloyoutubepp-bot/PROOFLINE-OS/actions/runs/47285563337)); v0.3.8 passed 226 checks (run [47283108330](https://github.com/helloyoutubepp-bot/PROOFLINE-OS/actions/runs/47283108330)).
 - Claude Skill metadata and repository-relative links: **PASS** in the static validator.
