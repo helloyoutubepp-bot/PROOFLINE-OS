@@ -7,7 +7,7 @@ import sys
 ROOT = Path(__file__).resolve().parents[1]
 REQUIRED_FILES = [
     "README.md", "CHANGELOG.md", "commands/COMMAND_REGISTRY.md", "bible/CHANNEL_BIBLE.md",
-    "core/OPERATING_RULES.md", "core/GIT_WORKFLOW.md", "workflow/END_TO_END_WORKFLOW.md",
+    "core/OPERATING_RULES.md", "core/GIT_WORKFLOW.md", "core/RESEARCH_STANDARDS.md", "workflow/END_TO_END_WORKFLOW.md",
     "workflow/IMAGE_INTAKE_AND_VISUAL_MEMORY.md", "workflow/VISUAL_INTELLIGENCE_LEARNING.md", "workflow/HANDWRITTEN_ANNOTATIONS.md",
     "memory/PROJECT_STATE.md", "memory/visual/VISUAL_MEMORY.md",
     "platforms/claude/SKILL.md", "platforms/chatgpt/INSTRUCTIONS.md",
@@ -23,7 +23,6 @@ ADAPTERS = [
 ]
 CASE_GATES = [
     "rights cleared for key assets",
-    "at least two independent sources for each key claim",
     "resolution supports responsible naming",
     "no unsupported title claim",
 ]
@@ -68,8 +67,8 @@ for rel in ADAPTERS:
     for gate in QA_GATES:
         check(gate in content, f"{rel} missing pre-publication QA gate: {gate}")
     for phrase in [
-        "visual memory authorization gate", "primary sources",
-        "independently", "american english", "tts",
+        "visual memory authorization gate", "research_standards.md",
+        "t1", "t2", "t3", "single-source", "american english", "tts",
         "netflix crime-documentary-inspired",
         "made by ai playbook", "core/operating_rules.md",
         "visual_prompts.md", "animation_prompts.md",
@@ -95,8 +94,8 @@ check("s12 — animation prompt document" in scenarios, "Missing S12 animation p
 check("s13 — visual intelligence batch learning" in scenarios, "Missing S13 visual intelligence batch-learning scenario.")
 check("s14 — visual intelligence retrieval and qc" in scenarios, "Missing S14 visual intelligence retrieval/QC scenario.")
 check("s15 — handwritten annotation system" in scenarios, "Missing S15 handwritten annotation scenario.")
-check("behavioral scenarios s01–s26" in read("memory/PROJECT_STATE.md").lower(), "Project state has stale behavioral scenario coverage.")
-check("behavioral scenarios s01–s26" in scenarios, "Scenario validation record has stale scenario coverage.")
+check("behavioral scenarios s01–s30" in read("memory/PROJECT_STATE.md").lower(), "Project state has stale behavioral scenario coverage.")
+check("behavioral scenarios s01–s30" in scenarios, "Scenario validation record has stale scenario coverage.")
 for scenario in [
     "s16 — claude usage allowance interruption",
     "s17 — chatgpt conversation/context limit",
@@ -107,10 +106,22 @@ for scenario in [
     check(any(line.startswith("| " + scenario) for line in scenarios.splitlines()),
           f"Scenario matrix row missing or outside table: {scenario}")
 readme = read("README.md")
-check("version-0.4.0-informational" in readme, "README version badge is stale.")
-check("This repository is at version **0.4.0**." in readme, "README current version is stale.")
+changelog = read("CHANGELOG.md")
+version_match = re.search(r"(?m)^## (\d+\.\d+\.\d+) —", changelog)
+check(version_match is not None, "Changelog has no parseable current version entry.")
+if version_match:
+    current_version = version_match.group(1)
+    check(f"version-{current_version}-informational" in readme, "README version badge does not match current changelog version.")
+    check(f"This repository is at version **{current_version}**." in readme, "README current version does not match changelog.")
 check(read("CHANGELOG.md").lstrip().startswith("# Changelog"), "Changelog heading must precede release entries.")
 check("s01–s14" not in read("memory/PROJECT_STATE.md").lower(), "Project state contains stale S01–S14-only coverage.")
+research_standards = read("core/RESEARCH_STANDARDS.md").lower()
+for phrase in ["t1 is preferred, not mandatory", "t1", "t2", "t3", "widely accepted fact", "single-source", "derivative coverage only", "research loop"]:
+    check(phrase in research_standards, f"Canonical research standards missing: {phrase}")
+legacy_gate = "at least two " + "independent sources for each key claim"
+for rel in ["bible/CHANNEL_BIBLE.md", "workflow/END_TO_END_WORKFLOW.md", "platforms/claude/SKILL.md", "platforms/chatgpt/INSTRUCTIONS.md", "platforms/arena/INSTRUCTIONS.md", "README.md"]:
+    check(legacy_gate not in read(rel).lower(), f"Obsolete two-source hard gate remains in {rel}.")
+
 visual_memory = read("memory/visual/VISUAL_MEMORY.md").lower()
 for phrase in ["visual technique library", "storytelling technique library", "composition recipe library", "visual quality benchmarks", "learning status register", "handwritten arrows", "translucent highlights"]:
     check(phrase in visual_memory, f"Visual Memory missing learning shelf: {phrase}")
@@ -149,9 +160,9 @@ for scenario in [
     "s20 — repository unavailable during recovery",
 ]:
     check(scenario in scenarios, f"Missing session continuity scenario: {scenario}")
-check("behavioral scenarios s01–s26" in read("memory/PROJECT_STATE.md").lower(),
+check("behavioral scenarios s01–s30" in read("memory/PROJECT_STATE.md").lower(),
       "Project state has stale behavioral scenario coverage.")
-check("behavioral scenarios s01–s26" in scenarios,
+check("behavioral scenarios s01–s30" in scenarios,
       "Scenario validation record has stale behavioral scenario coverage.")
 
 # Prompt templates must expose explicit copy-ready blocks and evidence safeguards.
@@ -171,6 +182,11 @@ for phrase in [
     "merge the updated", "legacy branches",
 ]:
     check(phrase in git_workflow, f"Git workflow policy missing: {phrase}")
+check("core/research_standards.md" in read("core/OPERATING_RULES.md").lower(), "Operating Rules do not reference canonical research standards.")
+check("core/research_standards.md" in read("workflow/END_TO_END_WORKFLOW.md").lower(), "Workflow does not reference canonical research standards.")
+check("core/research_standards.md" in read("bible/CHANNEL_BIBLE.md").lower(), "Channel Bible does not reference canonical research standards.")
+for rel in ADAPTERS:
+    check("core/research_standards.md" in read(rel).lower(), f"{rel} does not reference canonical research standards.")
 check("core/git_workflow.md" in read("core/OPERATING_RULES.md").lower(),
       "Operating Rules do not reference the canonical Git workflow.")
 check("core/git_workflow.md" in read("README.md").lower(),
@@ -181,14 +197,22 @@ for rel in ADAPTERS:
     check("core/git_workflow.md" in read(rel).lower(),
           f"{rel} does not reference the canonical Git workflow.")
 for scenario in [
+    "s27 — t1 unavailable fallback",
+    "s28 — t3 and single-source fallback",
+    "s29 — widely accepted background fact",
+    "s30 — claim/source/corroboration separation",
+]:
+    check(any(line.startswith("| " + scenario) for line in scenarios.splitlines()),
+          f"Research fallback scenario missing or outside table: {scenario}")
+for scenario in [
     "s21 — os branch isolation",
     "s22 — episode branch and os update synchronization",
     "s23 — commit and pull-request discipline",
 ]:
     check(any(line.startswith("| " + scenario) for line in scenarios.splitlines()),
           f"Git workflow scenario missing or outside table: {scenario}")
-check("version-0.4.0-informational" in read("README.md"), "README version badge is stale.")
-check("This repository is at version **0.4.0**." in read("README.md"), "README current version is stale.")
+check(version_match is not None and f"version-{version_match.group(1)}-informational" in read("README.md"), "README version badge is stale.")
+check(version_match is not None and f"This repository is at version **{version_match.group(1)}**." in read("README.md"), "README current version is stale.")
 
 
 # Shared dynamic command registry and adapter parity.

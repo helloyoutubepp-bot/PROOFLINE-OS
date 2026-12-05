@@ -29,7 +29,7 @@ Use lowercase kebab-case and one of these prefixes:
 | `test/` | Tests or validation-only changes | `test/session-recovery-cases` |
 | `chore/` | Maintenance, tooling, dependency or repository housekeeping | `chore/update-tooling` |
 | `episode/` | One episode's production artifacts | `episode/ep-002-case-slug` |
-| `release/` | Explicitly approved release preparation | `release/v0.4.0` |
+| `release/` | Explicitly approved release preparation | `release/v0.5.0` |
 
 Branch names must describe one coherent task. Keep them short, stable, and specific. Do not include spaces, personal names, dates, or temporary session identifiers.
 

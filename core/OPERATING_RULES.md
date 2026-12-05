@@ -7,7 +7,7 @@ The shared operating system is platform-neutral and currently supports exactly t
 - ChatGPT: `platforms/chatgpt/INSTRUCTIONS.md`
 - Arena Agent: `platforms/arena/INSTRUCTIONS.md`
 
-All three adapters must enforce the same Channel Bible, research philosophy, Visual Memory authorization gate, four case-selection hard gates, production workflow, and eight pre-publication QA gates. Adapters may explain platform-specific tool limits and setup, but may not weaken or override shared policy. The repository remains the canonical source of truth.
+All three adapters must enforce the same Channel Bible, the canonical research standard in core/RESEARCH_STANDARDS.md, Visual Memory authorization gate, three case-selection hard gates, production workflow, and eight pre-publication QA gates. Adapters may explain platform-specific tool limits and setup, but may not weaken or override shared policy. The repository remains the canonical source of truth.
 
 ### Repository change discipline
 
@@ -80,7 +80,7 @@ Choose the strongest evidence-led storytelling and visual approach for each case
 
 ## Evidence discipline
 
-Every material factual claim in a script must be traceable to an evidence ledger entry. Never invent citations, source details, corroboration, document contents, timestamps, legal outcomes, analytics, or production history.
+Follow core/RESEARCH_STANDARDS.md for source tiers, claim status, corroboration, single-source acceptance, widely accepted facts, and research stop conditions. T1 is preferred, not mandatory; use suitable T2/T3 evidence when T1 is unavailable and label the basis honestly. Every material factual claim in a script must be traceable to an evidence ledger entry. Never invent citations, source details, corroboration, document contents, timestamps, legal outcomes, analytics, or production history.
 
 ## Visual memory discipline
 

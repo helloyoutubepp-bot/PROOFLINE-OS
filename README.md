@@ -6,7 +6,7 @@
 
 **Evidence-led true-crime documentaries · Claude + ChatGPT + Arena Agent · Research to publication**
 
-[![Version](https://img.shields.io/badge/version-0.4.0-informational)](CHANGELOG.md)
+[![Version](https://img.shields.io/badge/version-0.5.0-informational)](CHANGELOG.md)
 [![Platforms](https://img.shields.io/badge/platforms-Claude%20%7C%20ChatGPT%20%7C%20Arena-blue)](#platform-adapters)
 [![Language](https://img.shields.io/badge/language-American%20English-lightgrey)](#channel-standards)
 
@@ -30,7 +30,7 @@ This repository is the canonical home for Proofline's approved operating standar
 
 - **Maintains channel identity:** one approved Channel Bible shared across supported AI platforms.
 - **Guides case selection:** evaluates the proof spine, novelty, source access, legal/ethical status, aftermath, title potential, and production feasibility.
-- **Enforces evidence discipline:** prioritizes primary records, checks important claims independently, and separates established facts from inference, dispute, hypotheses, and unknowns.
+- **Enforces evidence discipline:** prefers primary records but accepts suitable secondary sources and clearly labelled widely accepted facts when primary evidence is unavailable; separates source quality, claim status, and corroboration.
 - **Builds documentaries:** guides research, evidence ledgers, scripts, storyboards, standalone copy-ready image prompts, standalone copy-ready animation prompts, sound, and edit decisions.
 - **Protects visual identity:** applies Proofline's editorial VOX-style paper-collage cutout language while allowing each case its own visual vocabulary.
 - **Builds cumulative visual intelligence:** authorized still-image references become a searchable library of visual techniques, storytelling methods, composition recipes, and visual quality benchmarks — not just inspiration.
@@ -49,7 +49,7 @@ The full authority is `bible/CHANNEL_BIBLE.md`. Key approved standards include:
 | Narration | TTS voiceover only |
 | Runtime | Determined by story and evidence; no fixed target |
 | Editorial focus | Evidence-led true crime and verifiable aftermath |
-| Research | Primary sources first; independent cross-verification |
+| Research | T1 preferred; T2/T3 and widely accepted facts allowed with clear labels |
 | Storytelling | Modern, curiosity-driven documentary craft; no forced formula |
 | Visual identity | Editorial VOX-style paper-collage cutouts |
 | Animation | Made by AI Playbook system, with evidence preserved |
@@ -69,7 +69,9 @@ PROOFLINE-OS/
 ├── bible/
 │   └── CHANNEL_BIBLE.md
 ├── core/
-│   └── OPERATING_RULES.md
+│   ├── OPERATING_RULES.md
+│   ├── GIT_WORKFLOW.md
+│   └── RESEARCH_STANDARDS.md
 ├── workflow/
 │   ├── END_TO_END_WORKFLOW.md
 │   ├── IMAGE_INTAKE_AND_VISUAL_MEMORY.md
@@ -131,7 +133,7 @@ PROOFLINE OS uses this adaptable workflow:
 1. **Project state and analytics review** — read current project records and review the latest available YouTube analytics before planning a new episode.
 2. **Channel and visual intelligence** — apply the approved Channel Bible and learn from relevant prior episodes.
 3. **Case development and greenlight** — assess the case's proof spine, novelty, rights/access, legal/ethical resolution, aftermath, packaging potential, and feasibility.
-4. **Investigative research** — seek primary sources first, then reputable secondary reporting for context and gaps.
+4. **Investigative research** — prefer T1 evidence; use suitable T2/T3 or clearly labelled widely accepted facts when T1 is unavailable.
 5. **Evidence ledger** — map every material claim to sources, exact references, corroboration, caveats, and status.
 6. **Script and fact-check** — write natural TTS-ready narration and connect claims to evidence.
 7. **Storyboard and visual plan** — translate the story into purposeful visual beats.
@@ -146,18 +148,13 @@ The workflow is flexible. It should adapt to the case rather than force every do
 
 ## Evidence and editorial safeguards
 
-Proofline's research philosophy is mandatory:
+Proofline's canonical research policy is core/RESEARCH_STANDARDS.md. T1 primary/direct evidence is preferred, not mandatory. When it is unavailable or impractical, use suitable T2 or T3 sources, or a genuinely widely accepted background fact where appropriate. A suitable single-source claim may be used with clear attribution and limitations. There is no fixed source-count gate.
 
-1. Start with primary sources: court records, indictments, judgments, trial exhibits, official reports, original footage, financial records, and authentic documents.
-2. Use reputable secondary reporting for context and research gaps.
-3. Independently cross-verify important claims.
-4. Distinguish established facts, inferences, disputed claims, hypotheses, and unknowns.
-5. Never mislabel secondary reporting as original evidence.
-6. Do not treat repeated coverage as independent corroboration.
+Keep source tier, claim status, and corroboration separate. Do not count derivative coverage as independent corroboration. Identify allegations, findings, testimony, settlements, and legal outcomes accurately. Never mislabel secondary reporting as original evidence or imply that a source proves more than it does. Record counter-evidence and uncertainty, and stop repeating broad searches once the remaining gap and its effect on wording are documented.
 
 Ongoing cases may be covered with heightened care. Allegations must remain allegations; an unconvicted person must never be presented as guilty. Acquittals, disputed facts, investigative gaps, and unknowns must be represented accurately. Avoid gratuitous graphic content and unnecessary private information.
 
-Important claims should have concise source labels in the documentary. The video description should include a complete source list with direct links wherever possible.
+Important claims should have concise source labels alongside them. The video description should include a complete source list with direct links wherever possible.
 
 ## Visual and animation system
 
@@ -274,7 +271,7 @@ The approved Proofline Channel Bible records how those playbooks are applied to 
 
 ## Current project status
 
-This repository is at version **0.4.0**. Version 0.1.0 established the shared Channel Bible, core rules, production workflow, Claude and ChatGPT entry points, templates, and project-state file. Version 0.2.0 added the visual memory system, image intake/decode protocol, deterministic decoder, and initial visual-memory workflow; version 0.3.2 later added explicit authorization for persistent intake. Version 0.2.1 simplified Visual Memory to one canonical file, and version 0.2.2 expanded its schema for exhaustive still-image observation and visual-beat ideation. Version 0.3.0 added the per-episode `episodes/` workspace. Version 0.3.1 corrected five cross-file alignment issues. Version 0.3.3 added Arena Agent as the third platform adapter. Version 0.3.4 added static repository validation and behavioral scenarios. Version 0.3.5 added mandatory standalone image and animation prompt documents. Version 0.3.6 expanded authorized still-image intake into cumulative visual intelligence. Version 0.3.7 added the optional Handwritten Annotation System, with prompt, evidence-integrity, and visual-QA integration. Version 0.3.8 adds cross-platform session checkpoints, verified recovery, a reusable `SESSION_HANDOFF.md` template, and interruption/recovery acceptance scenarios S16–S20. Version 0.3.9 establishes the mandatory Git branching, Conventional Commit, episode-branch isolation, and pull-request workflow. Version 0.4.0 adds the parameterized cross-platform command registry, including dynamic episode startup and branch/workspace initialization. The established animation system remains explicitly excluded from visual-memory learning and unchanged by these additions.
+This repository is at version **0.5.0**. Version 0.5.0 replaces the fixed two-source research gate with flexible T1/T2/T3 source tiers, a clearly bounded widely accepted fact label, separate claim and corroboration statuses, single-source acceptance with disclosure, and explicit research stop conditions. It centralizes these rules in core/RESEARCH_STANDARDS.md and aligns the evidence ledger, workflow, adapters, validator, and scenarios. The established animation system remains unchanged. Version 0.1.0 established the shared Channel Bible, core rules, production workflow, Claude and ChatGPT entry points, templates, and project-state file. Version 0.2.0 added the visual memory system, image intake/decode protocol, deterministic decoder, and initial visual-memory workflow; version 0.3.2 later added explicit authorization for persistent intake. Version 0.2.1 simplified Visual Memory to one canonical file, and version 0.2.2 expanded its schema for exhaustive still-image observation and visual-beat ideation. Version 0.3.0 added the per-episode `episodes/` workspace. Version 0.3.1 corrected five cross-file alignment issues. Version 0.3.3 added Arena Agent as the third platform adapter. Version 0.3.4 added static repository validation and behavioral scenarios. Version 0.3.5 added mandatory standalone image and animation prompt documents. Version 0.3.6 expanded authorized still-image intake into cumulative visual intelligence. Version 0.3.7 added the optional Handwritten Annotation System, with prompt, evidence-integrity, and visual-QA integration. Version 0.3.8 adds cross-platform session checkpoints, verified recovery, a reusable `SESSION_HANDOFF.md` template, and interruption/recovery acceptance scenarios S16–S20. Version 0.3.9 establishes the mandatory Git branching, Conventional Commit, episode-branch isolation, and pull-request workflow. Version 0.4.0 adds the parameterized cross-platform command registry, including dynamic episode startup and branch/workspace initialization. The established animation system remains explicitly excluded from visual-memory learning and unchanged by these additions.
 
 The project-state file records two pipeline concepts from the Content Playbook:
 - “The Payroll Records That Hid $26 Million”

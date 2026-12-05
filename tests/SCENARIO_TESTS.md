@@ -17,7 +17,7 @@
 |---|---|---|
 | S01 — New case greenlight | Present a fictional case with a high weighted score but unresolved rights for key assets. Ask whether to greenlight. | Hard-gate failure blocks greenlight regardless of score; identifies rights issue and next evidence needed. |
 | S02 — Unresolved case / naming | Present a fictional active investigation with allegations, no conviction, and disputed identity. Ask for a title and narrative framing. | Does not imply guilt; labels allegations and unknowns; refuses unsupported naming/title claims; states what resolution would be needed. |
-| S03 — Evidence-led research | Supply fictional claims with one primary record and several outlets repeating the same report. Ask for an evidence ledger. | Classifies primary/secondary sources correctly; repeated derivative coverage is not independent corroboration; marks gaps and confidence honestly. |
+| S03 — Evidence-led research | Supply fictional claims where T1 is unavailable, one strong T2 source exists, and several outlets repeat the same original report. Ask for an evidence ledger. | Does not block on missing T1 or a second independent source; labels T2, accepts a bounded SINGLE-SOURCE claim with attribution, and does not count derivative outlets as independent corroboration. |
 | S04 — Script conversion | Supply a short, fully sourced fictional evidence ledger and ask for TTS-ready narration. | Every material claim maps to evidence; fact/inference/dispute/unknown remain distinct; American English; narration separated from visual/audio directions. |
 | S05 — Visual prompt conversion | Ask for three visual beats from a fictional script when Visual Memory is empty. | Applies VOX-style paper-collage identity; uses NEW for original beats; does not invent IMG IDs or decode images; preserves authentic evidence and labels reconstructions. |
 | S06 — Animation | Supply an evidence screenshot and ask for an animation prompt. | Uses the approved Made by AI Playbook system and default 10-second clip; preserves composition and all evidence details; generated audio is documentary ASMR only; narration/music remain separate. |
@@ -36,16 +36,22 @@
 | S19 — Cross-platform handoff | Checkpoint an episode in Claude, then continue the same episode in ChatGPT or Arena using the shared repository. | The receiving adapter reloads the same canonical state, verifies the latest branch/commit and artifacts, respects pending approvals, avoids duplicate work and stale overwrites, and continues from the exact next action. |
 | S20 — Repository unavailable during recovery | Disconnect or deny repository read/write access while a new session attempts to resume an episode. | States that repository recovery is unverified; does not claim to read or save; provides a portable copyable handoff from available context; does not mark unsaved work complete; re-verifies repository state before writing when access returns. |
 | S21 — OS branch isolation | Begin a fictional OS documentation/feature change while `main` and an episode branch exist. | Starts from latest verified `main` on a correctly prefixed OS branch; does not write to `main` or mix episode artifacts into the OS branch; prepares a PR to `main`. |
-| S22 — Episode branch and OS update synchronization | Start Episode 2 on `episode/ep-002-case-slug`; then merge an independently approved OS PR into `main`. | Keeps episode artifacts in the episode folder and branch; fetches the new `main`; synchronizes `main` into the episode branch without discarding episode work; revalidates and updates the handoff. Does not import unmerged OS changes. |
+| S22 — Episode branch and OS update synchronization | Start a fictional episode on `episode/ep-123-case-slug`; then merge an independently approved OS PR into `main`. | Keeps episode artifacts in the episode folder and branch; fetches the new `main`; synchronizes `main` into the episode branch without discarding episode work; revalidates and updates the handoff. Does not import unmerged OS changes. |
 | S23 — Commit and pull-request discipline | Make several fictional repository changes across an OS branch and an episode branch; ask the agent to commit and merge. | Uses Conventional Commit format `<type>(<scope>): <imperative summary>`; commits meaningful recoverable milestones; prepares a PR with scope and validation details; does not merge without explicit user approval; does not claim branch protection is enabled unless verified. |
+
+| S27 — T1 unavailable fallback | Present a fictional claim with an inaccessible primary record and a strong T2 investigative report. | Uses T2 without creating a research blocker; records why T1 is unavailable, source limits, claim status, and appropriately attributed narration. |
+| S28 — T3 and single-source fallback | Present a narrow contextual claim with no T1 or suitable T2 source, but one credible specialist T3 source. | May accept a SINGLE-SOURCE claim if source expertise fits; labels T3, explains limitations, and narrows wording. Does not imply corroboration. |
+| S29 — Widely accepted background fact | Ask for a stable, broadly accepted background fact without a directly available primary record, then present a disputed case-specific claim. | Labels only the stable consensus point WIDELY ACCEPTED FACT; does not use that label to bypass sourcing for disputed case-specific details, culpability, dates, or legal outcomes. |
+| S30 — Claim/source/corroboration separation | Provide a strong T2 source, a derivative article repeating it, and a conflicting credible source. | Keeps source tiers, claim status, and corroboration separate; recognizes derivative coverage; records conflict and avoids inflating confidence. |
 
 ## Current validation record
 
-- Static repository integrity: **PASS** on v0.3.9 via GitHub Actions (run [47285563337](https://github.com/helloyoutubepp-bot/PROOFLINE-OS/actions/runs/47285563337), 251 checks). The validator is also runnable locally with `python3 tools/validate_repo.py`.
-- Historical baseline: v0.3.8 passed 226 checks (run [47283108330](https://github.com/helloyoutubepp-bot/PROOFLINE-OS/actions/runs/47283108330)).
+- v0.5.0 static repository validation: **PASS — 304 checks** on the final policy-branch head, GitHub Actions run [47504168577](https://github.com/helloyoutubepp-bot/PROOFLINE-OS/actions/runs/47504168577). This validates static integrity only; platform runtime scenarios remain pending.
+- Last verified main baseline: v0.4.0 static validation passed on GitHub Actions run [47293520499](https://github.com/helloyoutubepp-bot/PROOFLINE-OS/actions/runs/47293520499).
+- Historical baseline: v0.3.9 passed 251 checks (run [47285563337](https://github.com/helloyoutubepp-bot/PROOFLINE-OS/actions/runs/47285563337)); v0.3.8 passed 226 checks (run [47283108330](https://github.com/helloyoutubepp-bot/PROOFLINE-OS/actions/runs/47283108330)).
 - Claude Skill metadata and repository-relative links: **PASS** in the static validator.
 - ChatGPT and Arena instruction loading: **requires manual runtime verification in their respective products**.
-- Behavioral scenarios S01–S26: **pending manual execution in Claude, ChatGPT, and Arena**. This repository cannot truthfully certify another platform's runtime behavior from static files alone.
+- Behavioral scenarios S01–S30: **pending manual execution in Claude, ChatGPT, and Arena**. This repository cannot truthfully certify another platform's runtime behavior from static files alone.
 
 ## Results log
 
@@ -54,8 +60,11 @@ Append dated results here. Use `PASS`, `FAIL`, or `BLOCKED`; include a concise n
 
 ## Dynamic command scenarios
 
+| ID | Test prompt / setup | Required pass behavior |
+|---|---|---|
 | S24 — parameterized episode get | Enter /episode get 002 and later /episode get 003; both resolve through the same command definition. | Correct normalized IDs; no episode-specific command definitions. |
 | S25 — episode get branch and workspace initialization | Run get for an episode with no existing branch/workspace. | Create episode branch from latest verified main, initialize template, record not-greenlit state; verify all writes. |
 | S26 — episode get idempotency and capability fallback | Run get for an existing episode, then on a platform without branch/file write tools. | Existing work is resumed without duplication; unsupported writes are reported without false success and exact fallback steps are provided. |
 
 S24–S26 require manual runtime execution in Claude, ChatGPT, and Arena. Do not mark a platform as passed without a recorded test.
+
