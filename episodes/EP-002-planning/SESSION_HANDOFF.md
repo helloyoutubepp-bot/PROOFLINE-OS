@@ -110,3 +110,14 @@ Obtain the original Wipfli forensic audit (or document a formal access barrier),
 - Residual unknowns remain bounded: exact invoice count, final audited recovery/net balance, and current supervised-release status. Missing Wipfli audit and signed settlement/payment records are not used to support narration.
 - Current stage: SCRIPT FACT-CHECK COMPLETE — AWAITING USER EDITORIAL APPROVAL. Do not begin storyboard until approved. After approval, read Visual Memory and relevant visual records, then create storyboard and standalone visual/animation prompt documents.
 - Publication remains unauthorized. All eight publication QA gates remain mandatory. Do not merge PR or write to `main` without separate explicit approval. Repository validator has not been run.
+
+
+## Editorial approval received — 2026-12-05
+- User explicitly approved the fact-checked EP-002 narration and eight-sequence structure. Editorial note: storyboard visuals must follow the Channel Bible; no random visual assignment; design every beat carefully.
+- Approval scope is script/editorial baseline only; title remains provisional; publication is not authorized.
+- Read before storyboard: `bible/CHANNEL_BIBLE.md`, `core/OPERATING_RULES.md`, `workflow/END_TO_END_WORKFLOW.md`, `workflow/VISUAL_INTELLIGENCE_LEARNING.md`, `workflow/HANDWRITTEN_ANNOTATIONS.md`, `memory/visual/VISUAL_MEMORY.md`, and EP-002 `visuals/ASSET_LEDGER.md`.
+- Visual Memory intake is empty: no verified IMG IDs, no USER-APPROVED techniques/recipes, and no visual references to cite. Original directions must be marked NEW; do not fabricate memory references.
+- Current stage: STORYBOARDING AUTHORIZED AFTER EXPLICIT SCRIPT APPROVAL. Default sentence-level narration coverage. Each beat must state narration coverage, narrative function, visual idea, evidence/source and claim IDs, composition/hierarchy, materials/palette, authenticity/disclosure, annotation decision, and constraints.
+- Storyboard has not yet been saved. No image generation, animation prompts, or production assets have been created.
+- Next exact action: create and audit `visuals/STORYBOARD.md` against every narration sentence, claim ledger, Channel Bible, and asset ledger; then produce standalone visual prompts in the next workflow stage.
+- Publication remains unauthorized; no PR merge or main-branch changes.
