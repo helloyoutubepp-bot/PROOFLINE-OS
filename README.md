@@ -69,7 +69,9 @@ PROOFLINE-OS/
 ├── bible/
 │   └── CHANNEL_BIBLE.md
 ├── core/
-│   └── OPERATING_RULES.md
+│   ├── OPERATING_RULES.md
+│   ├── GIT_WORKFLOW.md
+│   └── RESEARCH_STANDARDS.md
 ├── workflow/
 │   ├── END_TO_END_WORKFLOW.md
 │   ├── IMAGE_INTAKE_AND_VISUAL_MEMORY.md
