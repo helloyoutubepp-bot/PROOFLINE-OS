@@ -83,7 +83,7 @@
 
 ## QA
 - Factual accuracy: NOT STARTED — research in progress.
-- Source integrity: COMPLETE FOR THIS RESEARCH PASS — source relationships and access limits recorded; several primary records remain unavailable.
+- Source integrity: COMPLETE FOR THIS RESEARCH PASS — T1/T2/T3 fallbacks applied claim-by-claim; remaining unknowns and limits recorded.
 - Narrative: NOT STARTED.
 - Visual integrity: NOT STARTED.
 - Audio: NOT STARTED.
@@ -99,6 +99,6 @@
 - Corrections: None.
 - Observations: The plea agreement directly admits the core account/transfer scheme and gives a specific Sept. 8, 2009 transaction. The appellate opinion supplies an important public-service and audit-failure narrative, but it summarizes underlying proceedings rather than replacing audit workpapers.
 - Hypotheses: The most distinctive angle may be the institutional control failures and the precise record trail that exposed the account; this remains a hypothesis until audit and city records are examined.
-- Tests: Resolve the 159/179 invoice discrepancy; obtain original audit and civil settlement/payment records; establish actual restitution/recovery balance; verify later supervision docket status.
+- Tests: Invoice-count discrepancy resolved editorially by omitting the count (159 vs. 179 remains a documented conflict); audit fallback is attributed T3 reporting of Wipfli's public presentation; recovery fallback is the City's May 2020 approximate $40m statement; discovery chronology is supported by Swanson's PBS interview plus DOJ; current supervision beyond the clemency warrant remains unknown.
 - Lessons: Keep the earlier 1988–1990 conduct separate from the principal RSCDA scheme; do not treat a settlement as admission, court-ordered turnover as confirmed receipt, or asset-sale snapshots as final recovery.
-- Next action: Research dossier complete with limitations documented. Do not script; first conduct the case-selection hard-gate review. If retained, pursue the named primary-record requests.
+- Next action: Research dossier complete under the T1→T2→T3→widely accepted fallback rule. Proceed to formal case-selection hard-gate review; do not script until greenlight.
