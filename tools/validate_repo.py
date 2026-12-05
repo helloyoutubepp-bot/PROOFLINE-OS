@@ -22,7 +22,7 @@ ADAPTERS = [
     "platforms/arena/INSTRUCTIONS.md",
 ]
 CASE_GATES = [
-    "rights/access for key assets has a defensible plan",
+    "rights cleared for key assets",
     "resolution supports responsible naming",
     "no unsupported title claim",
 ]
