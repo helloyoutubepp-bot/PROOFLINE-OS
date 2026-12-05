@@ -1,35 +1,42 @@
 # PROOFLINE OS — Session Handoff
 
 ## Handoff status
-- Status: CURRENT
+- Status: CURRENT — research pass complete with bounded gaps
 - Last updated (include timezone): 2026-12-05
 - Platform: ChatGPT
 - Repository: helloyoutubepp-bot/PROOFLINE-OS
 - Branch: episode/ep-002-planning
 - Repository revision read before this checkpoint (base commit; verify actual current head on resume): c9cf7799eaff11577b8e6dd417192bd999c10644
 - Episode ID / working title: EP-002 / Rita Crundwell — working title not selected
-- Workflow stage: 3–4 — initial investigative research and evidence-ledger checkpoint
+- Workflow stage: Research dossier complete for this pass; case-selection gate not passed
 
 ## Task
 - User's current objective: Continue EP-002 research on the selected Rita Crundwell / City of Dixon case and keep the repository updated.
 
 ## Verified work completed
+- Completed one consolidated research pass and updated the source register, evidence ledger (23 claims), investigation timeline, episode log, and this handoff. Research is complete for this pass, not a claim that all underlying records are public or retrieved.
 - Re-read the current branch's canonical Git workflow, Operating Rules, Research Standards, end-to-end workflow, Channel Bible, project state, evidence-ledger template, episode log, and handoff.
 - Confirmed the active branch is episode/ep-002-planning; no work was written to main.
 - Created and committed `episodes/EP-002-planning/research/SOURCE_REGISTER.md` (source inventory, tiers, relationships, retrieval priorities).
 - Created and committed `episodes/EP-002-planning/research/INVESTIGATION_TIMELINE.md` (initial chronology with source IDs and cautions).
 - Updated and committed `episodes/EP-002-planning/evidence/EVIDENCE_LEDGER.md` (21 claim records; added CL-020 settlement and CL-021 restitution/turnover order).
 - Updated and committed `episodes/EP-002-planning/EPISODE_LOG.md` with current research status and open gates.
-- Core primary records inspected include the 2012 plea agreement, 2013 Seventh Circuit opinion, DOJ arrest and sentencing releases, December 12, 2024 DOJ group clemency warrant, and January 21, 2015 district-court turnover order (Doc. 217). The 2015 order explains that restitution and forfeiture are separate and cumulative, records that full restitution had not yet been made, and orders turnover of $73,104.50 and $17,461.36 from two third-party-held accounts.
+- Core records inspected include the 2012 plea agreement and indictment, 2013 Seventh Circuit opinion, DOJ arrest and sentencing releases, December 12, 2024 DOJ group clemency warrant, January 21, 2015 district-court turnover order (Doc. 217), and September 23, 2015 government motion for forfeiture of substitute assets (Doc. 263). The 2015 order explains that restitution and forfeiture are separate and cumulative, records that full restitution had not yet been made, and orders turnover of $73,104.50 and $17,461.36 from two third-party-held accounts. Doc. 263 shows further collection efforts against horse-association incentive interests, but not final recovery.
+
+## Research completion assessment
+- Status: COMPLETED FOR THIS PASS WITH DOCUMENTED LIMITATIONS.
+- Meaning: Core case facts, timeline, source relationships, legal-status caveats, public-impact leads, and the unresolved record requests are captured in the repository. This is not equivalent to obtaining every original exhibit or passing the case-selection gates.
+- Case status: RESEARCH CANDIDATE ONLY; NOT GREENLIT. Rights/access are uncleared, differentiation has not been assessed, current supervision terms are unverified, and material primary-record gaps remain.
 
 ## Work in progress
-- Current item: Primary-source retrieval and resolution of the named research gaps.
-- Exact point reached: Initial source register and chronology updated; 21 claim records saved. Case remains a RESEARCH CANDIDATE ONLY, not greenlit.
+- Current item: Case-selection/greenlight review is the next stage; do not begin script or production.
+- Exact point reached: Research register, chronology, and 23-claim ledger updated. Case remains a RESEARCH CANDIDATE ONLY, not greenlit.
 - What remains to finish:
   - Obtain the original Wipfli forensic audit report; the public presentation details remain secondary reporting only.
   - Obtain district-court judgment and sentencing transcript.
   - Obtain signed civil settlement agreement, payment confirmation, and final city recovery accounting.
   - Reconcile the 159-versus-179 fictitious-invoice count; it remains unresolved.
+  - Retrieve the actual Illinois FY2012–FY2014 financial statements listed in the official City of Dixon archive; a similarly named California report was excluded.
   - Verify the discovery chronology and public-service impact against city records.
   - Keep the 1988–1990 Sister City theft distinct and establish its scope before deciding whether to include it.
 
@@ -46,7 +53,7 @@
   4. The Jan. 2015 court order states full restitution had not yet been made and orders turnover of $73,104.50 and $17,461.36; this is not a final recovery accounting.
   5. Exact employee discovery and mayor referral chronology needs contemporaneous city records or testimony.
   6. The 1988–1990 separate Sister City conduct needs separate primary-source examination. Current supervised-release status/terms after the clemency warrant require later docket verification.
-- Access/tool limitations: Initial web search/open and GitHub repository operations succeeded. The actual Wipfli report, district-court docket attachments, and civil settlement records have not yet been obtained. No local checkout/validator execution was available through the GitHub connector; do not claim repo validation passed.
+- Access/tool limitations: Initial web search/open and GitHub repository operations succeeded. The actual Wipfli report, judgment and sentencing transcript, signed civil settlement/payment records, final recovery ledger, and post-clemency supervision record have not yet been obtained. The official city library lists annual financial reports, but the relevant Illinois PDFs still need retrieval and inspection. No local checkout/validator execution was available through the GitHub connector; do not claim repo validation passed.
 - Dependencies: Continue targeted source retrieval. No user input is required for the next research actions.
 
 ## Exact next action
@@ -55,7 +62,7 @@ Obtain the original Wipfli forensic audit (or document a formal access barrier),
 ## Recovery verification
 - Files read and verified in this session: core/GIT_WORKFLOW.md, core/OPERATING_RULES.md, core/RESEARCH_STANDARDS.md, workflow/END_TO_END_WORKFLOW.md, bible/CHANNEL_BIBLE.md, memory/PROJECT_STATE.md, templates/EVIDENCE_LEDGER.md, templates/EPISODE_LOG.md, templates/SESSION_HANDOFF.md, episodes/EP-002-planning/EPISODE_LOG.md, episodes/EP-002-planning/SESSION_HANDOFF.md.
 - Latest relevant episode-log update: episodes/EP-002-planning/EPISODE_LOG.md.
-- Saved research artifacts: research/SOURCE_REGISTER.md (SRC-011 primary 2015 turnover order and SRC-012 contemporaneous settlement report), research/INVESTIGATION_TIMELINE.md (settlement and 2015 turnover chronology), evidence/EVIDENCE_LEDGER.md (CL-020 settlement allocation and CL-021 court-ordered turnover/restitution status).
+- Saved research artifacts: research/SOURCE_REGISTER.md (SRC-011 turnover order, SRC-012 settlement report, SRC-013 indictment, SRC-014 substitute-assets motion, SRC-015 official municipal archive), research/INVESTIGATION_TIMELINE.md (settlement, turnover, and September 2015 continuing-collection chronology), evidence/EVIDENCE_LEDGER.md (23 claims; CL-020/021 settlement and turnover; CL-022 continuing forfeiture collection; CL-023 official municipal document archive).
 - Any partial or failed writes: Initial evidence-ledger update failed because the expected open-gap anchor did not match; no partial write occurred. The revised exact-anchor update succeeded. Repository validator and local diff inspection were unavailable through the connector; no validation pass is claimed.
 - Possible unsaved chat-only work: None of the structured research artifacts are intentionally left only in chat. Some exploratory notes are represented in the saved source register and gap list.
 
@@ -63,5 +70,5 @@ Obtain the original Wipfli forensic audit (or document a formal access barrier),
 1. Re-read current repository state and this episode's latest records.
 2. Verify this handoff against the actual current branch head and referenced files; the recorded base commit is the revision inspected before this handoff checkpoint, not a self-referential claim about its own commit.
 3. Reconcile any newer work; do not overwrite it with stale handoff content.
-4. Continue from the exact next action above, preserving all gates and pending approvals.
+4. Continue from the exact next action above, preserving all gates and pending approvals. Do not script or greenlight by default.
 5. If repository access is unavailable, do not claim continuity is verified; use a portable handoff and request required files or access.
