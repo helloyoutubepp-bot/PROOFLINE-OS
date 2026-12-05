@@ -386,5 +386,5 @@ CL-001–005, CL-010–016, CL-018, CL-020–028.
 - [x] Verify the 2024 clemency warrant and avoid claiming current supervised-release status.
 - [x] Omit the disputed invoice count from VO, captions, graphics, thumbnail, and metadata.
 - [x] Editorial approval of the fact-checked narration received.
-- [x] Read Visual Memory and relevant visual records; create direct visual prompts from the approved narration. EP-002 does not use a storyboard stage or storyboard approval gate.
+- [ ] Recreate the EP-002 storyboard from the approved narration for user review. Storyboarding remains a required EP-002 production stage; the previous storyboard and its prompt set were discarded. Do not create replacement visual prompts until the new storyboard is explicitly approved.
 - [ ] Complete visual, audio, legal/ethical, packaging, and technical QA before any publication decision.
