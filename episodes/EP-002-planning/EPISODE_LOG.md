@@ -40,7 +40,7 @@
   - WBEZ interview with forensic-accounting professor Kelly Richmond Pope (2017-11-15): https://www.wbez.org/morning-shift/2017/11/15/documentary-chronicles-how-rita-crundwell-stole-53m-from-dixon-illinois
   - CBS Chicago report on release after clemency (2024-12-21): https://www.cbsnews.com/chicago/news/disgraced-former-dixon-ill-comptroller-rita-crundwell-released-from-custody-after-getting-clemency-from-president-biden/
   - AP/CBS Chicago report on Dixon's $40m settlement (2013-10-16): https://www.cbsnews.com/chicago/news/dixon-oks-40m-settlement-with-auditors-who-missed-massive-embezzlement/
-- Evidence ledger: evidence/EVIDENCE_LEDGER.md (23 claim records; CL-022 documents continuing horse-industry asset-collection efforts; CL-023 records the official municipal financial-statement archive as a retrieval lead).
+- Evidence ledger: evidence/EVIDENCE_LEDGER.md (28 claim records; CL-022 documents continuing horse-industry asset-collection efforts; CL-023 records the official municipal financial-statement archive as a retrieval lead).
 - Source register: research/SOURCE_REGISTER.md.
 - Investigation timeline: research/INVESTIGATION_TIMELINE.md.
 - Open questions:
