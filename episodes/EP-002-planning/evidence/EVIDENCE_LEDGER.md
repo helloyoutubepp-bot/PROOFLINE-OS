@@ -1,7 +1,7 @@
-# EP-002 — Evidence Ledger (Research Pass Complete)
+# EP-002 — Evidence Ledger (Fact-Check Status)
 
 **Case:** Rita Crundwell / City of Dixon, Illinois  
-**Status:** SCRIPT DEVELOPMENT — research pass complete with bounded factual limitations; use the approved production clearance plan and source-linked outline.  
+**Status:** SCRIPT FACT-CHECK COMPLETE — the current narration draft has been checked against the mapped primary passages and attributed secondary testimony; residual limits remain explicitly bounded.  
 **Last updated:** 2026-12-05
 
 One row per claim-source relationship. Claim status, source tier, and corroboration are separate. See `research/SOURCE_REGISTER.md` for the full source register.
@@ -52,4 +52,6 @@ One row per claim-source relationship. Claim status, source tier, and corroborat
 
 ## Script readiness
 
-**NOT READY FOR SCRIPTING — CASE GREENLIGHT PENDING.** The core admitted scheme, transaction example, discovery sequence, bounded audit-control context, and approximate recovery statement now have usable T1/T2/T3 support with explicit limits. The invoice count is omitted because sources conflict; the separate Sister City conduct is excluded; current supervision status beyond the 2024 warrant remains unknown. Remaining original records are not automatic blockers unless a proposed script claim depends on them. Production remains gated by the formal case-selection review and rights/access clearance.
+**FACT-CHECKED DRAFT — AWAITING EDITORIAL APPROVAL.** The current narration in `scripts/EPISODE_SCRIPT.md` has passed claim-by-claim verification for the material claims it makes. The script uses the plea agreement for admitted conduct and transaction details; the Seventh Circuit for its sentencing-impact account; Swanson's PBS interview for her attributed retrospective recollection; the 2015 order for the distinction between restitution and forfeiture and its turnover directions; the City of Dixon's May 13, 2020 statement for its approximate recovery snapshot; and the 2024 clemency warrant for the commutation terms. It omits the disputed invoice count and does not claim a final recovery balance or current supervised-release outcome.
+
+This is not final script approval, storyboard approval, asset clearance, publication QA, or publication authorization. The original Wipfli audit, signed settlement/payment documents, final city recovery ledger, and later supervision record remain unavailable; the script does not make claims that depend on those missing records.
