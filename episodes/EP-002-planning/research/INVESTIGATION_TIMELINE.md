@@ -22,14 +22,15 @@
 | 2012-11-14 | She pleaded guilty to wire fraud. | SRC-001; SRC-002 | Plea agreement and DOJ announcement. |
 | 2013-02-14 | She was sentenced to 235 months (19 years, 7 months); restitution of $53,740,394 was ordered. | SRC-001 | DOJ sentencing announcement. |
 | 2013-11-15 | Seventh Circuit affirmed the sentence. | SRC-003, pp. 1, 7 | Appellate holding. |
-| 2013 | Seventh Circuit opinion reported that Dixon's civil suit against the bank and two auditors had settled for approximately $40 million and asset sales had realized another $10 million. | SRC-003, p. 3 | Court's summary; obtain settlement and recovery accounting documents before describing final city recovery. Do not add these figures together as a final net recovery. |
+| 2013-09 to 2013-10 | Dixon reached and approved a $40 million civil settlement with CliftonLarsonAllen, Fifth Third Bank, and Janis Card & Associates. Contemporaneous AP reporting listed $35.15m, $3.5m, and $1m allocations. | SRC-012; SRC-003, p. 3 | T3 contemporaneous report; signed agreement and payment proof remain unobtained. Settlement is not an admission of liability. The appellate opinion later summarized the settlement and separately reported asset-sale proceeds. |
+| 2015-01-21 | The district court granted government turnover motions for $73,104.50 in pension contributions and $17,461.36 in deferred compensation. It explained that forfeiture and restitution are separate and cumulative, and recorded that full restitution had not yet been made. | SRC-011, pp. 1–4 | Primary court order. The ordered sums are not a final recovery total; the court order is a snapshot in continuing collection proceedings. |
 | 2024-12-12 | President Biden signed an executive grant commuting the total sentence of confinement for Rita A. Crundwell to expire on December 22, 2024, leaving supervised release and other sentence components in effect. | SRC-010; corroborative report SRC-009 | T1 group warrant directly lists Crundwell by name and registration number and states the effective terms (opening grant language; PDF p. 5). The general presidential statement SRC-005 is context only. |
 
 ## Timeline cautions
 
 - Do not compress the 1988–1990 Sister City theft into the RSCDA scheme. The appellate opinion says it used a different method.
 - The plea agreement's principal scheme begins December 18, 1990 and ends April 17, 2012. The separate earlier conduct requires its own evidence and careful wording.
-- The DOJ record states 159 fictitious invoices. The 2015 specialist article states 179. This discrepancy is open and must be resolved.
+- The DOJ record states 159 fictitious invoices. The 2015 specialist article states 179. This discrepancy remains unresolved; do not state a count in narration or graphics.
 - Do not state that auditors or bank employees knowingly assisted. The appellate opinion discusses failure to detect, not proof of knowing participation.
 - Do not call the 2024 action a pardon. It was a commutation of confinement, leaving supervised release and other sentence components in effect.
 - The precise timing of the employee's first discovery and the mayor's referral should be tightened from contemporaneous records before scripting.
