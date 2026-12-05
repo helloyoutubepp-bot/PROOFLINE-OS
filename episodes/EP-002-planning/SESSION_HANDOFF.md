@@ -8,7 +8,7 @@
 - Branch: episode/ep-002-planning
 - Repository revision read before this checkpoint (base commit; verify actual current head on resume): c9cf7799eaff11577b8e6dd417192bd999c10644
 - Episode ID / working title: EP-002 / Rita Crundwell — working title not selected
-- Workflow stage: Script approved; redesigned 131-beat storyboard drafted for editorial review
+- Workflow stage: Script approved; direct-to-visual prompt planning (no storyboard stage in EP-002)
 
 ## Task
 - User's current objective: Take EP-002 Rita Crundwell / City of Dixon into production using T1/T2/T3 sources, bounded widely accepted facts, and attributed creator/expert context.
@@ -174,3 +174,14 @@ Obtain the original Wipfli forensic audit (or document a formal access barrier),
 - Legacy prompt file archived at `visuals/VISUAL_PROMPTS_LEGACY.md`; do not use it.
 - User's next action: generate/visualize the still images from the provisional prompts, then provide feedback/approval. Track accepted/rejected frame IDs and prompt changes. Do not mark storyboard approved before explicit user approval.
 - No assistant-generated images. Do not create animation prompts or begin animation, editing, sound design, publication, PR merge, or main-branch work without separate authorization.
+
+
+## Current resume override — EP-002 storyboard stage removed
+- User explicitly directed: remove storyboarding from EP-002 only. Do not change the global PROOFLINE OS workflow or other episodes.
+- `visuals/STORYBOARD.md` has been removed from the active episode branch. Do not recreate it. There is no storyboard review or storyboard approval gate for EP-002.
+- Approved narration remains the editorial baseline. Visual planning proceeds directly from `scripts/EPISODE_SCRIPT.md` to `visuals/VISUAL_PROMPTS.md`.
+- `visuals/VISUAL_PROMPTS.md` now contains 131 direct script-to-visual still-image prompts, one per narration sentence, identified VIS-001–VIS-131. Prompt structure follows the Made by AI Playbook Prompt 2; preserve its composition, emotional register, typewriter labels, purposeful annotations, evidence safeguards, and no-red-paper direction.
+- `visuals/ASSET_LEDGER.md` maps asset families to visual-prompt IDs. It is a rights/provenance register, not a storyboard.
+- Historical handoff notes above are retained as history and are superseded by this section wherever they imply that storyboard work, review, or approval is a current requirement.
+- Current next action: user visualizes the direct prompts and reviews generated stills. Record accepted/rejected VIS IDs and prompt revisions. No assistant image generation unless explicitly requested.
+- Remaining controls: verify evidence accuracy, rights, disclosure, and per-asset QA. Animation, editing, sound design, publication, PR merge, and main-branch changes remain unauthorized without separate approval.
