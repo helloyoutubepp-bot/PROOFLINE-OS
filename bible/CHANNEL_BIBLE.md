@@ -45,22 +45,13 @@ A flexible structure may include: cold open, central question, context, investig
 
 ## 5. Research philosophy — mandatory
 
-1. Primary sources first: court records, indictments, judgments, trial exhibits, official reports, police statements, original footage, financial records, and authentic documents.
-2. Reputable secondary sources next: established journalism, investigative reporting, books, and expert analysis for context and gaps.
-3. Independently cross-verify important claims, especially disputed facts, timelines, identities, and legal outcomes.
-4. Distinguish established facts, inferences, disputed claims, hypotheses, and unknowns.
-5. Never label secondary reporting as original evidence.
-6. Repeated coverage is not automatically independent corroboration.
-7. Apply these rules to case selection, research plans, evidence ledgers, scripts, on-screen sourcing, and fact-checking.
+Proofline prefers primary and authoritative evidence, but T1 is not a mandatory prerequisite. When T1 is unavailable or impractical, use suitable T2 or T3 sources, or clearly labelled widely accepted background facts where appropriate. A well-attributed single-source claim may be used with transparent limitations; no fixed source-count gate applies. Distinguish source quality, claim status, and corroboration. Repeated derivative coverage is not independent corroboration. Do not let the absence of a second source create an endless research loop.
+
+The canonical operational rules, T1/T2/T3 definitions, widely accepted fact standard, claim labels, corroboration labels, fallback procedure, and stop conditions are in core/RESEARCH_STANDARDS.md. All platforms and workflow stages must follow that document.
 
 ## 6. Evidence status vocabulary
 
-Use these labels consistently:
-- **ESTABLISHED FACT** — supported by reliable evidence adequate for the claim.
-- **INFERENCE** — reasoned interpretation based on identified facts; label as interpretation.
-- **DISPUTED** — materially contested by credible sources or parties.
-- **HYPOTHESIS** — possible explanation not established by the available evidence.
-- **UNKNOWN** — not established by the available record.
+Use the claim-status labels defined in core/RESEARCH_STANDARDS.md: ESTABLISHED FACT, WELL-SUPPORTED, SINGLE-SOURCE, WIDELY ACCEPTED FACT, ALLEGATION, DISPUTED, INFERENCE, HYPOTHESIS, and UNKNOWN. Claim status is separate from source tier (T1/T2/T3) and corroboration status.
 
 For Content Playbook analysis, preserve its separate tags:
 - **OBS** — directly observable in the research set.
