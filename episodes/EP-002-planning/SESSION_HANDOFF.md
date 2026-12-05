@@ -8,7 +8,7 @@
 - Branch: episode/ep-002-planning
 - Repository revision read before this checkpoint (base commit; verify actual current head on resume): c9cf7799eaff11577b8e6dd417192bd999c10644
 - Episode ID / working title: EP-002 / Rita Crundwell — working title not selected
-- Workflow stage: Case greenlit; production clearance plan and asset register saved; script development is next
+- Workflow stage: Script approved; redesigned 131-beat storyboard drafted for editorial review
 
 ## Task
 - User's current objective: Take EP-002 Rita Crundwell / City of Dixon into production using T1/T2/T3 sources, bounded widely accepted facts, and attributed creator/expert context.
@@ -131,4 +131,14 @@ Obtain the original Wipfli forensic audit (or document a formal access barrier),
 - Each beat includes narration coverage, purpose, composition, materials/palette, text, source/claim IDs, asset references, classification/disclosure, annotation choice, constraints, and memory status.
 - Storyboard status: DRAFT FOR REVIEW; it is not yet separately approved. No visual prompts, generated images, animation prompts, or production assets have been created.
 - Next exact action: run a sentence-by-sentence script-to-storyboard coverage audit and reconcile asset/claim IDs. Then create standalone `visuals/VISUAL_PROMPTS.md`, one complete prompt per storyboard Visual ID. No image generation or animation until prompt/rights/evidence checks are complete.
+- Publication remains unauthorized; no PR merge or main-branch changes.
+
+
+## Storyboard redesign checkpoint — 2026-12-05
+- Re-read the full Channel Bible and relevant workflow/visual rules before redesigning the storyboard.
+- Replaced the former 51 grouped beats with 131 sentence-level beats across the eight narration sequences (counts: 10, 21, 14, 15, 12, 34, 11, 14).
+- Bible rule: one illustration per narration sentence is the default; no maximum word count per beat is specified. No merges or splits were used.
+- Each beat contains the verbatim narration sentence, a sentence-specific visual concept, composition/hierarchy direction, on-screen-text guidance, source/claim traceability, disclosure constraints, annotation guidance, and NEW marker because Visual Memory contains no verified references.
+- Current storyboard status: REDESIGNED DRAFT FOR USER REVIEW, not separately approved. No visual prompts, image generation, animation, editing, or publication work has started.
+- Next exact action: audit the 131 beat concepts and claim/source links sentence by sentence against the approved script and evidence ledger; then wait for explicit storyboard approval before creating VISUAL_PROMPTS.md.
 - Publication remains unauthorized; no PR merge or main-branch changes.
