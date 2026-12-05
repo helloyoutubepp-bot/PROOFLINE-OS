@@ -2,7 +2,7 @@
 
 **Working title:** The $53.7 Million Paper Trail (provisional)  
 **Case:** Rita Crundwell / City of Dixon, Illinois  
-**Status:** FACT-CHECKED DRAFT — editorial approval required before storyboard  
+**Status:** FACT-CHECKED AND EDITORIALLY APPROVED — 2026-12-05  
 **Narration:** TTS-ready American English  
 **Runtime:** Determined by final pacing; no fixed target  
 **Evidence base:** Claim IDs and source IDs are listed after each sequence. Material factual claims below were checked against the cited primary passages or attributed secondary testimony.  
@@ -375,7 +375,7 @@ CL-001–005, CL-010–016, CL-018, CL-020–028.
 | 7 — Legal afterlife | PASS | DOJ confirms guilty plea, 235-month sentence, $53,740,394 restitution. Seventh Circuit affirms. The Dec. 12, 2024 warrant names Crundwell and commutes confinement to expire Dec. 22, 2024, leaving supervised release and other components intact. Current supervision status is not asserted. |
 | 8 — Evidence limits | PASS | Closing statements accurately reflect unresolved invoice count, final recovery total, and current supervision status. |
 
-## Remaining production gates before storyboard
+## Remaining production gates after script approval
 
 - [x] Verify the plea agreement's account, transfer route, fictitious invoice purpose, mail handling, and 2009 transaction example.
 - [x] Verify the 1990–2012 scheme dates and $53,740,394 transferred amount; distinguish that from the restitution-credit provision.
@@ -385,6 +385,6 @@ CL-001–005, CL-010–016, CL-018, CL-020–028.
 - [x] Verify the 2015 order's separate/cumulative treatment of forfeiture and restitution and its turnover amounts; do not imply receipt.
 - [x] Verify the 2024 clemency warrant and avoid claiming current supervised-release status.
 - [x] Omit the disputed invoice count from VO, captions, graphics, thumbnail, and metadata.
-- [ ] Complete editorial approval of this fact-checked draft.
-- [ ] After approval, read Visual Memory and relevant visual records before creating the storyboard.
+- [x] Editorial approval of the fact-checked narration received.
+- [x] Read Visual Memory and relevant visual records; create direct visual prompts from the approved narration. EP-002 does not use a storyboard stage or storyboard approval gate.
 - [ ] Complete visual, audio, legal/ethical, packaging, and technical QA before any publication decision.
