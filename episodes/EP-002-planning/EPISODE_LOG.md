@@ -224,3 +224,18 @@
 - The asset ledger retains the planned asset inventory and rights safeguards, but its mappings to the discarded VIS prompt IDs have been removed. Asset planning does not authorize asset creation or use.
 - Script editorial approval remains in force; this correction does not authorize image generation, animation, editing, publication, PR merge, or main-branch changes.
 - This correction supersedes the prior entry titled “Current resume override — EP-002 storyboard stage removed” and any later statements that EP-002 has no storyboard stage or that the direct VIS prompt set is active.
+
+
+## Replacement storyboard checkpoint — 2026-12-06
+- User explicitly restarted EP-002 storyboarding and directed that the new storyboard be completed and saved before the separate image-prompt stage.
+- Created a fresh `visuals/STORYBOARD.md` at commit `7af5b768af6d226ef4356827a2060b551cd75a8c`; the discarded storyboard and prompt sets were not restored or reused.
+- Re-read the current approved script, Channel Bible, End-to-End Workflow, Handwritten Annotations standard, Visual Memory, asset ledger, and the user's Library copy of `Made by AI Playbook (1).docx` for visual brainstorming.
+- Mapped the current approved narration sentence by sentence: 135 exact narration sentences across eight sequences (12 / 22 / 14 / 15 / 12 / 34 / 11 / 15), one beat per sentence, SB-001–SB-135. This count reflects the current script text; older historical checkpoints recording 131 sentences refer to an earlier sentence segmentation/version and are superseded for the new storyboard.
+- Every beat contains its exact narration sentence, a specific visual concept and composition, selective editorial-title decision, annotation direction, planned asset-family link, classification/disclosure safeguards, and sequence-level source/claim traceability.
+- User's latest annotation direction is applied: red reserved for very fine hand-drawn circles, thin connectors, and fine arrows only; no red paper strips/cards/blocks. Handwritten notes are graphite/ink and physically hand-drawn in appearance. Connecting lines/arrows are extremely thin. Editorial titles are selective and used only when they add meaning.
+- Made by AI Playbook principles are used for ideation (dominant subject, fast comprehension, purposeful layers, hierarchy, negative space, editorial typography), subordinate to the Channel Bible and evidence safeguards.
+- Visual Memory has no verified image records; all original directions are marked NEW. Asset IDs refer only to planned families in the existing asset ledger; no asset is claimed created or rights-cleared.
+- Storyboard status: DRAFT — AWAITING USER REVIEW. Do not change to LOCKED until the user reviews generated visuals and explicitly instructs the status change.
+- No replacement `VISUAL_PROMPTS.md`, generated images, animation prompts, animation, editing, sound, or publication work has been started. The prompt stage is separate and will begin only when the user asks to proceed.
+- Exact next action: user reviews the saved storyboard. On request, create the separate standalone image-prompt document with one complete prompt per approved storyboard Visual ID.
+- No changes to `main`; no PR merge or publication authorization.
