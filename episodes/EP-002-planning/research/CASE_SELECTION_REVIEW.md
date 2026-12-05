@@ -71,3 +71,44 @@ A document-led, original-graphics approach is feasible in principle for a solo l
 - *All the Queen's Horses*, Kartemquin Films: https://kartemquin.org/film/all-the-queens-horses/
 - Director's statement / press kit: https://argotpictures.com/film/all-the-queens-horses/press-kit
 - WTTW interview with director Kelly Richmond Pope: https://news.wttw.com/2017/11/13/all-queen-s-horses-tells-story-rita-crundwell
+
+
+---
+
+# Superseding decision addendum — 2026-12-05
+
+**User direction:** The user explicitly rejected a reserve outcome and instructed Proofline to take the selected case into production, authorizing T1, T2, T3, widely accepted stable facts, and credible creator/expert material with attribution and verification.
+
+## Revised decision
+
+**GREENLIT FOR SCRIPT DEVELOPMENT AND PRE-PRODUCTION.** This addendum supersedes the earlier HOLD / RESERVE decision for the purpose of moving EP-002 into scripting and pre-production.
+
+This is not publication approval and does not authorize use of uncleared third-party media. The rights/access gate is satisfied for the essential planned asset package by narrowing the production scope to original illustrations, original graphics, independently drawn maps, TTS narration, and original or properly licensed audio. No film clips, news footage, third-party photographs, or copied graphics are required. Every actual asset must still pass the per-asset release checklist in ASSET_LEDGER.md; any item with uncertain rights is excluded or replaced.
+
+## Revised gate results
+
+| Gate | Revised finding | Status |
+|---|---|---|
+| Rights for essential assets | Original-only essential package; no uncleared third-party media is necessary | **PASS BY SCOPE RESTRICTION** |
+| Legal resolution / naming | Guilty plea, sentence, and affirmed appeal support naming Crundwell as the convicted defendant in the principal scheme; later supervision status remains unknown | **PASS WITH CAVEATS** |
+| Title specificity | Provisional working title: The $53.7 Million Paper Trail; amount supported by DOJ sentencing record; final title/thumbnail still subject to claim-level QA | **PASS FOR DEVELOPMENT; FINAL PACKAGING PENDING** |
+| Differentiation | Evidence-audit format: trace each major claim to its source, explain record limits and disputed counts, separate recovery/legal categories; no claim of a new exclusive discovery | **PASS AS EDITORIAL ANGLE** |
+| Verifiable aftermath | Court impact account, dated City recovery statement, and clemency warrant support bounded aftermath; final recovery and current supervision remain unknown | **PASS WITH EXPLICIT LIMITS** |
+| Solo feasibility | Original graphics, paper-collage illustrations, TTS, and source-led edit are feasible within the approved format | **PASS FOR DEVELOPMENT** |
+
+## Production safeguards that remain mandatory
+
+1. Do not use All the Queen's Horses footage, stills, trailer, soundtrack, or copied graphics without written permission.
+2. Do not use news clips, copyrighted photos, actual horse-show imagery, city seals, or third-party media without documented rights.
+3. Do not assume all federal-hosted content is a U.S. government work. 17 U.S.C. §105 applies to qualifying federal employee works; state/local government materials may be protected, and copyright treatment can differ internationally. Use original graphics and paraphrase facts by default.
+4. Verify the image, TTS, music, and sound-effect tool terms for the intended worldwide commercial YouTube use before finalizing each asset.
+5. Keep invoice count omitted; keep the separate Sister City conduct out; do not claim a final recovery total or current supervision outcome.
+6. Maintain all eight publication QA gates. Production greenlight is not publication approval.
+
+## New canonical production records
+
+- research/PRODUCTION_CLEARANCE_PLAN.md — editorial thesis, source hierarchy, rights strategy, narrative spine, and production authorization.
+- visuals/ASSET_LEDGER.md — planned assets, provenance, rights status, and release checklist.
+- research/SOURCE_REGISTER.md — SRC-021–SRC-023 document creator and documentary-scope references.
+
+**Next stage:** Build the evidence-linked script outline and TTS-ready draft. Storyboard and prompt work follows script fact-check and approval.
