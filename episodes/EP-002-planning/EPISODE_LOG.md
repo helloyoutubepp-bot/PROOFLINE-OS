@@ -7,7 +7,7 @@
 - Status: RESEARCH
 - Target geography: Dixon, Illinois, United States
 - Created: 2026-12-05
-- Last updated: 2026-12-05 15:52 +05:00
+- Last updated: 2026-12-05
 - Publication URL: Not applicable
 
 ## Case greenlight
@@ -30,23 +30,26 @@
   - Seventh Circuit opinion, No. 13-1407 (2013-11-15): https://www.govinfo.gov/content/pkg/USCOURTS-ca7-13-01407/pdf/USCOURTS-ca7-13-01407-0.pdf
   - DOJ arrest/complaint announcement (2012-04-17): https://www.justice.gov/archive/usao/iln/rockford/2012/pr0417_01.pdf
   - Executive Grant of Clemency group warrant (2024-12-12): https://www.justice.gov/pardon/media/1380216/dl
+  - District court turnover order, Doc. 217 (2015-01-21): https://www.govinfo.gov/content/pkg/USCOURTS-ilnd-3_12-cr-50027/pdf/USCOURTS-ilnd-3_12-cr-50027-5.pdf
 - Secondary sources:
   - Journal of Forensic & Investigative Accounting (2015): https://web.nacva.com/JFIA/Issues/JFIA-2015-1_11.pdf
   - Local reporting on Wipfli audit presentation (2014-01-29): https://www.ritacrundwell.com/rita-crundwell-audit-indicates-positive-future-for-dixon/
   - WBEZ interview with forensic-accounting professor Kelly Richmond Pope (2017-11-15): https://www.wbez.org/morning-shift/2017/11/15/documentary-chronicles-how-rita-crundwell-stole-53m-from-dixon-illinois
   - CBS Chicago report on release after clemency (2024-12-21): https://www.cbsnews.com/chicago/news/disgraced-former-dixon-ill-comptroller-rita-crundwell-released-from-custody-after-getting-clemency-from-president-biden/
-- Evidence ledger: evidence/EVIDENCE_LEDGER.md (initial 19 claim records; open gaps recorded).
+  - AP/CBS Chicago report on Dixon's $40m settlement (2013-10-16): https://www.cbsnews.com/chicago/news/dixon-oks-40m-settlement-with-auditors-who-missed-massive-embezzlement/
+- Evidence ledger: evidence/EVIDENCE_LEDGER.md (21 claim records; new CL-020 settlement and CL-021 restitution/turnover records added).
 - Source register: research/SOURCE_REGISTER.md.
 - Investigation timeline: research/INVESTIGATION_TIMELINE.md.
 - Open questions:
   1. Resolve invoice count discrepancy: DOJ sentencing announcement says 159; 2015 specialist article says 179.
   2. Obtain original Wipfli forensic audit report and establish exact scope/findings.
   3. Obtain criminal complaint, indictment, judgment, sentencing transcript, restitution/forfeiture orders.
-  5. Obtain civil pleadings/settlement documents and a reliable recovery accounting; settlement is not an admission.
-  6. Verify discovery chronology using contemporaneous city records/testimony.
-  7. Independently test public-service impact using municipal budgets, staffing, road and police records.
-  8. Keep the 1988–1990 Sister City theft separate from the RSCDA scheme; verify scope before including.
-- Known disputes / unknowns: Invoice count 159 vs 179; audit report not obtained; civil settlement and asset recovery only summarized in appellate opinion; exact discovery date requires corroboration. The individual clemency warrant is obtained; current supervised-release status/terms still require later docket verification.
+  4. Obtain signed civil settlement, payment confirmation, and a reliable recovery accounting; settlement is not an admission.
+  5. Verify discovery chronology using contemporaneous city records/testimony.
+  6. Independently test public-service impact using municipal budgets, staffing, road and police records.
+  7. Keep the 1988–1990 Sister City theft separate from the RSCDA scheme; verify scope before including.
+  8. Verify post-clemency supervised-release status and later docket activity.
+- Known disputes / unknowns: Invoice count 159 vs 179 remains unresolved; original Wipfli report not obtained; signed settlement/payment proof and final recovery ledger outstanding; 2015 court order records that full restitution had not yet been made and orders two additional turnover sums; exact discovery chronology requires corroboration. Individual clemency warrant is obtained; current supervised-release status/terms still require later docket verification.
 
 ## Production links
 - Evidence ledger: evidence/EVIDENCE_LEDGER.md
@@ -67,11 +70,11 @@
 - Latest checkpoint timestamp (include timezone): 2026-12-05 15:52 +05:00
 - Repository revision read before this checkpoint (base commit): f4ef9c384607792e0b2c5cff2792cebb6e49f594
 - Active platform: ChatGPT
-- Current workflow stage: 3–4 — initial investigative research and evidence-ledger checkpoint
+- Current workflow stage: 3–4 — investigative research and evidence-ledger checkpoint
 - Handoff file: SESSION_HANDOFF.md
-- Last verified completed action: Created and committed initial source register, investigation timeline, and evidence ledger on the episode branch.
-- Current in-progress item: Primary-source retrieval and resolution of the specific research gaps.
-- Exact next action: Retrieve the original Wipfli audit, district-court judgment/sentencing records, and civil settlement/recovery documents. Reconcile the 159-versus-179 invoice count and update the evidence ledger with pinpoint references; revise or downgrade any claim that cannot be verified.
+- Last verified completed action: Added primary 2015 district-court turnover order (SRC-011), contemporaneous settlement reporting (SRC-012), claim records CL-020/CL-021, and updated the chronology.
+- Current in-progress item: Continue targeted primary-record retrieval, especially Wipfli audit, judgment/sentencing record, civil settlement documents, and final restitution accounting.
+- Exact next action: Obtain the original Wipfli forensic audit (or document a formal access barrier), signed civil settlement and payment records, and a final city restitution/recovery accounting. Continue seeking the original judgment and sentencing transcript. Investigate the 159/179 invoice discrepancy against primary exhibits; do not narrate a count until resolved.
 - Pending user approvals / blockers: User authorized research and repository updates. Case greenlight, script approval, production, and publication remain pending.
 
 ## QA
@@ -92,6 +95,6 @@
 - Corrections: None.
 - Observations: The plea agreement directly admits the core account/transfer scheme and gives a specific Sept. 8, 2009 transaction. The appellate opinion supplies an important public-service and audit-failure narrative, but it summarizes underlying proceedings rather than replacing audit workpapers.
 - Hypotheses: The most distinctive angle may be the institutional control failures and the precise record trail that exposed the account; this remains a hypothesis until audit and city records are examined.
-- Tests: Resolve the 159/179 invoice discrepancy; verify city audit, civil settlement, recovery and clemency records.
-- Lessons: Keep the earlier 1988–1990 conduct separate from the principal RSCDA scheme; do not treat a settlement as admission or asset-sale figures as final recovery.
+- Tests: Resolve the 159/179 invoice discrepancy; obtain original audit and civil settlement/payment records; establish actual restitution/recovery balance; verify later supervision docket status.
+- Lessons: Keep the earlier 1988–1990 conduct separate from the principal RSCDA scheme; do not treat a settlement as admission, court-ordered turnover as confirmed receipt, or asset-sale snapshots as final recovery.
 - Next action: Continue primary-record retrieval and update evidence ledger before scripting.
