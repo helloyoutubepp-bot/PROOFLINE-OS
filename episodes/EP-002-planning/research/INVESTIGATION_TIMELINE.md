@@ -1,0 +1,35 @@
+# EP-002 — Investigation Timeline
+
+**Subject:** Rita Crundwell / City of Dixon, Illinois  
+**Status:** Initial chronology; dates and descriptions are limited to the cited record.  
+**Last updated:** 2026-12-05
+
+| Date / period | Event | Evidence / source | Status and caveat |
+|---|---|---|---|
+| 1970 | Crundwell began working in Dixon's finance department while still in high school. | SRC-001 | DOJ sentencing announcement. |
+| 1983 | She was appointed comptroller/treasurer. | SRC-001; SRC-003 | DOJ and appellate opinion. |
+| 1988–1990 | A separate theft involving the Sister City program account was identified in the sentencing record; the Seventh Circuit says agents discovered a different method beginning in 1988. | SRC-001; SRC-003 | Keep separate from the principal RSCDA scheme. Exact scope and total need primary sentencing-record review. |
+| 1990-12-18 | She opened the RSCDA account in the City's name without disclosing it to Dixon; the plea agreement says she exercised total control. | SRC-002, pp. 2–3 | Admitted factual basis in plea agreement. |
+| 1991-01 onward | Transfers from legitimate city accounts into the RSCDA account began. | SRC-001; SRC-002 | DOJ says transfers began in January 1991; plea agreement describes transfer route. |
+| 1991 | More than $181,000 was transferred into RSCDA. | SRC-001 | DOJ sentencing summary. |
+| 1990–2012 | The admitted scheme ran from at least December 18, 1990 through April 17, 2012; $53,740,394 in proceeds were transferred to RSCDA. | SRC-002, pp. 2, 6–7 | Defendant's admissions in plea agreement. |
+| During the scheme | She created fictitious invoices purportedly from the State of Illinois to make diverted money appear to have a legitimate purpose. | SRC-002, p. 3; SRC-001 | Plea admission / DOJ summary. DOJ specifies 159 invoices. |
+| 2008 | DOJ reports the annual amount stolen reached a high of $5.8 million. | SRC-001 | Official prosecution summary; underlying year-by-year schedule still to be obtained. |
+| 2009-09-08 | Two city checks ($150,000 and $200,000) were deposited into the Capital Development Fund; a $350,000 check payable to “Treasurer” went into RSCDA; a fictitious sewer-project invoice supported the transfer; $225,000 then moved to the RC Quarter Horses account. | SRC-002, pp. 6–7; SRC-001 | Admitted transaction example. The $225,000 funded a horse purchase check for Pizzazzy Lady dated Sept. 1, which cleared Sept. 9. |
+| 2011 (October / fall) | During Crundwell's extended absence, another employee requested and reviewed city bank statements, noticed the RSCDA account, and brought it to the mayor's attention. | SRC-004; SRC-001 | Initial complaint/DOJ narrative. Verify exact first-notice date against employee and mayor records. |
+| 2011 (fall) | Mayor James Burke referred the matter to law enforcement. | SRC-004; SRC-001 | Official DOJ account. |
+| 2012-04-17 | Crundwell was arrested; federal authorities publicly announced the complaint and investigation. | SRC-004 | Arrest / charging-stage record. |
+| 2012-11-14 | She pleaded guilty to wire fraud. | SRC-001; SRC-002 | Plea agreement and DOJ announcement. |
+| 2013-02-14 | She was sentenced to 235 months (19 years, 7 months); restitution of $53,740,394 was ordered. | SRC-001 | DOJ sentencing announcement. |
+| 2013-11-15 | Seventh Circuit affirmed the sentence. | SRC-003, pp. 1, 7 | Appellate holding. |
+| 2013 | Seventh Circuit opinion reported that Dixon's civil suit against the bank and two auditors had settled for approximately $40 million and asset sales had realized another $10 million. | SRC-003, p. 3 | Court's summary; obtain settlement and recovery accounting documents before describing final city recovery. Do not add these figures together as a final net recovery. |
+| 2024-12-12 | President Biden signed an executive grant commuting the total sentence of confinement for Rita A. Crundwell to expire on December 22, 2024, leaving supervised release and other sentence components in effect. | Individual warrant recorded on docket; secondary confirmation SRC-009; general statement SRC-005 | Exact individual warrant/docket entry must be attached to the source register before final narration. The general presidential statement alone does not identify her. |
+
+## Timeline cautions
+
+- Do not compress the 1988–1990 Sister City theft into the RSCDA scheme. The appellate opinion says it used a different method.
+- The plea agreement's principal scheme begins December 18, 1990 and ends April 17, 2012. The separate earlier conduct requires its own evidence and careful wording.
+- The DOJ record states 159 fictitious invoices. The 2015 specialist article states 179. This discrepancy is open and must be resolved.
+- Do not state that auditors or bank employees knowingly assisted. The appellate opinion discusses failure to detect, not proof of knowing participation.
+- Do not call the 2024 action a pardon. It was a commutation of confinement, leaving supervised release and other sentence components in effect.
+- The precise timing of the employee's first discovery and the mayor's referral should be tightened from contemporaneous records before scripting.
