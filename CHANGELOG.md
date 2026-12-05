@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.5.0 — 2026-12-05
+- Replaced the mandatory two-independent-sources-per-claim gate with a claim-by-claim evidence sufficiency standard; T1 is preferred, not mandatory.
+- Added canonical T1/T2/T3 source tiers, a bounded WIDELY ACCEPTED FACT label, separate claim/corroboration statuses, single-source acceptance with attribution, and research stop conditions in core/RESEARCH_STANDARDS.md.
+- Updated the Channel Bible, workflow, evidence-ledger template, all three platform adapters, README, validator, and behavioral scenarios to use the same policy.
+- Removed fixed version literals from validation in favor of reading the current release version from the changelog.
+
 ## 0.4.0 — 2026-12-04
 - Added a canonical parameterized command registry shared by Claude, ChatGPT, and Arena; episode commands accept dynamic IDs rather than hardcoded per-episode shortcuts.
 - Defined /episode get <id> startup behavior: normalize ID, inspect existing work, create a dedicated branch from latest verified main, initialize the episode template, and record a truthful not-greenlit state.
