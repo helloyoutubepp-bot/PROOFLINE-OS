@@ -2,11 +2,11 @@
 
 ## Handoff status
 - Status: CURRENT
-- Last updated (include timezone): 2026-12-05 15:52 +05:00
+- Last updated (include timezone): 2026-12-05
 - Platform: ChatGPT
 - Repository: helloyoutubepp-bot/PROOFLINE-OS
 - Branch: episode/ep-002-planning
-- Repository revision read before this checkpoint (base commit; verify actual current head on resume): f4ef9c384607792e0b2c5cff2792cebb6e49f594
+- Repository revision read before this checkpoint (base commit; verify actual current head on resume): c9cf7799eaff11577b8e6dd417192bd999c10644
 - Episode ID / working title: EP-002 / Rita Crundwell — working title not selected
 - Workflow stage: 3–4 — initial investigative research and evidence-ledger checkpoint
 
@@ -18,18 +18,18 @@
 - Confirmed the active branch is episode/ep-002-planning; no work was written to main.
 - Created and committed `episodes/EP-002-planning/research/SOURCE_REGISTER.md` (source inventory, tiers, relationships, retrieval priorities).
 - Created and committed `episodes/EP-002-planning/research/INVESTIGATION_TIMELINE.md` (initial chronology with source IDs and cautions).
-- Created and committed `episodes/EP-002-planning/evidence/EVIDENCE_LEDGER.md` (19 initial claim records with claim status, tier, corroboration, limits, and safe wording).
+- Updated and committed `episodes/EP-002-planning/evidence/EVIDENCE_LEDGER.md` (21 claim records; added CL-020 settlement and CL-021 restitution/turnover order).
 - Updated and committed `episodes/EP-002-planning/EPISODE_LOG.md` with current research status and open gates.
-- Core primary records inspected include the 2012 plea agreement, 2013 Seventh Circuit opinion, DOJ arrest and sentencing releases, and the December 12, 2024 DOJ group clemency warrant. The warrant directly lists Rita Crundwell and specifies confinement commuted to expire December 22, 2024, while leaving supervised release and other sentence components intact.
+- Core primary records inspected include the 2012 plea agreement, 2013 Seventh Circuit opinion, DOJ arrest and sentencing releases, December 12, 2024 DOJ group clemency warrant, and January 21, 2015 district-court turnover order (Doc. 217). The 2015 order explains that restitution and forfeiture are separate and cumulative, records that full restitution had not yet been made, and orders turnover of $73,104.50 and $17,461.36 from two third-party-held accounts.
 
 ## Work in progress
 - Current item: Primary-source retrieval and resolution of the named research gaps.
-- Exact point reached: Initial source register, chronology, and 19-row evidence ledger are saved. The case is a RESEARCH CANDIDATE ONLY, not greenlit.
+- Exact point reached: Initial source register and chronology updated; 21 claim records saved. Case remains a RESEARCH CANDIDATE ONLY, not greenlit.
 - What remains to finish:
-  - Obtain the original Wipfli forensic audit report.
-  - Obtain district-court judgment, sentencing transcript, restitution and forfeiture orders.
-  - Obtain civil complaint/settlement documents and recovery accounting.
-  - Reconcile the 159-versus-179 fictitious-invoice count.
+  - Obtain the original Wipfli forensic audit report; the public presentation details remain secondary reporting only.
+  - Obtain district-court judgment and sentencing transcript.
+  - Obtain signed civil settlement agreement, payment confirmation, and final city recovery accounting.
+  - Reconcile the 159-versus-179 fictitious-invoice count; it remains unresolved.
   - Verify the discovery chronology and public-service impact against city records.
   - Keep the 1988–1990 Sister City theft distinct and establish its scope before deciding whether to include it.
 
@@ -40,22 +40,23 @@
 
 ## Open questions and blockers
 - Unresolved factual/research questions:
-  1. DOJ says 159 fictitious invoices; 2015 specialist article says 179.
-  2. Original Wipfli audit not yet obtained; current lead is secondary reporting of an audit presentation.
-  3. Civil settlement (~$40m) and asset-sale recovery (~$10m) are summarized in the appellate opinion; primary settlement and final accounting records remain outstanding.
-  4. Exact employee discovery and mayor referral chronology needs contemporaneous city records or testimony.
-  5. The 1988–1990 separate Sister City conduct needs separate primary-source examination. Current supervised-release status/terms after the clemency warrant require later docket verification.
+  1. DOJ says 159 fictitious invoices; 2015 specialist article says 179. No verified reconciliation yet.
+  2. Original Wipfli audit not obtained; a report of a public presentation describes the 2002–2012 reconstruction and control weaknesses.
+  3. AP reporting gives the $40m settlement allocation ($35.15m CliftonLarsonAllen, $3.5m Fifth Third, $1m Janis Card), but signed agreement and payment proof are missing.
+  4. The Jan. 2015 court order states full restitution had not yet been made and orders turnover of $73,104.50 and $17,461.36; this is not a final recovery accounting.
+  5. Exact employee discovery and mayor referral chronology needs contemporaneous city records or testimony.
+  6. The 1988–1990 separate Sister City conduct needs separate primary-source examination. Current supervised-release status/terms after the clemency warrant require later docket verification.
 - Access/tool limitations: Initial web search/open and GitHub repository operations succeeded. The actual Wipfli report, district-court docket attachments, and civil settlement records have not yet been obtained. No local checkout/validator execution was available through the GitHub connector; do not claim repo validation passed.
 - Dependencies: Continue targeted source retrieval. No user input is required for the next research actions.
 
 ## Exact next action
-Retrieve the original Wipfli audit, district-court judgment/sentencing records, and civil settlement/recovery documents. Reconcile the 159-versus-179 invoice count and update the evidence ledger with pinpoint references; revise or downgrade any claim that cannot be verified.
+Obtain the original Wipfli forensic audit (or document a formal access barrier), signed civil settlement and payment records, and a final city restitution/recovery accounting. Continue seeking the original judgment and sentencing transcript. Investigate the 159/179 invoice discrepancy against primary exhibits; do not narrate a count until resolved.
 
 ## Recovery verification
 - Files read and verified in this session: core/GIT_WORKFLOW.md, core/OPERATING_RULES.md, core/RESEARCH_STANDARDS.md, workflow/END_TO_END_WORKFLOW.md, bible/CHANNEL_BIBLE.md, memory/PROJECT_STATE.md, templates/EVIDENCE_LEDGER.md, templates/EPISODE_LOG.md, templates/SESSION_HANDOFF.md, episodes/EP-002-planning/EPISODE_LOG.md, episodes/EP-002-planning/SESSION_HANDOFF.md.
 - Latest relevant episode-log update: episodes/EP-002-planning/EPISODE_LOG.md.
-- Saved research artifacts: research/SOURCE_REGISTER.md (SRC-010 primary clemency warrant), research/INVESTIGATION_TIMELINE.md (clemency row verified), evidence/EVIDENCE_LEDGER.md (CL-018 updated to ESTABLISHED FACT with primary warrant).
-- Any partial or failed writes: One attempt to retrieve branch metadata through the GitHub fetch endpoint was rejected; branch presence was confirmed via branch search, and the prior verified branch head was used as the checkpoint base. All five file writes (three new artifacts, episode log, handoff) returned commit SHAs.
+- Saved research artifacts: research/SOURCE_REGISTER.md (SRC-011 primary 2015 turnover order and SRC-012 contemporaneous settlement report), research/INVESTIGATION_TIMELINE.md (settlement and 2015 turnover chronology), evidence/EVIDENCE_LEDGER.md (CL-020 settlement allocation and CL-021 court-ordered turnover/restitution status).
+- Any partial or failed writes: Initial evidence-ledger update failed because the expected open-gap anchor did not match; no partial write occurred. The revised exact-anchor update succeeded. Repository validator and local diff inspection were unavailable through the connector; no validation pass is claimed.
 - Possible unsaved chat-only work: None of the structured research artifacts are intentionally left only in chat. Some exploratory notes are represented in the saved source register and gap list.
 
 ## Resume instructions
