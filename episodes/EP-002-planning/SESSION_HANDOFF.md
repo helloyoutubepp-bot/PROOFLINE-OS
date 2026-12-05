@@ -1,17 +1,17 @@
 # PROOFLINE OS — Session Handoff
 
 ## Handoff status
-- Status: CURRENT — research pass complete with bounded gaps
+- Status: CURRENT — greenlit for script development and pre-production
 - Last updated (include timezone): 2026-12-05
 - Platform: ChatGPT
 - Repository: helloyoutubepp-bot/PROOFLINE-OS
 - Branch: episode/ep-002-planning
 - Repository revision read before this checkpoint (base commit; verify actual current head on resume): c9cf7799eaff11577b8e6dd417192bd999c10644
 - Episode ID / working title: EP-002 / Rita Crundwell — working title not selected
-- Workflow stage: Research dossier complete for this pass; case-selection gate not passed
+- Workflow stage: Case greenlit; production clearance plan and asset register saved; script development is next
 
 ## Task
-- User's current objective: Continue EP-002 research on the selected Rita Crundwell / City of Dixon case and keep the repository updated.
+- User's current objective: Take EP-002 Rita Crundwell / City of Dixon into production using T1/T2/T3 sources, bounded widely accepted facts, and attributed creator/expert context.
 
 ## Verified work completed
 - Completed one consolidated research pass and updated the source register, evidence ledger (23 claims), investigation timeline, episode log, and this handoff. Research is complete for this pass, not a claim that all underlying records are public or retrieved.
@@ -72,4 +72,25 @@ Obtain the original Wipfli forensic audit (or document a formal access barrier),
 3. Reconcile any newer work; do not overwrite it with stale handoff content.
 4. Continue from the exact next action above, preserving all gates and pending approvals. Do not script or greenlight by default.
 5. If repository access is unavailable, do not claim continuity is verified; use a portable handoff and request required files or access.
-\n\n## Formal case-selection review checkpoint — 2026-12-05\n- Review artifact: research/CASE_SELECTION_REVIEW.md.\n- Decision: HOLD / RESERVE — NOT GREENLIT.\n- Hard-gate result: rights/access FAILED; legal naming for the core conviction PASSES with supervision-status caveats; title gate remains pending because no title has been proposed.\n- Differentiation: not established. The 2017 documentary already covers the obvious fraud, control-failure, discovery, lifestyle, and aftermath beats. A records-led angle remains a hypothesis until source records support a genuinely new analysis.\n- Score: no numeric Content Playbook score entered because the weighted rubric was not available; no weights were invented.\n- Next action: do not script. First build an asset-rights register and test a distinct record-led thesis against the earlier documentary and actual municipal/court/recovery records. Reassess only when rights/access and differentiation are evidenced.\n- Production authorization: none. No storyboard, visual prompts, animation prompts, generation, editing, or publication work is authorized.\n
+
+
+## Formal case-selection review checkpoint — 2026-12-05
+- Review artifact: research/CASE_SELECTION_REVIEW.md.
+- Decision: HOLD / RESERVE — NOT GREENLIT.
+- Hard-gate result: rights/access FAILED; legal naming for the core conviction PASSES with supervision-status caveats; title gate remains pending because no title has been proposed.
+- Differentiation: not established. The 2017 documentary already covers the obvious fraud, control-failure, discovery, lifestyle, and aftermath beats. A records-led angle remains a hypothesis until source records support a genuinely new analysis.
+- Score: no numeric Content Playbook score entered because the weighted rubric was not available; no weights were invented.
+- Next action: do not script. First build an asset-rights register and test a distinct record-led thesis against the earlier documentary and actual municipal/court/recovery records. Reassess only when rights/access and differentiation are evidenced.
+- Production authorization: none. No storyboard, visual prompts, animation prompts, generation, editing, or publication work is authorized.
+
+
+## Production greenlight checkpoint — 2026-12-05
+- User explicitly rejected reserve status and directed the case into production. This is authorization for script development and pre-production, not publication.
+- Formal decision: GREENLIT FOR SCRIPT DEVELOPMENT AND PRE-PRODUCTION. The earlier hold decision is superseded by the addendum in research/CASE_SELECTION_REVIEW.md.
+- Canonical production plan: research/PRODUCTION_CLEARANCE_PLAN.md.
+- Asset and rights register: visuals/ASSET_LEDGER.md. The essential asset package is original-first: original diagrams, maps, generated/illustrative paper-collage scenes, TTS, and original or documented licensed audio. Do not use third-party film/news/photo/music assets without written permission/license and per-asset review.
+- Source register adds SRC-021–SRC-023 for official film scope and Kelly Richmond Pope creator/specialist interviews. These inform differentiation and expert context; they do not replace primary evidence for case claims.
+- Differentiation: independent evidence audit of the money trail, claim provenance, disputed details, and limits of recovery/legal-afterlife records. Do not market this as a new exclusive discovery or copy the prior documentary.
+- Factual caveats: omit disputed invoice count; the City’s approx. $40m figure is a dated May 2020 city statement, not final audited recovery; current supervised-release compliance/termination is unknown.
+- Next exact action: create the evidence-linked script outline and TTS-ready first draft, then run claim-by-claim fact-check before storyboard.
+- Publication remains blocked pending all eight QA gates and separate user authorization. No PR merge or main-branch changes.
