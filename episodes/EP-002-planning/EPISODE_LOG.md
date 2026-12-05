@@ -36,7 +36,7 @@
 - Decision and rationale: **NOT GREENLIT.** No case candidate has been selected or supplied, so workflow stage 2 (`/case evaluate`) has not started. Known pipeline concepts in `memory/PROJECT_STATE.md` (“The Payroll Records That Hid $26 Million”; “The White Bundle on CCTV”) are unconfirmed concepts only — publication status unconfirmed — and are not assumed to be EP-002.
 
 ## Research
-- Research plan: Not started — requires a selected case and greenlight evaluation first (stage 2 before stage 3)
+- Research plan: Not started — requires a selected case and greenlight evaluation first (stage 2 before stage 3). Preliminary candidate shortlist for user selection: `research/CASE_CANDIDATES.md` (2026-12-05; desk screen only, no weighted score assigned, no hard gate passed)
 - Primary sources: None recorded
 - Secondary sources: None recorded
 - Open questions: Which case should EP-002 evaluate? (see Exact next action)
@@ -76,7 +76,7 @@
 - Handoff file: `SESSION_HANDOFF.md`
 - Last verified completed action: EP-002 planning workspace initialized from `_TEMPLATE/` on verified `main` base `4db0c38`; EPISODE_LOG, SESSION_HANDOFF, stage-0 ANALYTICS_REVIEW, EVIDENCE_LEDGER, ASSET_LEDGER, VISUAL_PROMPTS, ANIMATION_PROMPTS, and PUBLICATION_QA templates placed; repository validator run (see handoff)
 - Current in-progress item: Case selection for `/case evaluate`
-- Exact next action: User selects or supplies the EP-002 case candidate; then complete the Case greenlight section above via `/case evaluate` (proof spine, rights, two independent sources per key claim, resolution/naming, title claim) before any research, scripting, or slug rename
+- Exact next action: User selects a candidate from `research/CASE_CANDIDATES.md` (A–I, or supplies the H/I source pack or a different case); then complete the Case greenlight section above via `/case evaluate` (proof spine, rights, two independent sources per key claim, resolution/naming, title claim) before any research, scripting, or slug rename
 - Pending user approvals / blockers: **Blocker:** no case candidate supplied. **Approval required:** case greenlight (explicit user approval); any later migration from the Arena session branch to canonical `episode/ep-002-planning`
 
 ## QA

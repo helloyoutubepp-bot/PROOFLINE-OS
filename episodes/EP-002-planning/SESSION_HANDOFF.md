@@ -43,7 +43,7 @@
 - Dependencies: Case candidate from the user. The two unconfirmed pipeline concepts in `memory/PROJECT_STATE.md` (“The Payroll Records That Hid $26 Million”; “The White Bundle on CCTV”) may be evaluated if the user chooses them, but neither is assumed to be EP-002.
 
 ## Exact next action
-User selects or supplies the EP-002 case candidate. Then, in `episodes/EP-002-planning/EPISODE_LOG.md` (Case greenlight section), run `/case evaluate`: proof spine, novelty, rights/access, legal/ethical resolution, title specificity, verifiable aftermath, solo feasibility, and all four hard gates — with no greenlight until the user explicitly approves.
+User selects a candidate from `episodes/EP-002-planning/research/CASE_CANDIDATES.md` (A–G screened real cases; H/I are the unconfirmed pipeline concepts, screenable only if the user supplies the underlying case/source pack; or the user proposes a different case). Then, in `episodes/EP-002-planning/EPISODE_LOG.md` (Case greenlight section), run `/case evaluate`: proof spine, novelty, rights/access, legal/ethical resolution, title specificity, verifiable aftermath, solo feasibility, and all four hard gates — with no greenlight until the user explicitly approves. The shortlist is a preliminary desk screen only: no weighted score assigned, no hard gate passed, rights pending for every candidate.
 
 ## Recovery verification
 - Files read and verified in this session: listed under Verified work completed above.
