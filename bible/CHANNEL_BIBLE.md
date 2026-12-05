@@ -251,7 +251,7 @@ The Content Playbook names two pipeline concepts:
 - “The Payroll Records That Hid $26 Million”
 - “The White Bundle on CCTV”
 
-They are pipeline entries only, not confirmed published episodes. Verify current status before acting on them. No actual completed episode history or analytics are established in this package.
+They are pipeline entries only, not confirmed published episodes. Verify current status before acting on them. EP-001 — The Single Pixel Bleed on a Forged Death Certificate — is a published historical baseline (2026-11-14), produced before PROOFLINE-OS was used; its partial user-reported analytics are recorded in the EP-001 publication review and are not independently verified through YouTube Studio.
 
 ## 19. Image intake, decode, and visual memory
 
