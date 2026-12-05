@@ -2,9 +2,9 @@
 
 ## Identity
 - Episode ID: EP-002
-- Working title: Not selected
+- Working title: The $53.7 Million Paper Trail (provisional)
 - Case / subject: Rita Crundwell / City of Dixon, Illinois
-- Status: RESEARCH — research pass complete with documented open gates
+- Status: SCRIPT DEVELOPMENT — case greenlit for script development and pre-production
 - Target geography: Dixon, Illinois, United States
 - Created: 2026-12-05
 - Last updated: 2026-12-05
@@ -12,15 +12,15 @@
 
 ## Case greenlight
 - Proof spine: Preliminary: admitted diversion of $53,740,394 through an undisclosed RSCDA account and fictitious paperwork; exact narrative angle remains under evaluation.
-- Novelty / fresh angle: Assessed in research/CASE_SELECTION_REVIEW.md; not established. Existing 2017 documentary coverage substantially overlaps the obvious story angles.
-- Rights and access: NOT CLEARED — HARD GATE FAILED. No essential archival image, video, document-reproduction, or music rights have been cleared.
+- Novelty / fresh angle: Evidence-audit format tracing claims to records, separating admitted facts from reporting, explaining disputed counts and the limits of recovery/supervision records. No claim of exclusive new discovery; see research/PRODUCTION_CLEARANCE_PLAN.md.
+- Rights and access: PASS BY SCOPE RESTRICTION for the essential planned package: original graphics/illustrations, independently drawn maps, TTS, and original or documented licensed audio. No third-party film/news/photo assets required. Per-asset clearance remains mandatory in visuals/ASSET_LEDGER.md.
 - Legal / ethical resolution: PASS for responsible naming of the convicted principal scheme: guilty plea, sentence, and affirmed appeal. The 2024 clemency warrant commuted confinement but left supervised release and other sentence components intact; current supervision status/terms remain unknown.
-- Title specificity: PENDING — no title proposed or approved; any future title must be checked against the evidence ledger.
+- Title specificity: PASS FOR DEVELOPMENT — provisional working title “The $53.7 Million Paper Trail”; final title/thumbnail still require claim-level QA.
 - Verifiable aftermath: Partially documented by appellate opinion (civil settlement and asset-sale snapshot); underlying settlement/recovery records not yet obtained.
-- Solo feasibility: Preliminary only; no production plan or rights review completed.
+- Solo feasibility: PASS FOR DEVELOPMENT — original graphics, paper-collage illustrations, TTS, and source-led edit are feasible; individual assets/audio still require rights QA.
 - Score: No numeric score entered; the weighted Content Playbook rubric was not available in the active branch. Do not invent weights or let a score override hard gates.
-- Hard gates: NOT PASSED — rights/access hard gate failed; title claim remains pending. Legal naming for the core conviction passes with current-supervision caveat.
-- Decision and rationale: HOLD / RESERVE — NOT GREENLIT. The proof spine is strong, but rights/access are uncleared and differentiation is unproven against the existing 2017 documentary. See research/CASE_SELECTION_REVIEW.md. No scripting or production.
+- Hard gates: PASS FOR SCRIPT DEVELOPMENT by original-only asset scope; legal naming passes with current-supervision caveat; working title passes for development. Publication remains blocked by full eight-gate QA.
+- Decision and rationale: GREENLIT FOR SCRIPT DEVELOPMENT AND PRE-PRODUCTION by explicit user direction. See research/CASE_SELECTION_REVIEW.md addendum and research/PRODUCTION_CLEARANCE_PLAN.md. No publication approval.
 
 ## Research
 - Research plan: Build claim-level evidence ledger, chronological timeline, source register, and gap list. Prefer primary court filings, appellate opinion, DOJ records, individual clemency warrant, city audit, civil litigation and municipal records. Research standards permit suitable single-source claims when clearly attributed and bounded; no fixed source-count requirement.
@@ -101,5 +101,27 @@
 - Hypotheses: The most distinctive angle may be the institutional control failures and the precise record trail that exposed the account; this remains a hypothesis until audit and city records are examined.
 - Tests: Invoice-count discrepancy resolved editorially by omitting the count (159 vs. 179 remains a documented conflict); audit fallback is attributed T3 reporting of Wipfli's public presentation; recovery fallback is the City's May 2020 approximate $40m statement; discovery chronology is supported by Swanson's PBS interview plus DOJ; current supervision beyond the clemency warrant remains unknown.
 - Lessons: Keep the earlier 1988–1990 conduct separate from the principal RSCDA scheme; do not treat a settlement as admission, court-ordered turnover as confirmed receipt, or asset-sale snapshots as final recovery.
-- Next action: Research dossier complete under the T1→T2→T3→widely accepted fallback rule. Proceed to formal case-selection hard-gate review; do not script until greenlight.
-\n\n## Formal case-selection review (2026-12-05)\n- Review: research/CASE_SELECTION_REVIEW.md.\n- Decision: HOLD / RESERVE — NOT GREENLIT.\n- Proof spine: Strong; the principal admitted scheme is supportable.\n- Novelty: Not established; existing documentary coverage substantially overlaps the obvious narrative. A record-led angle is only a hypothesis pending inspection of underlying municipal and recovery records.\n- Rights/access: HARD GATE FAILED; essential archival and third-party asset rights are not cleared.\n- Legal naming: Pass for the convicted principal scheme; do not imply current incarceration or a known current supervised-release outcome.\n- Title: None proposed; future title requires claim-level review.\n- Score: No numeric score entered because the weighted Content Playbook rubric was unavailable; hard gates override score in any case.\n- Authorization: No script, storyboard, visual prompts, animation prompts, production, or publication authorized.\n
+- Next action: Draft evidence-linked script outline and TTS-ready script; map each material claim to the evidence ledger, then fact-check before storyboard.
+
+
+## Formal case-selection review (2026-12-05)
+- Review: research/CASE_SELECTION_REVIEW.md.
+- Decision: HOLD / RESERVE — NOT GREENLIT.
+- Proof spine: Strong; the principal admitted scheme is supportable.
+- Novelty: Not established; existing documentary coverage substantially overlaps the obvious narrative. A record-led angle is only a hypothesis pending inspection of underlying municipal and recovery records.
+- Rights/access: HARD GATE FAILED; essential archival and third-party asset rights are not cleared.
+- Legal naming: Pass for the convicted principal scheme; do not imply current incarceration or a known current supervised-release outcome.
+- Title: None proposed; future title requires claim-level review.
+- Score: No numeric score entered because the weighted Content Playbook rubric was unavailable; hard gates override score in any case.
+- Authorization: Script development and pre-production authorized. Publication, use of uncleared third-party media, PR merge, and release are not authorized.
+
+
+## Production greenlight checkpoint — 2026-12-05
+- User explicitly directed EP-002 into production and authorized T1/T2/T3 sources, bounded widely accepted background facts, and credible creator/expert material with attribution and verification.
+- Decision: GREENLIT FOR SCRIPT DEVELOPMENT AND PRE-PRODUCTION. The prior HOLD / RESERVE decision is superseded for this stage.
+- Production plan: research/PRODUCTION_CLEARANCE_PLAN.md.
+- Asset/rights register: visuals/ASSET_LEDGER.md. Original-only essential package; no film clips, news footage, third-party photographs, copied graphics, or uncleared music. Every actual asset requires per-item rights and evidence QA.
+- Differentiation: source-led evidence audit and financial paper trail; no claim of exclusive new discovery and no imitation of the earlier documentary.
+- Added creator/documentary-scope sources SRC-021–SRC-023 to research/SOURCE_REGISTER.md. Creator comments are contextual/specialist sources, not substitutes for primary evidence.
+- Outstanding factual limits remain: disputed invoice count omitted; final recovery ledger unavailable; current supervised-release status unknown. These are bounded in the plan and must not be invented or concealed.
+- Next action: evidence-linked script outline and TTS-ready script. Publication remains blocked until all eight QA gates pass and the user separately authorizes release.
