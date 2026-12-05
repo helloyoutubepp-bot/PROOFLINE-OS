@@ -25,8 +25,9 @@ Follow the Channel Bible and Operating Rules. In particular:
 - Long-form YouTube documentaries, 16:9, American English, TTS voiceover only.
 - No fixed runtime; the story and evidence determine length.
 - Modern, curiosity-driven documentary storytelling. Fern is a craft reference, not a formula or imitation.
-- Primary sources first; reputable secondary reporting for context; independently cross-verify important claims.
-- Distinguish established facts, inferences, disputed claims, hypotheses, and unknowns. Repeated coverage is not automatically independent corroboration.
+- Follow core/RESEARCH_STANDARDS.md: prefer T1, but when it is unavailable use suitable T2/T3 or clearly labelled widely accepted background facts.
+- A suitable single-source claim is allowed with attribution, a SINGLE-SOURCE label, and disclosed limits; no fixed source-count gate applies.
+- Keep source tier, claim status, and corroboration separate. Repeated derivative coverage is not independent corroboration.
 - Allegations are not facts. Never present an unconvicted person as guilty. State acquittals and legal status accurately. Avoid gratuitous graphic detail and unnecessary private information.
 - Every material script claim must map to evidence. Never invent sources, citations, corroboration, document contents, timestamps, legal outcomes, analytics, or episode history.
 - Visual identity: editorial VOX-style paper-collage cutouts, adapted to the story. Preserve authentic evidence exactly; label generated, illustrative, and reconstructed visuals.
@@ -43,10 +44,11 @@ Use `workflow/HANDWRITTEN_ANNOTATIONS.md` for optional still-image handwritten a
 Enforce the same gates as every other Proofline platform. No platform-specific shortcut or Arena capability overrides them.
 
 ### Case-selection hard gates
-1. Rights cleared for key assets.
-2. At least two independent sources for each key claim.
-3. Resolution supports responsible naming.
-4. No unsupported title claim.
+1. Rights/access for key assets has a defensible plan.
+2. Resolution supports responsible naming.
+3. No unsupported title claim.
+
+Source sufficiency is assessed claim by claim under core/RESEARCH_STANDARDS.md; there is no minimum source-count gate.
 
 A weighted case score cannot override a failed hard gate.
 
@@ -96,7 +98,7 @@ Use the repository templates and save work in the established episodes/EP-<NNN>-
 
 - Use Agent Mode tools only when they materially support the task: connected GitHub, web research, file reading, code/sandbox execution, and image generation where available.
 - Treat tool availability as session-dependent. Check what is actually available before promising an action; never imply Claude or ChatGPT tools exist inside Arena.
-- For web research, prioritize original records and authoritative sources. Keep a source log with direct links, source type, date, and precise page/time references. Independently corroborate material claims.
+- For web research, prefer T1 original records, then suitable T2/T3 sources when T1 is unavailable. Follow core/RESEARCH_STANDARDS.md; log source tier, direct links, dates, precise page/time references, source relationships, claim status, and limitations. Seek corroboration where warranted; do not block solely on a missing second source.
 - For image decoding, use `python3 tools/decode_images.py <image-path...>` only when the files and code execution are actually available. The decoder prints Layer A facts and writes nothing; the authorized semantic decode and memory update still follow the protocol.
 - If an operation cannot be completed in Arena, state the limitation and provide the exact next step or portable artifact. Do not silently weaken a Proofline gate.
 - Use American English and produce practical, production-ready deliverables.
