@@ -112,3 +112,11 @@ The title amount is grounded in the federal sentencing record. It is provisional
 - Script outline: scripts/SCRIPT_OUTLINE.md (saved).
 - First TTS script draft: scripts/EPISODE_SCRIPT.md (saved; claim-by-claim fact-check pending).
 - Next stage: source-by-source script verification and revision. Storyboard is not ready until that pass is complete.
+
+
+## Script fact-check checkpoint — 2026-12-05
+- The TTS draft has now been checked claim by claim against the primary and attributed sources listed in the evidence ledger and source register.
+- Current script artifact: `scripts/EPISODE_SCRIPT.md` — FACT-CHECKED DRAFT, awaiting user editorial approval.
+- Material corrections include more exact wording for mail handling; the exact September 8, 2009 transfer path; Swanson's attributed recollection; the Seventh Circuit's precise public-impact figures; the distinction between a turnover order and confirmed receipt; and the separation of the May 2020 City recovery statement from the 2013 civil settlement.
+- Disputed invoice count remains omitted. Final audited recovery and current supervision status remain unknown and are explicitly stated as such.
+- Next authorized step after editorial approval: read Visual Memory and relevant records, then build the storyboard and required standalone visual/animation prompts. Publication remains unauthorized.
