@@ -71,7 +71,7 @@
 - Handoff file: SESSION_HANDOFF.md
 - Last verified completed action: Created and committed initial source register, investigation timeline, and evidence ledger on the episode branch.
 - Current in-progress item: Primary-source retrieval and resolution of the specific research gaps.
-- Exact next action: Retrieve the individual clemency warrant/docket record, original Wipfli audit, and district-court judgment/sentencing records; update source register and claim rows with pinpoint citations and revised status.
+- Exact next action: Retrieve the original Wipfli audit, district-court judgment/sentencing records, and civil settlement/recovery documents. Reconcile the 159-versus-179 invoice count and update the evidence ledger with pinpoint references; revise or downgrade any claim that cannot be verified.
 - Pending user approvals / blockers: User authorized research and repository updates. Case greenlight, script approval, production, and publication remain pending.
 
 ## QA
