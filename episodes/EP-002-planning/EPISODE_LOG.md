@@ -59,7 +59,7 @@
 - Evidence ledger: evidence/EVIDENCE_LEDGER.md
 - Source register: research/SOURCE_REGISTER.md
 - Investigation timeline: research/INVESTIGATION_TIMELINE.md
-- Script: Not started — research gate not complete.
+- Script: scripts/EPISODE_SCRIPT.md (first draft; fact-check pending) Not started — research gate not complete.
 - Storyboard: Not started.
 - Asset ledger: Not started.
 - Image prompts: Not started.
@@ -77,8 +77,8 @@
 - Current workflow stage: Research dossier complete for this pass; case-selection gate not passed
 - Handoff file: SESSION_HANDOFF.md
 - Last verified completed action: Completed the research-pass dossier with 23 claim records; added the indictment (SRC-013), 2015 substitute-assets motion (SRC-014), official city financial-statement archive lead (SRC-015), and CL-022/CL-023; updated chronology, source register, episode log, and handoff.
-- Current in-progress item: Research pass is complete with bounded gaps; case-selection/greenlight review remains blocked by rights, novelty, current-supervision verification, and unresolved primary-record gaps.
-- Exact next action: Before any script, conduct a formal case-greenlight review against the three hard gates. Do not greenlight on the current record: rights/access remain uncleared; differentiation is unassessed; current supervision terms are unverified. If the case is retained for further research, request the original Wipfli audit and actual Illinois annual statements, obtain Doc. 70/sentencing transcript and final restitution records, and resolve 159/179 only from primary exhibits.
+- Current in-progress item: Full TTS script drafted; claim-by-claim fact-check and editorial revision pending. Research pass is complete with bounded gaps; case-selection/greenlight review remains blocked by rights, novelty, current-supervision verification, and unresolved primary-record gaps.
+- Exact next action: Fact-check scripts/EPISODE_SCRIPT.md against every cited source/page and CL claim, correct any mismatch, then update script and ledger status. Before any script, conduct a formal case-greenlight review against the three hard gates. Do not greenlight on the current record: rights/access remain uncleared; differentiation is unassessed; current supervision terms are unverified. If the case is retained for further research, request the original Wipfli audit and actual Illinois annual statements, obtain Doc. 70/sentencing transcript and final restitution records, and resolve 159/179 only from primary exhibits.
 - Pending user approvals / blockers: User authorized research and repository updates. Case greenlight, script approval, production, and publication remain pending.
 
 ## QA
@@ -125,3 +125,10 @@
 - Added creator/documentary-scope sources SRC-021–SRC-023 to research/SOURCE_REGISTER.md. Creator comments are contextual/specialist sources, not substitutes for primary evidence.
 - Outstanding factual limits remain: disputed invoice count omitted; final recovery ledger unavailable; current supervised-release status unknown. These are bounded in the plan and must not be invented or concealed.
 - Next action: Draft the full TTS-ready script from scripts/SCRIPT_OUTLINE.md and fact-check every material claim. Publication remains blocked until all eight QA gates pass and the user separately authorizes release.
+
+
+## Script draft checkpoint — 2026-12-05
+- Created scripts/SCRIPT_OUTLINE.md and scripts/EPISODE_SCRIPT.md. The episode script is a first draft, not yet fact-checked or approved for storyboard.
+- Script structure follows the approved paper-trail/evidence-audit angle. It distinguishes plea admissions, Swanson's retrospective recollection, the Seventh Circuit's impact account, the 2013 civil settlement, the 2015 court collection orders/motion, the May 2020 City recovery statement, and the 2024 clemency warrant.
+- Script explicitly omits the disputed invoice count and does not assert a final net recovery total or current supervised-release status.
+- Next: source-by-source fact-check each narration sentence and on-screen label; revise before storyboard.
