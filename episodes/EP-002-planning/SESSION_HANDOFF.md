@@ -29,7 +29,7 @@
 - Case status: RESEARCH CANDIDATE ONLY; NOT GREENLIT. Rights/access are uncleared, differentiation has not been assessed, and current supervision compliance/termination remains unknown. Several original documents remain unobtained, but the claims needed for a bounded research narrative now have documented T2/T3 fallbacks.
 
 ## Work in progress
-- Current item: Case-selection/greenlight review is the next stage; do not begin script or production.
+- Current item: First TTS script draft created; fact-check pending. Case-selection/greenlight review is the next stage; do not begin script or production.
 - Exact point reached: Research register, chronology, and 23-claim ledger updated. Case remains a RESEARCH CANDIDATE ONLY, not greenlit.
 - What remains to finish:
   - Obtain the original Wipfli forensic audit report; the public presentation details remain secondary reporting only.
@@ -94,3 +94,9 @@ Obtain the original Wipfli forensic audit (or document a formal access barrier),
 - Factual caveats: omit disputed invoice count; the City’s approx. $40m figure is a dated May 2020 city statement, not final audited recovery; current supervised-release compliance/termination is unknown.
 - Next exact action: draft the full TTS-ready script in scripts/EPISODE_SCRIPT.md from scripts/SCRIPT_OUTLINE.md, then run claim-by-claim fact-check before storyboard.
 - Publication remains blocked pending all eight QA gates and separate user authorization. No PR merge or main-branch changes.
+
+
+## Script draft checkpoint — 2026-12-05
+- Saved scripts/SCRIPT_OUTLINE.md and scripts/EPISODE_SCRIPT.md on the active branch. The script is a first draft and has not yet passed claim-by-claim fact-check.
+- Script coverage includes CL-001–005, CL-007–010, CL-011–016, CL-018, and CL-020–028; disputed invoice count is explicitly omitted. Recheck the claim coverage list in the outline.
+- Next exact action: verify each factual sentence and each on-screen number/date against the precise source passage and ledger; revise before storyboard. No publication approval.
