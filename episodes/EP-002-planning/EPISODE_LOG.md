@@ -12,15 +12,15 @@
 
 ## Case greenlight
 - Proof spine: Preliminary: admitted diversion of $53,740,394 through an undisclosed RSCDA account and fictitious paperwork; exact narrative angle remains under evaluation.
-- Novelty / fresh angle: Not assessed. Existing extensive coverage creates a differentiation requirement.
-- Rights and access: NOT CLEARED. No key archival image, video, document-reproduction, or music rights have been cleared.
-- Legal / ethical resolution: Core federal wire-fraud case resolved by guilty plea and sentence; appeal affirmed. Primary group clemency warrant verifies confinement commuted to expire 2024-12-22, with supervised release and other sentence components left intact; current supervision status/terms still require later docket verification.
-- Title specificity: Not approved; avoid unsupported claim language.
+- Novelty / fresh angle: Assessed in research/CASE_SELECTION_REVIEW.md; not established. Existing 2017 documentary coverage substantially overlaps the obvious story angles.
+- Rights and access: NOT CLEARED — HARD GATE FAILED. No essential archival image, video, document-reproduction, or music rights have been cleared.
+- Legal / ethical resolution: PASS for responsible naming of the convicted principal scheme: guilty plea, sentence, and affirmed appeal. The 2024 clemency warrant commuted confinement but left supervised release and other sentence components intact; current supervision status/terms remain unknown.
+- Title specificity: PENDING — no title proposed or approved; any future title must be checked against the evidence ledger.
 - Verifiable aftermath: Partially documented by appellate opinion (civil settlement and asset-sale snapshot); underlying settlement/recovery records not yet obtained.
 - Solo feasibility: Preliminary only; no production plan or rights review completed.
-- Score: Not finalized; no weighted Content Playbook score entered.
-- Hard gates: NOT PASSED — rights/access not cleared; current legal status and documentary angle still require verification.
-- Decision and rationale: RESEARCH CANDIDATE ONLY. User selected the case and authorized research. Not greenlit for scripting or production.
+- Score: No numeric score entered; the weighted Content Playbook rubric was not available in the active branch. Do not invent weights or let a score override hard gates.
+- Hard gates: NOT PASSED — rights/access hard gate failed; title claim remains pending. Legal naming for the core conviction passes with current-supervision caveat.
+- Decision and rationale: HOLD / RESERVE — NOT GREENLIT. The proof spine is strong, but rights/access are uncleared and differentiation is unproven against the existing 2017 documentary. See research/CASE_SELECTION_REVIEW.md. No scripting or production.
 
 ## Research
 - Research plan: Build claim-level evidence ledger, chronological timeline, source register, and gap list. Prefer primary court filings, appellate opinion, DOJ records, individual clemency warrant, city audit, civil litigation and municipal records. Research standards permit suitable single-source claims when clearly attributed and bounded; no fixed source-count requirement.
@@ -102,3 +102,4 @@
 - Tests: Invoice-count discrepancy resolved editorially by omitting the count (159 vs. 179 remains a documented conflict); audit fallback is attributed T3 reporting of Wipfli's public presentation; recovery fallback is the City's May 2020 approximate $40m statement; discovery chronology is supported by Swanson's PBS interview plus DOJ; current supervision beyond the clemency warrant remains unknown.
 - Lessons: Keep the earlier 1988–1990 conduct separate from the principal RSCDA scheme; do not treat a settlement as admission, court-ordered turnover as confirmed receipt, or asset-sale snapshots as final recovery.
 - Next action: Research dossier complete under the T1→T2→T3→widely accepted fallback rule. Proceed to formal case-selection hard-gate review; do not script until greenlight.
+\n\n## Formal case-selection review (2026-12-05)\n- Review: research/CASE_SELECTION_REVIEW.md.\n- Decision: HOLD / RESERVE — NOT GREENLIT.\n- Proof spine: Strong; the principal admitted scheme is supportable.\n- Novelty: Not established; existing documentary coverage substantially overlaps the obvious narrative. A record-led angle is only a hypothesis pending inspection of underlying municipal and recovery records.\n- Rights/access: HARD GATE FAILED; essential archival and third-party asset rights are not cleared.\n- Legal naming: Pass for the convicted principal scheme; do not imply current incarceration or a known current supervised-release outcome.\n- Title: None proposed; future title requires claim-level review.\n- Score: No numeric score entered because the weighted Content Playbook rubric was unavailable; hard gates override score in any case.\n- Authorization: No script, storyboard, visual prompts, animation prompts, production, or publication authorized.\n
