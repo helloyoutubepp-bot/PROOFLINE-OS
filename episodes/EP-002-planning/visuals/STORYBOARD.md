@@ -368,7 +368,7 @@ The episode is an evidence-led paper-trail investigation. Its visual spine begin
 **On-image editorial title:** NONE  
 **Handwritten annotation:** Use one precise red circle on the exact verified account/amount and, only where necessary, one extremely thin red hand-drawn connector. No thick arrow or red paper.  
 **Asset family:** AS-003 / AS-004  
-**Classification / disclosure:** RECONSTRUCTION / GENERATED ILLUSTRATION — invoice must carry ILLUSTRATIVE RECONSTRUCTION. Source labels are editorial captions, not simulated document text.  
+**Classification / disclosure:** ORIGINAL DATA DIAGRAM with a generic check illustration; not an authentic financial record. Source labels are editorial captions, not simulated document text.
 **Source / claim traceability:** Plea Agreement, Nov. 14, 2012, pp. 3–7. Claim IDs: CL-004, CL-005, CL-007, CL-008, CL-009. Check exact claim-source rows in `evidence/EVIDENCE_LEDGER.md` and pinpoint references in `research/SOURCE_REGISTER.md`.  
 **Visual Memory:** NEW — no stored IMG reference exists.  
 **Safeguards:** 16:9 landscape; flat matte paper collage; one dominant idea; purpose-led supporting elements; archival paper-stock variation; no fabricated evidence, source text, dates, amounts, seals, logos, signatures, or real-person likenesses. Red only as specified above; no red paper strips or blocks. No digital-looking annotation.
@@ -380,7 +380,7 @@ The episode is an evidence-led paper-trail investigation. Its visual spine begin
 **On-image editorial title:** NONE  
 **Handwritten annotation:** NONE — no annotation improves this frame.  
 **Asset family:** AS-003 / AS-009  
-**Classification / disclosure:** ORIGINAL DATA DIAGRAM with generic check/horse illustrations; not authentic financial records. Source labels are editorial captions, not simulated document text.  
+**Classification / disclosure:** RECONSTRUCTION / GENERATED ILLUSTRATION — invoice must carry ILLUSTRATIVE RECONSTRUCTION. Source labels are editorial captions, not simulated document text.
 **Source / claim traceability:** Plea Agreement, Nov. 14, 2012, pp. 3–7. Claim IDs: CL-004, CL-005, CL-007, CL-008, CL-009. Check exact claim-source rows in `evidence/EVIDENCE_LEDGER.md` and pinpoint references in `research/SOURCE_REGISTER.md`.  
 **Visual Memory:** NEW — no stored IMG reference exists.  
 **Safeguards:** 16:9 landscape; flat matte paper collage; one dominant idea; purpose-led supporting elements; archival paper-stock variation; no fabricated evidence, source text, dates, amounts, seals, logos, signatures, or real-person likenesses. Red only as specified above; no red paper strips or blocks. No digital-looking annotation.
