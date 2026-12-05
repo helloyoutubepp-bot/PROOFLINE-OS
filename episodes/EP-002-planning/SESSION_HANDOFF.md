@@ -8,7 +8,7 @@
 - Branch: episode/ep-002-planning
 - Repository revision read before this checkpoint (base commit; verify actual current head on resume): c9cf7799eaff11577b8e6dd417192bd999c10644
 - Episode ID / working title: EP-002 / Rita Crundwell — working title not selected
-- Workflow stage: Script approved; direct-to-visual prompt planning (no storyboard stage in EP-002)
+- Workflow stage: Script approved; replacement storyboard to be recreated for user review (storyboarding remains in EP-002)
 
 ## Task
 - User's current objective: Take EP-002 Rita Crundwell / City of Dixon into production using T1/T2/T3 sources, bounded widely accepted facts, and attributed creator/expert context.
@@ -185,3 +185,14 @@ Obtain the original Wipfli forensic audit (or document a formal access barrier),
 - Historical handoff notes above are retained as history and are superseded by this section wherever they imply that storyboard work, review, or approval is a current requirement.
 - Current next action: user visualizes the direct prompts and reviews generated stills. Record accepted/rejected VIS IDs and prompt revisions. No assistant image generation unless explicitly requested.
 - Remaining controls: verify evidence accuracy, rights, disclosure, and per-asset QA. Animation, editing, sound design, publication, PR merge, and main-branch changes remain unauthorized without separate approval.
+
+
+## Current resume correction — prior storyboard and prompts discarded — 2026-12-05
+- User clarified: discard the current storyboard only; do not remove the storyboarding stage from EP-002.
+- The former `visuals/STORYBOARD.md` remains deleted. Do not restore or reuse it.
+- User further directed that the 131 prompts derived from that storyboard be discarded. `visuals/VISUAL_PROMPTS.md` has been deleted. Do not restore or reuse that prompt set.
+- Storyboarding remains a required future EP-002 stage. Recreate a replacement storyboard from the approved script, evidence ledger, Channel Bible, and relevant visual rules; submit it for user review. No replacement storyboard or prompt set is currently created or approved.
+- `visuals/ASSET_LEDGER.md` retains the planned asset/rights inventory; mappings to discarded VIS prompt IDs have been removed.
+- Script editorial approval remains valid. No image generation, animation, editing, publication, PR merge, or main-branch work is authorized by this correction.
+- This entry supersedes the earlier handoff override claiming that EP-002 had no storyboard stage and that the direct visual-prompt set was active.
+- Exact next production action: when the user is ready, recreate the EP-002 storyboard for review. Do not generate replacement visual prompts until the new storyboard is explicitly approved.
