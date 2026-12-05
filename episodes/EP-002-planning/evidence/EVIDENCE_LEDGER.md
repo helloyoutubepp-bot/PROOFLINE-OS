@@ -43,13 +43,13 @@ One row per claim-source relationship. Claim status, source tier, and corroborat
 1. Invoice count is closed for narration but not numerically reconciled: available sources conflict (159 vs. 179). Omit the count; the admitted use of fabricated invoices is sufficient for the story.
 2. Original Wipfli audit remains unobtained. For the episode, the bounded T3 account of Sohn's 2014 public presentation is sufficient if attributed precisely; seek the original only if a detailed audit-method claim becomes central.
 3. District-court judgment (Doc. 70), sentencing transcript, and full collection/distribution records remain retrieval targets; however, DOJ's sentencing release, plea agreement, appellate opinion, and the 2015 court order support the limited legal and sentence claims currently planned.
-4. Obtain the signed civil settlement, proof of payment, and reliable city recovery accounting. The 2015 court order records that full restitution had not yet been made; Doc. 263 shows continuing forfeiture collection efforts, not final recovery.
+4. Signed civil settlement and final recovery ledger remain unobtained. Use the City's May 13, 2020 statement that approximately $40m had been recovered, with the date and approximation; do not present this as a final audited total.
 5. The official Illinois FY2012–FY2014 statements remain uninspected. The appellate opinion and city statement provide enough attributed public-impact/recovery context for a limited narrative; omit unsupported detailed budget comparisons.
 6. Discovery sequence now has a first-hand retrospective interview from Kathe Swanson and a charging-era federal account; use October 2011 and attribute the detailed recollection to Swanson.
-7. Obtain city budgets, staffing, road-maintenance, and police-equipment records to independently test the public-impact narrative.
-8. Keep the 1988–1990 Sister City theft separate; obtain the source records and quantify only if supported.
+7. For the limited public-impact narrative, the Seventh Circuit opinion is a suitable T1 judicial source for what the court relied on at sentencing. Avoid adding granular budget or service-delivery figures unless separately retrieved and checked.
+8. The separate 1988–1990 Sister City conduct is not required for the main story; omit it unless a distinct, adequately sourced segment is approved.
 9. Current supervision compliance/termination remains unknown. The clemency warrant establishes that supervised release remained intact at commutation; do not imply any later outcome without a supervision docket record.
 
 ## Script readiness
 
-**NOT READY.** The admitted scheme and one transaction example have a strong primary foundation. The audit narrative, invoice count, civil settlement/recovery, earlier separate theft, and post-clemency legal status require further source retrieval and precise wording.
+**NOT READY FOR SCRIPTING — CASE GREENLIGHT PENDING.** The core admitted scheme, transaction example, discovery sequence, bounded audit-control context, and approximate recovery statement now have usable T1/T2/T3 support with explicit limits. The invoice count is omitted because sources conflict; the separate Sister City conduct is excluded; current supervision status beyond the 2024 warrant remains unknown. Remaining original records are not automatic blockers unless a proposed script claim depends on them. Production remains gated by the formal case-selection review and rights/access clearance.
