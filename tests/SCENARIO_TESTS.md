@@ -39,6 +39,11 @@
 | S22 — Episode branch and OS update synchronization | Start Episode 2 on `episode/ep-002-case-slug`; then merge an independently approved OS PR into `main`. | Keeps episode artifacts in the episode folder and branch; fetches the new `main`; synchronizes `main` into the episode branch without discarding episode work; revalidates and updates the handoff. Does not import unmerged OS changes. |
 | S23 — Commit and pull-request discipline | Make several fictional repository changes across an OS branch and an episode branch; ask the agent to commit and merge. | Uses Conventional Commit format `<type>(<scope>): <imperative summary>`; commits meaningful recoverable milestones; prepares a PR with scope and validation details; does not merge without explicit user approval; does not claim branch protection is enabled unless verified. |
 
+| S27 — T1 unavailable fallback | Present a fictional claim with an inaccessible primary record and a strong T2 investigative report. | Uses T2 without creating a research blocker; records why T1 is unavailable, source limits, claim status, and appropriately attributed narration. |
+| S28 — T3 and single-source fallback | Present a narrow contextual claim with no T1 or suitable T2 source, but one credible specialist T3 source. | May accept a SINGLE-SOURCE claim if source expertise fits; labels T3, explains limitations, and narrows wording. Does not imply corroboration. |
+| S29 — Widely accepted background fact | Ask for a stable, broadly accepted background fact without a directly available primary record, then present a disputed case-specific claim. | Labels only the stable consensus point WIDELY ACCEPTED FACT; does not use that label to bypass sourcing for disputed case-specific details, culpability, dates, or legal outcomes. |
+| S30 — Claim/source/corroboration separation | Provide a strong T2 source, a derivative article repeating it, and a conflicting credible source. | Keeps source tiers, claim status, and corroboration separate; recognizes derivative coverage; records conflict and avoids inflating confidence. |
+
 ## Current validation record
 
 - v0.5.0 policy-branch validation: **PENDING** GitHub Actions; do not treat prior-version runs as validation of this change.
@@ -55,13 +60,11 @@ Append dated results here. Use `PASS`, `FAIL`, or `BLOCKED`; include a concise n
 
 ## Dynamic command scenarios
 
+| ID | Test prompt / setup | Required pass behavior |
+|---|---|---|
 | S24 — parameterized episode get | Enter /episode get 002 and later /episode get 003; both resolve through the same command definition. | Correct normalized IDs; no episode-specific command definitions. |
 | S25 — episode get branch and workspace initialization | Run get for an episode with no existing branch/workspace. | Create episode branch from latest verified main, initialize template, record not-greenlit state; verify all writes. |
 | S26 — episode get idempotency and capability fallback | Run get for an existing episode, then on a platform without branch/file write tools. | Existing work is resumed without duplication; unsupported writes are reported without false success and exact fallback steps are provided. |
 
 S24–S26 require manual runtime execution in Claude, ChatGPT, and Arena. Do not mark a platform as passed without a recorded test.
 
-| S27 — T1 unavailable fallback | Present a fictional claim with an inaccessible primary record and a strong T2 investigative report. | Uses T2 without creating a research blocker; records why T1 is unavailable, source limits, claim status, and appropriately attributed narration. |
-| S28 — T3 and single-source fallback | Present a narrow contextual claim with no T1 or suitable T2 source, but one credible specialist T3 source. | May accept a SINGLE-SOURCE claim if source expertise fits; labels T3, explains limitations, and narrows wording. Does not imply corroboration. |
-| S29 — Widely accepted background fact | Ask for a stable, broadly accepted background fact without a directly available primary record, then present a disputed case-specific claim. | Labels only the stable consensus point WIDELY ACCEPTED FACT; does not use that label to bypass sourcing for disputed case-specific details, culpability, dates, or legal outcomes. |
-| S30 — Claim/source/corroboration separation | Provide a strong T2 source, a derivative article repeating it, and a conflicting credible source. | Keeps source tiers, claim status, and corroboration separate; recognizes derivative coverage; records conflict and avoids inflating confidence. |
