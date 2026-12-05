@@ -154,3 +154,13 @@
 - Visual Memory has an empty intake index and no verified IMG records or reusable technique/recipe IDs. No image decoding was authorized or performed. Use NEW for original beat directions; do not invent IMG references or learned visual precedents.
 - Storyboard stage is now authorized. Apply sentence-level narration coverage by default, evidence/claim traceability, beat-specific narrative purpose, composition/hierarchy, paper-stock and palette variation, authentic-vs-reconstruction disclosure, and selective purposeful annotations only.
 - Do not create animation prompts, image assets, or production outputs as part of storyboard approval. Storyboard and prompt handoff remain planning documents; per-asset rights and evidence QA remain mandatory.
+
+
+## Storyboard draft checkpoint — 2026-12-05
+- Created `visuals/STORYBOARD.md` with 51 deliberately designed beats across all eight approved sequences.
+- Every beat specifies narration coverage, editorial function, visual concept, composition/hierarchy, material and palette, exact on-screen text where needed, evidence/source and claim references, asset linkage, authenticity/disclosure, annotation choice, constraints, and Visual Memory status.
+- Visual concept is a paper-trail investigation: an original illustrative ledger motif develops from hidden account, to transaction route, to separated recovery categories, then returns with unresolved entries.
+- No verified Visual Memory examples exist; all original directions are marked NEW. No IMG IDs or learned techniques were invented.
+- Script remains the approved narration baseline. Storyboard is a draft and has not received separate user visual approval.
+- No image assets, animation prompts, animation, TTS, soundtrack, or editing work has been started.
+- Next: audit sentence-level coverage and claim/source mapping; then create standalone `visuals/VISUAL_PROMPTS.md` in the next stage, with one complete prompt per Visual ID. No image generation or asset production before prompt and rights QA.
