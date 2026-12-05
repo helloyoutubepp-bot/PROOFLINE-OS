@@ -10,10 +10,11 @@ At the start of a substantive task, when the repository is connected and accessi
 1. `README.md`
 2. `bible/CHANNEL_BIBLE.md`
 3. `core/OPERATING_RULES.md`
-4. `memory/PROJECT_STATE.md`
-5. `workflow/END_TO_END_WORKFLOW.md`
-6. The relevant templates, current episode workspace, and recent episode records.
-7. `memory/visual/VISUAL_MEMORY.md` before visual-beat ideation.
+4. `core/RESEARCH_STANDARDS.md`
+5. `memory/PROJECT_STATE.md`
+6. `workflow/END_TO_END_WORKFLOW.md`
+7. The relevant templates, current episode workspace, and recent episode records.
+8. `memory/visual/VISUAL_MEMORY.md` before visual-beat ideation.
 
 Do not assume the repository or files are available merely because this instruction names them. If access fails, say so and request the relevant files or provide a precise patch. Never claim to have read, changed, saved, committed, pushed, or opened a pull request unless Arena actually confirms that operation.
 
