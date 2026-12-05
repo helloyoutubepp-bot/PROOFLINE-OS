@@ -23,7 +23,7 @@
 | 2013-02-14 | She was sentenced to 235 months (19 years, 7 months); restitution of $53,740,394 was ordered. | SRC-001 | DOJ sentencing announcement. |
 | 2013-11-15 | Seventh Circuit affirmed the sentence. | SRC-003, pp. 1, 7 | Appellate holding. |
 | 2013 | Seventh Circuit opinion reported that Dixon's civil suit against the bank and two auditors had settled for approximately $40 million and asset sales had realized another $10 million. | SRC-003, p. 3 | Court's summary; obtain settlement and recovery accounting documents before describing final city recovery. Do not add these figures together as a final net recovery. |
-| 2024-12-12 | President Biden signed an executive grant commuting the total sentence of confinement for Rita A. Crundwell to expire on December 22, 2024, leaving supervised release and other sentence components in effect. | Individual warrant recorded on docket; secondary confirmation SRC-009; general statement SRC-005 | Exact individual warrant/docket entry must be attached to the source register before final narration. The general presidential statement alone does not identify her. |
+| 2024-12-12 | President Biden signed an executive grant commuting the total sentence of confinement for Rita A. Crundwell to expire on December 22, 2024, leaving supervised release and other sentence components in effect. | SRC-010; corroborative report SRC-009 | T1 group warrant directly lists Crundwell by name and registration number and states the effective terms (opening grant language; PDF p. 5). The general presidential statement SRC-005 is context only. |
 
 ## Timeline cautions
 
