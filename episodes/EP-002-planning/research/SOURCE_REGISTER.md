@@ -67,3 +67,14 @@ The opening grant terms commute the total sentence of confinement to expire Dece
 - SRC-014 is a government motion, not a court ruling. It demonstrates the scope of collection efforts described by the government, not the amount ultimately recovered.
 - SRC-015 is an official document index only. The listed annual reports have not yet been retrieved and analyzed; no claims are drawn from their contents.
 - No source-count threshold is imposed. Sufficiency is assessed claim by claim under core/RESEARCH_STANDARDS.md.
+
+
+## T2/T3 — Creator, specialist, and documentary-scope references (added 2026-12-05)
+
+| Source ID | Source | Date | Direct URL | What it can support | Limits / notes |
+|---|---|---|---|---|---|
+| SRC-021 | Kartemquin Films, official All the Queen's Horses film page | 2017 film; page currently available | https://kartemquin.org/film/all-the-queens-horses/ | Documents the existing film's declared scope: fraud mechanics, horse operation, oversight questions, discovery, and recovery. Used to prevent a derivative Proofline treatment and define differentiation. | Primary source for the film's own description and credits, not independent evidence of the underlying fraud. Do not reuse film assets without permission. |
+| SRC-022 | Dick Carozza, CFE, ACFE Fraud Magazine interview/profile of director Kelly Richmond Pope, “Small town, huge fraud, insightful documentary” | 2018-01-01 | https://cms.acfe.com/fraud-magazine/all-issues/issue/article?s=2018-janfeb-kelly-richmond-pope | Creator's stated editorial purpose and specialist fraud-prevention perspective; Pope says she focused on the fraud itself and the whistleblower Kathe Swanson. | Creator interview and expert perspective; useful for documentary-scope comparison and attributed analysis, not an independent factual source for transaction-level claims. |
+| SRC-023 | WTTW, “All The Queen's Horses Tells the Story of Rita Crundwell,” interview with director Kelly Richmond Pope and attorney Devon Bruce | 2017-11-13 | https://news.wttw.com/2017/11/13/all-queen-s-horses-tells-story-rita-crundwell | Creator and civil-attorney perspectives on the documentary and case context. | Secondary interview; attribute views to the speakers. Do not treat opinions or summaries as independent proof of underlying facts. |
+
+**Use of creator material:** These sources inform differentiation and provide specialist/first-hand context. They do not authorize copying footage, stills, graphics, audio, or other expression from the creators' work. The PBS interview already recorded as SRC-016 remains the preferred first-hand source for Kathe Swanson's own recollection.
