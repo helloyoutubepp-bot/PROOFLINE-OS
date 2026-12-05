@@ -106,3 +106,9 @@ The title amount is grounded in the federal sentencing record. It is provisional
 - WTTW interview with Kelly Richmond Pope and Devon Bruce: https://news.wttw.com/2017/11/13/all-queen-s-horses-tells-story-rita-crundwell
 - 17 U.S.C. §105: https://www.govinfo.gov/content/pkg/USCODE-2024-title17/html/USCODE-2024-title17-chap1-sec105.htm
 - USAGov, federal and local government material copyright guidance: https://www.usa.gov/government-copyright
+
+
+## Current production checkpoint — 2026-12-05
+- Script outline: scripts/SCRIPT_OUTLINE.md (saved).
+- First TTS script draft: scripts/EPISODE_SCRIPT.md (saved; claim-by-claim fact-check pending).
+- Next stage: source-by-source script verification and revision. Storyboard is not ready until that pass is complete.
